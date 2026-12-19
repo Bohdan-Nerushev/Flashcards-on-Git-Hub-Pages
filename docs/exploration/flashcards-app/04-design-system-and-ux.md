@@ -17,9 +17,9 @@ All decisions are tailored for Vanilla CSS with CSS Custom Properties (zero CSS 
 
 ---
 
-### 10.2 Color Palette & CSS Custom Properties
+### 10.2 Color Palette, Tokens & Iconography
 
-The palette supports **Light** and **Dark** themes controlled via `data-theme="light" | "dark"` on `<html>` (with `system` deferring to `@media (prefers-color-scheme: dark)`).
+The palette uses a **warm paper & ink** study aesthetic rather than generic cool-gray/bright-blue defaults. It supports **Light** and **Dark** themes controlled via `data-theme="light" | "dark"` on `<html>` (with `system` deferring to `@media (prefers-color-scheme: dark)`).
 
 All foreground/background pairs are chosen to meet or exceed **WCAG 2.1 AA** contrast (`>= 4.5:1` for normal text, `>= 3:1` for large text and UI borders/controls).
 
@@ -27,17 +27,17 @@ All foreground/background pairs are chosen to meet or exceed **WCAG 2.1 AA** con
 
 | Token | Light Mode | Dark Mode | Usage & Contrast Notes |
 | :--- | :--- | :--- | :--- |
-| `--color-bg` | `#F7F8FA` | `#0F141B` | Page canvas background. |
-| `--color-surface` | `#FFFFFF` | `#18202A` | `TopicCard`, `FlashcardItem`, `SettingsModal` surface. |
-| `--color-surface-subtle` | `#EEF1F6` | `#222C3A` | Secondary buttons, language badges, hover fills. |
-| `--color-text-primary` | `#161B22` | `#F0F4F8` | Primary headings, flashcard terms (`> 13:1` contrast). |
-| `--color-text-secondary` | `#525E6E` | `#9AA7B8` | Descriptions, examples, notes, counters (`>= 5.5:1`). |
-| `--color-accent` | `#2563EB` | `#60A5FA` | Primary actions, active toggles, focus rings, progress fill. |
-| `--color-accent-hover` | `#1D4ED8` | `#93C5FD` | Hover state for primary buttons/links. |
-| `--color-accent-text` | `#FFFFFF` | `#0B1220` | Text rendered on top of `--color-accent`. |
-| `--color-border` | `#D8E0EA` | `#2D3A4B` | Card borders, dividers, input outlines. |
-| `--color-error` | `#C81E1E` | `#F87171` | `ErrorState` icons, error text, validation alerts. |
-| `--color-error-bg` | `#FEF2F2` | `#2B1519` | Subtle tinted surface for error callouts. |
+| `--color-bg` | `#FAF8F4` | `#141413` | Warm paper / calm charcoal canvas background. |
+| `--color-surface` | `#FFFFFF` | `#1E1D1B` | `TopicCard`, `FlashcardItem`, `SettingsModal` surface. |
+| `--color-surface-subtle` | `#F1EDE4` | `#292724` | Secondary buttons, language badges, hover fills. |
+| `--color-text-primary` | `#1C1917` | `#F4F1EA` | Primary headings, flashcard terms (`> 14:1` contrast). |
+| `--color-text-secondary` | `#57534E` | `#A8A29E` | Descriptions, examples, notes, counters (`>= 5.8:1`). |
+| `--color-accent` | `#1B5E52` | `#5FB3A2` | Primary actions, active toggles, focus rings, progress fill. |
+| `--color-accent-hover` | `#14483F` | `#7CC5B6` | Hover state for primary buttons/links. |
+| `--color-accent-text` | `#FFFFFF` | `#0F1715` | Text rendered on top of `--color-accent`. |
+| `--color-border` | `#E2DCD0` | `#33302B` | Card borders, dividers, input outlines. |
+| `--color-error` | `#B42318` | `#F87171` | `ErrorState` icons, error text, validation alerts. |
+| `--color-error-bg` | `#FEF3F2` | `#2B1519` | Subtle tinted surface for error callouts. |
 
 #### Optional German Gender-Article Accent Hints
 
@@ -55,42 +55,49 @@ When displaying German nouns with an optional `article` (`der`, `die`, `das`), s
 
 ```css
 :root {
-  --color-bg: #f7f8fa;
+  --color-bg: #faf8f4;
   --color-surface: #ffffff;
-  --color-surface-subtle: #eef1f6;
-  --color-text-primary: #161b22;
-  --color-text-secondary: #525e6e;
-  --color-accent: #2563eb;
-  --color-accent-hover: #1d4ed8;
+  --color-surface-subtle: #f1ede4;
+  --color-text-primary: #1c1917;
+  --color-text-secondary: #57534e;
+  --color-accent: #1b5e52;
+  --color-accent-hover: #14483f;
   --color-accent-text: #ffffff;
-  --color-border: #d8e0ea;
-  --color-error: #c81e1e;
-  --color-error-bg: #fef2f2;
-  --shadow-card: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --color-border: #e2dcd0;
+  --color-error: #b42318;
+  --color-error-bg: #fef3f2;
+  --shadow-card: 0 4px 16px rgba(28, 25, 23, 0.06);
 }
 
 [data-theme="dark"] {
-  --color-bg: #0f141b;
-  --color-surface: #18202a;
-  --color-surface-subtle: #222c3a;
-  --color-text-primary: #f0f4f8;
-  --color-text-secondary: #9aa7b8;
-  --color-accent: #60a5fa;
-  --color-accent-hover: #93c5fd;
-  --color-accent-text: #0b1220;
-  --color-border: #2d3a4b;
+  --color-bg: #141413;
+  --color-surface: #1e1d1b;
+  --color-surface-subtle: #292724;
+  --color-text-primary: #f4f1ea;
+  --color-text-secondary: #a8a29e;
+  --color-accent: #5fb3a2;
+  --color-accent-hover: #7cc5b6;
+  --color-accent-text: #0f1715;
+  --color-border: #33302b;
   --color-error: #f87171;
   --color-error-bg: #2b1519;
   --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.35);
 }
 ```
 
+#### Iconography Contract
+
+- **Style:** Single-weight minimalist outline SVG icons (`20px × 20px`, `stroke-width: 1.75`, `stroke-linecap: round`, `stroke-linejoin: round`, `fill: none`, `color: currentColor`).
+- **Delivery:** Inline SVG snippets inside Vue components (zero runtime icon-library dependency; e.g., Lucide-compatible paths under MIT/ISC license with attribution if copied).
+- **Required Icons:** Settings (sliders/gear), Swap direction (`⇄`), Shuffle, Back/Next arrows, Close (`×`), and Alert/Empty indicator. Icon-only buttons must always provide a descriptive `aria-label`.
+
 ---
 
 ### 10.3 Typography & Scale
 
-- **Font Stack:** `'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif`
-  - Uses native system sans-serif by default for instant first paint on GitHub Pages with zero external font blocking or layout shift; `Inter` can optionally be self-hosted later if desired.
+- **Font Stack:** `system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif`
+  - Uses native system sans-serif by default for instant first paint on GitHub Pages with zero external font blocking, zero licensing overhead, and zero layout shift (CLS).
+  - If a distinctive self-hosted webfont is desired later (e.g., `Inter` or `Plus Jakarta Sans` under SIL OFL), bundle `.woff2` files locally in `public/fonts/` with license notices and `font-display: swap`.
 - **Cyrillic & Latin Coverage:** System fonts on Linux, macOS, Windows, iOS, and Android provide complete Cyrillic (`uk`) and Latin diacritic (`ä, ö, ü, ß`) glyph coverage out of the box.
 
 | Element | Size | Weight | Line Height | Notes |
@@ -314,6 +321,33 @@ Desktop Overlay:                                 Mobile Full-Width Sheet:
 +----------------------------------------+
 ```
 
+#### Feedback & Completion State Wireframes (`LoadingState`, `EmptyState`, `ErrorState`, `SessionComplete`)
+
+```text
+LoadingState (skeleton / status)         EmptyState (no topics or words: [])
++----------------------------------+     +----------------------------------+
+|  [  Loading flashcards...     ]  |     |           ( empty icon )         |
+|  +----------------------------+  |     |      No words in this topic      |
+|  | ////////////////////////// |  |     |   This deck has no entries yet.  |
+|  +----------------------------+  |     |                                  |
+|  (aria-live="polite")            |     |       [ Back to Topics ]         |
++----------------------------------+     +----------------------------------+
+
+ErrorState (404 / invalid JSON)          SessionComplete (end of deck)
++----------------------------------+     +----------------------------------+
+|  [!] Could not load this topic   |     |         Session complete         |
+|  The topic file is missing or    |     |    Food & Kitchen · 30 cards     |
+|  contains invalid JSON.          |     |                                  |
+|                                  |     |  [ Restart Topic ]               |
+|  [ Retry ]   [ Back to Topics ]  |     |  [ Back to Topics ]              |
++----------------------------------+     +----------------------------------+
+```
+
+- **`LoadingState`:** Uses subtle `--color-surface-subtle` pulse skeleton (disabled under `prefers-reduced-motion`).
+- **`EmptyState`:** Centered inside the main container with clear primary recovery action (`Back to Topics`).
+- **`ErrorState`:** Uses `--color-error-bg` tint, `--color-error` icon/heading, `role="alert"`, and explicit `Retry` / `Back to Topics` buttons.
+- **`SessionComplete`:** Focus moves to the completion heading on mount; `Restart Topic` uses the primary `--color-accent` button style.
+
 ---
 
 ### 10.6 Responsive Behavior & Breakpoints
@@ -352,3 +386,15 @@ Desktop Overlay:                                 Mobile Full-Width Sheet:
    - Navigating between `#/` and `#/topics/:topicId` moves focus cleanly to the new view's heading or `<main>` region.
 5. **Screen Reader Announcements (`aria-live`):**
    - A visually hidden `aria-live="polite"` region inside `StudyView` announces card changes (e.g., `"Card 5 of 30: der Tisch"`) and flip transitions (e.g., `"Translation: stil"`), ensuring screen-reader users receive clear feedback without verbose repetition.
+
+---
+
+### 10.8 Visual Verification Gate (Post-Implementation)
+
+> **Status note:** This document is pre-implementation exploration. No UI code has been rendered yet, and optional Uizze MCP visual references are not connected in this environment.
+
+Before shipping, run a visual finish gate against the real rendered app:
+1. Inspect `TopicsView`, `StudyView`, `SettingsModal`, `LoadingState`, `EmptyState`, `ErrorState`, and `SessionComplete` at **Mobile (`375px`)**, **Tablet (`768px`)**, and **Desktop (`1280px+`)**.
+2. Verify both **Light** and **Dark** themes for contrast (`>= 4.5:1`), hairline border legibility, and zero horizontal overflow.
+3. Confirm keyboard navigation (`Tab`, `Space`/`Enter`, `ArrowLeft`/`ArrowRight`, `Escape`), focus trap inside `SettingsModal`, and `prefers-reduced-motion` fallback.
+4. Confirm zero translation flash when navigating away from a flipped card.

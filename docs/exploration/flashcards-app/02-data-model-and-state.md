@@ -464,7 +464,7 @@ To prevent UI bugs or out-of-bounds navigation:
 
 ### 9.1 Separation of Concerns (Three State Layers)
 
-Application state is managed with Vue 3 Composition API composables (`ref`, `reactive`, `computed`) without requiring an external store library. State is partitioned into three distinct layers by lifetime and responsibility:
+Application state is managed with **Pinia (Setup Stores)** for shared, persistent domains (`useSettingsStore`, `useTopicsStore`, `useProgressStore`) and a Vue 3 composable (`useStudySession`) for ephemeral session state. State is partitioned into three distinct layers by lifetime and responsibility:
 
 ```text
 +-------------------------------------------------------------------------+
@@ -498,13 +498,13 @@ Application state is managed with Vue 3 Composition API composables (`ref`, `rea
 
 #### State Inventory & Ownership
 
-| State Field | Layer | Owner Composable | Initial / Default Value | Reset Trigger |
+| State Field | Layer | Owner Store / Composable | Initial / Default Value | Reset Trigger |
 | :--- | :--- | :--- | :--- | :--- |
-| `settings.sourceLang` | Persistent | `useSettings` | From `topics.json` (`"de"`) | User changes in `SettingsModal` or `DirectionToggle` |
-| `settings.targetLang` | Persistent | `useSettings` | From `topics.json` (`"uk"`) | User changes in `SettingsModal` or `DirectionToggle` |
-| `settings.uiLang` | Persistent | `useSettings` | `"uk"` (or `defaultTargetLang`) | User changes in `SettingsModal` |
-| `settings.theme` | Persistent | `useSettings` | `"system"` | User changes in `SettingsModal` |
-| `progress[topicId]` | Persistent | `useProgress` | `{ currentIndex: 0, updatedAt }` | Card navigation in sequential mode; **Reset Progress** action |
+| `settings.sourceLang` | Persistent | `useSettingsStore` | From `topics.json` (`"de"`) | User changes in `SettingsModal` or `DirectionToggle` |
+| `settings.targetLang` | Persistent | `useSettingsStore` | From `topics.json` (`"uk"`) | User changes in `SettingsModal` or `DirectionToggle` |
+| `settings.uiLang` | Persistent | `useSettingsStore` | `"uk"` (or `defaultTargetLang`) | User changes in `SettingsModal` |
+| `settings.theme` | Persistent | `useSettingsStore` | `"system"` | User changes in `SettingsModal` |
+| `progress[topicId]` | Persistent | `useProgressStore` | `{ currentIndex: 0, updatedAt }` | Card navigation in sequential mode; **Reset Progress** action |
 | `isFlipped` | Session | `useStudySession` | `false` | Card change, direction swap, shuffle toggle, restart |
 | `isShuffled` | Session | `useStudySession` | `false` | Route leave (`StudyView` unmount) or user toggle |
 | `shuffledOrder` | Session | `useStudySession` | `[]` | Generated on Shuffle ON; cleared on Shuffle OFF / unmount |

@@ -192,7 +192,7 @@ Requirements are written with clear IDs and testable acceptance criteria so they
 
 | ID | Requirement |
 | :--- | :--- |
-| `NFR-09` | **Clean Architecture & Minimal Dependencies:** Source code SHALL follow DRY, SOLID, and Separation of Concerns across Views, Components, Composables, Data Repository/Validators, and Storage modules, using TypeScript `strict` mode and keeping runtime dependencies minimal (Vue 3 + Vue Router). |
+| `NFR-09` | **Clean Architecture & Minimal Dependencies:** Source code SHALL follow DRY, SOLID, and Separation of Concerns across Views, Components, Pinia Stores, Composables, Data Repository/Validators, and Storage modules, using TypeScript `strict` mode and keeping runtime dependencies minimal (Vue 3 + Vue Router + Pinia). |
 | `NFR-10` | **Automated Test Coverage:** Core logic (JSON schema validators, `localStorage` wrapper, study/shuffle/progress composables, and primary component interactions) SHALL be covered by automated Vitest + `@vue/test-utils` tests executed in CI. |
 
 #### Reliability
@@ -217,7 +217,7 @@ To keep the transition to OpenSpec clean and unambiguous, this section separates
 
 ### 15.1 Confirmed Decisions (Locked from Discovery)
 
-1. **Core Stack:** Vue 3 (Composition API, `<script setup>`), Vite, TypeScript, Vanilla CSS with CSS Custom Properties, Vue Router (`createWebHashHistory`), Vitest + `@vue/test-utils`.
+1. **Core Stack:** Vue 3 (Composition API, `<script setup>`), Vite, TypeScript, Vanilla CSS with CSS Custom Properties, Vue Router (`createWebHashHistory`), Pinia (Setup Stores), Vitest + `@vue/test-utils`.
 2. **Hosting Model:** GitHub Pages exclusively (static hosting, no backend/DB/auth, GitHub Actions CI/CD, subpath `username.github.io/<repo>/`).
 3. **Routes & Settings UX:** Two routes (`#/` -> `TopicsView`, `#/topics/:topicId` -> `StudyView`); `SettingsModal` accessible from `AppHeader` on any screen, plus a quick `DirectionToggle` on `StudyView`.
 4. **Data Architecture:** Centralized `public/data/topics.json` registry + one JSON file per topic (`public/data/topics/<topic-id>.json`), multilingual word schema with optional `article`, `plural`, `example`, `notes`, enabling zero-code topic/language additions.

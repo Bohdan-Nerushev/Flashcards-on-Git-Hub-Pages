@@ -45,10 +45,11 @@ The application follows a clean, unidirectional **Layered SPA** architecture wit
 +-------------------------------------------------------------------------+
 |                      APPLICATION STATE LAYER                            |
 |                                                                         |
-|  Vue Composables (Domain Logic & Reactive State)                        |
-|    - useSettings()      -> active source/target lang, preferences       |
-|    - useTopics()        -> topic registry loading, caching, filtering   |
-|    - useStudySession()  -> deck order, shuffle, flip, progress, reset   |
+|  Pinia Stores & Composables (Domain Logic & Reactive State)              |
+|    - useSettingsStore() -> active source/target lang, preferences       |
+|    - useTopicsStore()   -> topic registry loading, caching, filtering   |
+|    - useProgressStore() -> per-topic progress read/write + reset        |
+|    - useStudySession()  -> deck order, shuffle, flip, completion        |
 +-------------------+---------------------------------+-------------------+
                     |                                 |
                     v                                 v
@@ -100,40 +101,31 @@ Each technology choice is evaluated against the project's core constraints: stat
 | Option | Pros | Cons | Verdict |
 | :--- | :--- | :--- | :--- |
 | **Vue 3 (Composition API, `<script setup>`)** | Clean Single-File Components (SFCs) co-locating template, script, and scoped CSS; first-class TypeScript support; fine-grained reactivity; ergonomic `<Transition>` support for card animations; small production runtime (~20 KB gzipped); gentle learning curve. | Smaller ecosystem than React (irrelevant for a self-contained static app). | **CHOSEN** — Best balance of readability, maintainability, scoped styling, and reactivity with minimal boilerplate. |
-| **React** | Massive ecosystem, mature TypeScript tooling, wide familiarity. | Requires extra choices for styling/routing/animations; JSX + hooks have more boilerplate (`useMemo`/`useCallback` ceremony); larger baseline runtime than Vue/Svelte. | Rejected — More ceremony than needed for a focused, lightweight static SPA. |
-| **Svelte** | Very small compiled bundle; concise reactivity; built-in scoped styles and transitions. | Smaller tooling/testing ecosystem; runes/compiler syntax shifts across major versions; fewer team-standard patterns than Vue 3. | Rejected — Strong runner-up, but Vue 3 offers more mature TypeScript + testing ergonomics. |
-| **Vanilla TypeScript** | Zero framework overhead; complete control over DOM and bundle size. | Manual DOM diffing, event listener cleanup, modal focus trapping, routing, and state synchronization quickly turn into ad-hoc framework code. | Rejected — Higher maintenance cost and bug risk as UI states grow. |
 
 ### 3.2 Build Tool
 
 | Option | Pros | Cons | Verdict |
 | :--- | :--- | :--- | :--- |
 | **Vite** | Native ESM dev server with instant HMR; first-class Vue 3 (`@vitejs/plugin-vue`) and TypeScript support; built-in `base` path handling and `import.meta.env.BASE_URL`; clean `public/` static asset copying; seamless Vitest integration. | Production builds use Rollup under the hood (rare edge-case differences between dev and prod if misconfigured). | **CHOSEN** — Industry standard for Vue 3 + TypeScript and ideal for GitHub Pages subpath builds. |
-| **Parcel** | Zero-config philosophy; handles HTML/CSS/TS out of the box. | Weaker Vue 3 SFC ecosystem integration; less transparent subpath (`base`) and Vitest integration than Vite. | Rejected — Less aligned with Vue 3 and Vitest tooling. |
-| **esbuild (standalone)** | Extremely fast bundling and TypeScript transpilation. | No built-in Vue SFC compiler, dev server HMR, or HTML/asset pipeline without custom glue scripts. | Rejected — Requires maintaining custom build plumbing that Vite already provides. |
 
 ### 3.3 Styling Approach
 
 | Option | Pros | Cons | Verdict |
 | :--- | :--- | :--- | :--- |
 | **Vanilla CSS + CSS Custom Properties** | Zero runtime or build-plugin overhead; native Vue `<style scoped>` isolation; design tokens via `:root` custom properties (easy theming/dark mode); full control over 3D CSS transforms (`perspective`, `transform-style: preserve-3d`, `backface-visibility`) for flashcard flips. | Requires discipline in naming and maintaining a small token stylesheet. | **CHOSEN** — Ideal for clean typography, 3D card flip animations, and zero extra dependencies. |
-| **Tailwind CSS** | Rapid utility-first prototyping; built-in responsive and spacing scale. | Verbose HTML templates; extra PostCSS/build configuration; custom 3D flip transforms and complex focus states still require custom CSS or arbitrary classes. | Rejected — Adds dependency and template noise for a focused UI with ~14 components. |
-| **CSS Modules** | Strong local scoping and typed class imports in TS. | Redundant with Vue SFC `<style scoped>`; slightly more verbose class bindings (`$style.card`). | Rejected — Vue's built-in `<style scoped>` combined with global CSS custom properties is simpler. |
 
 ### 3.4 Routing
 
 | Option | Pros | Cons | Verdict |
 | :--- | :--- | :--- | :--- |
 | **Vue Router (`createWebHashHistory`)** | Native support for GitHub Pages subpath hosting with zero 404 errors on refresh or deep-linking (`#/`, `#/topics/:topicId`); built-in browser back/forward history, route params, and fallback handling; no `404.html` hack needed. | URLs contain `#/` (purely cosmetic for a learning tool). | **CHOSEN** — Reliable, zero-hack SPA routing on static GitHub Pages. |
-| **Vue Router (History Mode + `404.html` hack)** | Clean URLs without `#`. | GitHub Pages returns HTTP 404 on direct deep-link refresh; requires custom `404.html` redirect scripts that pollute `sessionStorage`, break HTTP status semantics, and complicate subpath handling. | Rejected — Fragile workaround with no functional benefit for this app. |
-| **State-Based Routing (no router)** | Zero routing dependency. | Loses bookmarkable topic URLs, browser back/forward navigation, and standard deep-link sharing unless re-implemented manually. | Rejected — Poor UX and unnecessary custom history management. |
 
 ### 3.5 State Management
 
 | Option | Pros | Cons | Verdict |
 | :--- | :--- | :--- | :--- |
-| **Vue Composables (`ref`/`reactive` module singletons)** | Zero extra dependencies; idiomatic Vue 3 Composition API; full TypeScript inference; easy to test directly as plain functions; perfectly sized for 3 small state domains (settings, topics cache, study session). | Lacks built-in Pinia DevTools time-travel plugin (unnecessary at this scale). | **CHOSEN** — Simplest, cleanest solution that avoids premature state-library overhead. |
-| **Pinia** | Official Vue store library; structured store definitions; DevTools integration. | Additional dependency and boilerplate for an app with only settings, a cached topic list, and an ephemeral study session. | Rejected — Over-engineered for current scope; easy to adopt later if state complexity grows significantly. |
+| **Pinia (Setup Stores)** | Official Vue 3 store library; structured store definitions with Composition API syntax; first-class TypeScript support; built-in Vue DevTools integration (inspection, time-travel); clean isolation for unit tests via `setActivePinia(createPinia())`. | Adds one small official dependency (~2 KB gzipped). | **CHOSEN** — Recommended standard for shared Vue 3 state across settings, topics cache, and progress, with better testability and DevTools than module-level singletons. |
+| **Vue Composables (`ref`/`reactive` module singletons)** | Zero extra dependencies; idiomatic Vue 3 Composition API; simple for small single-domain logic. | Lacks built-in DevTools inspection; module-level singletons require manual reset between tests and scale less cleanly as state domains grow. | Rejected for global state — Kept only for ephemeral view-local logic (e.g., `useStudySession()`). |
 
 ### 3.6 Testing Strategy
 
@@ -151,7 +143,7 @@ Each technology choice is evaluated against the project's core constraints: stat
 | Build Tool | Vite |
 | Styling | Vanilla CSS + CSS Custom Properties + Vue `<style scoped>` |
 | Routing | Vue Router (`createWebHashHistory`) |
-| State Management | Vue Composables (`ref` / `reactive`) |
+| State Management | Pinia (Setup Stores) + Vue Composables for view-local session logic |
 | Persistence | Browser `localStorage` (`flashcards:v1:settings`, `flashcards:v1:progress`) |
 | Unit & Component Testing | Vitest + `@vue/test-utils` |
 | Hosting & CI/CD | GitHub Pages + GitHub Actions |
@@ -185,11 +177,12 @@ Flashcards-on-Git-Hub-Pages/
 |   |   |-- repository.ts             # Static JSON fetching via `${import.meta.env.BASE_URL}data/...`
 |   |   |-- validators.ts             # Runtime guards for topics.json and topic deck schemas
 |   |   +-- storage.ts                # Safe localStorage adapter (flashcards:v1:settings & progress)
+|   |-- stores/
+|   |   |-- settings.ts               # Pinia store: reactive settings state + persistence
+|   |   |-- topics.ts                 # Pinia store: topic registry loader, cache, error state
+|   |   +-- progress.ts               # Pinia store: per-topic progress read/write + reset
 |   |-- composables/
-|   |   |-- useSettings.ts            # Singleton reactive settings state + persistence
-|   |   |-- useTopics.ts              # Topic registry loader, in-memory cache, error state
-|   |   |-- useProgress.ts            # Per-topic progress read/write + reset
-|   |   +-- useStudySession.ts        # Deck state: index, flip, shuffle, direction, completion
+|   |   +-- useStudySession.ts        # Ephemeral deck state: index, flip, shuffle, completion
 |   |-- router/
 |   |   +-- index.ts                  # Vue Router (createWebHashHistory): #/, #/topics/:topicId
 |   |-- components/
@@ -214,7 +207,7 @@ Flashcards-on-Git-Hub-Pages/
 |   |   |-- TopicsView.vue            # Route #/ : topic catalog grid + status states
 |   |   +-- StudyView.vue             # Route #/topics/:topicId : active flashcard session
 |   |-- App.vue                       # Root component mounting AppShell + RouterView
-|   +-- main.ts                       # App bootstrap: mount Vue, router, base stylesheets
+|   +-- main.ts                       # App bootstrap: mount Vue, Pinia, router, base stylesheets
 |-- tests/
 |   |-- unit/
 |   |   |-- validators.spec.ts        # Schema validation tests (valid + malformed JSON)

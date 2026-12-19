@@ -1,7 +1,7 @@
 # Graph Report - Flashcards-on-Git-Hub-Pages  (2026-12-19)
 
 ## Corpus Check
-- 9 files · ~18,473 words
+- 9 files · ~18,521 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f9a192fc`
+- Built from commit: `b64b3514`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -31,16 +31,16 @@
 - 10.5 Page Layout & Composition (Plain ASCII Wireframes)
 
 ## God Nodes (most connected - your core abstractions)
-1. `10. Design Concept & UX Decisions` - 9 edges
-2. `12.2 Concrete Mitigation Strategies` - 9 edges
+1. `12.2 Concrete Mitigation Strategies` - 9 edges
+2. `10. Design Concept & UX Decisions` - 9 edges
 3. `3. Technology Stack Comparison` - 8 edges
 4. `11. GitHub Pages Deployment Architecture` - 8 edges
 5. `6.2 Edge-Case and Error Workflows` - 8 edges
-6. `10.5 Page Layout & Composition (Plain ASCII Wireframes)` - 7 edges
-7. `13.2 Non-Functional Requirements (NFR)` - 7 edges
+6. `13.2 Non-Functional Requirements (NFR)` - 7 edges
+7. `10.5 Page Layout & Composition (Plain ASCII Wireframes)` - 7 edges
 8. `5.3 Flashcards Study Page (`StudyView`, Route `#/topics/:topicId`)` - 7 edges
 9. `Architecture and Technology Stack` - 6 edges
-10. `Flashcards Web Application -- Exploration Documentation` - 6 edges
+10. `13.1 Functional Requirements (FR)` - 6 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.

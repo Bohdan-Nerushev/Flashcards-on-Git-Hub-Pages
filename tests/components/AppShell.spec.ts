@@ -156,6 +156,11 @@ describe('AppShell, Router, AppHeader, and Theme Sync', () => {
       await flushPromises();
 
       expect(document.documentElement.getAttribute('data-theme')).toBe('light');
+      expect(document.documentElement.lang).toBe('uk');
+
+      settingsStore.setUiLang('de');
+      await nextTick();
+      expect(document.documentElement.lang).toBe('de');
 
       settingsStore.setTheme('dark');
       await nextTick();

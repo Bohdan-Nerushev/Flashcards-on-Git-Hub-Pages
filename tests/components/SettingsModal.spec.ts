@@ -198,6 +198,7 @@ describe('SettingsModal and AppShell/AppHeader integration', () => {
     const triggerEl = trigger.element as HTMLButtonElement;
 
     // 1. Escape key
+    triggerEl.focus();
     await trigger.trigger('click');
     await nextTick();
     expect(wrapper.find('[role="dialog"]').exists()).toBe(true);

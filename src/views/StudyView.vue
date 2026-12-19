@@ -142,16 +142,18 @@ function matchesSelector(target: EventTarget | null, selector: string): boolean 
   return target instanceof Element && target.closest(selector) !== null;
 }
 
+function hasModifierKey(event: KeyboardEvent): boolean {
+  return event.metaKey || event.ctrlKey || event.altKey;
+}
+
 function shouldIgnoreKeydown(event: KeyboardEvent): boolean {
-  return (
-    event.defaultPrevented ||
-    event.metaKey ||
-    event.ctrlKey ||
-    event.altKey ||
-    isDialogOpen() ||
-    !isReady.value ||
-    session.isCompleted.value
-  );
+  if (event.defaultPrevented || hasModifierKey(event)) {
+    return true;
+  }
+  if (isDialogOpen() || !isReady.value) {
+    return true;
+  }
+  return session.isCompleted.value;
 }
 
 function handleKeydown(event: KeyboardEvent): void {

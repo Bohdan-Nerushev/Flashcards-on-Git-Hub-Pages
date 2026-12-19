@@ -47,6 +47,14 @@ onBeforeUnmount(() => {
 watch([() => settingsStore.theme, systemPrefersDark], applyDocumentTheme, {
   immediate: true,
 });
+
+watch(
+  () => settingsStore.uiLang,
+  (lang) => {
+    document.documentElement.lang = lang;
+  },
+  { immediate: true },
+);
 </script>
 
 <template>

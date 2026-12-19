@@ -1,28 +1,22 @@
 <script setup lang="ts">
-import { nextTick, ref } from 'vue';
+import { ref } from 'vue';
 import AppHeader from './AppHeader.vue';
 import SettingsModal from '@/components/settings/SettingsModal.vue';
 
-const headerRef = ref<InstanceType<typeof AppHeader> | null>(null);
 const isSettingsOpen = ref(false);
 
 function handleOpenSettings(): void {
   isSettingsOpen.value = true;
 }
 
-async function handleCloseSettings(): Promise<void> {
+function handleCloseSettings(): void {
   isSettingsOpen.value = false;
-  await nextTick();
-  headerRef.value?.focusSettingsTrigger();
 }
 </script>
 
 <template>
   <div class="app-shell">
-    <AppHeader
-      ref="headerRef"
-      @open-settings="handleOpenSettings"
-    />
+    <AppHeader @open-settings="handleOpenSettings" />
     <main class="app-shell__main container">
       <slot />
     </main>

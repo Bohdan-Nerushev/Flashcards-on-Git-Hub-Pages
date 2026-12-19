@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import { useI18n } from '@/i18n/messages';
 import { useSettingsStore } from '@/stores/useSettingsStore';
@@ -10,15 +9,6 @@ const emit = defineEmits<{
 
 const settingsStore = useSettingsStore();
 const { t } = useI18n(() => settingsStore.uiLang);
-const settingsButtonRef = ref<HTMLButtonElement | null>(null);
-
-function focusSettingsTrigger(): void {
-  settingsButtonRef.value?.focus();
-}
-
-defineExpose({
-  focusSettingsTrigger,
-});
 </script>
 
 <template>
@@ -56,7 +46,6 @@ defineExpose({
       </RouterLink>
 
       <button
-        ref="settingsButtonRef"
         type="button"
         class="app-header__settings-btn touch-target"
         :aria-label="t('settings.title')"

@@ -1,9 +1,15 @@
-import { ref } from 'vue';
+import { ref, watch } from 'vue';
 import { defineStore } from 'pinia';
 import { readStorage, STORAGE_KEYS, writeStorage } from '@/data/storage';
 import { SUPPORTED_UI_LANGS } from '@/i18n/messages';
 import { useTopicsStore } from '@/stores/useTopicsStore';
-import type { LangCode, LanguageMeta, ThemeMode, UserSettings } from '@/types/models';
+import type {
+  LangCode,
+  LanguageMeta,
+  ThemeMode,
+  TopicsRegistry,
+  UserSettings,
+} from '@/types/models';
 
 const SUPPORTED_THEMES: readonly ThemeMode[] = ['system', 'light', 'dark'];
 
@@ -89,6 +95,37 @@ export const useSettingsStore = defineStore('settings', () => {
       theme: theme.value,
     });
   }
+
+  function reconcileWithRegistry(registry: TopicsRegistry): void {
+    const supported = registry.supportedLanguages;
+    let nextSource =
+      normalizeStudyLang(sourceLang.value, supported) ?? registry.defaultSourceLang;
+    let nextTarget =
+      normalizeStudyLang(targetLang.value, supported) ?? registry.defaultTargetLang;
+
+    if (nextSource === nextTarget) {
+      nextSource = registry.defaultSourceLang;
+      nextTarget = registry.defaultTargetLang;
+    }
+
+    if (nextSource === sourceLang.value && nextTarget === targetLang.value) {
+      return;
+    }
+
+    sourceLang.value = nextSource;
+    targetLang.value = nextTarget;
+    persist();
+  }
+
+  watch(
+    () => topicsStore.registry,
+    (registry) => {
+      if (registry) {
+        reconcileWithRegistry(registry);
+      }
+    },
+    { immediate: true },
+  );
 
   function swapDirection(): void {
     const previousSource = sourceLang.value;

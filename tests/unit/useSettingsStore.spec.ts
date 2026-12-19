@@ -197,4 +197,44 @@ describe('useSettingsStore', () => {
       theme: 'dark',
     });
   });
+
+  it('reconciles outdated or removed study language codes once topicsStore.registry loads', async () => {
+    localStorage.setItem(
+      STORAGE_KEYS.SETTINGS,
+      JSON.stringify({
+        sourceLang: 'fr',
+        targetLang: 'uk',
+        uiLang: 'uk',
+        theme: 'system',
+      }),
+    );
+
+    const topicsStore = useTopicsStore();
+    const store = useSettingsStore();
+
+    // Before registry loads, 'fr' is accepted as a non-empty LangCode
+    expect(store.sourceLang).toBe('fr');
+    expect(store.targetLang).toBe('uk');
+
+    // Once registry loads without 'fr', sourceLang falls back to registry.defaultSourceLang
+    topicsStore.registry = {
+      schemaVersion: 1,
+      defaultSourceLang: 'de',
+      defaultTargetLang: 'uk',
+      supportedLanguages: [
+        { code: 'de', name: 'German', nativeName: 'Deutsch' },
+        { code: 'uk', name: 'Ukrainian', nativeName: 'Українська' },
+        { code: 'en', name: 'English', nativeName: 'English' },
+      ],
+      topics: [],
+    };
+    await Promise.resolve();
+
+    expect(store.sourceLang).toBe('de');
+    expect(store.targetLang).toBe('uk');
+
+    const persisted = JSON.parse(localStorage.getItem(STORAGE_KEYS.SETTINGS) ?? '{}');
+    expect(persisted.sourceLang).toBe('de');
+    expect(persisted.targetLang).toBe('uk');
+  });
 });

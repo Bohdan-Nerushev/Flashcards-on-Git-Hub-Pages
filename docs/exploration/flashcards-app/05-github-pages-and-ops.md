@@ -82,10 +82,11 @@ Deployment is fully automated using GitHub's official Pages Actions (no legacy `
 |  - workflow_dispatch     |  3. npm ci                                |
 +--------------------+     |  4. Lint + Typecheck (vue-tsc --noEmit)   |
                            |  5. Unit/Component Tests (vitest run)     |
-                           |  6. Optional JSON schema integrity check  |
-                           |  7. Build (VITE_BASE_PATH=/<repo>/        |
+                           |  6. E2E Tests (playwright test)           |
+                           |  7. Optional JSON schema integrity check  |
+                           |  8. Build (VITE_BASE_PATH=/<repo>/        |
                            |     npm run build)                        |
-                           |  8. actions/upload-pages-artifact (dist/) |
+                           |  9. actions/upload-pages-artifact (dist/) |
                            +---------------------+---------------------+
                                                  |
                                                  | (only on push to main

@@ -19,7 +19,7 @@ All six exploration documents align on the following confirmed decisions:
 
 | Area | Confirmed Decision |
 | :--- | :--- |
-| **Tech Stack** | Vue 3 (Composition API, `<script setup>`), Vite, TypeScript, Vanilla CSS (CSS Custom Properties), Vue Router (`createWebHashHistory`), Pinia (Setup Stores), Vitest + `@vue/test-utils`. |
+| **Tech Stack** | Vue 3 (Composition API, `<script setup>`), Vite, TypeScript, Vanilla CSS (CSS Custom Properties), Vue Router (`createWebHashHistory`), Pinia (Setup Stores), Vitest + `@vue/test-utils`, Playwright (E2E). |
 | **Hosting & CI/CD** | GitHub Pages exclusively (100% static hosting, no backend/DB/auth), deployed automatically via GitHub Actions under the repository subpath `username.github.io/<repo>/`. |
 | **Routes & Navigation** | Hash Mode routing with two views: `#/` (`TopicsView`) and `#/topics/:topicId` (`StudyView`). Settings live in `SettingsModal` accessible from `AppHeader` on any screen, complemented by a quick `DirectionToggle` in `StudyView`. |
 | **Data Architecture** | Centralized registry `public/data/topics.json` + one file per topic `public/data/topics/<topic-id>.json`, fetched via `${import.meta.env.BASE_URL}data/...`. Multilingual word schema with optional `article`, `plural`, `example`, and `notes`. Zero-code extensibility for new topics and languages. |

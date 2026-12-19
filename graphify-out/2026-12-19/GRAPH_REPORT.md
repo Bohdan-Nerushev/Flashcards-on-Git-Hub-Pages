@@ -1,7 +1,7 @@
 # Graph Report - Flashcards-on-Git-Hub-Pages  (2026-12-19)
 
 ## Corpus Check
-- 9 files · ~18,383 words
+- 9 files · ~18,044 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `0688afde`
+- Built from commit: `1b356c3f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -34,11 +34,11 @@
 ## God Nodes (most connected - your core abstractions)
 1. `12.2 Concrete Mitigation Strategies` - 9 edges
 2. `3. Technology Stack Comparison` - 8 edges
-3. `6.2 Edge-Case and Error Workflows` - 8 edges
+3. `11. GitHub Pages Deployment Architecture` - 8 edges
 4. `10. Design Concept & UX Decisions` - 8 edges
-5. `11. GitHub Pages Deployment Architecture` - 8 edges
-6. `5.3 Flashcards Study Page (`StudyView`, Route `#/topics/:topicId`)` - 7 edges
-7. `13.2 Non-Functional Requirements (NFR)` - 7 edges
+5. `6.2 Edge-Case and Error Workflows` - 8 edges
+6. `13.2 Non-Functional Requirements (NFR)` - 7 edges
+7. `5.3 Flashcards Study Page (`StudyView`, Route `#/topics/:topicId`)` - 7 edges
 8. `Architecture and Technology Stack` - 6 edges
 9. `7. JSON Data Structures` - 6 edges
 10. `9. State & Settings Model` - 6 edges

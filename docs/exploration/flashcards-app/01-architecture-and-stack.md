@@ -131,7 +131,7 @@ Each technology choice is evaluated against the project's core constraints: stat
 
 | Option | Pros | Cons | Verdict |
 | :--- | :--- | :--- | :--- |
-| **Vitest + `@vue/test-utils` (+ optional Playwright)** | Shares Vite config and TypeScript setup seamlessly; fast unit/component tests; ideal for testing JSON validators, `localStorage` adapter, composables (`useStudySession`, `useSettings`), and key component interactions. Optional Playwright covers real-browser 3D flip, keyboard shortcuts, and Hash routing smoke tests. | Playwright adds browser binary downloads in CI if enabled. | **CHOSEN** — Vitest + `@vue/test-utils` as required baseline; Playwright optional for E2E smoke tests. |
+| **Vitest + `@vue/test-utils` + Playwright** | Shares Vite config and TypeScript setup seamlessly; fast unit/component tests for JSON validators, `localStorage` adapter, Pinia stores, composables, and key component interactions. Playwright is required for real-browser E2E tests (3D flip, keyboard shortcuts, Hash routing, subpath loading, and responsive layouts). | Playwright adds browser binary downloads in CI (mitigated with caching). | **CHOSEN** — Vitest + `@vue/test-utils` for unit/component tests and Playwright for required E2E testing. |
 | **Jest + Testing Library** | Mature and widely known. | Requires separate Babel/ts-jest/vue-jest configuration that duplicates Vite's pipeline; slower feedback loop. | Rejected — Extra config friction compared to native Vitest. |
 
 ### Confirmed Stack Summary
@@ -146,6 +146,7 @@ Each technology choice is evaluated against the project's core constraints: stat
 | State Management | Pinia (Setup Stores) + Vue Composables for view-local session logic |
 | Persistence | Browser `localStorage` (`flashcards:v1:settings`, `flashcards:v1:progress`) |
 | Unit & Component Testing | Vitest + `@vue/test-utils` |
+| End-to-End (E2E) Testing | Playwright |
 | Hosting & CI/CD | GitHub Pages + GitHub Actions |
 
 ---

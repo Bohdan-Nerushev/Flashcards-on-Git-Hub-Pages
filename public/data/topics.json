@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "defaultSourceLang": "de",
+  "defaultTargetLang": "uk",
+  "supportedLanguages": [
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch"
+    },
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "nativeName": "Українська"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English"
+    }
+  ],
+  "topics": [
+    {
+      "id": "everyday-objects",
+      "title": {
+        "de": "Alltagsgegenstände",
+        "uk": "Повсякденні предмети",
+        "en": "Everyday Objects"
+      },
+      "description": {
+        "de": "Wichtige Nomen aus dem Alltag mit Artikeln und Pluralformen.",
+        "uk": "Базові іменники з повсякденного життя з артиклями та формами множини.",
+        "en": "Essential everyday nouns with articles and plural forms."
+      },
+      "wordCount": 8,
+      "file": "topics/everyday-objects.json"
+    },
+    {
+      "id": "common-verbs",
+      "title": {
+        "de": "Häufige Verben",
+        "uk": "Поширені дієслова",
+        "en": "Common Verbs"
+      },
+      "description": {
+        "de": "Grundlegende Verben für tägliche Gespräche und Handlungen.",
+        "uk": "Основні дієслова для щоденного спілкування та дій.",
+        "en": "Core verbs for daily conversations and actions."
+      },
+      "wordCount": 8,
+      "file": "topics/common-verbs.json"
+    },
+    {
+      "id": "travel-phrases",
+      "title": {
+        "de": "Auf Reisen",
+        "uk": "У подорожі",
+        "en": "Travel Phrases"
+      },
+      "description": {
+        "de": "Praktische Wörter und Redewendungen für unterwegs.",
+        "uk": "Практичні слова та фрази для подорожей і дороги.",
+        "en": "Practical words and phrases for getting around."
+      },
+      "wordCount": 6,
+      "file": "topics/travel-phrases.json"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-phrases",
+  "words": [
+    {
+      "id": "travel-station",
+      "translations": {
+        "de": {
+          "text": "Bahnhof",
+          "article": "der",
+          "plural": "Bahnhöfe",
+          "example": "Entschuldigung, wie komme ich zum Bahnhof?"
+        },
+        "uk": {
+          "text": "вокзал",
+          "plural": "вокзали",
+          "example": "Перепрошую, як мені дістатися до вокзалу?"
+        },
+        "en": {
+          "text": "train station",
+          "plural": "train stations",
+          "example": "Excuse me, how do I get to the train station?"
+        }
+      }
+    },
+    {
+      "id": "travel-ticket",
+      "translations": {
+        "de": {
+          "text": "Fahrkarte",
+          "article": "die",
+          "plural": "Fahrkarten",
+          "example": "Ich möchte eine Fahrkarte nach Berlin kaufen.",
+          "notes": "Often also called 'das Ticket'"
+        },
+        "uk": {
+          "text": "квиток",
+          "plural": "квитки",
+          "example": "Я хочу купити квиток до Берліна."
+        },
+        "en": {
+          "text": "ticket",
+          "plural": "tickets",
+          "example": "I would like to buy a ticket to Berlin."
+        }
+      }
+    },
+    {
+      "id": "travel-platform",
+      "translations": {
+        "de": {
+          "text": "Gleis",
+          "article": "das",
+          "plural": "Gleise",
+          "example": "Der Zug fährt von Gleis vier ab."
+        },
+        "uk": {
+          "text": "колія",
+          "plural": "колії",
+          "example": "Потяг вирушає з четвертої колії."
+        },
+        "en": {
+          "text": "platform / track",
+          "plural": "platforms / tracks",
+          "example": "The train departs from platform four."
+        }
+      }
+    },
+    {
+      "id": "travel-excuse-me",
+      "translations": {
+        "de": {
+          "text": "Entschuldigung",
+          "example": "Entschuldigung, ist dieser Platz noch frei?",
+          "notes": "Polite way to get attention or apologize"
+        },
+        "uk": {
+          "text": "Перепрошую",
+          "example": "Перепрошую, це місце ще вільне?"
+        },
+        "en": {
+          "text": "Excuse me",
+          "example": "Excuse me, is this seat still free?"
+        }
+      }
+    },
+    {
+      "id": "travel-left",
+      "translations": {
+        "de": {
+          "text": "links"
+        },
+        "uk": {
+          "text": "ліворуч"
+        },
+        "en": {
+          "text": "left"
+        }
+      }
+    },
+    {
+      "id": "travel-right",
+      "translations": {
+        "de": {
+          "text": "rechts"
+        },
+        "uk": {
+          "text": "праворуч"
+        },
+        "en": {
+          "text": "right"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "everyday-objects",
+  "words": [
+    {
+      "id": "obj-table",
+      "translations": {
+        "de": {
+          "text": "Tisch",
+          "article": "der",
+          "plural": "Tische",
+          "example": "Das Buch liegt auf dem Tisch.",
+          "notes": "Masculine noun"
+        },
+        "uk": {
+          "text": "стіл",
+          "plural": "столи",
+          "example": "Книга лежить на столі."
+        },
+        "en": {
+          "text": "table",
+          "plural": "tables",
+          "example": "The book is on the table."
+        }
+      }
+    },
+    {
+      "id": "obj-lamp",
+      "translations": {
+        "de": {
+          "text": "Lampe",
+          "article": "die",
+          "plural": "Lampen",
+          "example": "Die Lampe steht neben dem Bett."
+        },
+        "uk": {
+          "text": "лампа",
+          "plural": "лампи",
+          "example": "Лампа стоїть біля ліжка."
+        },
+        "en": {
+          "text": "lamp",
+          "plural": "lamps",
+          "example": "The lamp is next to the bed."
+        }
+      }
+    },
+    {
+      "id": "obj-book",
+      "translations": {
+        "de": {
+          "text": "Buch",
+          "article": "das",
+          "plural": "Bücher",
+          "example": "Ich lese ein interessantes Buch.",
+          "notes": "Stem vowel changes in plural: u -> ü"
+        },
+        "uk": {
+          "text": "книга",
+          "plural": "книги",
+          "example": "Я читаю цікаву книгу."
+        },
+        "en": {
+          "text": "book",
+          "plural": "books",
+          "example": "I am reading an interesting book."
+        }
+      }
+    },
+    {
+      "id": "obj-key",
+      "translations": {
+        "de": {
+          "text": "Schlüssel",
+          "article": "der",
+          "plural": "Schlüssel",
+          "example": "Wo ist mein Schlüssel?",
+          "notes": "Singular and plural forms are identical"
+        },
+        "uk": {
+          "text": "ключ",
+          "plural": "ключі",
+          "example": "Де мій ключ?"
+        },
+        "en": {
+          "text": "key",
+          "plural": "keys",
+          "example": "Where is my key?"
+        }
+      }
+    },
+    {
+      "id": "obj-cup",
+      "translations": {
+        "de": {
+          "text": "Tasse",
+          "article": "die",
+          "plural": "Tassen",
+          "example": "Möchtest du eine Tasse Tee?"
+        },
+        "uk": {
+          "text": "чашка",
+          "plural": "чашки",
+          "example": "Хочеш чашку чаю?"
+        },
+        "en": {
+          "text": "cup",
+          "plural": "cups",
+          "example": "Would you like a cup of tea?"
+        }
+      }
+    },
+    {
+      "id": "obj-window",
+      "translations": {
+        "de": {
+          "text": "Fenster",
+          "article": "das",
+          "plural": "Fenster",
+          "example": "Bitte öffne das Fenster."
+        },
+        "uk": {
+          "text": "вікно",
+          "plural": "вікна",
+          "example": "Будь ласка, відчини вікно."
+        },
+        "en": {
+          "text": "window",
+          "plural": "windows",
+          "example": "Please open the window."
+        }
+      }
+    },
+    {
+      "id": "obj-bag",
+      "translations": {
+        "de": {
+          "text": "Tasche",
+          "article": "die",
+          "plural": "Taschen"
+        },
+        "uk": {
+          "text": "сумка"
+        },
+        "en": {
+          "text": "bag"
+        }
+      }
+    },
+    {
+      "id": "obj-pen",
+      "translations": {
+        "de": {
+          "text": "Stift"
+        },
+        "uk": {
+          "text": "ручка"
+        },
+        "en": {
+          "text": "pen"
+        }
+      }
+    }
+  ]
+}

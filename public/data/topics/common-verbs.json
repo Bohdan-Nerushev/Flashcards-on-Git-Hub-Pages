@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "common-verbs",
+  "words": [
+    {
+      "id": "verb-go",
+      "translations": {
+        "de": {
+          "text": "gehen",
+          "example": "Wir gehen heute ins Kino.",
+          "notes": "Irregular past: ging / ist gegangen"
+        },
+        "uk": {
+          "text": "йти",
+          "example": "Ми сьогодні йдемо в кіно."
+        },
+        "en": {
+          "text": "to go",
+          "example": "We are going to the cinema today."
+        }
+      }
+    },
+    {
+      "id": "verb-speak",
+      "translations": {
+        "de": {
+          "text": "sprechen",
+          "example": "Sprechen Sie Deutsch?",
+          "notes": "Stem vowel change in 2nd/3rd sg: du sprichst, er spricht"
+        },
+        "uk": {
+          "text": "говорити",
+          "example": "Ви говорите німецькою?"
+        },
+        "en": {
+          "text": "to speak",
+          "example": "Do you speak German?"
+        }
+      }
+    },
+    {
+      "id": "verb-learn",
+      "translations": {
+        "de": {
+          "text": "lernen",
+          "example": "Ich lerne jeden Tag neue Wörter."
+        },
+        "uk": {
+          "text": "вчити",
+          "example": "Я щодня вчу нові слова."
+        },
+        "en": {
+          "text": "to learn",
+          "example": "I learn new words every day."
+        }
+      }
+    },
+    {
+      "id": "verb-understand",
+      "translations": {
+        "de": {
+          "text": "verstehen",
+          "example": "Ich verstehe den Satz jetzt."
+        },
+        "uk": {
+          "text": "розуміти",
+          "example": "Тепер я розумію це речення."
+        },
+        "en": {
+          "text": "to understand",
+          "example": "I understand the sentence now."
+        }
+      }
+    },
+    {
+      "id": "verb-read",
+      "translations": {
+        "de": {
+          "text": "lesen",
+          "example": "Er liest morgens die Zeitung.",
+          "notes": "Stem vowel change: du liest, er liest"
+        },
+        "uk": {
+          "text": "читати",
+          "example": "Він читає газету вранці."
+        },
+        "en": {
+          "text": "to read",
+          "example": "He reads the newspaper in the morning."
+        }
+      }
+    },
+    {
+      "id": "verb-write",
+      "translations": {
+        "de": {
+          "text": "schreiben",
+          "example": "Ich schreibe eine kurze Nachricht."
+        },
+        "uk": {
+          "text": "писати",
+          "example": "Я пишу коротке повідомлення."
+        },
+        "en": {
+          "text": "to write",
+          "example": "I am writing a short message."
+        }
+      }
+    },
+    {
+      "id": "verb-help",
+      "translations": {
+        "de": {
+          "text": "helfen"
+        },
+        "uk": {
+          "text": "допомагати"
+        },
+        "en": {
+          "text": "to help"
+        }
+      }
+    },
+    {
+      "id": "verb-wait",
+      "translations": {
+        "de": {
+          "text": "warten"
+        },
+        "uk": {
+          "text": "чекати"
+        },
+        "en": {
+          "text": "to wait"
+        }
+      }
+    }
+  ]
+}

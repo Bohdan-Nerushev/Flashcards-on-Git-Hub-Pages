@@ -50,7 +50,7 @@
 
 ## 1. Project Scaffolding & Test Environment Setup
 
-- [ ] 1.1 Scaffold Vue 3, Vite, TypeScript, Vue Router, and Pinia project — Initialize the greenfield SPA project structure with strict TypeScript and subpath-ready Vite configuration.
+- [x] 1.1 Scaffold Vue 3, Vite, TypeScript, Vue Router, and Pinia project — Initialize the greenfield SPA project structure with strict TypeScript and subpath-ready Vite configuration.
   - **Dependencies:** None
   - **Implementation Scope:**
     - Initialize `package.json` with runtime dependencies (`vue`, `vue-router`, `pinia`) and dev dependencies (`vite`, `@vitejs/plugin-vue`, `typescript`, `vue-tsc`).
@@ -61,7 +61,7 @@
     - `npm run type-check` and `npm run build` succeed with zero errors.
     - `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/ npm run build` emits `dist/index.html` with `/Flashcards-on-Git-Hub-Pages/assets/...` paths.
 
-- [ ] 1.2 Configure Vitest, Vue Test Utils, ESLint, and Playwright E2E runner — Establish the automated unit, component, lint, and browser E2E test harness.
+- [x] 1.2 Configure Vitest, Vue Test Utils, ESLint, and Playwright E2E runner — Establish the automated unit, component, lint, and browser E2E test harness.
   - **Dependencies:** Depends on: 1.1
   - **Implementation Scope:**
     - Install and configure `vitest`, `@vue/test-utils`, `jsdom`, `@playwright/test`, and ESLint for Vue 3 + TypeScript.
@@ -71,7 +71,7 @@
   - **Definition of Done (DoD):**
     - `npm run test`, `npm run lint`, and `npm run type-check` all exit `0`.
 
-- [ ] 1.3 Create CSS design tokens, base styles, and starter static JSON datasets — Establish the warm minimalist Light/Dark token system and realistic DE/UK starter vocabulary files under `public/data/`.
+- [x] 1.3 Create CSS design tokens, base styles, and starter static JSON datasets — Establish the warm minimalist Light/Dark token system and realistic DE/UK starter vocabulary files under `public/data/`.
   - **Dependencies:** Depends on: 1.1
   - **Implementation Scope:**
     - Create `src/styles/tokens.css` (Light `:root` and `[data-theme="dark"]` CSS Custom Properties meeting WCAG 2.1 AA contrast, including optional `der`/`die`/`das` article accents), `src/styles/reset.css`, and `src/styles/base.css` (including `:focus-visible` and `44x44px` minimum touch target helpers).
@@ -85,7 +85,7 @@
 
 ## 2. Domain Types, Runtime JSON Validation & Data Repository
 
-- [ ] 2.1 Define domain TypeScript contracts and pure runtime JSON validators — Enforce strict runtime type guards for `TopicsRegistry` and `TopicData` so malformed hand-authored JSON never crashes the app.
+- [x] 2.1 Define domain TypeScript contracts and pure runtime JSON validators — Enforce strict runtime type guards for `TopicsRegistry` and `TopicData` so malformed hand-authored JSON never crashes the app.
   - **Dependencies:** Depends on: 1.2
   - **Tests to Write First (Red):** `tests/unit/validators.spec.ts`
     - Valid `TopicsRegistry` passes validation and preserves all required and optional fields.
@@ -101,7 +101,7 @@
   - **Definition of Done (DoD):**
     - `npm run test -- tests/unit/validators.spec.ts` and `npm run type-check` pass with 100% green tests.
 
-- [ ] 2.2 Implement subpath-safe static JSON repository and `useTopicsStore` — Fetch `topics.json` and per-topic decks via `${import.meta.env.BASE_URL}data/...` with `no-cache` revalidation, in-memory caching, and `wordCount` reconciliation.
+- [x] 2.2 Implement subpath-safe static JSON repository and `useTopicsStore` — Fetch `topics.json` and per-topic decks via `${import.meta.env.BASE_URL}data/...` with `no-cache` revalidation, in-memory caching, and `wordCount` reconciliation.
   - **Dependencies:** Depends on: 2.1, 1.3
   - **Tests to Write First (Red):** `tests/unit/repository.spec.ts` and `tests/unit/useTopicsStore.spec.ts`
     - Fetches `${BASE_URL}data/topics.json` and `${BASE_URL}data/topics/<file>` with `{ cache: 'no-cache' }` under both `/` and `/<repo>/` base paths.
@@ -120,7 +120,7 @@
 
 ## 3. Local Persistence, Settings, Progress & Localization
 
-- [ ] 3.1 Implement safe versioned `localStorage` wrapper — Isolate all browser storage reads and writes behind `try/catch` guards with JSON validation and graceful in-memory fallback.
+- [x] 3.1 Implement safe versioned `localStorage` wrapper — Isolate all browser storage reads and writes behind `try/catch` guards with JSON validation and graceful in-memory fallback.
   - **Dependencies:** Depends on: 1.2
   - **Tests to Write First (Red):** `tests/unit/storage.spec.ts`
     - Reads and writes valid JSON payloads under `flashcards:v1:settings` and `flashcards:v1:progress`.
@@ -133,7 +133,7 @@
   - **Definition of Done (DoD):**
     - `npm run test -- tests/unit/storage.spec.ts` and `npm run type-check` pass cleanly.
 
-- [ ] 3.2 Implement `useSettingsStore` and `useProgressStore` Pinia Setup Stores — Manage persisted language pair, UI language, theme, and per-topic sequential progress with hydration validation and index clamping.
+- [x] 3.2 Implement `useSettingsStore` and `useProgressStore` Pinia Setup Stores — Manage persisted language pair, UI language, theme, and per-topic sequential progress with hydration validation and index clamping.
   - **Dependencies:** Depends on: 3.1, 2.1
   - **Tests to Write First (Red):** `tests/unit/useSettingsStore.spec.ts` and `tests/unit/useProgressStore.spec.ts`
     - `useSettingsStore` initializes defaults (`de` -> `uk`, `uiLang: 'uk'`, `theme: 'system'`) when storage is empty and hydrates valid saved settings from `flashcards:v1:settings`.
@@ -149,7 +149,7 @@
   - **Definition of Done (DoD):**
     - `npm run test` and `npm run type-check` pass with zero warnings.
 
-- [ ] 3.3 Implement lightweight UI localization dictionary (`uk`, `en`, `de`) — Provide reactive static UI chrome translations and localized topic title fallback resolution.
+- [x] 3.3 Implement lightweight UI localization dictionary (`uk`, `en`, `de`) — Provide reactive static UI chrome translations and localized topic title fallback resolution.
   - **Dependencies:** Depends on: 1.2, 2.1
   - **Tests to Write First (Red):** `tests/unit/i18n.spec.ts`
     - Resolves UI strings for `uk`, `en`, and `de` with parameter interpolation (e.g., card count / resume badge).
@@ -165,7 +165,7 @@
 
 ## 4. Study Session Engine
 
-- [ ] 4.1 Implement `useStudySession` composable — Encapsulate deck traversal, flip state, zero-flash flip reset, ephemeral Fisher-Yates Shuffle, completion state, and missing-translation resolution.
+- [x] 4.1 Implement `useStudySession` composable — Encapsulate deck traversal, flip state, zero-flash flip reset, ephemeral Fisher-Yates Shuffle, completion state, and missing-translation resolution.
   - **Dependencies:** Depends on: 3.2, 2.1
   - **Tests to Write First (Red):** `tests/unit/useStudySession.spec.ts`
     - Initializes at the clamped saved sequential index with `isFlipped === false` and `isCompleted === false`.
@@ -187,7 +187,7 @@
 
 ## 5. App Shell, Routing, Shared States & Design System
 
-- [ ] 5.1 Configure Vue Router Hash Mode, `AppShell`, `AppHeader`, and live theme synchronization — Wire `#/` and `#/topics/:topicId` routes, fallback handling, global header with Settings trigger, and Light/Dark/System theme binding.
+- [x] 5.1 Configure Vue Router Hash Mode, `AppShell`, `AppHeader`, and live theme synchronization — Wire `#/` and `#/topics/:topicId` routes, fallback handling, global header with Settings trigger, and Light/Dark/System theme binding.
   - **Dependencies:** Depends on: 1.3, 3.2, 3.3
   - **Tests to Write First (Red):** `tests/components/AppShell.spec.ts`
     - Router uses `createWebHashHistory`, resolves `#/` to `TopicsView`, `#/topics/everyday-objects` to `StudyView`, and redirects unknown root hash paths to `#/`.
@@ -200,7 +200,7 @@
     - `npm run test`, `npm run type-check`, and `npm run build` pass.
     - **Playwright MCP Visual Check:** Open running dev/preview server via local Playwright MCP server; verify `AppHeader` and `AppShell` render cleanly on Desktop (`1280px`) and Mobile (`375px`) in both Light and Dark themes with zero console/network errors.
 
-- [ ] 5.2 Build shared accessible feedback components (`LoadingState`, `EmptyState`, `ErrorState`) — Provide consistent, recoverable UI states across catalog and study views.
+- [x] 5.2 Build shared accessible feedback components (`LoadingState`, `EmptyState`, `ErrorState`) — Provide consistent, recoverable UI states across catalog and study views.
   - **Dependencies:** Depends on: 1.3, 3.3
   - **Tests to Write First (Red):** `tests/components/FeedbackStates.spec.ts`
     - `LoadingState` renders accessible status semantics (`role="status"`, `aria-busy="true"`).
@@ -216,7 +216,7 @@
 
 ## 6. Topics Catalog Screen
 
-- [ ] 6.1 Build `TopicCard` component — Render localized topic title, short description, word count badge, subtle resume indicator (`currentIndex > 0`), and accessible pointer/keyboard activation.
+- [x] 6.1 Build `TopicCard` component — Render localized topic title, short description, word count badge, subtle resume indicator (`currentIndex > 0`), and accessible pointer/keyboard activation.
   - **Dependencies:** Depends on: 3.3, 5.1
   - **Tests to Write First (Red):** `tests/components/TopicCard.spec.ts`
     - Renders localized title (with fallback order), short description, and word count badge.
@@ -228,7 +228,7 @@
     - `npm run test -- tests/components/TopicCard.spec.ts` and `npm run type-check` pass.
     - **Playwright MCP Visual Check:** Verify `TopicCard` hover, focus, resume badge, and Light/Dark contrast on Desktop (`1280px`) and Mobile (`375px`) via local Playwright MCP server.
 
-- [ ] 6.2 Build `TopicsView` (`#/`) — Connect `useTopicsStore` and `useProgressStore` to render the responsive topic grid with loading, empty, and error+retry states.
+- [x] 6.2 Build `TopicsView` (`#/`) — Connect `useTopicsStore` and `useProgressStore` to render the responsive topic grid with loading, empty, and error+retry states.
   - **Dependencies:** Depends on: 2.2, 3.2, 5.2, 6.1
   - **Tests to Write First (Red):** `tests/components/TopicsView.spec.ts`
     - Displays `LoadingState` while `topics.json` is pending, then renders `TopicCard` list in manifest order.
@@ -246,7 +246,7 @@
 
 ## 7. Flashcards Study Screen
 
-- [ ] 7.1 Build `FlashcardItem` component — Implement 3D CSS flip card with `-webkit-backface-visibility`, `prefers-reduced-motion` cross-fade fallback, zero-flash `.no-transition` support, optional linguistic metadata, and missing-translation placeholder.
+- [x] 7.1 Build `FlashcardItem` component — Implement 3D CSS flip card with `-webkit-backface-visibility`, `prefers-reduced-motion` cross-fade fallback, zero-flash `.no-transition` support, optional linguistic metadata, and missing-translation placeholder.
   - **Dependencies:** Depends on: 1.3, 3.3, 4.1
   - **Tests to Write First (Red):** `tests/components/FlashcardItem.spec.ts`
     - Renders front face with language label, optional `article`, primary `text`, and optional `plural`; omits missing optional fields cleanly.
@@ -260,7 +260,7 @@
     - `npm run test -- tests/components/FlashcardItem.spec.ts` and `npm run type-check` pass.
     - **Playwright MCP Visual Check:** Inspect front/back faces, 3D flip smoothness, optional metadata layout, and reduced-motion emulation via local Playwright MCP server on Desktop and Mobile in Light/Dark themes.
 
-- [ ] 7.2 Build `DirectionToggle`, `ProgressBar`, `StudyControls`, and `SessionComplete` components — Deliver accessible study controls, keyboard-friendly navigation, progress indicator (`aria-valuemin="1"`), shuffle toggle, and completion screen.
+- [x] 7.2 Build `DirectionToggle`, `ProgressBar`, `StudyControls`, and `SessionComplete` components — Deliver accessible study controls, keyboard-friendly navigation, progress indicator (`aria-valuemin="1"`), shuffle toggle, and completion screen.
   - **Dependencies:** Depends on: 1.3, 3.3
   - **Tests to Write First (Red):** `tests/components/StudyControls.spec.ts`
     - `DirectionToggle` displays active pair (e.g., `DE -> UA`) and emits `swap` on click.
@@ -273,7 +273,7 @@
     - `npm run test -- tests/components/StudyControls.spec.ts` and `npm run type-check` pass.
     - **Playwright MCP Visual Check:** Verify controls layout, active/disabled/pressed states, and touch target sizes on Desktop and Mobile viewports via local Playwright MCP server.
 
-- [ ] 7.3 Build `StudyView` (`#/topics/:topicId`) — Integrate `useTopicsStore`, `useSettingsStore`, `useProgressStore`, and `useStudySession` with keyboard shortcuts, `aria-live="polite"` announcements, zero-flash card swaps, and resilient error/empty handling.
+- [x] 7.3 Build `StudyView` (`#/topics/:topicId`) — Integrate `useTopicsStore`, `useSettingsStore`, `useProgressStore`, and `useStudySession` with keyboard shortcuts, `aria-live="polite"` announcements, zero-flash card swaps, and resilient error/empty handling.
   - **Dependencies:** Depends on: 2.2, 4.1, 5.2, 7.1, 7.2
   - **Tests to Write First (Red):** `tests/components/StudyView.spec.ts`
     - Loads topic JSON on route entry, shows `LoadingState`, then renders card, `DirectionToggle`, `ProgressBar`, counter (`X / N`), and `StudyControls`.
@@ -293,7 +293,7 @@
 
 ## 8. Settings Modal
 
-- [ ] 8.1 Build accessible `SettingsModal` component — Provide language pair/direction, UI language (`uk`/`en`/`de`), and theme (`system`/`light`/`dark`) controls in a focus-trapped overlay that preserves active study context.
+- [x] 8.1 Build accessible `SettingsModal` component — Provide language pair/direction, UI language (`uk`/`en`/`de`), and theme (`system`/`light`/`dark`) controls in a focus-trapped overlay that preserves active study context.
   - **Dependencies:** Depends on: 3.2, 3.3, 5.1
   - **Tests to Write First (Red):** `tests/components/SettingsModal.spec.ts`
     - Opens from `AppHeader` trigger on both `TopicsView` and `StudyView` without altering the active route or card position.
@@ -313,7 +313,7 @@
 
 ## 9. End-to-End Integration, Accessibility & GitHub Pages CI/CD
 
-- [ ] 9.1 Write full-flow integration and Playwright E2E tests — Verify end-to-end learner journeys, Hash routing reloads, `localStorage` persistence, and subpath deployment preview.
+- [x] 9.1 Write full-flow integration and Playwright E2E tests — Verify end-to-end learner journeys, Hash routing reloads, `localStorage` persistence, and subpath deployment preview.
   - **Dependencies:** Depends on: 6.2, 7.3, 8.1
   - **Tests to Write First (Red):** `tests/e2e/flashcards.spec.ts`
     - Complete happy path: open `#/` -> select topic -> flip card via click & `Space` -> navigate with buttons & arrows -> reload page at `#/topics/:topicId` (verifies HTTP 200 and resumed card index) -> complete deck -> Restart -> return to `#/`.
@@ -328,7 +328,7 @@
     - `npm run test`, `npm run test:e2e`, `npm run type-check`, and `npm run build` all pass cleanly.
     - **Playwright MCP Visual Check:** Confirm the subpath preview renders identically to local root dev with zero 404s or console errors.
 
-- [ ] 9.2 Add static JSON integrity validation script and GitHub Actions CI/CD workflow — Enforce automated schema/manifest checks, tests, subpath build, and GitHub Pages deployment on `main`.
+- [x] 9.2 Add static JSON integrity validation script and GitHub Actions CI/CD workflow — Enforce automated schema/manifest checks, tests, subpath build, and GitHub Pages deployment on `main`.
   - **Dependencies:** Depends on: 1.3, 2.1, 9.1
   - **Tests to Write First (Red):** `tests/unit/validateDataScript.spec.ts`
     - Validates `public/data/topics.json` schema and asserts every referenced `file` exists under `public/data/topics/`.
@@ -343,7 +343,7 @@
     - `npm run validate:data`, `npm run test`, `npm run lint`, `npm run type-check`, and subpath `npm run build` all succeed.
     - Workflow YAML is syntactically valid and blocks deployment on any failing check.
 
-- [ ] 9.3 Run final full-app local Playwright MCP visual and WCAG 2.1 AA accessibility audit — Perform comprehensive real-browser visual, responsive, theme, reduced-motion, and accessibility sign-off across the entire application.
+- [x] 9.3 Run final full-app local Playwright MCP visual and WCAG 2.1 AA accessibility audit — Perform comprehensive real-browser visual, responsive, theme, reduced-motion, and accessibility sign-off across the entire application.
   - **Dependencies:** Depends on: 9.1, 9.2
   - **Tests to Write First (Red):** Verify audit checklist before sign-off (any defect found becomes a targeted regression test first):
     - Desktop (`1280x800`), Tablet (`768x1024`), and Mobile (`375x812`) viewports show zero horizontal overflow and `>= 44x44px` interactive targets.

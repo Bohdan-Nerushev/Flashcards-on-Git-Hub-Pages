@@ -334,4 +334,52 @@ describe('SettingsModal and AppShell/AppHeader integration', () => {
 
     wrapper.unmount();
   });
+
+  it('swaps sourceLang and targetLang when clicking the swap button', async () => {
+    const settingsStore = useSettingsStore();
+    expect(settingsStore.sourceLang).toBe('de');
+    expect(settingsStore.targetLang).toBe('uk');
+
+    const wrapper = mount(SettingsModal, {
+      props: { open: true },
+      attachTo: document.body,
+    });
+    await nextTick();
+
+    await wrapper.find('[data-testid="settings-swap-btn"]').trigger('click');
+    await nextTick();
+
+    expect(settingsStore.sourceLang).toBe('uk');
+    expect(settingsStore.targetLang).toBe('de');
+    expect(wrapper.find<HTMLSelectElement>('#settings-source-lang').element.value).toBe('uk');
+    expect(wrapper.find<HTMLSelectElement>('#settings-target-lang').element.value).toBe('de');
+
+    wrapper.unmount();
+  });
+
+  it('locks body scroll while open and restores previous overflow on close or unmount', async () => {
+    document.body.style.overflow = 'auto';
+
+    const wrapper = mount(SettingsModal, {
+      props: { open: false },
+      attachTo: document.body,
+    });
+    await nextTick();
+    expect(document.body.style.overflow).toBe('auto');
+
+    await wrapper.setProps({ open: true });
+    await nextTick();
+    expect(document.body.style.overflow).toBe('hidden');
+
+    await wrapper.setProps({ open: false });
+    await nextTick();
+    expect(document.body.style.overflow).toBe('auto');
+
+    await wrapper.setProps({ open: true });
+    await nextTick();
+    expect(document.body.style.overflow).toBe('hidden');
+
+    wrapper.unmount();
+    expect(document.body.style.overflow).toBe('auto');
+  });
 });

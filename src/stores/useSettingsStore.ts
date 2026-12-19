@@ -1,9 +1,10 @@
 import { ref } from 'vue';
 import { defineStore } from 'pinia';
 import { readStorage, STORAGE_KEYS, writeStorage } from '@/data/storage';
-import type { LangCode, ThemeMode, UserSettings } from '@/types/models';
+import { SUPPORTED_UI_LANGS } from '@/i18n/messages';
+import { useTopicsStore } from '@/stores/useTopicsStore';
+import type { LangCode, LanguageMeta, ThemeMode, UserSettings } from '@/types/models';
 
-const SUPPORTED_LANGS: readonly LangCode[] = ['de', 'uk', 'en'];
 const SUPPORTED_THEMES: readonly ThemeMode[] = ['system', 'light', 'dark'];
 
 export const DEFAULT_SETTINGS: Readonly<UserSettings> = {
@@ -13,26 +14,44 @@ export const DEFAULT_SETTINGS: Readonly<UserSettings> = {
   theme: 'system',
 };
 
-function isSupportedLang(value: unknown): value is LangCode {
-  return typeof value === 'string' && SUPPORTED_LANGS.includes(value);
+function isSupportedUiLang(value: unknown): value is LangCode {
+  return typeof value === 'string' && (SUPPORTED_UI_LANGS as readonly string[]).includes(value);
+}
+
+function normalizeStudyLang(
+  value: unknown,
+  supportedLanguages?: readonly LanguageMeta[],
+): LangCode | null {
+  if (typeof value !== 'string') {
+    return null;
+  }
+  const trimmed = value.trim();
+  if (trimmed.length === 0) {
+    return null;
+  }
+  if (supportedLanguages && supportedLanguages.length > 0) {
+    return supportedLanguages.some((lang) => lang.code === trimmed) ? trimmed : null;
+  }
+  return trimmed;
 }
 
 function isSupportedTheme(value: unknown): value is ThemeMode {
   return typeof value === 'string' && SUPPORTED_THEMES.includes(value as ThemeMode);
 }
 
-function sanitizeSettings(raw: unknown): UserSettings {
+function sanitizeSettings(
+  raw: unknown,
+  supportedLanguages?: readonly LanguageMeta[],
+): UserSettings {
   if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) {
     return { ...DEFAULT_SETTINGS };
   }
 
   const record = raw as Record<string, unknown>;
-  let sourceLang = isSupportedLang(record.sourceLang)
-    ? record.sourceLang
-    : DEFAULT_SETTINGS.sourceLang;
-  let targetLang = isSupportedLang(record.targetLang)
-    ? record.targetLang
-    : DEFAULT_SETTINGS.targetLang;
+  let sourceLang =
+    normalizeStudyLang(record.sourceLang, supportedLanguages) ?? DEFAULT_SETTINGS.sourceLang;
+  let targetLang =
+    normalizeStudyLang(record.targetLang, supportedLanguages) ?? DEFAULT_SETTINGS.targetLang;
 
   if (sourceLang === targetLang) {
     sourceLang = DEFAULT_SETTINGS.sourceLang;
@@ -42,7 +61,7 @@ function sanitizeSettings(raw: unknown): UserSettings {
   return {
     sourceLang,
     targetLang,
-    uiLang: isSupportedLang(record.uiLang) ? record.uiLang : DEFAULT_SETTINGS.uiLang,
+    uiLang: isSupportedUiLang(record.uiLang) ? record.uiLang : DEFAULT_SETTINGS.uiLang,
     theme: isSupportedTheme(record.theme) ? record.theme : DEFAULT_SETTINGS.theme,
   };
 }
@@ -51,7 +70,11 @@ function sanitizeSettings(raw: unknown): UserSettings {
  * Pinia Setup Store managing persisted study language pair, UI language, and theme.
  */
 export const useSettingsStore = defineStore('settings', () => {
-  const initial = sanitizeSettings(readStorage<unknown>(STORAGE_KEYS.SETTINGS, null));
+  const topicsStore = useTopicsStore();
+  const initial = sanitizeSettings(
+    readStorage<unknown>(STORAGE_KEYS.SETTINGS, null),
+    topicsStore.registry?.supportedLanguages,
+  );
 
   const sourceLang = ref<LangCode>(initial.sourceLang);
   const targetLang = ref<LangCode>(initial.targetLang);
@@ -74,32 +97,34 @@ export const useSettingsStore = defineStore('settings', () => {
     persist();
   }
 
-  function setSourceLang(lang: LangCode): void {
-    if (!isSupportedLang(lang) || lang === sourceLang.value) {
+  function updateStudyLang(which: 'source' | 'target', lang: LangCode): void {
+    const normalized = normalizeStudyLang(lang, topicsStore.registry?.supportedLanguages);
+    if (!normalized) {
       return;
     }
-    if (lang === targetLang.value) {
+    const activeRef = which === 'source' ? sourceLang : targetLang;
+    const otherRef = which === 'source' ? targetLang : sourceLang;
+    if (normalized === activeRef.value) {
+      return;
+    }
+    if (normalized === otherRef.value) {
       swapDirection();
       return;
     }
-    sourceLang.value = lang;
+    activeRef.value = normalized;
     persist();
+  }
+
+  function setSourceLang(lang: LangCode): void {
+    updateStudyLang('source', lang);
   }
 
   function setTargetLang(lang: LangCode): void {
-    if (!isSupportedLang(lang) || lang === targetLang.value) {
-      return;
-    }
-    if (lang === sourceLang.value) {
-      swapDirection();
-      return;
-    }
-    targetLang.value = lang;
-    persist();
+    updateStudyLang('target', lang);
   }
 
   function setUiLang(lang: LangCode): void {
-    if (!isSupportedLang(lang) || lang === uiLang.value) {
+    if (!isSupportedUiLang(lang) || lang === uiLang.value) {
       return;
     }
     uiLang.value = lang;

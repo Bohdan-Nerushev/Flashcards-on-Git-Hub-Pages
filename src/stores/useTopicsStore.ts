@@ -1,4 +1,4 @@
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 import { defineStore } from 'pinia';
 import { fetchTopicData, fetchTopicsRegistry } from '@/data/repository';
 import type { TopicData, TopicsRegistry } from '@/types/models';
@@ -20,9 +20,21 @@ function toError(value: unknown): Error {
 export const useTopicsStore = defineStore('topics', () => {
   const registry = ref<TopicsRegistry | null>(null);
   const topicsById = ref<Record<string, TopicData>>({});
-  const status = ref<TopicsStoreStatus>('idle');
-  const error = ref<Error | null>(null);
+  const registryStatus = ref<TopicsStoreStatus>('idle');
+  const registryError = ref<Error | null>(null);
+  const topicStatus = ref<TopicsStoreStatus>('idle');
+  const topicError = ref<Error | null>(null);
   const lastAction = ref<LastLoadAction | null>(null);
+
+  let registryRequestGen = 0;
+  let topicRequestGen = 0;
+
+  const status = computed<TopicsStoreStatus>(() =>
+    lastAction.value?.type === 'topic' ? topicStatus.value : registryStatus.value,
+  );
+  const error = computed<Error | null>(() =>
+    lastAction.value?.type === 'topic' ? topicError.value : registryError.value,
+  );
 
   function reconcileWordCount(topicId: string, actualCount: number): void {
     if (!registry.value) {
@@ -35,39 +47,53 @@ export const useTopicsStore = defineStore('topics', () => {
   }
 
   async function loadRegistry(): Promise<TopicsRegistry | null> {
+    const requestGen = ++registryRequestGen;
     lastAction.value = { type: 'registry' };
-    status.value = 'loading';
-    error.value = null;
+    registryStatus.value = 'loading';
+    registryError.value = null;
 
     try {
       const data = await fetchTopicsRegistry();
+      if (requestGen !== registryRequestGen) {
+        return null;
+      }
       registry.value = data;
-      status.value = data.topics.length === 0 ? 'empty' : 'ready';
+      registryStatus.value = data.topics.length === 0 ? 'empty' : 'ready';
       return data;
     } catch (err) {
-      error.value = toError(err);
-      status.value = 'error';
+      if (requestGen !== registryRequestGen) {
+        return null;
+      }
+      registryError.value = toError(err);
+      registryStatus.value = 'error';
       return null;
     }
   }
 
   async function loadTopic(topicId: string): Promise<TopicData | null> {
+    const requestGen = ++topicRequestGen;
     lastAction.value = { type: 'topic', topicId };
-    status.value = 'loading';
-    error.value = null;
+    topicStatus.value = 'loading';
+    topicError.value = null;
 
     const meta = registry.value?.topics.find((topic) => topic.id === topicId);
     const fileOrId = meta?.file ?? topicId;
 
     try {
       const data = await fetchTopicData(fileOrId);
+      if (requestGen !== topicRequestGen) {
+        return null;
+      }
       topicsById.value[topicId] = data;
       reconcileWordCount(topicId, data.words.length);
-      status.value = data.words.length === 0 ? 'empty' : 'ready';
+      topicStatus.value = data.words.length === 0 ? 'empty' : 'ready';
       return data;
     } catch (err) {
-      error.value = toError(err);
-      status.value = 'error';
+      if (requestGen !== topicRequestGen) {
+        return null;
+      }
+      topicError.value = toError(err);
+      topicStatus.value = 'error';
       return null;
     }
   }
@@ -83,6 +109,10 @@ export const useTopicsStore = defineStore('topics', () => {
   return {
     registry,
     topicsById,
+    registryStatus,
+    registryError,
+    topicStatus,
+    topicError,
     status,
     error,
     loadRegistry,

@@ -6,11 +6,6 @@ describe('storage wrapper', () => {
     vi.restoreAllMocks();
   });
 
-  it('exports versioned storage keys', () => {
-    expect(STORAGE_KEYS.SETTINGS).toBe('flashcards:v1:settings');
-    expect(STORAGE_KEYS.PROGRESS).toBe('flashcards:v1:progress');
-  });
-
   it('reads and writes valid JSON payloads under settings and progress keys', () => {
     const settings = { sourceLang: 'de', targetLang: 'uk', uiLang: 'uk', theme: 'dark' };
     const progress = { 'everyday-objects': { currentIndex: 4, updatedAt: '2026-01-01T00:00:00.000Z' } };

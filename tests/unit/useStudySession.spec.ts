@@ -262,4 +262,55 @@ describe('useStudySession', () => {
       translation: null,
     });
   });
+
+  it('treats whitespace-only translation.text as missing translation', () => {
+    const settingsStore = useSettingsStore();
+    settingsStore.setSourceLang('de');
+    settingsStore.setTargetLang('en');
+
+    const words = ref<WordEntry[]>([
+      {
+        id: 'blank-translation',
+        translations: {
+          de: { text: 'Baum', article: 'der' },
+          en: { text: '   ' },
+        },
+      },
+    ]);
+
+    const session = useStudySession('blank-topic', words);
+
+    expect(session.frontFace.value.isMissing).toBe(false);
+    expect(session.backFace.value).toEqual({
+      lang: 'en',
+      isMissing: true,
+      translation: null,
+    });
+  });
+
+  it('resets shuffle, completion, flip, and loads new clamped index when topicId or words change', async () => {
+    const progressStore = useProgressStore();
+    progressStore.setTopicProgress('topic-b', 1);
+
+    const topicId = ref('topic-a');
+    const words = ref<WordEntry[]>(makeWords(2));
+    const session = useStudySession(topicId, words);
+
+    session.toggleShuffle();
+    session.flip();
+    session.next();
+    session.next();
+    expect(session.isShuffled.value).toBe(true);
+    expect(session.isCompleted.value).toBe(true);
+
+    topicId.value = 'topic-b';
+    words.value = makeWords(3);
+    await nextTick();
+
+    expect(session.isShuffled.value).toBe(false);
+    expect(session.isCompleted.value).toBe(false);
+    expect(session.isFlipped.value).toBe(false);
+    expect(session.currentIndex.value).toBe(1);
+    expect(session.currentWord.value?.id).toBe('word-2');
+  });
 });

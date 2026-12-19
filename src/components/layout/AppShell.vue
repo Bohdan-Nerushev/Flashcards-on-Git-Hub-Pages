@@ -3,16 +3,11 @@ import { nextTick, ref } from 'vue';
 import AppHeader from './AppHeader.vue';
 import SettingsModal from '@/components/settings/SettingsModal.vue';
 
-const emit = defineEmits<{
-  'open-settings': [];
-}>();
-
 const headerRef = ref<InstanceType<typeof AppHeader> | null>(null);
 const isSettingsOpen = ref(false);
 
 function handleOpenSettings(): void {
   isSettingsOpen.value = true;
-  emit('open-settings');
 }
 
 async function handleCloseSettings(): Promise<void> {

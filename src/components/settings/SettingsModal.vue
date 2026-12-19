@@ -165,19 +165,9 @@ onBeforeUnmount(() => {
   detachModalEffects(false);
 });
 
-function handleSourceLangChange(event: Event): void {
+function onSelectChange(setter: (value: string) => void, event: Event): void {
   const target = event.target as HTMLSelectElement;
-  settingsStore.setSourceLang(target.value);
-}
-
-function handleTargetLangChange(event: Event): void {
-  const target = event.target as HTMLSelectElement;
-  settingsStore.setTargetLang(target.value);
-}
-
-function handleUiLangChange(event: Event): void {
-  const target = event.target as HTMLSelectElement;
-  settingsStore.setUiLang(target.value);
+  setter(target.value);
 }
 </script>
 
@@ -241,7 +231,7 @@ function handleUiLangChange(event: Event): void {
               id="settings-source-lang"
               class="settings-modal__select"
               :value="settingsStore.sourceLang"
-              @change="handleSourceLangChange"
+              @change="onSelectChange(settingsStore.setSourceLang, $event)"
             >
               <option
                 v-for="lang in availableLanguages"
@@ -289,7 +279,7 @@ function handleUiLangChange(event: Event): void {
               id="settings-target-lang"
               class="settings-modal__select"
               :value="settingsStore.targetLang"
-              @change="handleTargetLangChange"
+              @change="onSelectChange(settingsStore.setTargetLang, $event)"
             >
               <option
                 v-for="lang in availableLanguages"
@@ -313,7 +303,7 @@ function handleUiLangChange(event: Event): void {
             id="settings-ui-lang"
             class="settings-modal__select"
             :value="settingsStore.uiLang"
-            @change="handleUiLangChange"
+            @change="onSelectChange(settingsStore.setUiLang, $event)"
           >
             <option
               v-for="lang in uiLanguageOptions"

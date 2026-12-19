@@ -93,4 +93,15 @@ describe('useProgressStore', () => {
     expect(persisted['everyday-objects'].currentIndex).toBe(0);
     expect(typeof persisted['everyday-objects'].updatedAt).toBe('number');
   });
+
+  it('ignores empty or whitespace-only topicId in setTopicProgress and resetTopicProgress', () => {
+    const store = useProgressStore();
+
+    store.setTopicProgress('', 3);
+    store.setTopicProgress('   ', 2);
+    store.resetTopicProgress('');
+
+    expect(store.progressByTopic).toEqual({});
+    expect(localStorage.getItem(STORAGE_KEYS.PROGRESS)).toBeNull();
+  });
 });

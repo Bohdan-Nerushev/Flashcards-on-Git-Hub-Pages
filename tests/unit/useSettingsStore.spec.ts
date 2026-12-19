@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { STORAGE_KEYS } from '@/data/storage';
 import { useSettingsStore } from '@/stores/useSettingsStore';
+import { useTopicsStore } from '@/stores/useTopicsStore';
 
 describe('useSettingsStore', () => {
   it('initializes safe defaults when storage is empty', () => {
@@ -31,12 +32,25 @@ describe('useSettingsStore', () => {
     expect(store.theme).toBe('dark');
   });
 
-  it('falls back to safe defaults on invalid theme, identical source/target, or unsupported language codes', () => {
+  it('falls back to safe defaults on invalid theme, empty/unsupported language codes, or registry-rejected study languages', () => {
+    const topicsStore = useTopicsStore();
+    topicsStore.registry = {
+      schemaVersion: 1,
+      defaultSourceLang: 'de',
+      defaultTargetLang: 'uk',
+      supportedLanguages: [
+        { code: 'de', name: 'German', nativeName: 'Deutsch' },
+        { code: 'uk', name: 'Ukrainian', nativeName: 'Українська' },
+        { code: 'en', name: 'English', nativeName: 'English' },
+      ],
+      topics: [],
+    };
+
     localStorage.setItem(
       STORAGE_KEYS.SETTINGS,
       JSON.stringify({
         sourceLang: 'fr',
-        targetLang: 'es',
+        targetLang: '   ',
         uiLang: 'it',
         theme: 'midnight',
       }),
@@ -48,6 +62,47 @@ describe('useSettingsStore', () => {
     expect(store.targetLang).toBe('uk');
     expect(store.uiLang).toBe('uk');
     expect(store.theme).toBe('system');
+  });
+
+  it('accepts new study languages (e.g. pl, fr) in hydration and setters', () => {
+    localStorage.setItem(
+      STORAGE_KEYS.SETTINGS,
+      JSON.stringify({
+        sourceLang: 'pl',
+        targetLang: 'uk',
+        uiLang: 'en',
+        theme: 'light',
+      }),
+    );
+
+    const topicsStore = useTopicsStore();
+    topicsStore.registry = {
+      schemaVersion: 1,
+      defaultSourceLang: 'de',
+      defaultTargetLang: 'uk',
+      supportedLanguages: [
+        { code: 'de', name: 'German', nativeName: 'Deutsch' },
+        { code: 'uk', name: 'Ukrainian', nativeName: 'Українська' },
+        { code: 'en', name: 'English', nativeName: 'English' },
+        { code: 'pl', name: 'Polish', nativeName: 'Polski' },
+        { code: 'fr', name: 'French', nativeName: 'Français' },
+      ],
+      topics: [],
+    };
+
+    const store = useSettingsStore();
+    expect(store.sourceLang).toBe('pl');
+    expect(store.targetLang).toBe('uk');
+
+    store.setTargetLang('fr');
+    expect(store.targetLang).toBe('fr');
+
+    store.setSourceLang('de');
+    expect(store.sourceLang).toBe('de');
+
+    const persisted = JSON.parse(localStorage.getItem(STORAGE_KEYS.SETTINGS) ?? '{}');
+    expect(persisted.sourceLang).toBe('de');
+    expect(persisted.targetLang).toBe('fr');
   });
 
   it('falls back sourceLang/targetLang to defaults when stored sourceLang equals targetLang', () => {
@@ -105,6 +160,19 @@ describe('useSettingsStore', () => {
   });
 
   it('updates uiLang and theme and persists immediately while ignoring unsupported values', () => {
+    const topicsStore = useTopicsStore();
+    topicsStore.registry = {
+      schemaVersion: 1,
+      defaultSourceLang: 'de',
+      defaultTargetLang: 'uk',
+      supportedLanguages: [
+        { code: 'de', name: 'German', nativeName: 'Deutsch' },
+        { code: 'uk', name: 'Ukrainian', nativeName: 'Українська' },
+        { code: 'en', name: 'English', nativeName: 'English' },
+      ],
+      topics: [],
+    };
+
     const store = useSettingsStore();
 
     store.setUiLang('en');
@@ -112,8 +180,9 @@ describe('useSettingsStore', () => {
     expect(store.uiLang).toBe('en');
     expect(store.theme).toBe('dark');
 
-    // Unsupported values should be ignored
+    // Unsupported UI language, empty study language, and languages absent from registry should be ignored
     store.setUiLang('fr');
+    store.setSourceLang('');
     store.setSourceLang('es');
     store.setTargetLang('pt');
     expect(store.uiLang).toBe('en');

@@ -45,11 +45,35 @@ const topicTitle = computed(() =>
 const currentTopic = computed(() => topicsStore.topicsById[topicId.value] ?? null);
 const words = computed(() => currentTopic.value?.words ?? []);
 
+let rafIds: number[] = [];
+let isUnmounted = false;
+
+function clearPendingAnimationFrames(): void {
+  for (const id of rafIds) {
+    window.cancelAnimationFrame(id);
+  }
+  rafIds = [];
+}
+
 function scheduleTransitionRestore(restore: () => void): void {
+  clearPendingAnimationFrames();
   void nextTick(() => {
-    window.requestAnimationFrame(() => {
-      restore();
+    if (isUnmounted) {
+      return;
+    }
+    const outerId = window.requestAnimationFrame(() => {
+      if (isUnmounted) {
+        return;
+      }
+      const innerId = window.requestAnimationFrame(() => {
+        rafIds = [];
+        if (!isUnmounted) {
+          restore();
+        }
+      });
+      rafIds = [innerId];
     });
+    rafIds = [outerId];
   });
 }
 
@@ -92,8 +116,22 @@ function goToTopics(): void {
   void router.push('/');
 }
 
-function handleRetry(): void {
-  void topicsStore.retry();
+async function loadTopicWithRegistry(nextTopicId: string): Promise<void> {
+  if (!topicsStore.registry) {
+    const registry = await topicsStore.loadRegistry();
+    if (!registry || topicId.value !== nextTopicId) {
+      return;
+    }
+  }
+  await topicsStore.loadTopic(nextTopicId);
+}
+
+async function handleRetry(): Promise<void> {
+  if (!topicsStore.registry && topicId.value) {
+    await loadTopicWithRegistry(topicId.value);
+    return;
+  }
+  await topicsStore.retry();
 }
 
 function isDialogOpen(): boolean {
@@ -104,8 +142,8 @@ function matchesSelector(target: EventTarget | null, selector: string): boolean 
   return target instanceof Element && target.closest(selector) !== null;
 }
 
-function handleKeydown(event: KeyboardEvent): void {
-  if (
+function shouldIgnoreKeydown(event: KeyboardEvent): boolean {
+  return (
     event.defaultPrevented ||
     event.metaKey ||
     event.ctrlKey ||
@@ -113,7 +151,11 @@ function handleKeydown(event: KeyboardEvent): void {
     isDialogOpen() ||
     !isReady.value ||
     session.isCompleted.value
-  ) {
+  );
+}
+
+function handleKeydown(event: KeyboardEvent): void {
+  if (shouldIgnoreKeydown(event)) {
     return;
   }
 
@@ -143,7 +185,7 @@ watch(
   topicId,
   (nextTopicId) => {
     if (nextTopicId) {
-      void topicsStore.loadTopic(nextTopicId);
+      void loadTopicWithRegistry(nextTopicId);
     }
   },
   { immediate: true },
@@ -154,6 +196,8 @@ onMounted(() => {
 });
 
 onBeforeUnmount(() => {
+  isUnmounted = true;
+  clearPendingAnimationFrames();
   window.removeEventListener('keydown', handleKeydown);
 });
 </script>
@@ -333,17 +377,5 @@ onBeforeUnmount(() => {
   flex-direction: column;
   gap: var(--space-5);
   width: 100%;
-}
-
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
 }
 </style>

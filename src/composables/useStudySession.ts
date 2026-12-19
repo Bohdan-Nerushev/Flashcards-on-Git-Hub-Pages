@@ -58,7 +58,7 @@ export function fisherYatesShuffle<T>(
 
 function resolveFace(word: WordEntry | null, lang: LangCode): CardFaceDescriptor {
   const translation = word?.translations[lang];
-  if (!translation) {
+  if (!translation || translation.text.trim().length === 0) {
     return { lang, isMissing: true, translation: null };
   }
   return { lang, isMissing: false, translation };
@@ -160,39 +160,35 @@ export function useStudySession(
     isFlipped.value = !isFlipped.value;
   }
 
-  function next(): void {
+  function stepCard(delta: 1 | -1): void {
     if (isCompleted.value || total.value === 0) {
+      return;
+    }
+    if (delta === -1 && currentIndex.value <= 0) {
       return;
     }
     resetFlipWithoutFlash();
 
-    if (currentIndex.value >= total.value - 1) {
+    if (delta === 1 && currentIndex.value >= total.value - 1) {
       isCompleted.value = true;
       return;
     }
 
     if (isShuffled.value) {
-      shuffledCursor.value += 1;
+      shuffledCursor.value += delta;
       return;
     }
 
-    sequentialIndex.value += 1;
+    sequentialIndex.value += delta;
     persistSequentialProgress();
   }
 
+  function next(): void {
+    stepCard(1);
+  }
+
   function previous(): void {
-    if (isCompleted.value || total.value === 0 || currentIndex.value <= 0) {
-      return;
-    }
-    resetFlipWithoutFlash();
-
-    if (isShuffled.value) {
-      shuffledCursor.value -= 1;
-      return;
-    }
-
-    sequentialIndex.value -= 1;
-    persistSequentialProgress();
+    stepCard(-1);
   }
 
   function toggleShuffle(): void {

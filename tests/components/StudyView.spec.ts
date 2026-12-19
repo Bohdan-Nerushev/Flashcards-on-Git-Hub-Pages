@@ -3,13 +3,33 @@ import { mount, flushPromises } from '@vue/test-utils';
 import { createPinia, setActivePinia } from 'pinia';
 import { nextTick } from 'vue';
 import StudyView from '@/views/StudyView.vue';
+import EmptyState from '@/components/feedback/EmptyState.vue';
 import { createAppRouter } from '@/router';
 import { clearRepositoryCache } from '@/data/repository';
 import { MESSAGES } from '@/i18n/messages';
 import { useSettingsStore } from '@/stores/useSettingsStore';
 import { useProgressStore } from '@/stores/useProgressStore';
 import { useTopicsStore } from '@/stores/useTopicsStore';
-import type { TopicData } from '@/types/models';
+import type { TopicData, TopicsRegistry } from '@/types/models';
+
+const SAMPLE_REGISTRY: TopicsRegistry = {
+  schemaVersion: 1,
+  defaultSourceLang: 'de',
+  defaultTargetLang: 'uk',
+  supportedLanguages: [
+    { code: 'de', name: 'German', nativeName: 'Deutsch' },
+    { code: 'uk', name: 'Ukrainian', nativeName: 'Українська' },
+    { code: 'en', name: 'English', nativeName: 'English' },
+  ],
+  topics: [
+    {
+      id: 'everyday-objects',
+      title: { uk: 'Повсякденні речі', en: 'Everyday Objects', de: 'Alltagsgegenstände' },
+      wordCount: 3,
+      file: 'topics/everyday-objects.json',
+    },
+  ],
+};
 
 const SAMPLE_TOPIC: TopicData = {
   schemaVersion: 1,
@@ -49,6 +69,39 @@ function createJsonResponse(body: unknown, status = 200): Response {
   });
 }
 
+function findButtonByText(
+  wrapper: { findAll(selector: string): ReturnType<ReturnType<typeof mount>['findAll']> },
+  text: string,
+) {
+  const match = wrapper.findAll('button').find((btn) => btn.text().includes(text));
+  if (!match) {
+    throw new Error(`Button containing "${text}" not found`);
+  }
+  return match;
+}
+
+function findNextOrFinishButton(wrapper: ReturnType<typeof mount>) {
+  const match = wrapper
+    .findAll('.study-controls button')
+    .find(
+      (btn) =>
+        btn.text().includes(MESSAGES.en['study.next']) ||
+        btn.text().includes(MESSAGES.en['study.finish']),
+    );
+  if (!match) {
+    throw new Error('Next/Finish button not found');
+  }
+  return match;
+}
+
+function findShuffleButton(wrapper: ReturnType<typeof mount>) {
+  const match = wrapper.find('.study-controls button[aria-pressed]');
+  if (!match.exists()) {
+    throw new Error('Shuffle button not found');
+  }
+  return match;
+}
+
 async function mountStudyView(topicId = 'everyday-objects') {
   const router = createAppRouter();
   await router.push(`/topics/${topicId}`);
@@ -66,6 +119,7 @@ async function mountStudyView(topicId = 'everyday-objects') {
 
 describe('StudyView', () => {
   let originalRaf: typeof window.requestAnimationFrame;
+  let originalCancelRaf: typeof window.cancelAnimationFrame;
 
   beforeEach(() => {
     localStorage.clear();
@@ -76,30 +130,42 @@ describe('StudyView', () => {
     settings.setSourceLang('de');
     settings.setTargetLang('uk');
     originalRaf = window.requestAnimationFrame;
+    originalCancelRaf = window.cancelAnimationFrame;
   });
 
   afterEach(() => {
     vi.restoreAllMocks();
     vi.unstubAllGlobals();
     window.requestAnimationFrame = originalRaf;
+    window.cancelAnimationFrame = originalCancelRaf;
     document.body.innerHTML = '';
   });
 
   it('loads topic JSON on route entry, shows LoadingState, then renders FlashcardItem, DirectionToggle, ProgressBar, counter, and StudyControls', async () => {
-    let resolveFetch!: (res: Response) => void;
-    const fetchPromise = new Promise<Response>((resolve) => {
-      resolveFetch = resolve;
+    let resolveTopicFetch!: (res: Response) => void;
+    const topicFetchPromise = new Promise<Response>((resolve) => {
+      resolveTopicFetch = resolve;
     });
 
-    vi.stubGlobal('fetch', vi.fn(() => fetchPromise));
+    vi.stubGlobal(
+      'fetch',
+      vi.fn((input: RequestInfo | URL) => {
+        const url = String(input);
+        if (url.endsWith('topics.json')) {
+          return Promise.resolve(createJsonResponse(SAMPLE_REGISTRY));
+        }
+        return topicFetchPromise;
+      }),
+    );
 
     const { wrapper } = await mountStudyView('everyday-objects');
+    await flushPromises();
     await nextTick();
 
     expect(wrapper.find('[role="status"][aria-busy="true"]').exists()).toBe(true);
     expect(wrapper.text()).toContain(MESSAGES.en['state.loading']);
 
-    resolveFetch(createJsonResponse(SAMPLE_TOPIC));
+    resolveTopicFetch(createJsonResponse(SAMPLE_TOPIC));
     await flushPromises();
     await nextTick();
 
@@ -114,7 +180,53 @@ describe('StudyView', () => {
     wrapper.unmount();
   });
 
+  it('loads registry on deep-link when registry is null, resolving custom meta.file, localized title, and supportedLanguages', async () => {
+    const customRegistry: TopicsRegistry = {
+      ...SAMPLE_REGISTRY,
+      topics: [
+        {
+          id: 'custom-slug',
+          title: { uk: 'Власна тема', en: 'Custom Topic Title', de: 'Benutzerdefiniertes Thema' },
+          wordCount: 3,
+          file: 'topics/custom-path.json',
+        },
+      ],
+    };
+
+    const fetchMock = vi.fn((input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url.endsWith('topics.json')) {
+        return Promise.resolve(createJsonResponse(customRegistry));
+      }
+      if (url.endsWith('topics/custom-path.json')) {
+        return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+      }
+      return Promise.resolve(new Response('Not Found', { status: 404 }));
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const topicsStore = useTopicsStore();
+    expect(topicsStore.registry).toBeNull();
+
+    const { wrapper } = await mountStudyView('custom-slug');
+    await flushPromises();
+    await nextTick();
+
+    expect(topicsStore.registry).not.toBeNull();
+    expect(topicsStore.registry?.supportedLanguages).toHaveLength(3);
+    expect(wrapper.find('h1').text()).toBe('Custom Topic Title');
+    expect(wrapper.text()).toContain('Stuhl');
+    expect(fetchMock).toHaveBeenCalledWith(expect.stringContaining('topics.json'), expect.any(Object));
+    expect(fetchMock).toHaveBeenCalledWith(
+      expect.stringContaining('topics/custom-path.json'),
+      expect.any(Object),
+    );
+
+    wrapper.unmount();
+  });
+
   it('supports keyboard shortcuts (Space/Enter flip, ArrowLeft/ArrowRight navigate) outside modal/buttons and ignores them when dialog is open', async () => {
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
 
     const { wrapper } = await mountStudyView('everyday-objects');
@@ -163,14 +275,18 @@ describe('StudyView', () => {
     wrapper.unmount();
   });
 
-  it('resets flip state with zero transition flash (no-transition + requestAnimationFrame) when switching cards or toggling direction', async () => {
+  it('resets flip state with zero transition flash (no-transition + double requestAnimationFrame) and cancels pending rAF on unmount', async () => {
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
 
     const rafCallbacks: FrameRequestCallback[] = [];
+    let nextRafId = 1;
     window.requestAnimationFrame = vi.fn((cb: FrameRequestCallback) => {
       rafCallbacks.push(cb);
-      return rafCallbacks.length;
+      return nextRafId++;
     });
+    const cancelRafSpy = vi.fn();
+    window.cancelAnimationFrame = cancelRafSpy;
 
     const { wrapper } = await mountStudyView('everyday-objects');
     await flushPromises();
@@ -182,20 +298,25 @@ describe('StudyView', () => {
     expect(wrapper.find('.flashcard').classes()).toContain('is-flipped');
 
     // Advance to card 2 while flipped
-    const nextButton = wrapper.findAll('.study-controls button').at(2)!;
-    await nextButton.trigger('click');
+    await findNextOrFinishButton(wrapper).trigger('click');
     await nextTick();
 
     expect(wrapper.find('.flashcard').classes()).not.toContain('is-flipped');
     expect(wrapper.find('.flashcard').classes()).toContain('no-transition');
-    expect(rafCallbacks.length).toBeGreaterThan(0);
+    expect(rafCallbacks.length).toBe(1);
 
-    // Flush rAF restores transition
+    // Flush 1st rAF -> schedules 2nd rAF, no-transition still active
     rafCallbacks.splice(0).forEach((cb) => cb(16));
+    await nextTick();
+    expect(wrapper.find('.flashcard').classes()).toContain('no-transition');
+    expect(rafCallbacks.length).toBe(1);
+
+    // Flush 2nd rAF -> restores transition
+    rafCallbacks.splice(0).forEach((cb) => cb(32));
     await nextTick();
     expect(wrapper.find('.flashcard').classes()).not.toContain('no-transition');
 
-    // Flip card 2 and toggle direction
+    // Flip card 2 and toggle direction, then unmount before rAF completes
     await wrapper.find('.flashcard').trigger('click');
     await nextTick();
     expect(wrapper.find('.flashcard').classes()).toContain('is-flipped');
@@ -205,15 +326,14 @@ describe('StudyView', () => {
 
     expect(wrapper.find('.flashcard').classes()).not.toContain('is-flipped');
     expect(wrapper.find('.flashcard').classes()).toContain('no-transition');
-
-    rafCallbacks.splice(0).forEach((cb) => cb(32));
-    await nextTick();
-    expect(wrapper.find('.flashcard').classes()).not.toContain('no-transition');
+    expect(rafCallbacks.length).toBe(1);
 
     wrapper.unmount();
+    expect(cancelRafSpy).toHaveBeenCalled();
   });
 
   it('renders SessionComplete when advancing past the last card and resets to card 1 on Restart', async () => {
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
 
     const { wrapper } = await mountStudyView('everyday-objects');
@@ -221,8 +341,7 @@ describe('StudyView', () => {
     await nextTick();
 
     const clickNext = async () => {
-      const nextBtn = wrapper.findAll('.study-controls button').at(2)!;
-      await nextBtn.trigger('click');
+      await findNextOrFinishButton(wrapper).trigger('click');
       await nextTick();
     };
 
@@ -233,7 +352,7 @@ describe('StudyView', () => {
     expect(wrapper.find('.session-complete').exists()).toBe(true);
     expect(wrapper.text()).toContain(MESSAGES.en['study.completedTitle']);
 
-    const restartBtn = wrapper.find('.session-complete button');
+    const restartBtn = findButtonByText(wrapper, MESSAGES.en['study.restart']);
     await restartBtn.trigger('click');
     await nextTick();
 
@@ -246,6 +365,7 @@ describe('StudyView', () => {
   });
 
   it('toggles Shuffle in memory without overwriting persisted sequential currentIndex', async () => {
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
 
     const progressStore = useProgressStore();
@@ -257,14 +377,13 @@ describe('StudyView', () => {
 
     expect(wrapper.text()).toContain('2 / 3');
 
-    const shuffleBtn = wrapper.findAll('.study-controls button').at(1)!;
+    const shuffleBtn = findShuffleButton(wrapper);
     await shuffleBtn.trigger('click');
     await nextTick();
 
     expect(shuffleBtn.attributes('aria-pressed')).toBe('true');
     // Navigating while shuffled must not overwrite sequential progress index (1)
-    const nextBtn = wrapper.findAll('.study-controls button').at(2)!;
-    await nextBtn.trigger('click');
+    await findNextOrFinishButton(wrapper).trigger('click');
     await nextTick();
 
     expect(progressStore.getTopicProgress('everyday-objects')?.currentIndex).toBe(1);
@@ -280,6 +399,7 @@ describe('StudyView', () => {
 
   it('renders EmptyState for words: [] and ErrorState with Retry and Back to Topics for 404 or malformed JSON', async () => {
     // Empty deck
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal(
       'fetch',
       vi.fn(() =>
@@ -297,10 +417,11 @@ describe('StudyView', () => {
     await flushPromises();
     await nextTick();
 
-    expect(emptyWrapper.find('.feedback-state--empty').exists()).toBe(true);
+    const emptyState = emptyWrapper.findComponent(EmptyState);
+    expect(emptyState.exists()).toBe(true);
     expect(emptyWrapper.text()).toContain(MESSAGES.en['state.empty']);
     const pushSpyEmpty = vi.spyOn(emptyRouter, 'push');
-    await emptyWrapper.find('.feedback-state--empty button').trigger('click');
+    await emptyState.find('button').trigger('click');
     expect(pushSpyEmpty).toHaveBeenCalledWith('/');
     emptyWrapper.unmount();
 
@@ -308,6 +429,7 @@ describe('StudyView', () => {
     clearRepositoryCache();
     setActivePinia(createPinia());
     useSettingsStore().setUiLang('en');
+    useTopicsStore().registry = SAMPLE_REGISTRY;
 
     const fetchMock = vi
       .fn()
@@ -320,13 +442,13 @@ describe('StudyView', () => {
     await nextTick();
 
     expect(errorWrapper.find('[role="alert"]').exists()).toBe(true);
-    const buttons = errorWrapper.findAll('[role="alert"] button');
-    expect(buttons).toHaveLength(2);
-    expect(buttons[0]?.text()).toBe(MESSAGES.en['state.retry']);
-    expect(buttons[1]?.text()).toBe(MESSAGES.en['study.back']);
+    const retryBtn = findButtonByText(errorWrapper, MESSAGES.en['state.retry']);
+    const backBtnInitial = findButtonByText(errorWrapper, MESSAGES.en['study.back']);
+    expect(retryBtn.exists()).toBe(true);
+    expect(backBtnInitial.exists()).toBe(true);
 
     const pushSpyErr = vi.spyOn(errorRouter, 'push');
-    await buttons[0]!.trigger('click');
+    await retryBtn.trigger('click');
     await flushPromises();
     await nextTick();
 
@@ -340,7 +462,7 @@ describe('StudyView', () => {
     await flushPromises();
     await nextTick();
 
-    const backBtn = errorWrapper.findAll('[role="alert"] button')[1]!;
+    const backBtn = findButtonByText(errorWrapper.find('[role="alert"]'), MESSAGES.en['study.back']);
     await backBtn.trigger('click');
     expect(pushSpyErr).toHaveBeenCalledWith('/');
     errorWrapper.unmount();
@@ -349,6 +471,7 @@ describe('StudyView', () => {
     clearRepositoryCache();
     setActivePinia(createPinia());
     useSettingsStore().setUiLang('en');
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal(
       'fetch',
       vi.fn(() =>
@@ -369,6 +492,7 @@ describe('StudyView', () => {
   });
 
   it('updates aria-live="polite" region on card change and flip and cleans up on route change', async () => {
+    useTopicsStore().registry = SAMPLE_REGISTRY;
     vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
 
     const { wrapper, router } = await mountStudyView('everyday-objects');
@@ -386,8 +510,7 @@ describe('StudyView', () => {
     expect(flippedAnnouncement).not.toBe(initialAnnouncement);
     expect(flippedAnnouncement).toContain('стілець');
 
-    const nextBtn = wrapper.findAll('.study-controls button').at(2)!;
-    await nextBtn.trigger('click');
+    await findNextOrFinishButton(wrapper).trigger('click');
     await nextTick();
     const nextCardAnnouncement = liveRegion.text();
     expect(nextCardAnnouncement).toContain('Tisch');

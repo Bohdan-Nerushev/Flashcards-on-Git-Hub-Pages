@@ -92,7 +92,7 @@ describe('TopicCard', () => {
     });
     const badge = activeSaved.find('[data-testid="resume-badge"]');
     expect(badge.exists()).toBe(true);
-    expect(badge.text()).toContain('5 / 20');
+    expect(badge.text()).toContain('6 / 20');
     expect(activeSaved.text()).toContain(MESSAGES.en['topics.continue']);
   });
 

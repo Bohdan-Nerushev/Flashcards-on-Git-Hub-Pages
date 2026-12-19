@@ -37,12 +37,14 @@ const hasResume = computed(() => props.savedIndex > 0);
 
 const cardCountLabel = computed(() => t('topics.cardCount', { count: props.topic.wordCount }));
 
+const resumePosition = computed(() => props.savedIndex + 1);
+
 const resumeBadgeText = computed(() =>
-  t('study.progress', { current: props.savedIndex, total: props.topic.wordCount }),
+  t('study.progress', { current: resumePosition.value, total: props.topic.wordCount }),
 );
 
 const resumeBadgeAriaLabel = computed(() =>
-  t('topics.resumeBadge', { current: props.savedIndex, total: props.topic.wordCount }),
+  t('topics.resumeBadge', { current: resumePosition.value, total: props.topic.wordCount }),
 );
 
 const actionLabel = computed(() => (hasResume.value ? t('topics.continue') : t('topics.start')));

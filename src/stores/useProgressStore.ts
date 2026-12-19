@@ -38,7 +38,7 @@ function sanitizeProgressMap(raw: unknown): ProgressMap {
 
   const result: ProgressMap = {};
   for (const [topicId, entry] of Object.entries(raw)) {
-    if (topicId !== '' && isValidTopicProgress(entry)) {
+    if (topicId.trim().length > 0 && isValidTopicProgress(entry)) {
       result[topicId] = {
         currentIndex: entry.currentIndex,
         updatedAt: entry.updatedAt,
@@ -74,6 +74,9 @@ export const useProgressStore = defineStore('progress', () => {
     currentIndex: number,
     updatedAt: number = Date.now(),
   ): void {
+    if (topicId.trim().length === 0) {
+      return;
+    }
     const normalizedIndex =
       Number.isFinite(currentIndex) && currentIndex >= 0 ? Math.floor(currentIndex) : 0;
     progressByTopic.value[topicId] = {

@@ -180,4 +180,74 @@ describe('useTopicsStore', () => {
     expect(store.topicsById['everyday-objects']).toEqual(sampleTopicData);
     expect(store.registry?.topics[0]?.wordCount).toBe(2);
   });
+
+  it('keeps registryStatus/registryError isolated from loadTopic() errors', async () => {
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(createJsonResponse(sampleRegistry))
+      .mockResolvedValueOnce(new Response('Not Found', { status: 404 }));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const store = useTopicsStore();
+    await store.loadRegistry();
+    expect(store.registryStatus).toBe('ready');
+    expect(store.registryError).toBeNull();
+
+    await store.loadTopic('missing-topic');
+    expect(store.topicStatus).toBe('error');
+    expect(store.topicError).toBeInstanceOf(RepositoryError);
+    expect(store.registryStatus).toBe('ready');
+    expect(store.registryError).toBeNull();
+  });
+
+  it('ignores stale out-of-order responses using request generation counters', async () => {
+    let resolveFirstTopic!: (res: Response) => void;
+    let resolveSecondTopic!: (res: Response) => void;
+
+    const secondTopicData: TopicData = {
+      schemaVersion: 1,
+      id: 'second-topic',
+      words: [
+        {
+          id: 'word-2',
+          translations: {
+            de: { text: 'Stuhl', article: 'der' },
+            uk: { text: 'стілець' },
+          },
+        },
+      ],
+    };
+
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockImplementationOnce(
+        () =>
+          new Promise<Response>((resolve) => {
+            resolveFirstTopic = resolve;
+          }),
+      )
+      .mockImplementationOnce(
+        () =>
+          new Promise<Response>((resolve) => {
+            resolveSecondTopic = resolve;
+          }),
+      );
+    vi.stubGlobal('fetch', fetchMock);
+
+    const store = useTopicsStore();
+    const firstPromise = store.loadTopic('everyday-objects');
+    const secondPromise = store.loadTopic('second-topic');
+
+    resolveSecondTopic(createJsonResponse(secondTopicData));
+    await secondPromise;
+    expect(store.topicStatus).toBe('ready');
+    expect(store.topicsById['second-topic']).toEqual(secondTopicData);
+
+    // Late failure from the superseded first request must not overwrite newer state
+    resolveFirstTopic(new Response('Server Error', { status: 500 }));
+    await firstPromise;
+    expect(store.topicStatus).toBe('ready');
+    expect(store.topicError).toBeNull();
+    expect(store.topicsById['everyday-objects']).toBeUndefined();
+  });
 });

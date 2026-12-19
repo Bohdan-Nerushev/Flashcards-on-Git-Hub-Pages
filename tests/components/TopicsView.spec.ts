@@ -219,6 +219,6 @@ describe('TopicsView', () => {
     expect(firstCard).toBeDefined();
     expect(firstCard?.text()).toContain('2 cards');
     expect(firstCard?.text()).not.toContain('8 cards');
-    expect(firstCard?.find('[data-testid="resume-badge"]').text()).toContain('1 / 2');
+    expect(firstCard?.find('[data-testid="resume-badge"]').text()).toContain('2 / 2');
   });
 });

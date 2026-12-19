@@ -166,36 +166,26 @@ function parseWordEntry(value: unknown): WordEntry | null {
     : null;
 }
 
-function parseSupportedLanguages(raw: unknown): LanguageMeta[] {
-  if (!Array.isArray(raw) || raw.length === 0) {
-    throw new ValidationError('TopicsRegistry requires non-empty supportedLanguages');
+function parseArray<T>(
+  raw: unknown,
+  itemParser: (item: unknown) => T | null,
+  notArrayMessage: string,
+  malformedItemMessage: string,
+  requireNonEmpty = false,
+): T[] {
+  if (!Array.isArray(raw) || (requireNonEmpty && raw.length === 0)) {
+    throw new ValidationError(notArrayMessage);
   }
 
-  const languages: LanguageMeta[] = [];
+  const result: T[] = [];
   for (const item of raw) {
-    const parsed = parseLanguageMeta(item);
+    const parsed = itemParser(item);
     if (!parsed) {
-      throw new ValidationError('TopicsRegistry contains malformed LanguageMeta entry');
+      throw new ValidationError(malformedItemMessage);
     }
-    languages.push(parsed);
+    result.push(parsed);
   }
-  return languages;
-}
-
-function parseTopicsList(raw: unknown): TopicMeta[] {
-  if (!Array.isArray(raw)) {
-    throw new ValidationError('TopicsRegistry topics must be an array');
-  }
-
-  const topics: TopicMeta[] = [];
-  for (const item of raw) {
-    const parsed = parseTopicMeta(item);
-    if (!parsed) {
-      throw new ValidationError('TopicsRegistry contains malformed TopicMeta entry');
-    }
-    topics.push(parsed);
-  }
-  return topics;
+  return result;
 }
 
 /**
@@ -215,8 +205,19 @@ export function validateTopicsRegistry(payload: unknown): TopicsRegistry {
     schemaVersion: SUPPORTED_SCHEMA_VERSION,
     defaultSourceLang: root.defaultSourceLang,
     defaultTargetLang: root.defaultTargetLang,
-    supportedLanguages: parseSupportedLanguages(root.supportedLanguages),
-    topics: parseTopicsList(root.topics),
+    supportedLanguages: parseArray(
+      root.supportedLanguages,
+      parseLanguageMeta,
+      'TopicsRegistry requires non-empty supportedLanguages',
+      'TopicsRegistry contains malformed LanguageMeta entry',
+      true,
+    ),
+    topics: parseArray(
+      root.topics,
+      parseTopicMeta,
+      'TopicsRegistry topics must be an array',
+      'TopicsRegistry contains malformed TopicMeta entry',
+    ),
   };
 }
 

@@ -3,7 +3,6 @@ import { computed } from 'vue';
 import type { CardFaceDescriptor } from '@/composables/useStudySession';
 import { useI18n } from '@/i18n/messages';
 import { useSettingsStore } from '@/stores/useSettingsStore';
-import type { LangCode } from '@/types/models';
 
 const props = withDefaults(
   defineProps<{
@@ -11,11 +10,9 @@ const props = withDefaults(
     back: CardFaceDescriptor;
     isFlipped: boolean;
     suppressTransition?: boolean;
-    languageLabels?: Record<LangCode, string>;
   }>(),
   {
     suppressTransition: false,
-    languageLabels: undefined,
   },
 );
 
@@ -30,11 +27,6 @@ const faces = computed(() => [
   { side: 'front' as const, descriptor: props.front, isHidden: props.isFlipped },
   { side: 'back' as const, descriptor: props.back, isHidden: !props.isFlipped },
 ]);
-
-function formatLangLabel(lang: LangCode): string {
-  const custom = props.languageLabels?.[lang];
-  return custom && custom.trim().length > 0 ? custom : lang.toUpperCase();
-}
 
 function articleClass(article: string): string {
   const normalized = article.trim().toLowerCase();
@@ -79,7 +71,7 @@ function handleKeydown(event: KeyboardEvent): void {
         :aria-hidden="face.isHidden"
       >
         <header class="flashcard__header">
-          <span class="flashcard__lang">{{ formatLangLabel(face.descriptor.lang) }}</span>
+          <span class="flashcard__lang">{{ face.descriptor.lang.toUpperCase() }}</span>
         </header>
 
         <div class="flashcard__body">
@@ -87,7 +79,7 @@ function handleKeydown(event: KeyboardEvent): void {
             v-if="face.descriptor.isMissing || !face.descriptor.translation"
             class="flashcard__missing"
           >
-            {{ t('study.missingTranslation', { lang: formatLangLabel(face.descriptor.lang) }) }}
+            {{ t('study.missingTranslation', { lang: face.descriptor.lang.toUpperCase() }) }}
           </p>
 
           <template v-else>

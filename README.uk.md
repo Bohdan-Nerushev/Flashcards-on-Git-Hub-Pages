@@ -67,6 +67,7 @@ npm run type-check
 
 ```bash
 npx playwright install chromium
+npm run build
 npm run test:e2e
 ```
 

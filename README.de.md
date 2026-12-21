@@ -67,6 +67,7 @@ Für End-to-End-Tests (E2E) mit Playwright zunächst den Chromium-Browser instal
 
 ```bash
 npx playwright install chromium
+npm run build
 npm run test:e2e
 ```
 

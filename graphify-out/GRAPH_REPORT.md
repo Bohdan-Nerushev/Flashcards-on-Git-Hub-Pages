@@ -1,22 +1,22 @@
-# Graph Report - Flashcards-on-Git-Hub-Pages  (2026-12-19)
+# Graph Report - Flashcards-on-Git-Hub-Pages  (2026-12-21)
 
 ## Corpus Check
-- 79 files · ~53,118 words
+- 84 files · ~57,300 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
 
 ## Summary
-- 742 nodes · 1260 edges · 32 communities (30 shown, 2 thin omitted)
+- 798 nodes · 1316 edges · 35 communities (32 shown, 3 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 67 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `bb843222`
+- Built from commit: `13e5cc7a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- Flashcards Project Overview
+- openspec/config.yaml
 - 10. Design Concept & UX Decisions
 - 6.2 Edge-Case and Error Workflows
 - 3. Technology Stack Comparison
@@ -31,18 +31,21 @@
 - ADDED Requirements
 - ADDED Requirements
 - ADDED Requirements
+- deploy-pages.yml
 - useSettingsStore.ts
 - Proposal
 - validate-data.mjs
 - deploy
+- AGENTS.md
 - StudyView.vue
 - messages.ts
 - t
 - compilerOptions
 - EmptyState.vue
+- AGENTS.md
 - SessionComplete.vue
+- AGENTS.md
 - TopicCard.vue
-- useI18n
 - SettingsModal.vue
 - ProgressBar.vue
 - StudyControls.vue
@@ -63,9 +66,9 @@
 ## Surprising Connections (you probably didn't know these)
 - `3.5 State Management` --references--> `useStudySession()`  [INFERRED]
   docs/exploration/flashcards-app/01-architecture-and-stack.md → src/composables/useStudySession.ts
-- `3. Local Persistence, Settings, Progress & Localization` --references--> `resolveLocalizedText()`  [INFERRED]
-  openspec/changes/build-flashcards-app/tasks.md → src/i18n/messages.ts
 - `3. Local Persistence, Settings, Progress & Localization` --references--> `useI18n()`  [INFERRED]
+  openspec/changes/build-flashcards-app/tasks.md → src/i18n/messages.ts
+- `3. Local Persistence, Settings, Progress & Localization` --references--> `resolveLocalizedText()`  [INFERRED]
   openspec/changes/build-flashcards-app/tasks.md → src/i18n/messages.ts
 - `State Inventory & Ownership` --references--> `useStudySession()`  [INFERRED]
   docs/exploration/flashcards-app/02-data-model-and-state.md → src/composables/useStudySession.ts
@@ -75,11 +78,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (32 total, 2 thin omitted)
-
-### Community 0 - "Flashcards Project Overview"
-Cohesion: 0.29
-Nodes (5): English artifact language rule, OpenSpec spec-driven schema, Flashcards on GitHub Pages, Planned Stack, Project Tooling
+## Communities (35 total, 3 thin omitted)
 
 ### Community 1 - "10. Design Concept & UX Decisions"
 Cohesion: 0.08
@@ -95,23 +94,23 @@ Nodes (38): 14. Component Inventory & Responsibilities, 1. Application Concept &
 
 ### Community 4 - "useStudySession"
 Cohesion: 0.08
-Nodes (35): Component Responsibilities Matrix, 9.1 Separation of Concerns (Three State Layers), State Inventory & Ownership, Context, Current State & Constraints, D1: Frontend Stack — Vue 3 (Composition API) + Vite + TypeScript + Vanilla CSS, D2: Routing — Vue Router Hash Mode (`createWebHashHistory`), D5: State Management & Versioned `localStorage` Persistence (+27 more)
+Nodes (36): Component Responsibilities Matrix, 9.1 Separation of Concerns (Three State Layers), State Inventory & Ownership, Context, Current State & Constraints, D1: Frontend Stack — Vue 3 (Composition API) + Vite + TypeScript + Vanilla CSS, D2: Routing — Vue Router Hash Mode (`createWebHashHistory`), D5: State Management & Versioned `localStorage` Persistence (+28 more)
 
 ### Community 5 - "13.1 Functional Requirements (FR)"
 Cohesion: 0.06
 Nodes (31): 12.1 Risk Assessment Matrix, 12.2 Concrete Mitigation Strategies, 12.3 Resilient Data & Storage Flow (ASCII), 13.1 Functional Requirements (FR), 13.2 Non-Functional Requirements (NFR), 15.1 Confirmed Decisions (Locked from Discovery), 15.2 Explicit Assumptions, 15.3 Remaining Open Questions for Refinement (+23 more)
 
 ### Community 6 - "models.ts"
-Cohesion: 0.08
-Nodes (49): Architectural Rationale & Engineering Principles, 8.2 Data Loading Lifecycle, D3: Layered SPA Architecture & Directory Layout, D4: Static JSON Repository & Runtime Validation, 2. Domain Types, Runtime JSON Validation & Data Repository, buildDataUrl(), clearRepositoryCache(), fetchJson() (+41 more)
+Cohesion: 0.09
+Nodes (48): Architectural Rationale & Engineering Principles, 8.2 Data Loading Lifecycle, D3: Layered SPA Architecture & Directory Layout, D4: Static JSON Repository & Runtime Validation, 2. Domain Types, Runtime JSON Validation & Data Repository, buildDataUrl(), clearRepositoryCache(), fetchJson() (+40 more)
 
 ### Community 7 - "TopicsView.vue"
 Cohesion: 0.15
 Nodes (10): defaultLang, hasError, isEmpty, isLoading, progressStore, router, settingsStore, { t } (+2 more)
 
 ### Community 8 - "package.json"
-Cohesion: 0.06
-Nodes (39): devDependencies, eslint@^10.17.0, eslint-plugin-vue@^10.13.0, globals@^17.15.0, jsdom@^31.3.0, @playwright/test@^1.66.1, @types/node@^22.13.10, typescript@^5.7.3 (+31 more)
+Cohesion: 0.05
+Nodes (44): dependencies, pinia@^3.0.1, vue@^3.5.13, vue-router@^4.5.0, devDependencies, eslint@^10.17.0, eslint-plugin-vue@^10.13.0, globals@^17.15.0 (+36 more)
 
 ### Community 9 - "9. State & Settings Model"
 Cohesion: 0.07
@@ -137,9 +136,13 @@ Nodes (19): ADDED Requirements, Purpose, Requirement: Display topic cards and re
 Cohesion: 0.12
 Nodes (16): ADDED Requirements, Purpose, Requirement: Automated CI/CD Quality Gate and GitHub Pages Deployment, Requirement: Hash Mode URL Routing, Requirement: Subpath Base URL Asset and Data Resolution, Requirement: Zero-Backend Static Runtime, Scenario: Application runs from static file hosting, Scenario: Browser Back and Forward navigation (+8 more)
 
+### Community 15 - "deploy-pages.yml"
+Cohesion: 0.05
+Nodes (43): name, on, pull_request, push, workflow_dispatch, branches, branches, 1. Enable GitHub Actions as the Pages Source (+35 more)
+
 ### Community 16 - "useSettingsStore.ts"
-Cohesion: 0.07
-Nodes (42): 3. Local Persistence, Settings, Progress & Localization, pinia, vitest, @vue/test-utils, emit, props, settingsStore, sourceLabel (+34 more)
+Cohesion: 0.05
+Nodes (55): 3. Local Persistence, Settings, Progress & Localization, pinia, vitest, vue, @vue/test-utils, applyDocumentTheme(), resolveAppliedTheme(), settingsStore (+47 more)
 
 ### Community 17 - "Proposal"
 Cohesion: 0.25
@@ -150,20 +153,24 @@ Cohesion: 0.09
 Nodes (22): assertLocalizedTextMap(), isNonEmptyString(), isNonNegativeInteger(), isRecord(), OPTIONAL_TRANSLATION_FIELDS, readJsonFile(), validateDataDirectory(), validateLanguageMeta() (+14 more)
 
 ### Community 19 - "deploy"
-Cohesion: 0.06
-Nodes (37): cancel-in-progress, group, concurrency, environment, if, needs, permissions, runs-on (+29 more)
+Cohesion: 0.07
+Nodes (30): cancel-in-progress, group, concurrency, environment, if, needs, permissions, runs-on (+22 more)
+
+### Community 20 - "AGENTS.md"
+Cohesion: 0.29
+Nodes (5): 1. Project Overview, 2. Four-Layer SPA Architecture, 3. Working Rules, 4. Testing & Verification Commands, 5. Build & GitHub Pages Deployment
 
 ### Community 21 - "StudyView.vue"
-Cohesion: 0.09
-Nodes (26): clearPendingAnimationFrames(), currentTopic, formatFaceAnnouncement(), handleKeydown(), handleRetry(), hasModifierKey(), isDialogOpen(), isEmpty (+18 more)
+Cohesion: 0.10
+Nodes (24): clearPendingAnimationFrames(), currentTopic, handleKeydown(), handleRetry(), hasModifierKey(), isDialogOpen(), isEmpty, isError (+16 more)
 
 ### Community 22 - "messages.ts"
-Cohesion: 0.19
-Nodes (12): de, en, I18nInstance, InterpolationParams, isSupportedUiLang(), MessageKey, MESSAGES, pickNonEmpty() (+4 more)
+Cohesion: 0.14
+Nodes (14): displayMessage, props, settings, { t }, de, en, I18nInstance, InterpolationParams (+6 more)
 
 ### Community 23 - "t"
-Cohesion: 0.13
-Nodes (17): displayBackLabel, displayMessage, displayRetryLabel, displayTitle, emit, hasBackAction, props, settings (+9 more)
+Cohesion: 0.15
+Nodes (16): displayBackLabel, displayMessage, displayRetryLabel, displayTitle, emit, hasBackAction, props, settings (+8 more)
 
 ### Community 24 - "compilerOptions"
 Cohesion: 0.11
@@ -173,21 +180,25 @@ Nodes (17): compilerOptions, baseUrl, esModuleInterop, isolatedModules, jsx, lib
 Cohesion: 0.33
 Nodes (5): displayMessage, emit, props, settings, { t }
 
+### Community 26 - "AGENTS.md"
+Cohesion: 0.29
+Nodes (6): 1. Project Overview, 2. Four-Layer SPA Architecture, 3. Working Rules, 4. Testing & Verification Commands, 5. Build & GitHub Pages Deployment, AGENTS.md
+
 ### Community 27 - "SessionComplete.vue"
 Cohesion: 0.33
 Nodes (5): completedSummary, emit, props, settingsStore, { t }
 
-### Community 29 - "TopicCard.vue"
-Cohesion: 0.21
-Nodes (11): description, emit, handleSelect(), hasResume, props, resumePosition, settings, { t } (+3 more)
+### Community 28 - "AGENTS.md"
+Cohesion: 0.29
+Nodes (6): 1. Project Overview, 2. Four-Layer SPA Architecture, 3. Working Rules, 4. Testing & Verification Commands, 5. Build & GitHub Pages Deployment, AGENTS.md
 
-### Community 30 - "useI18n"
-Cohesion: 0.22
-Nodes (8): dependencies, pinia@^3.0.1, vue@^3.5.13, vue, displayMessage, props, settings, { t }
+### Community 29 - "TopicCard.vue"
+Cohesion: 0.15
+Nodes (15): cardCountLabel, description, emit, handleSelect(), hasResume, props, resumeBadgeAriaLabel, resumeBadgeText (+7 more)
 
 ### Community 31 - "SettingsModal.vue"
-Cohesion: 0.06
-Nodes (29): vue-router@^4.5.0, vue-router, applyDocumentTheme(), resolveAppliedTheme(), settingsStore, systemPrefersDark, emit, settingsStore (+21 more)
+Cohesion: 0.14
+Nodes (16): attachModalEffects(), availableLanguages, DEFAULT_LANGUAGES, detachModalEffects(), dialogRef, emit, FOCUSABLE_SELECTOR, getFocusableElements() (+8 more)
 
 ### Community 36 - "ProgressBar.vue"
 Cohesion: 0.29
@@ -199,14 +210,14 @@ Nodes (6): emit, nextLabel, props, settingsStore, shuffleLabel, { t }
 
 ## Knowledge Gaps
 - **2 isolated node(s):** `English artifact language rule`, `OpenSpec spec-driven schema`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 397 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 440 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `useStudySession()` connect `useStudySession` to `useSettingsStore.ts`, `3. Technology Stack Comparison`, `StudyView.vue`?**
-  _High betweenness centrality (0.127) - this node is a cross-community bridge._
+  _High betweenness centrality (0.110) - this node is a cross-community bridge._
 - **Are the 13 inferred relationships involving `useStudySession()` (e.g. with `3.5 State Management` and `Component Responsibilities Matrix`) actually correct?**
   _`useStudySession()` has 13 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `English artifact language rule`, `OpenSpec spec-driven schema` to the rest of the system?**
@@ -218,4 +229,4 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `3. Technology Stack Comparison` be split into smaller, more focused modules?**
   _Cohesion score 0.047619047619047616 - nodes in this community are weakly interconnected._
 - **Should `useStudySession` be split into smaller, more focused modules?**
-  _Cohesion score 0.08108108108108109 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07823613086770982 - nodes in this community are weakly interconnected._

@@ -139,6 +139,7 @@ function handleKeydown(event: KeyboardEvent): void {
   cursor: pointer;
   user-select: none;
   border-radius: var(--radius-xl);
+  -webkit-tap-highlight-color: transparent;
 }
 
 .flashcard__inner {

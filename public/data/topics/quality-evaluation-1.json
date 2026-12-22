@@ -1,0 +1,2305 @@
+{
+  "schemaVersion": 1,
+  "id": "quality-evaluation-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Bewertungsskala",
+          "article": "die",
+          "plural": "Bewertungsskalen",
+          "example": "Die Bewertungsskala reicht von eins bis zehn Punkten."
+        },
+        "uk": {
+          "text": "шкала оцінювання",
+          "plural": "шкали оцінювання",
+          "example": "Шкала оцінювання охоплює діапазон від одного до десяти балів."
+        },
+        "en": {
+          "text": "rating scale, evaluation scale",
+          "plural": "rating scales",
+          "example": "The rating scale ranges from one to ten points."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Bewertung",
+          "article": "die",
+          "plural": "Bewertungen",
+          "example": "Die Bewertung der Ergebnisse erfolgt nach klaren Kriterien.",
+          "notes": "Merged duplicates: evaluation, rating (оцінка)"
+        },
+        "uk": {
+          "text": "оцінювання, оцінка",
+          "plural": "оцінки",
+          "example": "Оцінювання результатів відбувається за чіткими критеріями."
+        },
+        "en": {
+          "text": "evaluation, rating",
+          "plural": "evaluations",
+          "example": "The evaluation of the results is based on clear criteria."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Bewertungsmethode",
+          "article": "die",
+          "plural": "Bewertungsmethoden",
+          "example": "Welche Bewertungsmethode wenden Sie an?"
+        },
+        "uk": {
+          "text": "метод оцінки",
+          "plural": "методи оцінки",
+          "example": "Який метод оцінки ви застосовуєте?"
+        },
+        "en": {
+          "text": "evaluation method",
+          "plural": "evaluation methods",
+          "example": "Which evaluation method do you use?"
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Bewertungspunkt",
+          "article": "der",
+          "plural": "Bewertungspunkte",
+          "example": "Für jedes Kriterium gibt es maximal zehn Bewertungspunkte."
+        },
+        "uk": {
+          "text": "оцінювальний бал",
+          "plural": "оцінювальні бали",
+          "example": "За кожен критерій можна отримати щонайбільше десять балів."
+        },
+        "en": {
+          "text": "evaluation point; score point",
+          "plural": "evaluation points",
+          "example": "There is a maximum of ten evaluation points per criterion."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Zielbewertung",
+          "article": "die",
+          "plural": "Zielbewertungen",
+          "example": "Die Zielbewertung erfolgt anhand klarer Kennzahlen."
+        },
+        "uk": {
+          "text": "оцінка цілі",
+          "plural": "оцінки цілей",
+          "example": "Оцінка цілі здійснюється на основі чітких показників."
+        },
+        "en": {
+          "text": "goal evaluation",
+          "plural": "goal evaluations",
+          "example": "Goal evaluation is based on clear metrics."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Wertung",
+          "article": "die",
+          "plural": "Wertungen",
+          "example": "Seine persönliche Wertung blieb sehr sachlich."
+        },
+        "uk": {
+          "text": "оцінка",
+          "plural": "оцінки",
+          "example": "Його особиста оцінка залишилася дуже об’єктивною."
+        },
+        "en": {
+          "text": "evaluation, rating",
+          "plural": "evaluations",
+          "example": "His personal evaluation remained very objective."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Beurteilung",
+          "article": "die",
+          "plural": "Beurteilungen",
+          "example": "Die Beurteilung der Lage erfordert Erfahrung."
+        },
+        "uk": {
+          "text": "оцінка, оцінювання",
+          "plural": "оцінки",
+          "example": "Оцінка ситуації вимагає досвіду."
+        },
+        "en": {
+          "text": "assessment, evaluation",
+          "plural": "assessments",
+          "example": "Assessing the situation requires experience."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "beurteilen",
+          "example": "Es ist schwer, die Situation objektiv zu beurteilen."
+        },
+        "uk": {
+          "text": "оцінювати, судити",
+          "example": "Важко об’єктивно оцінити ситуацію."
+        },
+        "en": {
+          "text": "to assess, to judge",
+          "example": "It is difficult to assess the situation objectively."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Vorteil",
+          "article": "der",
+          "plural": "Vorteile",
+          "example": "Ein großer Vorteil ist die einfache Bedienung."
+        },
+        "uk": {
+          "text": "перевага",
+          "plural": "переваги",
+          "example": "Великою перевагою є просте керування."
+        },
+        "en": {
+          "text": "advantage",
+          "plural": "advantages",
+          "example": "A major advantage is ease of use."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Vorzug",
+          "article": "der",
+          "plural": "Vorzüge",
+          "example": "Jede Lösung hat ihre eigenen Vorzüge und Nachteile."
+        },
+        "uk": {
+          "text": "перевага / привілей",
+          "plural": "переваги",
+          "example": "Кожне рішення має свої переваги та недоліки."
+        },
+        "en": {
+          "text": "advantage / merit",
+          "plural": "advantages / merits",
+          "example": "Every solution has its own merits and drawbacks."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Abnahmekriterium",
+          "article": "das",
+          "plural": "Abnahmekriterien",
+          "example": "Jedes Abnahmekriterium muss getestet werden.",
+          "notes": "Normalized from 'Abnahme Kriterium' (standard German uses compound spelling)."
+        },
+        "uk": {
+          "text": "критерій приймання",
+          "plural": "критерії приймання",
+          "example": "Кожен критерій приймання має бути протестований."
+        },
+        "en": {
+          "text": "acceptance criterion",
+          "plural": "acceptance criteria",
+          "example": "Every acceptance criterion must be tested."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Anforderungskriterium",
+          "article": "das",
+          "plural": "Anforderungskriterien",
+          "example": "Das Anforderungskriterium wurde erfüllt."
+        },
+        "uk": {
+          "text": "критерій вимоги",
+          "plural": "критерії вимоги",
+          "example": "Критерій вимоги був виконаний."
+        },
+        "en": {
+          "text": "requirement criterion",
+          "plural": "requirement criteria",
+          "example": "The requirement criterion was met."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Qualitätsanforderung",
+          "article": "die",
+          "plural": "Qualitätsanforderungen",
+          "example": "Das Produkt erfüllt alle Qualitätsanforderungen."
+        },
+        "uk": {
+          "text": "вимога до якості",
+          "plural": "вимоги до якості",
+          "example": "Продукт відповідає всім вимогам до якості."
+        },
+        "en": {
+          "text": "quality requirement",
+          "plural": "quality requirements",
+          "example": "The product meets all quality requirements."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Qualitätsstandard",
+          "article": "der",
+          "plural": "Qualitätsstandards",
+          "example": "Wir arbeiten nach internationalen Qualitätsstandards."
+        },
+        "uk": {
+          "text": "стандарт якості",
+          "plural": "стандарти якості",
+          "example": "Ми працюємо за міжнародними стандартами якості."
+        },
+        "en": {
+          "text": "quality standard",
+          "plural": "quality standards",
+          "example": "We work according to international quality standards."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Qualität",
+          "article": "die",
+          "plural": "Qualitäten",
+          "example": "Hohe Qualität steht bei uns an erster Stelle."
+        },
+        "uk": {
+          "text": "якість",
+          "plural": "якості",
+          "example": "Висока якість стоїть у нас на першому місці."
+        },
+        "en": {
+          "text": "quality",
+          "plural": "qualities",
+          "example": "High quality is our top priority."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Aktualität",
+          "article": "die",
+          "example": "Die Aktualität der Daten ist für die Analyse entscheidend."
+        },
+        "uk": {
+          "text": "актуальність",
+          "example": "Актуальність даних є вирішальною для аналізу."
+        },
+        "en": {
+          "text": "timeliness, relevance",
+          "example": "The timeliness of the data is crucial for the analysis."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "qualitativ",
+          "example": "Das Produkt bietet eine qualitativ hochwertige Verarbeitung."
+        },
+        "uk": {
+          "text": "якісний",
+          "example": "Продукт вирізняється якісною обробкою."
+        },
+        "en": {
+          "text": "qualitative",
+          "example": "The product offers qualitatively high-grade workmanship."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "abhängig",
+          "example": "Der Erfolg ist stark von der Teamarbeit abhängig.",
+          "notes": "Adjective; used with 'von + Dativ'."
+        },
+        "uk": {
+          "text": "залежний",
+          "example": "Успіх сильно залежить від командної роботи."
+        },
+        "en": {
+          "text": "dependent",
+          "example": "Success is strongly dependent on teamwork."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "unabhängig",
+          "example": "Die Journalisten berichten völlig unabhängig."
+        },
+        "uk": {
+          "text": "незалежний, самостійний",
+          "example": "Журналісти повідомляють абсолютно незалежно."
+        },
+        "en": {
+          "text": "independent",
+          "example": "The journalists report completely independently."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "gängig",
+          "example": "Dieses Format ist in der Branche sehr gängig."
+        },
+        "uk": {
+          "text": "поширений, ходовий",
+          "example": "Цей формат є дуже поширеним у галузі."
+        },
+        "en": {
+          "text": "common, standard",
+          "example": "This format is very common in the industry."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Norm",
+          "article": "die",
+          "plural": "Normen",
+          "example": "Dieses Produkt entspricht der europäischen Norm."
+        },
+        "uk": {
+          "text": "норма, стандарт",
+          "plural": "норми, стандарти",
+          "example": "Цей продукт відповідає європейському стандарту."
+        },
+        "en": {
+          "text": "norm, standard",
+          "plural": "norms, standards",
+          "example": "This product complies with the European standard."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Abnutzung",
+          "article": "die",
+          "plural": "Abnutzungen",
+          "example": "Die Abnutzung der Reifen muss regelmäßig kontrolliert werden."
+        },
+        "uk": {
+          "text": "знос",
+          "plural": "зноси",
+          "example": "Знос шин необхідно регулярно контролювати."
+        },
+        "en": {
+          "text": "wear, abrasion",
+          "plural": "wears",
+          "example": "The wear of the tires must be checked regularly."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Verschleiß",
+          "article": "der",
+          "example": "Durch ständigen Gebrauch entsteht normaler Verschleiß."
+        },
+        "uk": {
+          "text": "зношування, фізичний знос",
+          "example": "Через постійне використання виникає звичайне зношування."
+        },
+        "en": {
+          "text": "wear and tear",
+          "example": "Constant use causes normal wear and tear."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "verschieden",
+          "example": "Im Regal stehen verschiedene Modelle in allen Größen."
+        },
+        "uk": {
+          "text": "різний",
+          "example": "На полиці стоять різні моделі всіх розмірів."
+        },
+        "en": {
+          "text": "different, various",
+          "example": "On the shelf there are different models in all sizes."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "unterschiedlich",
+          "example": "Die beiden Teams arbeiten mit sehr unterschiedlichen Methoden."
+        },
+        "uk": {
+          "text": "різний, по-різному",
+          "example": "Обидві команди працюють із дуже різними методами."
+        },
+        "en": {
+          "text": "different, varied",
+          "example": "The two teams work with very different methods."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "erschwert",
+          "example": "Durch den Schnee sind die Bedingungen stark erschwert."
+        },
+        "uk": {
+          "text": "ускладнений",
+          "example": "Через сніг умови значно ускладнені."
+        },
+        "en": {
+          "text": "impeded, made difficult",
+          "example": "Due to the snow, conditions are severely impeded."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "schwer",
+          "example": "Der Koffer ist viel zu schwer für mich."
+        },
+        "uk": {
+          "text": "важкий, складний",
+          "example": "Ця валіза надто важка для мене."
+        },
+        "en": {
+          "text": "heavy, difficult",
+          "example": "The suitcase is much too heavy for me."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "schwerwiegend",
+          "example": "Ein schwerwiegender Fehler hat das Programm zum Absturz gebracht."
+        },
+        "uk": {
+          "text": "серйозний, суттєвий",
+          "example": "Серйозна помилка спричинила збій програми."
+        },
+        "en": {
+          "text": "serious, severe",
+          "example": "A serious error caused the program to crash."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "gleichwertig",
+          "example": "Wir bieten Ihnen ein gleichwertiges Ersatzgerät an."
+        },
+        "uk": {
+          "text": "рівноцінний, еквівалентний",
+          "example": "Ми пропонуємо вам рівноцінний пристрій на заміну."
+        },
+        "en": {
+          "text": "equivalent",
+          "example": "We offer you an equivalent replacement device."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Gleichwertigkeit",
+          "article": "die",
+          "example": "Die Gleichwertigkeit der Abschlüsse wird anerkannt.",
+          "notes": "Uncountable abstract noun."
+        },
+        "uk": {
+          "text": "рівнозначність; еквівалентність",
+          "example": "Рівнозначність дипломів визнається."
+        },
+        "en": {
+          "text": "equivalence",
+          "example": "The equivalence of the degrees is recognized."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Wertigkeit",
+          "article": "die",
+          "plural": "Wertigkeiten",
+          "example": "Die hohe Wertigkeit des Materials spürt man sofort."
+        },
+        "uk": {
+          "text": "значущість / цінність",
+          "example": "Високу цінність і якість матеріалу відчуваєш одразу."
+        },
+        "en": {
+          "text": "value / valence / quality",
+          "plural": "valences",
+          "example": "You can immediately feel the high quality of the material."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "hochwertig",
+          "example": "Wir verwenden nur hochwertige Materialien."
+        },
+        "uk": {
+          "text": "високоякісний",
+          "example": "Ми використовуємо лише високоякісні матеріали."
+        },
+        "en": {
+          "text": "high-quality",
+          "example": "We use only high-quality materials."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "minderwertig",
+          "example": "Die Ware war von minderwertiger Qualität."
+        },
+        "uk": {
+          "text": "неповноцінний, низькоякісний",
+          "example": "Товар був низької якості."
+        },
+        "en": {
+          "text": "inferior, of low quality",
+          "example": "The goods were of inferior quality."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Verwertbarkeit",
+          "article": "die",
+          "example": "Wir prüfen die Verwertbarkeit der alten Geräte.",
+          "notes": "Uncountable abstract noun."
+        },
+        "uk": {
+          "text": "придатність до використання",
+          "example": "Ми перевіряємо придатність старих пристроїв до використання."
+        },
+        "en": {
+          "text": "usability; exploitability",
+          "example": "We are checking the usability of the old devices."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Wiederverwendbarkeit",
+          "article": "die",
+          "example": "Sauberer Code erhöht die Wiederverwendbarkeit von Komponenten.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "повторне використання; придатність до повторного використання",
+          "example": "Чистий код підвищує придатність компонентів до повторного використання."
+        },
+        "en": {
+          "text": "reusability",
+          "example": "Clean code increases the reusability of components."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Bedienbarkeit",
+          "article": "die",
+          "example": "Die intuitive Bedienbarkeit der App überzeugt die Nutzer.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "зручність користування",
+          "example": "Інтуїтивна зручність користування додатком переконує користувачів."
+        },
+        "en": {
+          "text": "usability; operability",
+          "example": "The intuitive usability of the app convinces users."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Belastbarkeit",
+          "article": "die",
+          "example": "Hohe Belastbarkeit ist in diesem Beruf sehr wichtig."
+        },
+        "uk": {
+          "text": "витривалість / стресостійкість",
+          "example": "Висока витривалість дуже важлива в цій професії."
+        },
+        "en": {
+          "text": "resilience / load capacity",
+          "example": "High resilience is very important in this profession."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Lesbarkeit",
+          "article": "die",
+          "example": "Ein hoher Kontrast verbessert die Lesbarkeit auf dem Bildschirm.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "читабельність",
+          "example": "Високий контраст покращує читабельність на екрані."
+        },
+        "en": {
+          "text": "readability; legibility",
+          "example": "High contrast improves readability on the screen."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Beständigkeit",
+          "article": "die",
+          "example": "Die Beständigkeit des Materials wurde im Labor getestet."
+        },
+        "uk": {
+          "text": "стабільність, стійкість",
+          "example": "Стійкість матеріалу була перевірена в лабораторії."
+        },
+        "en": {
+          "text": "consistency, durability",
+          "example": "The durability of the material was tested in the laboratory."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Vollständigkeit",
+          "article": "die",
+          "example": "Bitte prüfen Sie den Antrag vor dem Absenden auf Vollständigkeit."
+        },
+        "uk": {
+          "text": "повнота",
+          "example": "Будь ласка, перевірте заяву на повноту перед надсиланням."
+        },
+        "en": {
+          "text": "completeness",
+          "example": "Please check the application for completeness before submitting."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Glaubwürdigkeit",
+          "article": "die",
+          "example": "Falsche Zahlen schaden der Glaubwürdigkeit des Berichts.",
+          "notes": "Merged duplicates: credibility (достовірність / довіра)"
+        },
+        "uk": {
+          "text": "достовірність",
+          "example": "Неправдиві цифри шкодять достовірності звіту."
+        },
+        "en": {
+          "text": "credibility",
+          "example": "False figures harm the credibility of the report."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Festigkeit",
+          "article": "die",
+          "example": "Die Festigkeit des Materials wird im Labor geprüft."
+        },
+        "uk": {
+          "text": "стійкість / міцність",
+          "example": "Міцність матеріалу перевіряють у лабораторії."
+        },
+        "en": {
+          "text": "strength / firmness",
+          "example": "The strength of the material is tested in the laboratory."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Richtigkeit",
+          "article": "die",
+          "example": "Ich bestätige die Richtigkeit meiner Angaben."
+        },
+        "uk": {
+          "text": "правильність, достовірність",
+          "example": "Я підтверджую правильність своїх даних."
+        },
+        "en": {
+          "text": "correctness, accuracy",
+          "example": "I confirm the accuracy of my details."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Leistungsfähigkeit",
+          "article": "die",
+          "example": "Durch das Training steigert er seine körperliche Leistungsfähigkeit.",
+          "notes": "Usually uncountable; means 'performance', 'capacity', or 'efficiency'."
+        },
+        "uk": {
+          "text": "продуктивність, функціональна можливість",
+          "example": "Завдяки тренуванням він підвищує свою фізичну працездатність."
+        },
+        "en": {
+          "text": "performance, capability, efficiency",
+          "example": "Through training, he increases his physical performance."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "leistungsstark",
+          "example": "Wir brauchen einen leistungsstarken Server."
+        },
+        "uk": {
+          "text": "потужний, продуктивний",
+          "example": "Нам потрібен потужний сервер."
+        },
+        "en": {
+          "text": "powerful, high-performance",
+          "example": "We need a high-performance server."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "herausragende Leistung",
+          "example": "Für diese herausragende Leistung erhielt sie einen Preis.",
+          "notes": "Fixed phrase; omitted article/plural."
+        },
+        "uk": {
+          "text": "видатне досягнення",
+          "example": "За це видатне досягнення вона отримала нагороду."
+        },
+        "en": {
+          "text": "outstanding achievement",
+          "example": "She received an award for this outstanding achievement."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "herausragend",
+          "example": "Das Team hat ein herausragendes Ergebnis erzielt."
+        },
+        "uk": {
+          "text": "видатний",
+          "example": "Команда досягла видатного результату."
+        },
+        "en": {
+          "text": "outstanding, exceptional",
+          "example": "The team achieved an outstanding result."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "außerordentlich",
+          "example": "Das war eine außerordentlich gute Leistung."
+        },
+        "uk": {
+          "text": "надзвичайний",
+          "example": "Це був надзвичайно гарний результат."
+        },
+        "en": {
+          "text": "extraordinary, exceptional",
+          "example": "That was an extraordinarily good performance."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "wesentlich",
+          "example": "Das ist ein wesentlicher Unterschied.",
+          "notes": "Merged duplicates: essential, significant (суттєвий)"
+        },
+        "uk": {
+          "text": "суттєвий, основний",
+          "example": "Це суттєва різниця."
+        },
+        "en": {
+          "text": "essential, significant",
+          "example": "That is a significant difference."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "deutlich",
+          "example": "Bitte sprechen Sie laut und deutlich."
+        },
+        "uk": {
+          "text": "чіткий, виразний",
+          "example": "Будь ласка, говоріть голосно і чітко."
+        },
+        "en": {
+          "text": "clear, distinct",
+          "example": "Please speak loudly and clearly."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Übersichtlichkeit",
+          "article": "die",
+          "example": "Die Übersichtlichkeit der neuen Oberfläche gefällt allen Nutzern."
+        },
+        "uk": {
+          "text": "наочність, зрозумілість",
+          "example": "Наочність нового інтерфейсу подобається всім користувачам."
+        },
+        "en": {
+          "text": "clarity, clear layout",
+          "example": "All users like the clarity of the new interface."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "unübersichtlich",
+          "example": "Die alte Benutzeroberfläche war sehr unübersichtlich."
+        },
+        "uk": {
+          "text": "заплутаний, неструктурований",
+          "example": "Старий інтерфейс користувача був дуже заплутаним."
+        },
+        "en": {
+          "text": "confusing, cluttered",
+          "example": "The old user interface was very confusing."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "ersichtlich",
+          "example": "Aus dem Bericht ist kein Fehler ersichtlich."
+        },
+        "uk": {
+          "text": "очевидний, видимий",
+          "example": "Зі звіту не видно жодної помилки."
+        },
+        "en": {
+          "text": "evident, obvious",
+          "example": "No error is evident from the report."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "vorsichtig",
+          "example": "Seien Sie beim Arbeiten an Kabeln immer vorsichtig."
+        },
+        "uk": {
+          "text": "обережний, обережно",
+          "example": "Будьте завжди обережні під час роботи з кабелями."
+        },
+        "en": {
+          "text": "careful, cautious",
+          "example": "Always be careful when working on cables."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "undurchsichtig",
+          "example": "Die Preisgestaltung dieses Anbieters wirkt etwas undurchsichtig."
+        },
+        "uk": {
+          "text": "непрозорий",
+          "example": "Ціноутворення цього постачальника здається дещо непрозорим."
+        },
+        "en": {
+          "text": "opaque, untransparent",
+          "example": "This provider's pricing seems somewhat opaque."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "sichtbar",
+          "example": "Der Fortschritt ist bereits deutlich sichtbar."
+        },
+        "uk": {
+          "text": "видимий, помітний",
+          "example": "Прогрес уже чітко помітний."
+        },
+        "en": {
+          "text": "visible",
+          "example": "The progress is already clearly visible."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "schlicht",
+          "example": "Das Zimmer ist schlicht, aber sehr gemütlich eingerichtet."
+        },
+        "uk": {
+          "text": "простий, невибагливий",
+          "example": "Кімната облаштована просто, але дуже затишно."
+        },
+        "en": {
+          "text": "plain, simple",
+          "example": "The room is furnished plainly, yet very cozily."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "übermenschlich",
+          "example": "Die Retter zeigten in dieser Nacht eine übermenschliche Kraft.",
+          "notes": "Adjective."
+        },
+        "uk": {
+          "text": "надлюдський",
+          "example": "Рятувальники тієї ночі проявили надлюдську силу."
+        },
+        "en": {
+          "text": "superhuman",
+          "example": "The rescuers showed superhuman strength that night."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "anschaulich",
+          "example": "Der Lehrer erklärt das Thema sehr anschaulich."
+        },
+        "uk": {
+          "text": "наочний, зрозумілий",
+          "example": "Учитель пояснює тему дуже наочно."
+        },
+        "en": {
+          "text": "vivid, illustrative",
+          "example": "The teacher explains the topic in a very vivid way."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "beförderlich",
+          "example": "Frische Luft ist der Gesundheit beförderlich."
+        },
+        "uk": {
+          "text": "корисний, сприятливий",
+          "example": "Свіже повітря сприятливе для здоров’я."
+        },
+        "en": {
+          "text": "beneficial, conducive",
+          "example": "Fresh air is conducive to health."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "erforderlich",
+          "example": "Für diesen Antrag sind mehrere Dokumente erforderlich."
+        },
+        "uk": {
+          "text": "необхідний, потрібний",
+          "example": "Для цієї заяви потрібні кілька документів."
+        },
+        "en": {
+          "text": "required, necessary",
+          "example": "Several documents are required for this application."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "äußerlich beschädigt",
+          "example": "Der Karton war bei der Lieferung äußerlich beschädigt."
+        },
+        "uk": {
+          "text": "пошкоджений зовні",
+          "example": "Коробка під час доставки була пошкоджена зовні."
+        },
+        "en": {
+          "text": "externally damaged",
+          "example": "The box was externally damaged upon delivery."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "unbeschädigt",
+          "example": "Das Paket kam unbeschädigt an."
+        },
+        "uk": {
+          "text": "неушкоджений",
+          "example": "Посилка прибула неушкодженою."
+        },
+        "en": {
+          "text": "undamaged, intact",
+          "example": "The package arrived undamaged."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "unbekannt",
+          "example": "Der Absender dieser Nachricht ist mir unbekannt.",
+          "notes": "Normalized to base form from inflected 'unbekannter' in source."
+        },
+        "uk": {
+          "text": "невідомий",
+          "example": "Відправник цього повідомлення мені невідомий."
+        },
+        "en": {
+          "text": "unknown",
+          "example": "The sender of this message is unknown to me."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "bekannt",
+          "example": "Dieses Restaurant ist für seine gute Küche bekannt."
+        },
+        "uk": {
+          "text": "відомий, знайомий",
+          "example": "Цей ресторан відомий своєю смачною кухнею."
+        },
+        "en": {
+          "text": "known, famous",
+          "example": "This restaurant is known for its good cuisine."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "abweichend",
+          "example": "Bei abweichenden Ergebnissen informieren Sie uns bitte."
+        },
+        "uk": {
+          "text": "відмінний, такий що відхиляється",
+          "example": "У разі відмінних результатів повідомте нас."
+        },
+        "en": {
+          "text": "deviating, differing",
+          "example": "In case of differing results, please inform us."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "unzureichend",
+          "example": "Die Begründung war leider unzureichend."
+        },
+        "uk": {
+          "text": "недостатній",
+          "example": "Обґрунтування було, на жаль, недостатнім."
+        },
+        "en": {
+          "text": "insufficient, inadequate",
+          "example": "The justification was unfortunately insufficient."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "bereichernd",
+          "example": "Die Reise war eine bereichernde Erfahrung."
+        },
+        "uk": {
+          "text": "збагачувальний, корисний",
+          "example": "Подорож стала збагачувальним досвідом."
+        },
+        "en": {
+          "text": "enriching",
+          "example": "The trip was an enriching experience."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "einsatzbereit",
+          "example": "Alle Geräte sind geprüft und sofort einsatzbereit."
+        },
+        "uk": {
+          "text": "готовий до використання",
+          "example": "Усі прилади перевірені та одразу готові до використання."
+        },
+        "en": {
+          "text": "ready for use, operational",
+          "example": "All devices are tested and immediately ready for use."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "unvorbereitet",
+          "example": "Er kam völlig unvorbereitet zur Prüfung."
+        },
+        "uk": {
+          "text": "непідготовлений",
+          "example": "Він прийшов на іспит зовсім непідготовленим."
+        },
+        "en": {
+          "text": "unprepared",
+          "example": "He came to the exam completely unprepared."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "unvorhersehbar",
+          "example": "Wegen unvorhersehbarer Ereignisse wurde der Termin verschoben.",
+          "notes": "Adjective; antonym of 'vorhersehbar'."
+        },
+        "uk": {
+          "text": "непередбачуваний",
+          "example": "Через непередбачувані події зустріч перенесли."
+        },
+        "en": {
+          "text": "unforeseeable, unpredictable",
+          "example": "Due to unforeseeable events, the appointment was postponed."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "nachvollziehbar",
+          "example": "Deine Argumente sind klar und gut nachvollziehbar."
+        },
+        "uk": {
+          "text": "зрозумілий, логічний",
+          "example": "Твої аргументи чіткі та цілком логічні."
+        },
+        "en": {
+          "text": "comprehensible, traceable",
+          "example": "Your arguments are clear and easy to follow."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "anspruchsvoll",
+          "example": "Die Aufgabe ist zwar anspruchsvoll, aber machbar."
+        },
+        "uk": {
+          "text": "складний, вимогливий",
+          "example": "Завдання хоч і складне, але здійсненне."
+        },
+        "en": {
+          "text": "demanding, challenging",
+          "example": "The task is challenging, yet achievable."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "transparent",
+          "example": "Alle Kosten sollten für die Kunden transparent bleiben.",
+          "notes": "Adjective; used both literally and figuratively ('clear/open')."
+        },
+        "uk": {
+          "text": "прозорий",
+          "example": "Усі витрати мають залишатися прозорими для клієнтів."
+        },
+        "en": {
+          "text": "transparent",
+          "example": "All costs should remain transparent for customers."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "allgemein",
+          "example": "Das ist eine allgemeine Regel."
+        },
+        "uk": {
+          "text": "загальний",
+          "example": "Це загальне правило."
+        },
+        "en": {
+          "text": "general",
+          "example": "This is a general rule."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "gemeinsam",
+          "example": "Wir arbeiten gemeinsam an einer neuen Strategie.",
+          "notes": "Used as both adjective and adverb."
+        },
+        "uk": {
+          "text": "спільний, спільно",
+          "example": "Ми спільно працюємо над новою стратегією."
+        },
+        "en": {
+          "text": "joint, together",
+          "example": "We are working together on a new strategy."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "einsetzbar",
+          "example": "Dieses Werkzeug ist vielseitig einsetzbar."
+        },
+        "uk": {
+          "text": "придатний до використання",
+          "example": "Цей інструмент придатний для різнобічного використання."
+        },
+        "en": {
+          "text": "usable, deployable",
+          "example": "This tool is versatilely usable."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "angestrebt",
+          "example": "Das angestrebte Ziel wurde pünktlich erreicht."
+        },
+        "uk": {
+          "text": "запланований, бажаний",
+          "example": "Запланована мета була досягнута вчасно."
+        },
+        "en": {
+          "text": "aimed for, targeted",
+          "example": "The targeted goal was achieved on time."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "ungestört",
+          "example": "Hier können wir ungestört arbeiten."
+        },
+        "uk": {
+          "text": "без перешкод, спокійний",
+          "example": "Тут ми можемо працювати без перешкод."
+        },
+        "en": {
+          "text": "undisturbed",
+          "example": "Here we can work undisturbed."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "störungsfrei",
+          "example": "Die Anlage läuft seit Monaten völlig störungsfrei."
+        },
+        "uk": {
+          "text": "безперебійний",
+          "example": "Система вже кілька місяців працює абсолютно безперебійно."
+        },
+        "en": {
+          "text": "trouble-free, uninterrupted",
+          "example": "The system has been running completely trouble-free for months."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Detaillierungsgrad",
+          "article": "der",
+          "plural": "Detaillierungsgrade",
+          "example": "Der Detaillierungsgrad der Beschreibung ist genau richtig."
+        },
+        "uk": {
+          "text": "ступінь деталізації",
+          "plural": "ступені деталізації",
+          "example": "Ступінь деталізації опису є саме таким, як треба."
+        },
+        "en": {
+          "text": "level of detail",
+          "plural": "levels of detail",
+          "example": "The level of detail in the description is just right."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Detailgrad",
+          "article": "der",
+          "plural": "Detailgrade",
+          "example": "Der Detailgrad des Berichts passt genau für das Management."
+        },
+        "uk": {
+          "text": "рівень деталізації",
+          "plural": "рівні деталізації",
+          "example": "Рівень деталізації звіту точно підходить для керівництва."
+        },
+        "en": {
+          "text": "level of detail",
+          "plural": "levels of detail",
+          "example": "The level of detail of the report fits management's needs."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Schwierigkeitsgrad",
+          "article": "der",
+          "plural": "Schwierigkeitsgrade",
+          "example": "Der Schwierigkeitsgrad der Aufgabe nimmt stetig zu."
+        },
+        "uk": {
+          "text": "рівень складності",
+          "plural": "рівні складності",
+          "example": "Рівень складності завдання постійно зростає."
+        },
+        "en": {
+          "text": "level of difficulty",
+          "plural": "levels of difficulty",
+          "example": "The level of difficulty of the task increases steadily."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "schwierig",
+          "example": "Die Aufgabe war schwieriger als gedacht."
+        },
+        "uk": {
+          "text": "складний, важкий",
+          "example": "Завдання виявилося складнішим, ніж здавалося."
+        },
+        "en": {
+          "text": "difficult, hard",
+          "example": "The task was more difficult than expected."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "hart",
+          "example": "Das Brot ist nach drei Tagen ziemlich hart geworden."
+        },
+        "uk": {
+          "text": "твердий, жорсткий",
+          "example": "Через три дні хліб став досить твердим."
+        },
+        "en": {
+          "text": "hard, tough",
+          "example": "The bread became quite hard after three days."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "anständig",
+          "example": "Er hat eine anständige Bezahlung verdient.",
+          "notes": "Normalized to base form from comparative 'anständiger' in source."
+        },
+        "uk": {
+          "text": "пристойний, порядний",
+          "example": "Він заслужив на пристойну оплату."
+        },
+        "en": {
+          "text": "decent, proper",
+          "example": "He deserved decent pay."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "eigenständig",
+          "example": "Sie löst Aufgaben sehr eigenständig."
+        },
+        "uk": {
+          "text": "самостійний",
+          "example": "Вона вирішує завдання дуже самостійно."
+        },
+        "en": {
+          "text": "independent, autonomous",
+          "example": "She solves tasks very independently."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "umständlich",
+          "example": "Dieses Verfahren ist viel zu umständlich."
+        },
+        "uk": {
+          "text": "громіздкий, незручний",
+          "example": "Ця процедура є надто громіздкою."
+        },
+        "en": {
+          "text": "cumbersome, awkward",
+          "example": "This procedure is far too cumbersome."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "verständlich",
+          "example": "Die Anleitung ist kurz und leicht verständlich."
+        },
+        "uk": {
+          "text": "зрозумілий",
+          "example": "Інструкція коротка й легко зрозуміла."
+        },
+        "en": {
+          "text": "understandable, clear",
+          "example": "The instructions are short and easy to understand."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Verständlichkeit",
+          "article": "die",
+          "example": "Achten Sie beim Schreiben auf eine hohe Verständlichkeit.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "зрозумілість",
+          "example": "Під час написання звертайте увагу на високу зрозумілість."
+        },
+        "en": {
+          "text": "comprehensibility; clarity",
+          "example": "Pay attention to high clarity when writing."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Gründlichkeit",
+          "article": "die",
+          "example": "Bei der Buchprüfung ist höchste Gründlichkeit gefragt."
+        },
+        "uk": {
+          "text": "ретельність",
+          "example": "Під час аудиту потрібна максимальна ретельність."
+        },
+        "en": {
+          "text": "thoroughness",
+          "example": "Utmost thoroughness is required during the audit."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Einheitlichkeit",
+          "article": "die",
+          "example": "Die Einheitlichkeit der Gestaltung erleichtert die Orientierung."
+        },
+        "uk": {
+          "text": "однорідність, єдність, узгодженість",
+          "example": "Однорідність оформлення полегшує орієнтацію."
+        },
+        "en": {
+          "text": "uniformity, consistency",
+          "example": "Uniformity of design makes orientation easier."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "einheitlich",
+          "example": "Alle Berichte sollen ein einheitliches Format haben."
+        },
+        "uk": {
+          "text": "єдиний, уніфікований",
+          "example": "Усі звіти повинні мати єдиний формат."
+        },
+        "en": {
+          "text": "uniform, standardized",
+          "example": "All reports should have a uniform format."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "inhaltlich",
+          "example": "Inhaltlich ist der Artikel sehr stark."
+        },
+        "uk": {
+          "text": "змістовно, за змістом",
+          "example": "За змістом стаття дуже сильна."
+        },
+        "en": {
+          "text": "in terms of content, substantive",
+          "example": "In terms of content, the article is very strong."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "förmlich",
+          "example": "Die Übergabe erfolgte in einem förmlichen Rahmen.",
+          "notes": "Adjective/adverb; means 'formal' or 'literally/virtually'."
+        },
+        "uk": {
+          "text": "формальний, офіційний",
+          "example": "Передача відбулася в офіційній обстановці."
+        },
+        "en": {
+          "text": "formal, ceremonious",
+          "example": "The handover took place in a formal setting."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "gewöhnlich",
+          "example": "Das ist ein ganz gewöhnlicher Arbeitstag.",
+          "notes": "Normalized from inflected form 'gewöhnlicher'."
+        },
+        "uk": {
+          "text": "звичайний",
+          "example": "Це цілком звичайний робочий день."
+        },
+        "en": {
+          "text": "ordinary, usual",
+          "example": "This is a completely ordinary workday."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "ähnlich",
+          "example": "Unsere beiden Laptops sehen fast ähnlich aus.",
+          "notes": "Adjective/adverb; takes dative when comparing ('ähnlich sein + Dativ')."
+        },
+        "uk": {
+          "text": "схожий",
+          "example": "Обидва наші ноутбуки виглядають майже схоже."
+        },
+        "en": {
+          "text": "similar",
+          "example": "Both of our laptops look almost similar."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "unwahrscheinlich",
+          "example": "Es ist sehr unwahrscheinlich, dass es heute noch schneit.",
+          "notes": "Adjective/adverb; antonym of 'wahrscheinlich'."
+        },
+        "uk": {
+          "text": "малоймовірний",
+          "example": "Дуже малоймовірно, що сьогодні ще піде сніг."
+        },
+        "en": {
+          "text": "unlikely, improbable",
+          "example": "It is very unlikely that it will still snow today."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "entscheidend",
+          "example": "Die Qualität ist der entscheidende Faktor."
+        },
+        "uk": {
+          "text": "вирішальний, визначальний",
+          "example": "Якість є вирішальним фактором."
+        },
+        "en": {
+          "text": "decisive, crucial",
+          "example": "Quality is the decisive factor."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "ausschlaggebend",
+          "example": "Seine Erfahrung war für die Entscheidung ausschlaggebend.",
+          "notes": "Adjective; means 'decisive' or 'crucial'."
+        },
+        "uk": {
+          "text": "вирішальний",
+          "example": "Його досвід був вирішальним для рішення."
+        },
+        "en": {
+          "text": "decisive, crucial",
+          "example": "His experience was decisive for the decision."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "gegeben",
+          "example": "Unter den gegebenen Umständen war das die beste Lösung.",
+          "notes": "Source had inflected form 'gegebenen'."
+        },
+        "uk": {
+          "text": "наданий, даний",
+          "example": "За даних обставин це було найкраще рішення."
+        },
+        "en": {
+          "text": "given",
+          "example": "Under the given circumstances, that was the best solution."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "vorgegeben",
+          "example": "Wir müssen das vorgegebene Budget einhalten."
+        },
+        "uk": {
+          "text": "заданий, попередньо визначений",
+          "example": "Ми маємо дотримуватися заданого бюджету."
+        },
+        "en": {
+          "text": "predefined, given",
+          "example": "We must stick to the predefined budget."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "gegenseitig",
+          "example": "Respekt und Vertrauen sollten immer gegenseitig sein.",
+          "notes": "Adjective/adverb."
+        },
+        "uk": {
+          "text": "взаємний, взаємно",
+          "example": "Повага та довіра завжди мають бути взаємними."
+        },
+        "en": {
+          "text": "mutual, mutually",
+          "example": "Respect and trust should always be mutual."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "grundlegend",
+          "example": "Das erfordert eine grundlegende Änderung im System."
+        },
+        "uk": {
+          "text": "базовий, основний",
+          "example": "Це вимагає ґрунтовної зміни в системі."
+        },
+        "en": {
+          "text": "fundamental, basic",
+          "example": "That requires a fundamental change in the system."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "rund",
+          "example": "Der Tisch hat eine runde Form; es waren rund zwanzig Gäste da.",
+          "notes": "Adjective ('round') and adverb ('approximately/around')."
+        },
+        "uk": {
+          "text": "круглий, приблизно",
+          "example": "Стіл має круглу форму; там було приблизно двадцять гостей."
+        },
+        "en": {
+          "text": "round, approximately",
+          "example": "The table has a round shape; there were around twenty guests."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "anwendbar",
+          "example": "Diese Regel ist auf alle Abteilungen anwendbar."
+        },
+        "uk": {
+          "text": "застосовний",
+          "example": "Це правило застосовне до всіх відділів."
+        },
+        "en": {
+          "text": "applicable",
+          "example": "This rule is applicable to all departments."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "zutreffend",
+          "example": "Bitte kreuzen Sie die zutreffende Antwort auf dem Bogen an."
+        },
+        "uk": {
+          "text": "відповідний, правильний",
+          "example": "Будь ласка, позначте правильну відповідь у бланку."
+        },
+        "en": {
+          "text": "applicable, accurate",
+          "example": "Please check the applicable answer on the form."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "attraktiv",
+          "example": "Das Angebot ist für junge Familien sehr attraktiv."
+        },
+        "uk": {
+          "text": "привабливий",
+          "example": "Ця пропозиція дуже приваблива для молодих сімей."
+        },
+        "en": {
+          "text": "attractive",
+          "example": "The offer is very attractive for young families."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Objektivität",
+          "article": "die",
+          "example": "Eine wissenschaftliche Arbeit erfordert hohe Objektivität."
+        },
+        "uk": {
+          "text": "об'єктивність",
+          "example": "Наукова робота вимагає високої об'єктивності."
+        },
+        "en": {
+          "text": "objectivity",
+          "example": "A scientific paper requires high objectivity."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Authentizität",
+          "article": "die",
+          "example": "Digitale Signaturen sichern die Authentizität eines Dokuments."
+        },
+        "uk": {
+          "text": "автентичність",
+          "example": "Цифрові підписи забезпечують автентичність документа."
+        },
+        "en": {
+          "text": "authenticity",
+          "example": "Digital signatures ensure the authenticity of a document."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Integrität",
+          "article": "die",
+          "example": "Die Integrität der gespeicherten Daten wird regelmäßig geprüft."
+        },
+        "uk": {
+          "text": "цілісність",
+          "example": "Цілісність збережених даних регулярно перевіряється."
+        },
+        "en": {
+          "text": "integrity",
+          "example": "The integrity of the stored data is checked regularly."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Unversehrtheit",
+          "article": "die",
+          "example": "Der Kurier garantiert die Unversehrtheit der Sendung bis zur Übergabe."
+        },
+        "uk": {
+          "text": "непошкодженість, цілісність",
+          "example": "Кур'єр гарантує цілісність відправлення до моменту передачі."
+        },
+        "en": {
+          "text": "integrity, intactness",
+          "example": "The courier guarantees the intactness of the shipment until handover."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Ausgewogenheit",
+          "article": "die",
+          "example": "Bei der Berichterstattung achten wir auf Ausgewogenheit."
+        },
+        "uk": {
+          "text": "збалансованість",
+          "example": "У висвітленні подій ми дбаємо про збалансованість."
+        },
+        "en": {
+          "text": "balance / equilibrium",
+          "example": "We pay attention to balance in our reporting."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Einfachheit",
+          "article": "die",
+          "example": "Die Einfachheit der Bedienung überzeugt alle Nutzer."
+        },
+        "uk": {
+          "text": "простота",
+          "example": "Простота користування переконує всіх користувачів."
+        },
+        "en": {
+          "text": "simplicity",
+          "example": "The simplicity of operation convinces all users."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "einfach",
+          "example": "Die Aufgabe war viel einfacher als gedacht."
+        },
+        "uk": {
+          "text": "простий, легко",
+          "example": "Завдання було набагато простішим, ніж здавалося."
+        },
+        "en": {
+          "text": "simple, easy",
+          "example": "The task was much simpler than expected."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "beeinflusst",
+          "example": "Seine Meinung wurde stark von den Medien beeinflusst.",
+          "notes": "Participle/adjective from beeinflussen (ich beeinflusse - to influence)."
+        },
+        "uk": {
+          "text": "під впливом, зазнавший впливу",
+          "example": "На його думку сильно вплинули медіа."
+        },
+        "en": {
+          "text": "influenced",
+          "example": "His opinion was strongly influenced by the media."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "auffallend",
+          "example": "Das Gebäude hat eine auffallend moderne Glasfassade."
+        },
+        "uk": {
+          "text": "помітний, вражаючий",
+          "example": "Будівля має помітно сучасний скляний фасад."
+        },
+        "en": {
+          "text": "striking, noticeable",
+          "example": "The building has a strikingly modern glass facade."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "unzufriedenstellend",
+          "example": "Das Ergebnis des ersten Tests war leider unzufriedenstellend."
+        },
+        "uk": {
+          "text": "незадовільний",
+          "example": "Результат першого тесту, на жаль, був незадовільним."
+        },
+        "en": {
+          "text": "unsatisfactory",
+          "example": "The result of the first test was unfortunately unsatisfactory."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "unvorstellbar",
+          "example": "Dieses Ausmaß an Zerstörung war unvorstellbar."
+        },
+        "uk": {
+          "text": "немислимий, неймовірний",
+          "example": "Такий масштаб руйнувань був немислимим."
+        },
+        "en": {
+          "text": "unimaginable, inconceivable",
+          "example": "This scale of destruction was unimaginable."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Mängelfeststellung",
+          "article": "die",
+          "plural": "Mängelfeststellungen",
+          "example": "Nach der Mängelfeststellung wurde sofort ein Protokoll erstellt."
+        },
+        "uk": {
+          "text": "виявлення недоліків",
+          "plural": "виявлення недоліків",
+          "example": "Після виявлення недоліків одразу склали протокол."
+        },
+        "en": {
+          "text": "identification of defects",
+          "plural": "identifications of defects",
+          "example": "After the identification of defects, a report was immediately created."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Empfehlungswert",
+          "article": "der",
+          "plural": "Empfehlungswerte",
+          "example": "Der Empfehlungswert liegt bei maximal fünfzig Prozent."
+        },
+        "uk": {
+          "text": "рекомендоване значення",
+          "plural": "рекомендовані значення",
+          "example": "Рекомендоване значення становить максимум п’ятдесят відсотків."
+        },
+        "en": {
+          "text": "recommended value",
+          "plural": "recommended values",
+          "example": "The recommended value is a maximum of fifty percent."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "bemerkenswert",
+          "example": "Das ist eine wirklich bemerkenswerte Leistung."
+        },
+        "uk": {
+          "text": "примітний, вартий уваги",
+          "example": "Це справді варте уваги досягнення."
+        },
+        "en": {
+          "text": "remarkable, noteworthy",
+          "example": "That is a truly remarkable achievement."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "erkennbar",
+          "example": "Ein klarer Fortschritt ist bereits erkennbar."
+        },
+        "uk": {
+          "text": "впізнаваний, помітний",
+          "example": "Чіткий прогрес уже помітний."
+        },
+        "en": {
+          "text": "recognizable, noticeable",
+          "example": "Clear progress is already noticeable."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "berechenbar",
+          "example": "Die Kosten sind für uns gut berechenbar."
+        },
+        "uk": {
+          "text": "обчислюваний, передбачуваний",
+          "example": "Витрати для нас цілком передбачувані."
+        },
+        "en": {
+          "text": "calculable, predictable",
+          "example": "The costs are easily predictable for us."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "gerecht",
+          "example": "Das Urteil war fair und gerecht."
+        },
+        "uk": {
+          "text": "справедливий",
+          "example": "Рішення було чесним і справедливим."
+        },
+        "en": {
+          "text": "fair, just",
+          "example": "The verdict was fair and just."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "fair",
+          "example": "Der Preis für diese Leistung ist absolut fair."
+        },
+        "uk": {
+          "text": "справедливий, чесний",
+          "example": "Ціна за таку послугу є абсолютно справедливою."
+        },
+        "en": {
+          "text": "fair, just",
+          "example": "The price for this service is completely fair."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "aufwendig",
+          "example": "Die manuelle Prüfung ist sehr aufwendig.",
+          "notes": "Alternative spelling: aufwändig."
+        },
+        "uk": {
+          "text": "трудомісткий, витратний",
+          "example": "Ручна перевірка дуже трудомістка."
+        },
+        "en": {
+          "text": "elaborate, time-consuming",
+          "example": "Manual testing is very time-consuming."
+        }
+      }
+    }
+  ]
+}

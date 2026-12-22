@@ -1,0 +1,2560 @@
+{
+  "schemaVersion": 1,
+  "id": "business-management-3",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Qualitätskontrolle",
+          "article": "die",
+          "plural": "Qualitätskontrollen",
+          "example": "Jedes Produkt durchläuft eine strenge Qualitätskontrolle."
+        },
+        "uk": {
+          "text": "контроль якості",
+          "plural": "контролі якості",
+          "example": "Кожен продукт проходить суворий контроль якості."
+        },
+        "en": {
+          "text": "quality control",
+          "plural": "quality controls",
+          "example": "Every product undergoes strict quality control."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Qualitätsmanagement",
+          "article": "das",
+          "example": "Unser Qualitätsmanagement ist nach ISO 9001 zertifiziert."
+        },
+        "uk": {
+          "text": "управління якістю",
+          "example": "Наше управління якістю сертифіковане за стандартом ISO 9001."
+        },
+        "en": {
+          "text": "quality management",
+          "example": "Our quality management is certified according to ISO 9001."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Risikomanagement",
+          "article": "das",
+          "example": "Ein aktives Risikomanagement schützt vor Überraschungen."
+        },
+        "uk": {
+          "text": "управління ризиками",
+          "example": "Активне управління ризиками захищає від несподіванок."
+        },
+        "en": {
+          "text": "risk management",
+          "example": "Active risk management protects against surprises."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Involvement",
+          "article": "das",
+          "example": "Bei teuren Käufen ist das Involvement der Kunden besonders hoch."
+        },
+        "uk": {
+          "text": "залученість",
+          "example": "При дорогих покупках залученість клієнтів є особливо високою."
+        },
+        "en": {
+          "text": "involvement",
+          "example": "Customer involvement is particularly high for expensive purchases."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Einbeziehung",
+          "article": "die",
+          "plural": "Einbeziehungen",
+          "example": "Die Einbeziehung des Teams verbessert die Akzeptanz."
+        },
+        "uk": {
+          "text": "включення, залучення",
+          "plural": "залучення",
+          "example": "Залучення команди підвищує прийняття рішення."
+        },
+        "en": {
+          "text": "inclusion, involvement",
+          "plural": "inclusions",
+          "example": "Involving the team improves acceptance."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Produktbeziehung",
+          "article": "die",
+          "plural": "Produktbeziehungen",
+          "example": "Im Shop werden ähnliche Artikel über eine Produktbeziehung verknüpft."
+        },
+        "uk": {
+          "text": "зв'язок між продуктами",
+          "plural": "зв'язки між продуктами",
+          "example": "У магазині схожі товари пов'язуються через зв'язок між продуктами."
+        },
+        "en": {
+          "text": "product relationship",
+          "plural": "product relationships",
+          "example": "In the shop, similar items are linked via a product relationship."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Zielbeziehung",
+          "article": "die",
+          "plural": "Zielbeziehungen",
+          "example": "In der Planung prüfen wir jede Zielbeziehung genau."
+        },
+        "uk": {
+          "text": "взаємозв'язок між цілями",
+          "plural": "взаємозв'язки між цілями",
+          "example": "У плануванні ми ретельно перевіряємо кожен взаємозв'язок між цілями."
+        },
+        "en": {
+          "text": "goal relationship",
+          "plural": "goal relationships",
+          "example": "In planning, we examine every goal relationship carefully."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Zielbestimmung",
+          "article": "die",
+          "plural": "Zielbestimmungen",
+          "example": "Die Zielbestimmung steht am Anfang des Projekts."
+        },
+        "uk": {
+          "text": "визначення цілі",
+          "plural": "визначення цілей",
+          "example": "Визначення цілі стоїть на початку проєкту."
+        },
+        "en": {
+          "text": "goal definition",
+          "plural": "goal definitions",
+          "example": "Goal definition comes at the start of the project."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Leistungsziel",
+          "article": "das",
+          "plural": "Leistungsziele",
+          "example": "Das Team hat sein Leistungsziel übertroffen."
+        },
+        "uk": {
+          "text": "ціль ефективності",
+          "plural": "цілі ефективності",
+          "example": "Команда перевищила свою ціль ефективності."
+        },
+        "en": {
+          "text": "performance target; performance goal",
+          "plural": "performance targets",
+          "example": "The team exceeded its performance target."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Leistungsmessung",
+          "article": "die",
+          "plural": "Leistungsmessungen",
+          "example": "Die Leistungsmessung erfolgt anhand klarer Kennzahlen."
+        },
+        "uk": {
+          "text": "вимірювання ефективності",
+          "plural": "вимірювання ефективності",
+          "example": "Вимірювання ефективності відбувається за чіткими показниками."
+        },
+        "en": {
+          "text": "performance measurement",
+          "plural": "performance measurements",
+          "example": "Performance measurement is based on clear metrics."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Erfolgsmessung",
+          "article": "die",
+          "plural": "Erfolgsmessungen",
+          "example": "Ohne klare Kennzahlen ist keine genaue Erfolgsmessung möglich."
+        },
+        "uk": {
+          "text": "вимір успіху / оцінка успішності",
+          "plural": "виміри успіху",
+          "example": "Без чітких показників неможливий точний вимір успіху."
+        },
+        "en": {
+          "text": "success measurement",
+          "plural": "success measurements",
+          "example": "Without clear metrics, accurate success measurement is not possible."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Erfolgsfaktor",
+          "article": "der",
+          "plural": "Erfolgsfaktoren",
+          "example": "Qualität ist unser wichtigster Erfolgsfaktor."
+        },
+        "uk": {
+          "text": "фактор успіху",
+          "plural": "фактори успіху",
+          "example": "Якість є нашим найважливішим фактором успіху."
+        },
+        "en": {
+          "text": "success factor",
+          "plural": "success factors",
+          "example": "Quality is our most important success factor."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Projektverfolgung",
+          "article": "die",
+          "plural": "Projektverfolgungen",
+          "example": "Software unterstützt die laufende Projektverfolgung."
+        },
+        "uk": {
+          "text": "відстеження проєкту",
+          "plural": "відстеження проєктів",
+          "example": "Програмне забезпечення підтримує поточне відстеження проєкту."
+        },
+        "en": {
+          "text": "project tracking",
+          "plural": "project trackings",
+          "example": "Software supports ongoing project tracking."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Zielverfolgung",
+          "article": "die",
+          "example": "Konsequente Zielverfolgung führt zu besseren Ergebnissen.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "контроль виконання цілі; відстеження цілі",
+          "example": "Послідовний контроль виконання цілей веде до кращих результатів."
+        },
+        "en": {
+          "text": "goal tracking; goal pursuit",
+          "example": "Consistent goal tracking leads to better results."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Zielvereinbarung",
+          "article": "die",
+          "plural": "Zielvereinbarungen",
+          "example": "Die jährliche Zielvereinbarung wird schriftlich festgehalten."
+        },
+        "uk": {
+          "text": "узгодження цілей",
+          "plural": "узгодження цілей",
+          "example": "Щорічне узгодження цілей фіксується письмово."
+        },
+        "en": {
+          "text": "target agreement; goal agreement",
+          "plural": "target agreements",
+          "example": "The annual target agreement is recorded in writing."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Ziel",
+          "article": "das",
+          "plural": "Ziele",
+          "example": "Unser wichtigstes Ziel für dieses Jahr ist höhere Kundenzufriedenheit.",
+          "notes": "Merged duplicates: goal, objective (ціль, мета)"
+        },
+        "uk": {
+          "text": "мета, ціль",
+          "plural": "цілі",
+          "example": "Наша найважливіша мета на цей рік — вища задоволеність клієнтів."
+        },
+        "en": {
+          "text": "goal, target",
+          "plural": "goals, targets",
+          "example": "Our most important goal for this year is higher customer satisfaction."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Zielanpassung",
+          "article": "die",
+          "plural": "Zielanpassungen",
+          "example": "Nach der Marktänderung war eine Zielanpassung nötig."
+        },
+        "uk": {
+          "text": "коригування цілі",
+          "plural": "коригування цілей",
+          "example": "Після зміни на ринку знадобилося коригування цілі."
+        },
+        "en": {
+          "text": "goal adjustment; target adjustment",
+          "plural": "goal adjustments",
+          "example": "After the market change, a goal adjustment was necessary."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Zielerfüllung",
+          "article": "die",
+          "example": "Die Zielerfüllung wird am Ende des Quartals geprüft.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "виконання цілі",
+          "example": "Виконання цілі перевіряється наприкінці кварталу."
+        },
+        "en": {
+          "text": "goal fulfillment; target achievement",
+          "example": "Goal fulfillment is checked at the end of the quarter."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Zielerreichung",
+          "article": "die",
+          "example": "Wir messen die Zielerreichung am Ende des Jahres.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "досягнення цілей",
+          "example": "Ми вимірюємо досягнення цілей наприкінці року."
+        },
+        "en": {
+          "text": "goal achievement",
+          "example": "We measure goal achievement at the end of the year."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Oberziel",
+          "article": "das",
+          "plural": "Oberziele",
+          "example": "Nachhaltiges Wachstum ist unser wichtigstes Oberziel."
+        },
+        "uk": {
+          "text": "головна ціль / стратегічна ціль",
+          "plural": "головні цілі",
+          "example": "Стале зростання є нашою найважливішою стратегічною ціллю."
+        },
+        "en": {
+          "text": "overarching goal / primary objective",
+          "plural": "overarching goals",
+          "example": "Sustainable growth is our most important overarching goal."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Zielsetzung",
+          "article": "die",
+          "plural": "Zielsetzungen",
+          "example": "Die Zielsetzung des Projekts ist klar definiert."
+        },
+        "uk": {
+          "text": "постановка цілі",
+          "plural": "постановки цілей",
+          "example": "Постановка цілі проєкту чітко визначена."
+        },
+        "en": {
+          "text": "objective, goal setting",
+          "plural": "objectives",
+          "example": "The objective of the project is clearly defined."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Zielgewichtung",
+          "article": "die",
+          "plural": "Zielgewichtungen",
+          "example": "Bei der Zielgewichtung erhält das Umsatzwachstum 50 Prozent.",
+          "notes": "Normalized compound noun from 'Ziel Gewichtung'."
+        },
+        "uk": {
+          "text": "вагомість цілі / зважування цілей",
+          "plural": "зважування цілей",
+          "example": "При зважуванні цілей зростання виручки отримує 50 відсотків."
+        },
+        "en": {
+          "text": "goal weighting",
+          "plural": "goal weightings",
+          "example": "In goal weighting, revenue growth is assigned 50 percent."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Ausrichtung",
+          "article": "die",
+          "plural": "Ausrichtungen",
+          "example": "Die strategische Ausrichtung des Unternehmens ändert sich leicht."
+        },
+        "uk": {
+          "text": "спрямування, орієнтація",
+          "plural": "спрямування",
+          "example": "Стратегічна орієнтація компанії дещо змінюється."
+        },
+        "en": {
+          "text": "orientation, alignment",
+          "plural": "orientations",
+          "example": "The strategic orientation of the company is changing slightly."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "neue Ausrichtung",
+          "example": "Die Firma plant eine neue Ausrichtung für das nächste Jahr."
+        },
+        "uk": {
+          "text": "нове спрямування, новий курс",
+          "example": "Фірма планує нове спрямування на наступний рік."
+        },
+        "en": {
+          "text": "new orientation, new direction",
+          "example": "The company is planning a new direction for next year."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Produktionsrichtlinie",
+          "article": "die",
+          "plural": "Produktionsrichtlinien",
+          "example": "Die neue Produktionsrichtlinie tritt morgen in Kraft."
+        },
+        "uk": {
+          "text": "виробнича директива",
+          "plural": "виробничі директиви",
+          "example": "Нова виробнича директива набуває чинності завтра."
+        },
+        "en": {
+          "text": "production guideline",
+          "plural": "production guidelines",
+          "example": "The new production guideline takes effect tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Produktionseinheit",
+          "article": "die",
+          "plural": "Produktionseinheiten",
+          "example": "Jede Produktionseinheit wird vor dem Versand geprüft."
+        },
+        "uk": {
+          "text": "виробнича одиниця",
+          "plural": "виробничі одиниці",
+          "example": "Кожна виробнича одиниця перевіряється перед відправленням."
+        },
+        "en": {
+          "text": "production unit",
+          "plural": "production units",
+          "example": "Each production unit is inspected before shipping."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Produktionskonzept",
+          "article": "das",
+          "plural": "Produktionskonzepte",
+          "example": "Das Produktionskonzept setzt auf hohe Stückzahlen."
+        },
+        "uk": {
+          "text": "виробнича концепція",
+          "plural": "виробничі концепції",
+          "example": "Виробнича концепція робить ставку на великі обсяги виробництва."
+        },
+        "en": {
+          "text": "production concept",
+          "plural": "production concepts",
+          "example": "The production concept relies on high output volumes."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Produktionsleistung",
+          "article": "die",
+          "plural": "Produktionsleistungen",
+          "example": "Die Produktionsleistung ist um zehn Prozent gestiegen."
+        },
+        "uk": {
+          "text": "продуктивність виробництва",
+          "example": "Продуктивність виробництва зросла на десять відсотків."
+        },
+        "en": {
+          "text": "production output, production capacity",
+          "example": "Production output has increased by ten percent."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Produktion",
+          "article": "die",
+          "plural": "Produktionen",
+          "example": "Die Produktion läuft ab Montag wieder.",
+          "notes": "Often used in the singular for manufacturing/production."
+        },
+        "uk": {
+          "text": "виробництво",
+          "plural": "виробництва",
+          "example": "Виробництво знову запускається з понеділка."
+        },
+        "en": {
+          "text": "production, manufacturing",
+          "plural": "productions",
+          "example": "Production resumes on Monday."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Produkt",
+          "article": "das",
+          "plural": "Produkte",
+          "example": "Unser neues Produkt kommt nächste Woche auf den Markt."
+        },
+        "uk": {
+          "text": "продукт",
+          "plural": "продукти",
+          "example": "Наш новий продукт виходить на ринок наступного тижня."
+        },
+        "en": {
+          "text": "product",
+          "plural": "products",
+          "example": "Our new product is coming to the market next week."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Halbzeug",
+          "article": "das",
+          "plural": "Halbzeuge",
+          "example": "Die Fabrik liefert Metallprofile als Halbzeug."
+        },
+        "uk": {
+          "text": "напівфабрикат",
+          "plural": "напівфабрикати",
+          "example": "Завод постачає металеві профілі як напівфабрикат."
+        },
+        "en": {
+          "text": "semi-finished product",
+          "plural": "semi-finished products",
+          "example": "The factory supplies metal profiles as semi-finished products."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Abgrenzung",
+          "article": "die",
+          "plural": "Abgrenzungen",
+          "example": "Eine klare Abgrenzung der Aufgaben ist wichtig.",
+          "notes": "Merged duplicates: demarcation, separation (розмежування, відмежування)"
+        },
+        "uk": {
+          "text": "розмежування",
+          "plural": "розмежування",
+          "example": "Чітке розмежування завдань є важливим."
+        },
+        "en": {
+          "text": "delimitation, demarcation",
+          "plural": "delimitations",
+          "example": "A clear demarcation of tasks is important."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Konkurrenz",
+          "article": "die",
+          "example": "Die Konkurrenz auf diesem Markt ist sehr groß.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "конкуренція",
+          "example": "Конкуренція на цьому ринку дуже велика."
+        },
+        "en": {
+          "text": "competition",
+          "example": "Competition in this market is very strong."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Konkurrenzbegründung",
+          "article": "die",
+          "plural": "Konkurrenzbegründungen",
+          "example": "Die Konkurrenzbegründung erklärt den Preisunterschied."
+        },
+        "uk": {
+          "text": "обґрунтування конкуренції",
+          "example": "Обґрунтування конкуренції пояснює різницю в ціні."
+        },
+        "en": {
+          "text": "competition justification",
+          "example": "The competition justification explains the price difference."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Konkurrenzdruck",
+          "article": "der",
+          "example": "Der hohe Konkurrenzdruck zwingt Unternehmen zu Innovationen."
+        },
+        "uk": {
+          "text": "конкурентний тиск",
+          "example": "Високий конкурентний тиск змушує компанії до інновацій."
+        },
+        "en": {
+          "text": "competitive pressure",
+          "example": "High competitive pressure forces companies to innovate."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Wettbewerbsvorteil",
+          "article": "der",
+          "plural": "Wettbewerbsvorteile",
+          "example": "Schneller Service verschafft uns einen klaren Wettbewerbsvorteil."
+        },
+        "uk": {
+          "text": "конкурентна перевага",
+          "plural": "конкурентні переваги",
+          "example": "Швидкий сервіс дає нам чітку конкурентну перевагу."
+        },
+        "en": {
+          "text": "competitive advantage",
+          "plural": "competitive advantages",
+          "example": "Fast service gives us a clear competitive advantage."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Wettbewerbsfähigkeit",
+          "article": "die",
+          "example": "Innovationen sichern die Wettbewerbsfähigkeit der Firma.",
+          "notes": "Uncountable noun."
+        },
+        "uk": {
+          "text": "конкурентоспроможність",
+          "example": "Інновації забезпечують конкурентоспроможність компанії."
+        },
+        "en": {
+          "text": "competitiveness",
+          "example": "Innovations ensure the company's competitiveness."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Wettbewerb",
+          "article": "der",
+          "plural": "Wettbewerbe",
+          "example": "Der Wettbewerb auf dem Markt wird immer härter."
+        },
+        "uk": {
+          "text": "конкуренція, конкурс, змагання",
+          "plural": "конкурси, змагання",
+          "example": "Конкуренція на ринку стає дедалі жорсткішою."
+        },
+        "en": {
+          "text": "competition, contest",
+          "plural": "competitions",
+          "example": "Competition on the market is getting tougher."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "hoher Wettbewerb",
+          "example": "In dieser Branche herrscht hoher Wettbewerb.",
+          "notes": "Fixed noun phrase; normalized casing."
+        },
+        "uk": {
+          "text": "висока конкуренція",
+          "example": "У цій галузі панує висока конкуренція."
+        },
+        "en": {
+          "text": "high competition",
+          "example": "There is high competition in this industry."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Artefakte und Symbole",
+          "example": "Artefakte und Symbole machen die Unternehmenskultur sichtbar.",
+          "notes": "Fixed plural phrase."
+        },
+        "uk": {
+          "text": "артефакти та символи",
+          "example": "Артефакти та символи роблять корпоративну культуру видимою."
+        },
+        "en": {
+          "text": "artifacts and symbols",
+          "example": "Artifacts and symbols make corporate culture visible."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Grundstoff",
+          "article": "der",
+          "plural": "Grundstoffe",
+          "example": "Erdöl ist ein zentraler Grundstoff der chemischen Industrie."
+        },
+        "uk": {
+          "text": "основна сировина",
+          "plural": "основні види сировини",
+          "example": "Нафта є ключовою основною сировиною хімічної промисловості."
+        },
+        "en": {
+          "text": "raw material / basic material",
+          "plural": "raw materials",
+          "example": "Crude oil is a central raw material of the chemical industry."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Grundwert",
+          "article": "der",
+          "plural": "Grundwerte",
+          "example": "Vertrauen ist ein wichtiger Grundwert unseres Teams.",
+          "notes": "Normalized from plural 'Grundwerte' to singular 'Grundwert'. | Merged duplicates: core value (базова цінність)"
+        },
+        "uk": {
+          "text": "основна цінність",
+          "plural": "основні цінності",
+          "example": "Довіра є важливою базовою цінністю нашої команди."
+        },
+        "en": {
+          "text": "core value",
+          "plural": "core values",
+          "example": "Trust is an important core value of our team."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Abnahme",
+          "article": "die",
+          "plural": "Abnahmen",
+          "example": "Die Abnahme des Neubaus findet am Freitag statt."
+        },
+        "uk": {
+          "text": "приймання (робіт/товару)",
+          "plural": "приймання",
+          "example": "Приймання новобудови відбудеться в п’ятницю."
+        },
+        "en": {
+          "text": "acceptance, inspection",
+          "plural": "acceptances",
+          "example": "The acceptance inspection of the new building takes place on Friday."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Abnahmeprozedur",
+          "article": "die",
+          "plural": "Abnahmeprozeduren",
+          "example": "Die Abnahmeprozedur verlief ohne Beanstandungen."
+        },
+        "uk": {
+          "text": "процедура приймання",
+          "plural": "процедури приймання",
+          "example": "Процедура приймання пройшла без зауважень."
+        },
+        "en": {
+          "text": "acceptance procedure",
+          "plural": "acceptance procedures",
+          "example": "The acceptance procedure went without any objections."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Maßnahme",
+          "article": "die",
+          "plural": "Maßnahmen",
+          "example": "Wir müssen sofort geeignete Maßnahmen ergreifen.",
+          "notes": "Commonly in 'Maßnahmen ergreifen' (to take measures). | Merged duplicates: measure, action (захід, дія)"
+        },
+        "uk": {
+          "text": "захід (дія)",
+          "plural": "заходи",
+          "example": "Ми повинні негайно вжити відповідних заходів."
+        },
+        "en": {
+          "text": "measure, action",
+          "plural": "measures, actions",
+          "example": "We must take appropriate measures immediately."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Übernahme",
+          "article": "die",
+          "plural": "Übernahmen",
+          "example": "Die Übernahme des Unternehmens wurde gestern bestätigt."
+        },
+        "uk": {
+          "text": "поглинання, перейняття",
+          "plural": "поглинання",
+          "example": "Поглинання компанії було підтверджено вчора."
+        },
+        "en": {
+          "text": "takeover, assumption",
+          "plural": "takeovers",
+          "example": "The takeover of the company was confirmed yesterday."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Überangebot",
+          "article": "das",
+          "plural": "Überangebote",
+          "example": "Ein Überangebot führt oft zu sinkenden Preisen."
+        },
+        "uk": {
+          "text": "надлишкова пропозиція",
+          "plural": "надлишкові пропозиції",
+          "example": "Надлишкова пропозиція часто призводить до зниження цін."
+        },
+        "en": {
+          "text": "oversupply, excess supply",
+          "plural": "oversupplies",
+          "example": "An oversupply often leads to falling prices."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Überschusskapazität",
+          "article": "die",
+          "plural": "Überschusskapazitäten",
+          "example": "Wegen geringer Nachfrage hat die Fabrik hohe Überschusskapazität."
+        },
+        "uk": {
+          "text": "надлишкова потужність",
+          "plural": "надлишкові потужності",
+          "example": "Через низький попит фабрика має велику надлишкову потужність."
+        },
+        "en": {
+          "text": "excess capacity",
+          "plural": "excess capacities",
+          "example": "Due to low demand, the factory has high excess capacity."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Partnerschaft",
+          "article": "die",
+          "plural": "Partnerschaften",
+          "example": "Beide Firmen pflegen eine enge Partnerschaft."
+        },
+        "uk": {
+          "text": "партнерство",
+          "plural": "партнерства",
+          "example": "Обидві фірми підтримують тісне партнерство."
+        },
+        "en": {
+          "text": "partnership",
+          "plural": "partnerships",
+          "example": "Both companies maintain a close partnership."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "partnerschaftlich",
+          "example": "Wir pflegen eine partnerschaftliche Zusammenarbeit."
+        },
+        "uk": {
+          "text": "партнерський",
+          "example": "Ми підтримуємо партнерську співпрацю."
+        },
+        "en": {
+          "text": "cooperative, in partnership",
+          "example": "We maintain a cooperative partnership."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Gesellschaft",
+          "article": "die",
+          "plural": "Gesellschaften",
+          "example": "Die Gesellschaft hat ihren Hauptsitz seit zehn Jahren in Hamburg.",
+          "notes": "Merged duplicates: society, company (суспільство, товариство)"
+        },
+        "uk": {
+          "text": "товариство, суспільство, компанія",
+          "plural": "товариства, компанії",
+          "example": "Товариство вже десять років має головний офіс у Гамбурзі."
+        },
+        "en": {
+          "text": "company, society",
+          "plural": "companies, societies",
+          "example": "The company has had its headquarters in Hamburg for ten years."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Muttergesellschaft",
+          "article": "die",
+          "plural": "Muttergesellschaften",
+          "example": "Die Muttergesellschaft steuert die Strategie des Konzerns."
+        },
+        "uk": {
+          "text": "материнська компанія",
+          "plural": "материнські компанії",
+          "example": "Материнська компанія керує стратегією концерну."
+        },
+        "en": {
+          "text": "parent company",
+          "plural": "parent companies",
+          "example": "The parent company directs the group's strategy."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Tochtergesellschaft",
+          "article": "die",
+          "plural": "Tochtergesellschaften",
+          "example": "Das Unternehmen hat eine Tochtergesellschaft in Österreich gegründet.",
+          "notes": "Completed truncated Ukrainian translation 'дочірня' -> 'дочірня компанія'."
+        },
+        "uk": {
+          "text": "дочірня компанія",
+          "plural": "дочірні компанії",
+          "example": "Компанія заснувала дочірню компанію в Австрії."
+        },
+        "en": {
+          "text": "subsidiary",
+          "plural": "subsidiaries",
+          "example": "The company founded a subsidiary in Austria."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Gesellschafter",
+          "article": "der",
+          "plural": "Gesellschafter",
+          "example": "Die Gesellschafter stimmten dem Plan zu."
+        },
+        "uk": {
+          "text": "учасник товариства, співвласник",
+          "plural": "учасники товариства",
+          "example": "Учасники товариства схвалили цей план."
+        },
+        "en": {
+          "text": "shareholder, partner",
+          "plural": "shareholders",
+          "example": "The shareholders approved the plan."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Vorteilhaftigkeit",
+          "article": "die",
+          "example": "Wir prüfen die wirtschaftliche Vorteilhaftigkeit des Projekts."
+        },
+        "uk": {
+          "text": "вигідність, доцільність",
+          "example": "Ми перевіряємо економічну доцільність проєкту."
+        },
+        "en": {
+          "text": "advantageousness, profitability",
+          "example": "We are examining the economic profitability of the project."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Zuständigkeit",
+          "article": "die",
+          "plural": "Zuständigkeiten",
+          "example": "Das fällt nicht in meine Zuständigkeit.",
+          "notes": "Variants also include 'відповідальність' (responsibility)."
+        },
+        "uk": {
+          "text": "компетенція, відповідальність",
+          "plural": "компетенції",
+          "example": "Це не входить до моєї компетенції."
+        },
+        "en": {
+          "text": "responsibility, jurisdiction",
+          "plural": "responsibilities",
+          "example": "That does not fall under my responsibility."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Selbstständiger",
+          "article": "der",
+          "plural": "die Selbstständigen",
+          "example": "Als Selbstständiger muss man seine Steuern selbst regeln.",
+          "notes": "Nominalized adjective; feminine form is 'die Selbstständige'."
+        },
+        "uk": {
+          "text": "самозайнята особа, підприємець",
+          "plural": "самозайняті особи",
+          "example": "Як підприємець, людина повинна самостійно дбати про податки."
+        },
+        "en": {
+          "text": "self-employed person",
+          "plural": "self-employed people",
+          "example": "As a self-employed person, you have to handle your own taxes."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "selbstständig",
+          "example": "Sie arbeitet seit drei Jahren selbstständig als Beraterin.",
+          "notes": "Adjective/adverb."
+        },
+        "uk": {
+          "text": "самостійний, самозайнятий",
+          "example": "Вона вже три роки працює самозайнятою консультанткою."
+        },
+        "en": {
+          "text": "independent, self-employed",
+          "example": "She has been working self-employed as a consultant for three years."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Launch-Ankündigung",
+          "article": "die",
+          "plural": "Launch-Ankündigungen",
+          "example": "Die Launch-Ankündigung erschien gestern im Blog."
+        },
+        "uk": {
+          "text": "оголошення про запуск",
+          "plural": "оголошення про запуск",
+          "example": "Оголошення про запуск з’явилося вчора в блозі."
+        },
+        "en": {
+          "text": "launch announcement",
+          "plural": "launch announcements",
+          "example": "The launch announcement appeared on the blog yesterday."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Relaunch",
+          "article": "der",
+          "plural": "Relaunches",
+          "example": "Nach dem Relaunch stiegen die Besucherzahlen der Website."
+        },
+        "uk": {
+          "text": "перезапуск",
+          "plural": "перезапуски",
+          "example": "Після перезапуску відвідуваність сайту зросла."
+        },
+        "en": {
+          "text": "relaunch",
+          "plural": "relaunches",
+          "example": "After the relaunch, website visitor numbers increased."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Adjourning",
+          "article": "das",
+          "example": "Mit dem Adjourning endet die Projektarbeit offiziell.",
+          "notes": "Tuckman's final team development stage."
+        },
+        "uk": {
+          "text": "завершення; розформування",
+          "example": "На етапі Adjourning проєктна робота офіційно завершується."
+        },
+        "en": {
+          "text": "adjourning",
+          "example": "With adjourning, the project work officially ends."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Anreiz",
+          "article": "der",
+          "plural": "Anreize",
+          "example": "Ein Bonus bietet einen starken Anreiz für gute Leistungen."
+        },
+        "uk": {
+          "text": "стимул",
+          "plural": "стимули",
+          "example": "Бонус дає сильний стимул для хороших результатів."
+        },
+        "en": {
+          "text": "incentive",
+          "plural": "incentives",
+          "example": "A bonus provides a strong incentive for good performance."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Arbeitsaufwand",
+          "article": "der",
+          "example": "Der Arbeitsaufwand für dieses Feature ist relativ gering."
+        },
+        "uk": {
+          "text": "обсяг роботи, трудовитрати",
+          "example": "Обсяг роботи для цієї функції відносно невеликий."
+        },
+        "en": {
+          "text": "workload, effort",
+          "example": "The workload for this feature is relatively low."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Arbeitspaket",
+          "article": "das",
+          "plural": "Arbeitspakete",
+          "example": "Jedes Arbeitspaket wird einem Teammitglied zugewiesen."
+        },
+        "uk": {
+          "text": "пакет робіт",
+          "plural": "пакети робіт",
+          "example": "Кожен пакет робіт призначається члену команди."
+        },
+        "en": {
+          "text": "work package",
+          "plural": "work packages",
+          "example": "Each work package is assigned to a team member."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Zusammenarbeit",
+          "article": "die",
+          "example": "Wir danken Ihnen für die erfolgreiche Zusammenarbeit."
+        },
+        "uk": {
+          "text": "співпраця",
+          "example": "Дякуємо вам за успішну співпрацю."
+        },
+        "en": {
+          "text": "cooperation, collaboration",
+          "example": "We thank you for the successful cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Zusammenschluss",
+          "article": "der",
+          "plural": "Zusammenschlüsse",
+          "example": "Der Zusammenschluss der beiden Banken wurde genehmigt."
+        },
+        "uk": {
+          "text": "об'єднання, злиття",
+          "plural": "об'єднання",
+          "example": "Злиття двох банків було схвалено."
+        },
+        "en": {
+          "text": "merger, association",
+          "plural": "mergers",
+          "example": "The merger of the two banks was approved."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Fusion",
+          "article": "die",
+          "plural": "Fusionen",
+          "example": "Durch die Fusion entstand der größte Anbieter der Branche."
+        },
+        "uk": {
+          "text": "злиття",
+          "plural": "злиття",
+          "example": "У результаті злиття утворився найбільший постачальник у галузі."
+        },
+        "en": {
+          "text": "merger",
+          "plural": "mergers",
+          "example": "The merger created the largest provider in the industry."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Aufsicht",
+          "article": "die",
+          "plural": "Aufsichten",
+          "example": "Die Arbeit findet unter der Aufsicht eines Meisters statt.",
+          "notes": "Feminine noun."
+        },
+        "uk": {
+          "text": "нагляд, контроль",
+          "plural": "нагляди",
+          "example": "Робота відбувається під наглядом майстра."
+        },
+        "en": {
+          "text": "supervision, oversight",
+          "plural": "supervisions",
+          "example": "The work takes place under the supervision of a master."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Aufsichtsrat",
+          "article": "der",
+          "plural": "Aufsichtsräte",
+          "example": "Der Aufsichtsrat kontrolliert die Arbeit des Vorstands."
+        },
+        "uk": {
+          "text": "наглядова рада",
+          "plural": "наглядові ради",
+          "example": "Наглядова рада контролює роботу правління."
+        },
+        "en": {
+          "text": "supervisory board",
+          "plural": "supervisory boards",
+          "example": "The supervisory board supervises the work of the executive board."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Taskboard",
+          "article": "das",
+          "plural": "Taskboards",
+          "example": "Alle offenen Aufgaben hängen am Taskboard."
+        },
+        "uk": {
+          "text": "дошка завдань",
+          "plural": "дошки завдань",
+          "example": "Усі відкриті завдання розміщені на дошці завдань."
+        },
+        "en": {
+          "text": "task board",
+          "plural": "task boards",
+          "example": "All open tasks are posted on the task board."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Task",
+          "article": "der",
+          "plural": "Tasks",
+          "example": "Jeder Task im Sprint hat eine klare Priorität.",
+          "notes": "English loanword used in IT/project management; also 'das Task'."
+        },
+        "uk": {
+          "text": "завдання",
+          "plural": "завдання",
+          "example": "Кожне завдання у спринті має чіткий пріоритет."
+        },
+        "en": {
+          "text": "task",
+          "plural": "tasks",
+          "example": "Every task in the sprint has a clear priority."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Teamaufgabe",
+          "article": "die",
+          "plural": "Teamaufgaben",
+          "example": "Die Lösung dieses Problems ist eine gemeinsame Teamaufgabe."
+        },
+        "uk": {
+          "text": "командне завдання",
+          "plural": "командні завдання",
+          "example": "Вирішення цієї проблеми є спільним командним завданням."
+        },
+        "en": {
+          "text": "team task",
+          "plural": "team tasks",
+          "example": "Solving this problem is a joint team task."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Teamentwicklung",
+          "article": "die",
+          "example": "Workshops fördern eine gesunde Teamentwicklung."
+        },
+        "uk": {
+          "text": "розвиток команди",
+          "example": "Воркшопи сприяють здоровому розвитку команди."
+        },
+        "en": {
+          "text": "team development",
+          "example": "Workshops promote healthy team development."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Teamlast",
+          "article": "die",
+          "plural": "Teamlasten",
+          "example": "Durch Automatisierung sank die tägliche Teamlast spürbar."
+        },
+        "uk": {
+          "text": "навантаження команди",
+          "plural": "навантаження команд",
+          "example": "Завдяки автоматизації щоденне навантаження команди відчутно знизилося."
+        },
+        "en": {
+          "text": "team workload",
+          "plural": "team workloads",
+          "example": "Thanks to automation, the daily team workload dropped noticeably."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Teamleiter",
+          "article": "der",
+          "plural": "Teamleiter",
+          "example": "Der Teamleiter moderiert das tägliche Meeting."
+        },
+        "uk": {
+          "text": "керівник команди",
+          "plural": "керівники команд",
+          "example": "Керівник команди модерує щоденну зустріч."
+        },
+        "en": {
+          "text": "team leader; team lead",
+          "plural": "team leaders",
+          "example": "The team leader moderates the daily meeting."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "leiten",
+          "example": "Er leitet ein Team von zehn Entwicklern."
+        },
+        "uk": {
+          "text": "очолювати, керувати, спрямовувати",
+          "example": "Він очолює команду з десяти розробників."
+        },
+        "en": {
+          "text": "to lead, to direct",
+          "example": "He leads a team of ten developers."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "beauftragen",
+          "example": "Wir haben eine externe Firma mit der Prüfung beauftragt.",
+          "notes": "Inseparable verb (beauftragt, beauftragte, hat beauftragt); takes 'mit + Dativ'."
+        },
+        "uk": {
+          "text": "доручати, уповноважувати",
+          "example": "Ми доручили зовнішній компанії провести перевірку."
+        },
+        "en": {
+          "text": "to commission, to instruct",
+          "example": "We commissioned an external company with the audit."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Auftrag geben",
+          "example": "Wir werden einem externen Dienstleister den Auftrag geben."
+        },
+        "uk": {
+          "text": "давати замовлення, доручати",
+          "example": "Ми дамо замовлення зовнішньому постачальнику послуг."
+        },
+        "en": {
+          "text": "to place an order, to commission",
+          "example": "We will place the order with an external service provider."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Auftraggeber",
+          "article": "der",
+          "plural": "Auftraggeber",
+          "example": "Der Auftraggeber hat die Änderung genehmigt."
+        },
+        "uk": {
+          "text": "замовник",
+          "plural": "замовники",
+          "example": "Замовник схвалив зміну."
+        },
+        "en": {
+          "text": "client, contracting authority",
+          "plural": "clients",
+          "example": "The client approved the change."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "vorgeben",
+          "example": "Die Leitung gibt den Zeitplan vor.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "задавати, встановлювати",
+          "example": "Керівництво задає графік."
+        },
+        "en": {
+          "text": "to specify, to set",
+          "example": "Management sets the schedule."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "vorgesehen",
+          "example": "Für das Meeting ist eine Stunde vorgesehen."
+        },
+        "uk": {
+          "text": "передбачений",
+          "example": "Для зустрічі передбачена одна година."
+        },
+        "en": {
+          "text": "planned, intended",
+          "example": "One hour is scheduled for the meeting."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "vorgesetzt",
+          "example": "Die vorgesetzte Behörde muss diesem Antrag noch zustimmen."
+        },
+        "uk": {
+          "text": "керівний, вищий за посадою",
+          "example": "Вищестояще відомство ще має погодити цю заяву."
+        },
+        "en": {
+          "text": "superior, higher-ranking",
+          "example": "The superior authority still has to approve this application."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "A",
+          "example": "Das A in SMART steht für akzeptiert oder attraktiv.",
+          "notes": "Third letter of the SMART goal-setting acronym (Akzeptiert)."
+        },
+        "uk": {
+          "text": "A — прийнятний (Akzeptiert)",
+          "example": "Літера A у SMART означає прийнятний."
+        },
+        "en": {
+          "text": "A — Achievable / Accepted",
+          "example": "The A in SMART stands for accepted or achievable."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "ausführend",
+          "example": "Die ausführenden Organe setzen die Beschlüsse um."
+        },
+        "uk": {
+          "text": "виконавчий",
+          "example": "Виконавчі органи реалізують ухвалені рішення."
+        },
+        "en": {
+          "text": "executive, carrying out",
+          "example": "The executive bodies implement the decisions."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "führend",
+          "example": "Die Firma ist ein führender Hersteller von Medizintechnik."
+        },
+        "uk": {
+          "text": "провідний",
+          "example": "Компанія є провідним виробником медичної техніки."
+        },
+        "en": {
+          "text": "leading",
+          "example": "The company is a leading manufacturer of medical technology."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "ausgelastet",
+          "example": "Unser Team ist diese Woche voll ausgelastet."
+        },
+        "uk": {
+          "text": "завантажений, зайнятий",
+          "example": "Наша команда цього тижня повністю завантажена."
+        },
+        "en": {
+          "text": "at full capacity, busy",
+          "example": "Our team is fully booked this week."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Auslastung",
+          "article": "die",
+          "plural": "Auslastungen",
+          "example": "Die Auslastung der Maschinen liegt bei neunzig Prozent."
+        },
+        "uk": {
+          "text": "завантаження, використання потужності",
+          "plural": "завантаження",
+          "example": "Завантаження машин становить дев’яносто відсотків."
+        },
+        "en": {
+          "text": "utilization, workload",
+          "plural": "utilizations",
+          "example": "Machine utilization is at ninety percent."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Ausrüstung",
+          "article": "die",
+          "plural": "Ausrüstungen",
+          "example": "Für die Bergtour brauchen wir eine professionelle Ausrüstung.",
+          "notes": "Feminine noun."
+        },
+        "uk": {
+          "text": "оснащення, обладнання",
+          "plural": "обладнання",
+          "example": "Для гірського походу нам потрібне професійне спорядження."
+        },
+        "en": {
+          "text": "equipment, gear",
+          "plural": "equipments",
+          "example": "For the mountain tour we need professional equipment."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Ausstattungsgut",
+          "article": "das",
+          "plural": "Ausstattungsgüter",
+          "example": "Büromöbel gehören zu den langlebigen Ausstattungsgütern."
+        },
+        "uk": {
+          "text": "майно для оснащення",
+          "plural": "майна для оснащення",
+          "example": "Офісні меблі належать до довговічного майна для оснащення."
+        },
+        "en": {
+          "text": "equipment item / capital good",
+          "plural": "equipment items",
+          "example": "Office furniture belongs to durable equipment items."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Leistungscenter",
+          "article": "das",
+          "plural": "Leistungscenter",
+          "example": "Die IT-Abteilung arbeitet intern als Leistungscenter."
+        },
+        "uk": {
+          "text": "центр послуг",
+          "plural": "центри послуг",
+          "example": "ІТ-відділ працює всередині компанії як центр послуг."
+        },
+        "en": {
+          "text": "service center",
+          "plural": "service centers",
+          "example": "The IT department operates internally as a service center."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Leistungsheft",
+          "article": "das",
+          "plural": "Leistungshefte",
+          "example": "Alle Anforderungen stehen im Leistungsheft."
+        },
+        "uk": {
+          "text": "специфікація послуг",
+          "plural": "специфікації послуг",
+          "example": "Усі вимоги зазначені у специфікації послуг."
+        },
+        "en": {
+          "text": "service specification",
+          "plural": "service specifications",
+          "example": "All requirements are listed in the service specification."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Leistungsniveau",
+          "article": "das",
+          "plural": "Leistungsniveaus",
+          "example": "Das vereinbarte Leistungsniveau muss eingehalten werden."
+        },
+        "uk": {
+          "text": "рівень якості послуг, рівень продуктивності",
+          "plural": "рівні якості",
+          "example": "Узгоджений рівень якості послуг має бути дотриманий."
+        },
+        "en": {
+          "text": "service level, performance level",
+          "plural": "performance levels",
+          "example": "The agreed service level must be maintained."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Leistung",
+          "article": "die",
+          "plural": "Leistungen",
+          "example": "Die Firma bietet ein sehr gutes Preis-Leistungs-Verhältnis.",
+          "notes": "Means 'performance', 'service', 'achievement', or 'power (wattage)'. | Merged duplicates: performance, output (продуктивність, результат, потужність)"
+        },
+        "uk": {
+          "text": "послуга, результат, продуктивність",
+          "plural": "послуги, результати",
+          "example": "Компанія пропонує дуже хороше співвідношення ціни та якості."
+        },
+        "en": {
+          "text": "performance, service, achievement",
+          "plural": "performances, services, achievements",
+          "example": "The company offers a very good price-performance ratio."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Teilleistung",
+          "article": "die",
+          "plural": "Teilleistungen",
+          "example": "Jede Teilleistung wird einzeln abgerechnet."
+        },
+        "uk": {
+          "text": "часткове виконання, часткова послуга",
+          "plural": "часткові виконання",
+          "example": "Кожне часткове виконання оплачується окремо."
+        },
+        "en": {
+          "text": "partial performance, partial service",
+          "plural": "partial performances",
+          "example": "Each partial service is billed individually."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Fremdleistung",
+          "article": "die",
+          "plural": "Fremdleistungen",
+          "example": "Die Buchhaltung wird als Fremdleistung vergeben."
+        },
+        "uk": {
+          "text": "зовнішня послуга; виконання сторонньою організацією",
+          "plural": "зовнішні послуги",
+          "example": "Бухгалтерський облік передається як зовнішня послуга."
+        },
+        "en": {
+          "text": "external service; outsourced service",
+          "plural": "external services",
+          "example": "Accounting is contracted out as an external service."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Gegenleistung",
+          "article": "die",
+          "plural": "die Gegenleistungen",
+          "example": "Für seine Hilfe erwartet er keine Gegenleistung."
+        },
+        "uk": {
+          "text": "зустрічна послуга, компенсація",
+          "plural": "компенсації",
+          "example": "За свою допомогу він не очікує жодної компенсації."
+        },
+        "en": {
+          "text": "return service, consideration",
+          "plural": "return services",
+          "example": "He expects nothing in return for his help."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Eigenleistung",
+          "article": "die",
+          "plural": "Eigenleistungen",
+          "example": "Wir erbringen diesen Teil des Projekts als Eigenleistung.",
+          "notes": "Refers to in-house work/production or personal contribution."
+        },
+        "uk": {
+          "text": "власний внесок, власне виробництво",
+          "plural": "власні внески",
+          "example": "Цю частину проєкту ми виконуємо власними силами."
+        },
+        "en": {
+          "text": "in-house work, own contribution",
+          "plural": "own contributions",
+          "example": "We perform this part of the project as in-house work."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Leistungsweg",
+          "article": "der",
+          "plural": "Leistungswege",
+          "example": "Die Leistungswege im System sind klar definiert.",
+          "notes": "Input was plural 'Leistungswege'; normalized to singular."
+        },
+        "uk": {
+          "text": "шлях виконання",
+          "plural": "шляхи виконання",
+          "example": "Шляхи виконання в системі чітко визначені."
+        },
+        "en": {
+          "text": "performance path, delivery channel",
+          "plural": "performance paths",
+          "example": "The delivery channels in the system are clearly defined."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Entscheidungsweg",
+          "article": "der",
+          "plural": "Entscheidungswege",
+          "example": "Kurze Entscheidungswege beschleunigen das Projekt."
+        },
+        "uk": {
+          "text": "шлях прийняття рішення",
+          "plural": "шляхи прийняття рішень",
+          "example": "Короткі шляхи прийняття рішень прискорюють проєкт."
+        },
+        "en": {
+          "text": "decision-making path",
+          "plural": "decision-making paths",
+          "example": "Short decision-making paths speed up the project."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Entscheidungspfad",
+          "article": "der",
+          "plural": "Entscheidungspfade",
+          "example": "Jeder Entscheidungspfad führt zu einem anderen Ergebnis.",
+          "notes": "Variants also translate as 'шлях прийняття рішення'."
+        },
+        "uk": {
+          "text": "шлях прийняття рішення",
+          "plural": "шляхи прийняття рішень",
+          "example": "Кожен шлях прийняття рішення веде до іншого результату."
+        },
+        "en": {
+          "text": "decision path",
+          "plural": "decision paths",
+          "example": "Each decision path leads to a different outcome."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Entscheidungspunkt",
+          "article": "der",
+          "plural": "Entscheidungspunkte",
+          "example": "An diesem Entscheidungspunkt wählen wir die passende Strategie.",
+          "notes": "Normalized from plural 'Entscheidungspunkte' to singular 'Entscheidungspunkt'."
+        },
+        "uk": {
+          "text": "точка рішення",
+          "plural": "точки рішення",
+          "example": "У цій точці рішення ми обираємо відповідну стратегію."
+        },
+        "en": {
+          "text": "decision point",
+          "plural": "decision points",
+          "example": "At this decision point, we choose the appropriate strategy."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Schwerpunkt",
+          "article": "der",
+          "plural": "Schwerpunkte",
+          "example": "Unser Schwerpunkt liegt auf Sicherheit."
+        },
+        "uk": {
+          "text": "пріоритет, основний акцент",
+          "plural": "пріоритети",
+          "example": "Наш основний акцент зроблено на безпеці."
+        },
+        "en": {
+          "text": "focus, priority",
+          "plural": "priorities",
+          "example": "Our focus is on security."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Priorität",
+          "article": "die",
+          "plural": "Prioritäten",
+          "example": "Die Sicherheit der Nutzer hat höchste Priorität."
+        },
+        "uk": {
+          "text": "пріоритет",
+          "plural": "пріоритети",
+          "example": "Безпека користувачів має найвищий пріоритет."
+        },
+        "en": {
+          "text": "priority",
+          "plural": "priorities",
+          "example": "User safety has the highest priority."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Bauindustrie",
+          "article": "die",
+          "example": "Die Bauindustrie sucht dringend qualifizierte Fachkräfte."
+        },
+        "uk": {
+          "text": "будівельна промисловість",
+          "example": "Будівельна промисловість терміново шукає кваліфікованих фахівців."
+        },
+        "en": {
+          "text": "construction industry",
+          "example": "The construction industry is urgently looking for skilled workers."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Bergbauindustrie",
+          "article": "die",
+          "example": "Die Bergbauindustrie prägte diese Region über Jahrzehnte."
+        },
+        "uk": {
+          "text": "гірнича промисловість",
+          "example": "Гірнича промисловість формувала цей регіон протягом десятиліть."
+        },
+        "en": {
+          "text": "mining industry",
+          "example": "The mining industry shaped this region for decades."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Industrie",
+          "article": "die",
+          "plural": "Industrien",
+          "example": "Die Automobilindustrie ist hier sehr stark."
+        },
+        "uk": {
+          "text": "промисловість",
+          "plural": "галузі промисловості",
+          "example": "Автомобільна промисловість тут дуже сильна."
+        },
+        "en": {
+          "text": "industry",
+          "plural": "industries",
+          "example": "The automotive industry is very strong here."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Distribution",
+          "article": "die",
+          "plural": "Distributionen",
+          "example": "Eine schnelle Distribution sichert die Verfügbarkeit in allen Filialen."
+        },
+        "uk": {
+          "text": "збут / розподіл",
+          "example": "Швидкий розподіл забезпечує наявність товару в усіх філіях."
+        },
+        "en": {
+          "text": "distribution",
+          "example": "Fast distribution ensures availability in all branches."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Corporate Communications",
+          "article": "die",
+          "example": "Corporate Communications steuert die interne und externe Kommunikation.",
+          "notes": "Anglicism used in German business context (usually plural/uncountable)."
+        },
+        "uk": {
+          "text": "корпоративні комунікації",
+          "example": "Корпоративні комунікації керують внутрішньою та зовнішньою комунікацією."
+        },
+        "en": {
+          "text": "corporate communications",
+          "example": "Corporate communications manages internal and external communication."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Corporate Behavior",
+          "article": "das",
+          "example": "Respektvoller Umgang ist Teil des Corporate Behavior."
+        },
+        "uk": {
+          "text": "корпоративна поведінка",
+          "example": "Шанобливе ставлення є частиною корпоративної поведінки."
+        },
+        "en": {
+          "text": "corporate behavior",
+          "example": "Respectful interaction is part of corporate behavior."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Corporate Design",
+          "article": "das",
+          "example": "Logo und Farben gehören zum Corporate Design."
+        },
+        "uk": {
+          "text": "корпоративний дизайн",
+          "example": "Логотип і кольори належать до корпоративного дизайну."
+        },
+        "en": {
+          "text": "corporate design",
+          "example": "The logo and colors belong to the corporate design."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Corporate Identity (CI)",
+          "article": "die",
+          "example": "Eine klare Corporate Identity stärkt die Marke."
+        },
+        "uk": {
+          "text": "корпоративна ідентичність",
+          "example": "Чітка корпоративна ідентичність зміцнює бренд."
+        },
+        "en": {
+          "text": "corporate identity",
+          "example": "A clear corporate identity strengthens the brand."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Konzern",
+          "article": "der",
+          "plural": "Konzerne",
+          "example": "Der Konzern beschäftigt weltweit über zehntausend Menschen."
+        },
+        "uk": {
+          "text": "концерн, група компаній",
+          "plural": "концерни",
+          "example": "У концерні працює понад десять тисяч людей по всьому світу."
+        },
+        "en": {
+          "text": "corporate group, concern",
+          "plural": "corporate groups",
+          "example": "The corporate group employs over ten thousand people worldwide."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Sollkonzept",
+          "article": "das",
+          "plural": "Sollkonzepte",
+          "example": "Das Sollkonzept beschreibt den gewünschten Zielzustand."
+        },
+        "uk": {
+          "text": "цільова концепція",
+          "plural": "цільові концепції",
+          "example": "Цільова концепція описує бажаний майбутній стан."
+        },
+        "en": {
+          "text": "target concept, to-be concept",
+          "plural": "target concepts",
+          "example": "The target concept describes the desired future state."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Target",
+          "article": "das",
+          "plural": "Targets",
+          "example": "Unser Team hat das monatliche Target erreicht."
+        },
+        "uk": {
+          "text": "ціль, таргет",
+          "plural": "цілі",
+          "example": "Наша команда досягла місячної цілі."
+        },
+        "en": {
+          "text": "target",
+          "plural": "targets",
+          "example": "Our team reached the monthly target."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Zielmarkt",
+          "article": "der",
+          "plural": "Zielmärkte",
+          "example": "Deutschland ist unser wichtigster Zielmarkt in Europa."
+        },
+        "uk": {
+          "text": "цільовий ринок",
+          "plural": "цільові ринки",
+          "example": "Німеччина є нашим найважливішим цільовим ринком у Європі."
+        },
+        "en": {
+          "text": "target market",
+          "plural": "target markets",
+          "example": "Germany is our most important target market in Europe."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Zielmaß",
+          "article": "das",
+          "plural": "Zielmaße",
+          "example": "Die Kundenzufriedenheit dient uns als zentrales Zielmaß."
+        },
+        "uk": {
+          "text": "цільовий показник",
+          "plural": "цільові показники",
+          "example": "Задоволеність клієнтів слугує нам центральним цільовим показником."
+        },
+        "en": {
+          "text": "target measure / target metric",
+          "plural": "target measures",
+          "example": "Customer satisfaction serves as our central target metric."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "Zielkonflikt",
+          "article": "der",
+          "plural": "Zielkonflikte",
+          "example": "Zwischen Kosten und Qualität entsteht oft ein Zielkonflikt.",
+          "notes": "Corrected article from 'die Zielkonflikt' in source to 'der'."
+        },
+        "uk": {
+          "text": "конфлікт цілей",
+          "plural": "конфлікти цілей",
+          "example": "Між витратами та якістю часто виникає конфлікт цілей."
+        },
+        "en": {
+          "text": "conflict of objectives",
+          "plural": "conflicts of objectives",
+          "example": "A conflict of objectives often arises between cost and quality."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Zielkonvergenz",
+          "article": "die",
+          "example": "Eine hohe Zielkonvergenz erleichtert die Zusammenarbeit der Abteilungen."
+        },
+        "uk": {
+          "text": "узгодження цілей / збіг цілей",
+          "example": "Високий збіг цілей полегшує співпрацю між відділами."
+        },
+        "en": {
+          "text": "goal convergence",
+          "example": "High goal convergence facilitates cooperation between departments."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Zwischenziel",
+          "article": "das",
+          "plural": "Zwischenziele",
+          "example": "Nach zwei Monaten haben wir das erste Zwischenziel erreicht."
+        },
+        "uk": {
+          "text": "проміжна ціль",
+          "plural": "проміжні цілі",
+          "example": "Через два місяці ми досягли першої проміжної цілі."
+        },
+        "en": {
+          "text": "intermediate goal",
+          "plural": "intermediate goals",
+          "example": "After two months we reached the first intermediate goal."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "strategische Planung",
+          "example": "Strategische Planung legt die langfristigen Ziele fest.",
+          "notes": "Normalized to lowercase adjective."
+        },
+        "uk": {
+          "text": "стратегічне планування",
+          "example": "Стратегічне планування визначає довгострокові цілі."
+        },
+        "en": {
+          "text": "strategic planning",
+          "example": "Strategic planning sets the long-term goals."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "strategisch",
+          "example": "Wir treffen heute eine strategische Entscheidung.",
+          "notes": "Normalized casing from 'Strategisch'."
+        },
+        "uk": {
+          "text": "стратегічний",
+          "example": "Сьогодні ми приймаємо стратегічне рішення."
+        },
+        "en": {
+          "text": "strategic",
+          "example": "Today we are making a strategic decision."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "beratend",
+          "example": "Er unterstützt das Unternehmen in einer beratenden Funktion."
+        },
+        "uk": {
+          "text": "консультативний",
+          "example": "Він підтримує компанію у консультативній ролі."
+        },
+        "en": {
+          "text": "advisory, consulting",
+          "example": "He supports the company in an advisory role."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Beratung",
+          "article": "die",
+          "plural": "Beratungen",
+          "example": "Die Beratung dauert etwa dreißig Minuten."
+        },
+        "uk": {
+          "text": "консультація",
+          "plural": "консультації",
+          "example": "Консультація триває близько тридцяти хвилин."
+        },
+        "en": {
+          "text": "consultation, advice",
+          "plural": "consultations",
+          "example": "The consultation lasts about thirty minutes."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "Verantwortung",
+          "article": "die",
+          "plural": "Verantwortungen",
+          "example": "Er trägt die volle Verantwortung für das Projekt."
+        },
+        "uk": {
+          "text": "відповідальність",
+          "example": "Він несе повну відповідальність за проєкт."
+        },
+        "en": {
+          "text": "responsibility",
+          "example": "He bears full responsibility for the project."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "verantworten",
+          "example": "Er muss diese Entscheidung vor dem Vorstand verantworten."
+        },
+        "uk": {
+          "text": "нести відповідальність за",
+          "example": "Він має відповідати за це рішення перед правлінням."
+        },
+        "en": {
+          "text": "to be responsible for",
+          "example": "He has to answer for this decision before the board."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Spartenorganisation",
+          "article": "die",
+          "plural": "Spartenorganisationen",
+          "example": "Große Konzerne nutzen oft eine Spartenorganisation nach Produkten."
+        },
+        "uk": {
+          "text": "дивізіональна структура",
+          "plural": "дивізіональні структури",
+          "example": "Великі концерни часто використовують дивізіональну структуру за продуктами."
+        },
+        "en": {
+          "text": "divisional organization",
+          "plural": "divisional organizations",
+          "example": "Large corporations often use a divisional organization by products."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "Einlinienorganisation",
+          "article": "die",
+          "plural": "Einlinienorganisationen",
+          "example": "Bei der Einlinienorganisation hat jeder Mitarbeiter genau einen Vorgesetzten."
+        },
+        "uk": {
+          "text": "однолінійна організаційна структура",
+          "plural": "однолінійні організаційні структури",
+          "example": "В однолінійній організаційній структурі кожен працівник має лише одного керівника."
+        },
+        "en": {
+          "text": "single-line organization",
+          "plural": "single-line organizations",
+          "example": "In a single-line organization, each employee has exactly one supervisor."
+        }
+      }
+    }
+  ]
+}

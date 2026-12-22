@@ -64,6 +64,561 @@
       },
       "wordCount": 6,
       "file": "topics/travel-phrases.json"
+    },
+    {
+      "id": "abstract-concepts",
+      "title": {
+        "de": "Abstrakte Begriffe & Prinzipien",
+        "uk": "Абстрактні поняття та принципи",
+        "en": "Abstract Concepts & Principles"
+      },
+      "description": {
+        "de": "Grundlegende abstrakte Nomen zu Bedeutung, Ziel, Grund, Wert und Struktur.",
+        "uk": "Базові абстрактні іменники про значення, мету, причину, цінність і структуру.",
+        "en": "Core abstract nouns for meaning, purpose, cause, value, and structure."
+      },
+      "wordCount": 93,
+      "file": "topics/abstract-concepts.json"
+    },
+    {
+      "id": "action-verbs-general-1",
+      "title": {
+        "de": "Allgemeine Handlungsverben (Teil 1)",
+        "uk": "Загальні дієслова дії (частина 1)",
+        "en": "General Action Verbs (Part 1)"
+      },
+      "description": {
+        "de": "Häufige Verben für alltägliche und berufliche Handlungen und Tätigkeiten.",
+        "uk": "Поширені дієслова для щоденних і робочих дій та процесів.",
+        "en": "Common verbs for everyday and professional actions and activities."
+      },
+      "wordCount": 101,
+      "file": "topics/action-verbs-general-1.json"
+    },
+    {
+      "id": "action-verbs-general-2",
+      "title": {
+        "de": "Allgemeine Handlungsverben (Teil 2)",
+        "uk": "Загальні дієслова дії (частина 2)",
+        "en": "General Action Verbs (Part 2)"
+      },
+      "description": {
+        "de": "Häufige Verben für alltägliche und berufliche Handlungen und Tätigkeiten.",
+        "uk": "Поширені дієслова для щоденних і робочих дій та процесів.",
+        "en": "Common verbs for everyday and professional actions and activities."
+      },
+      "wordCount": 101,
+      "file": "topics/action-verbs-general-2.json"
+    },
+    {
+      "id": "business-management-1",
+      "title": {
+        "de": "Unternehmen & Management (Teil 1)",
+        "uk": "Бізнес та менеджмент (частина 1)",
+        "en": "Business & Management (Part 1)"
+      },
+      "description": {
+        "de": "Wortschatz zu Unternehmensführung, Strategie, Projekten und Organisation.",
+        "uk": "Лексика з управління компанією, стратегії, проєктів та організації роботи.",
+        "en": "Vocabulary for company leadership, strategy, projects, and organization."
+      },
+      "wordCount": 127,
+      "file": "topics/business-management-1.json"
+    },
+    {
+      "id": "business-management-2",
+      "title": {
+        "de": "Unternehmen & Management (Teil 2)",
+        "uk": "Бізнес та менеджмент (частина 2)",
+        "en": "Business & Management (Part 2)"
+      },
+      "description": {
+        "de": "Wortschatz zu Unternehmensführung, Strategie, Projekten und Organisation.",
+        "uk": "Лексика з управління компанією, стратегії, проєктів та організації роботи.",
+        "en": "Vocabulary for company leadership, strategy, projects, and organization."
+      },
+      "wordCount": 127,
+      "file": "topics/business-management-2.json"
+    },
+    {
+      "id": "business-management-3",
+      "title": {
+        "de": "Unternehmen & Management (Teil 3)",
+        "uk": "Бізнес та менеджмент (частина 3)",
+        "en": "Business & Management (Part 3)"
+      },
+      "description": {
+        "de": "Wortschatz zu Unternehmensführung, Strategie, Projekten und Organisation.",
+        "uk": "Лексика з управління компанією, стратегії, проєктів та організації роботи.",
+        "en": "Vocabulary for company leadership, strategy, projects, and organization."
+      },
+      "wordCount": 127,
+      "file": "topics/business-management-3.json"
+    },
+    {
+      "id": "business-management-4",
+      "title": {
+        "de": "Unternehmen & Management (Teil 4)",
+        "uk": "Бізнес та менеджмент (частина 4)",
+        "en": "Business & Management (Part 4)"
+      },
+      "description": {
+        "de": "Wortschatz zu Unternehmensführung, Strategie, Projekten und Organisation.",
+        "uk": "Лексика з управління компанією, стратегії, проєктів та організації роботи.",
+        "en": "Vocabulary for company leadership, strategy, projects, and organization."
+      },
+      "wordCount": 125,
+      "file": "topics/business-management-4.json"
+    },
+    {
+      "id": "communication-speech-1",
+      "title": {
+        "de": "Kommunikation & Sprache (Teil 1)",
+        "uk": "Комунікація та мовлення (частина 1)",
+        "en": "Communication & Speech (Part 1)"
+      },
+      "description": {
+        "de": "Verben und Nomen für Gespräche, Erklärungen, Diskussionen und Aussagen.",
+        "uk": "Дієслова й іменники для спілкування, пояснень, дискусій та висловлювань.",
+        "en": "Verbs and nouns for conversations, explanations, discussions, and statements."
+      },
+      "wordCount": 125,
+      "file": "topics/communication-speech-1.json"
+    },
+    {
+      "id": "communication-speech-2",
+      "title": {
+        "de": "Kommunikation & Sprache (Teil 2)",
+        "uk": "Комунікація та мовлення (частина 2)",
+        "en": "Communication & Speech (Part 2)"
+      },
+      "description": {
+        "de": "Verben und Nomen für Gespräche, Erklärungen, Diskussionen und Aussagen.",
+        "uk": "Дієслова й іменники для спілкування, пояснень, дискусій та висловлювань.",
+        "en": "Verbs and nouns for conversations, explanations, discussions, and statements."
+      },
+      "wordCount": 125,
+      "file": "topics/communication-speech-2.json"
+    },
+    {
+      "id": "creation-change-process",
+      "title": {
+        "de": "Entwicklung, Wandel & Prozesse",
+        "uk": "Розвиток, зміни та процеси",
+        "en": "Creation, Change & Process"
+      },
+      "description": {
+        "de": "Verben und Begriffe zu Entstehung, Veränderung, Verbesserung und Ablauf.",
+        "uk": "Дієслова та поняття про виникнення, зміни, покращення та перебіг подій.",
+        "en": "Verbs and terms for creation, change, improvement, and processes."
+      },
+      "wordCount": 133,
+      "file": "topics/creation-change-process.json"
+    },
+    {
+      "id": "education-science",
+      "title": {
+        "de": "Bildung & Wissenschaft",
+        "uk": "Освіта та наука",
+        "en": "Education & Science"
+      },
+      "description": {
+        "de": "Begriffe aus Lernen, Forschung, Studium, Schule und Lehre.",
+        "uk": "Терміни з навчання, досліджень, університету, школи та викладання.",
+        "en": "Terms from learning, research, study, school, and teaching."
+      },
+      "wordCount": 112,
+      "file": "topics/education-science.json"
+    },
+    {
+      "id": "emotions-character",
+      "title": {
+        "de": "Gefühle & Charakter",
+        "uk": "Емоції та характер",
+        "en": "Emotions & Character"
+      },
+      "description": {
+        "de": "Wörter zu Emotionen, Stimmungen, Haltungen und Charaktereigenschaften.",
+        "uk": "Слова про емоції, настрої, ставлення та риси характеру.",
+        "en": "Words for emotions, moods, attitudes, and character traits."
+      },
+      "wordCount": 141,
+      "file": "topics/emotions-character.json"
+    },
+    {
+      "id": "finance-taxes-accounting-1",
+      "title": {
+        "de": "Finanzen, Steuern & Buchhaltung (Teil 1)",
+        "uk": "Фінанси, податки та бухгалтерія (частина 1)",
+        "en": "Finance, Taxes & Accounting (Part 1)"
+      },
+      "description": {
+        "de": "Begriffe zu Zahlungen, Buchführung, Steuern, Bankwesen und Kosten.",
+        "uk": "Терміни про платежі, бухоблік, податки, банківську справу та витрати.",
+        "en": "Terms covering payments, accounting, taxes, banking, and costs."
+      },
+      "wordCount": 119,
+      "file": "topics/finance-taxes-accounting-1.json"
+    },
+    {
+      "id": "finance-taxes-accounting-2",
+      "title": {
+        "de": "Finanzen, Steuern & Buchhaltung (Teil 2)",
+        "uk": "Фінанси, податки та бухгалтерія (частина 2)",
+        "en": "Finance, Taxes & Accounting (Part 2)"
+      },
+      "description": {
+        "de": "Begriffe zu Zahlungen, Buchführung, Steuern, Bankwesen und Kosten.",
+        "uk": "Терміни про платежі, бухоблік, податки, банківську справу та витрати.",
+        "en": "Terms covering payments, accounting, taxes, banking, and costs."
+      },
+      "wordCount": 119,
+      "file": "topics/finance-taxes-accounting-2.json"
+    },
+    {
+      "id": "finance-taxes-accounting-3",
+      "title": {
+        "de": "Finanzen, Steuern & Buchhaltung (Teil 3)",
+        "uk": "Фінанси, податки та бухгалтерія (частина 3)",
+        "en": "Finance, Taxes & Accounting (Part 3)"
+      },
+      "description": {
+        "de": "Begriffe zu Zahlungen, Buchführung, Steuern, Bankwesen und Kosten.",
+        "uk": "Терміни про платежі, бухоблік, податки, банківську справу та витрати.",
+        "en": "Terms covering payments, accounting, taxes, banking, and costs."
+      },
+      "wordCount": 117,
+      "file": "topics/finance-taxes-accounting-3.json"
+    },
+    {
+      "id": "grammar-connectors-idioms",
+      "title": {
+        "de": "Konnektoren, Grammatik & Redewendungen",
+        "uk": "Сполучники, граматика та ідіоми",
+        "en": "Connectors, Grammar & Idioms"
+      },
+      "description": {
+        "de": "Bindewörter, Präpositionen, Funktionswörter und feste Wendungen.",
+        "uk": "Сполучники, прийменники, службові слова та сталі вирази.",
+        "en": "Conjunctions, prepositions, function words, and idiomatic expressions."
+      },
+      "wordCount": 104,
+      "file": "topics/grammar-connectors-idioms.json"
+    },
+    {
+      "id": "health-and-nature",
+      "title": {
+        "de": "Gesundheit, Körper & Natur",
+        "uk": "Здоров'я, тіло та природа",
+        "en": "Health, Body & Nature"
+      },
+      "description": {
+        "de": "Wörter zu Gesundheit, Medizin, Körper sowie Umwelt, Natur und Wetter.",
+        "uk": "Слова про здоров'я, медицину, тіло, а також довкілля, природу й погоду.",
+        "en": "Words for health, medicine, the body, plus environment, nature, and weather."
+      },
+      "wordCount": 145,
+      "file": "topics/health-and-nature.json"
+    },
+    {
+      "id": "home-and-family",
+      "title": {
+        "de": "Zuhause, Alltag & Familie",
+        "uk": "Дім, побут та сім'я",
+        "en": "Home, Household & Family"
+      },
+      "description": {
+        "de": "Begriffe zu Wohnung, Haushalt, Familie, Beziehungen und Privatleben.",
+        "uk": "Поняття про житло, побут, сім'ю, стосунки та приватне життя.",
+        "en": "Terms for housing, household, family, relationships, and private life."
+      },
+      "wordCount": 98,
+      "file": "topics/home-and-family.json"
+    },
+    {
+      "id": "it-software-tech-1",
+      "title": {
+        "de": "IT, Software & Technik (Teil 1)",
+        "uk": "IT, програмне забезпечення та технології (частина 1)",
+        "en": "IT, Software & Tech (Part 1)"
+      },
+      "description": {
+        "de": "Begriffe aus Softwareentwicklung, IT-Infrastruktur und digitaler Technik.",
+        "uk": "Терміни з розробки ПЗ, IT-інфраструктури та цифрових технологій.",
+        "en": "Terms from software engineering, IT infrastructure, and digital technology."
+      },
+      "wordCount": 131,
+      "file": "topics/it-software-tech-1.json"
+    },
+    {
+      "id": "it-software-tech-2",
+      "title": {
+        "de": "IT, Software & Technik (Teil 2)",
+        "uk": "IT, програмне забезпечення та технології (частина 2)",
+        "en": "IT, Software & Tech (Part 2)"
+      },
+      "description": {
+        "de": "Begriffe aus Softwareentwicklung, IT-Infrastruktur und digitaler Technik.",
+        "uk": "Терміни з розробки ПЗ, IT-інфраструктури та цифрових технологій.",
+        "en": "Terms from software engineering, IT infrastructure, and digital technology."
+      },
+      "wordCount": 131,
+      "file": "topics/it-software-tech-2.json"
+    },
+    {
+      "id": "it-software-tech-3",
+      "title": {
+        "de": "IT, Software & Technik (Teil 3)",
+        "uk": "IT, програмне забезпечення та технології (частина 3)",
+        "en": "IT, Software & Tech (Part 3)"
+      },
+      "description": {
+        "de": "Begriffe aus Softwareentwicklung, IT-Infrastruktur und digitaler Technik.",
+        "uk": "Терміни з розробки ПЗ, IT-інфраструктури та цифрових технологій.",
+        "en": "Terms from software engineering, IT infrastructure, and digital technology."
+      },
+      "wordCount": 131,
+      "file": "topics/it-software-tech-3.json"
+    },
+    {
+      "id": "it-software-tech-4",
+      "title": {
+        "de": "IT, Software & Technik (Teil 4)",
+        "uk": "IT, програмне забезпечення та технології (частина 4)",
+        "en": "IT, Software & Tech (Part 4)"
+      },
+      "description": {
+        "de": "Begriffe aus Softwareentwicklung, IT-Infrastruktur und digitaler Technik.",
+        "uk": "Терміни з розробки ПЗ, IT-інфраструктури та цифрових технологій.",
+        "en": "Terms from software engineering, IT infrastructure, and digital technology."
+      },
+      "wordCount": 129,
+      "file": "topics/it-software-tech-4.json"
+    },
+    {
+      "id": "labor-law-hr",
+      "title": {
+        "de": "Arbeitsrecht & Personal",
+        "uk": "Трудове право та персонал",
+        "en": "Labor Law & HR"
+      },
+      "description": {
+        "de": "Wortschatz zu Arbeitsverträgen, Kündigung, Urlaub, Gehalt und HR.",
+        "uk": "Лексика про трудові договори, звільнення, відпустку, зарплату та HR.",
+        "en": "Vocabulary for employment contracts, termination, leave, salary, and HR."
+      },
+      "wordCount": 138,
+      "file": "topics/labor-law-hr.json"
+    },
+    {
+      "id": "law-contracts-1",
+      "title": {
+        "de": "Recht & Verträge (Teil 1)",
+        "uk": "Право та договори (частина 1)",
+        "en": "Law & Contracts (Part 1)"
+      },
+      "description": {
+        "de": "Juristische Begriffe zu Verträgen, Gesetzen, Rechten und Pflichten.",
+        "uk": "Юридична лексика про договори, закони, права та обов'язки.",
+        "en": "Legal vocabulary covering contracts, laws, rights, and obligations."
+      },
+      "wordCount": 142,
+      "file": "topics/law-contracts-1.json"
+    },
+    {
+      "id": "law-contracts-2",
+      "title": {
+        "de": "Recht & Verträge (Teil 2)",
+        "uk": "Право та договори (частина 2)",
+        "en": "Law & Contracts (Part 2)"
+      },
+      "description": {
+        "de": "Juristische Begriffe zu Verträgen, Gesetzen, Rechten und Pflichten.",
+        "uk": "Юридична лексика про договори, закони, права та обов'язки.",
+        "en": "Legal vocabulary covering contracts, laws, rights, and obligations."
+      },
+      "wordCount": 142,
+      "file": "topics/law-contracts-2.json"
+    },
+    {
+      "id": "office-administration",
+      "title": {
+        "de": "Büro & Verwaltung",
+        "uk": "Офіс та адміністрування",
+        "en": "Office & Administration"
+      },
+      "description": {
+        "de": "Begriffe für Büroalltag, Dokumente, Formulare, Termine und Abläufe.",
+        "uk": "Терміни для офісної роботи, документів, форм, термінів і процесів.",
+        "en": "Terms for office work, documents, forms, schedules, and workflows."
+      },
+      "wordCount": 138,
+      "file": "topics/office-administration.json"
+    },
+    {
+      "id": "problem-risk-conflict",
+      "title": {
+        "de": "Probleme, Risiken & Konflikte",
+        "uk": "Проблеми, ризики та конфлікти",
+        "en": "Problems, Risks & Conflicts"
+      },
+      "description": {
+        "de": "Wortschatz zu Fehlern, Risiken, Schäden, Konflikten und Lösungen.",
+        "uk": "Лексика про помилки, ризики, збитки, конфлікти та вирішення проблем.",
+        "en": "Vocabulary for errors, risks, damages, conflicts, and resolution."
+      },
+      "wordCount": 160,
+      "file": "topics/problem-risk-conflict.json"
+    },
+    {
+      "id": "quality-evaluation-1",
+      "title": {
+        "de": "Qualität, Bewertung & Eigenschaften (Teil 1)",
+        "uk": "Якість, оцінка та властивості (частина 1)",
+        "en": "Quality, Evaluation & Traits (Part 1)"
+      },
+      "description": {
+        "de": "Adjektive und Begriffe zur Bewertung von Qualität, Genauigkeit und Zustand.",
+        "uk": "Прикметники та поняття для оцінки якості, точності й стану.",
+        "en": "Adjectives and concepts for evaluating quality, accuracy, and condition."
+      },
+      "wordCount": 127,
+      "file": "topics/quality-evaluation-1.json"
+    },
+    {
+      "id": "quality-evaluation-2",
+      "title": {
+        "de": "Qualität, Bewertung & Eigenschaften (Teil 2)",
+        "uk": "Якість, оцінка та властивості (частина 2)",
+        "en": "Quality, Evaluation & Traits (Part 2)"
+      },
+      "description": {
+        "de": "Adjektive und Begriffe zur Bewertung von Qualität, Genauigkeit und Zustand.",
+        "uk": "Прикметники та поняття для оцінки якості, точності й стану.",
+        "en": "Adjectives and concepts for evaluating quality, accuracy, and condition."
+      },
+      "wordCount": 127,
+      "file": "topics/quality-evaluation-2.json"
+    },
+    {
+      "id": "quantity-degree-measure",
+      "title": {
+        "de": "Menge, Grad & Maß",
+        "uk": "Кількість, ступінь та міра",
+        "en": "Quantity, Degree & Measure"
+      },
+      "description": {
+        "de": "Wörter für Mengen, Größenordnungen, Vergleiche, Anteile und Maßeinheiten.",
+        "uk": "Слова для кількості, масштабів, порівнянь, часток і одиниць виміру.",
+        "en": "Words for quantities, scale, comparisons, proportions, and units."
+      },
+      "wordCount": 108,
+      "file": "topics/quantity-degree-measure.json"
+    },
+    {
+      "id": "shopping-food-clothing",
+      "title": {
+        "de": "Einkauf, Essen & Kleidung",
+        "uk": "Покупки, їжа та одяг",
+        "en": "Shopping, Food & Clothing"
+      },
+      "description": {
+        "de": "Wortschatz zu Einkauf, Dienstleistungen, Lebensmitteln und Kleidung.",
+        "uk": "Лексика про покупки, послуги, продукти харчування та одяг.",
+        "en": "Vocabulary for shopping, services, food, and clothing."
+      },
+      "wordCount": 96,
+      "file": "topics/shopping-food-clothing.json"
+    },
+    {
+      "id": "society-politics-1",
+      "title": {
+        "de": "Gesellschaft & Politik (Teil 1)",
+        "uk": "Суспільство та політика (частина 1)",
+        "en": "Society & Politics (Part 1)"
+      },
+      "description": {
+        "de": "Begriffe zu Staat, Politik, Gesellschaft, Öffentlichkeit und Institutionen.",
+        "uk": "Поняття про державу, політику, суспільство, громадськість та інституції.",
+        "en": "Terms about state, politics, society, public life, and institutions."
+      },
+      "wordCount": 120,
+      "file": "topics/society-politics-1.json"
+    },
+    {
+      "id": "society-politics-2",
+      "title": {
+        "de": "Gesellschaft & Politik (Teil 2)",
+        "uk": "Суспільство та політика (частина 2)",
+        "en": "Society & Politics (Part 2)"
+      },
+      "description": {
+        "de": "Begriffe zu Staat, Politik, Gesellschaft, Öffentlichkeit und Institutionen.",
+        "uk": "Поняття про державу, політику, суспільство, громадськість та інституції.",
+        "en": "Terms about state, politics, society, public life, and institutions."
+      },
+      "wordCount": 119,
+      "file": "topics/society-politics-2.json"
+    },
+    {
+      "id": "space-position-movement",
+      "title": {
+        "de": "Raum, Lage & Bewegung",
+        "uk": "Простір, положення та рух",
+        "en": "Space, Position & Movement"
+      },
+      "description": {
+        "de": "Richtungen, Positionen, Entfernungen und Bewegungsverben.",
+        "uk": "Напрямки, розташування, відстані та дієслова руху.",
+        "en": "Directions, positions, distances, and verbs of movement."
+      },
+      "wordCount": 94,
+      "file": "topics/space-position-movement.json"
+    },
+    {
+      "id": "thinking-cognition",
+      "title": {
+        "de": "Denken, Wissen & Verstehen",
+        "uk": "Мислення, знання та розуміння",
+        "en": "Thinking, Knowledge & Cognition"
+      },
+      "description": {
+        "de": "Wörter zu Analyse, Erinnerung, Überlegung, Logik und Erkenntnis.",
+        "uk": "Слова про аналіз, пам'ять, міркування, логіку та усвідомлення.",
+        "en": "Words for analysis, memory, reasoning, logic, and understanding."
+      },
+      "wordCount": 115,
+      "file": "topics/thinking-cognition.json"
+    },
+    {
+      "id": "time-frequency",
+      "title": {
+        "de": "Zeit & Häufigkeit",
+        "uk": "Час та частота",
+        "en": "Time & Frequency"
+      },
+      "description": {
+        "de": "Zeitangaben, Fristen, Dauer, Zeitpunkte und Häufigkeitsadverbien.",
+        "uk": "Позначення часу, терміни, тривалість, моменти та прислівники частоти.",
+        "en": "Time expressions, deadlines, duration, points in time, and frequency."
+      },
+      "wordCount": 103,
+      "file": "topics/time-frequency.json"
+    },
+    {
+      "id": "travel-culture-leisure",
+      "title": {
+        "de": "Reisen, Kultur & Freizeit",
+        "uk": "Подорожі, культура та дозвілля",
+        "en": "Travel, Culture & Leisure"
+      },
+      "description": {
+        "de": "Wörter zu Mobilität, Verkehr, Reisen, Kultur, Medien und Sport.",
+        "uk": "Слова про транспорт, подорожі, культуру, медіа та спорт.",
+        "en": "Words for mobility, transport, travel, culture, media, and sports."
+      },
+      "wordCount": 120,
+      "file": "topics/travel-culture-leisure.json"
     }
   ]
 }

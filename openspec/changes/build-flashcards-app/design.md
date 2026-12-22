@@ -154,8 +154,8 @@ This change (`build-flashcards-app`) builds a greenfield, static multilingual fl
 ### D8: GitHub Pages CI/CD Pipeline & Caching
 
 - **Choice:** Single GitHub Actions workflow (`.github/workflows/deploy-pages.yml`) with two jobs:
-  1. `quality-and-build` (runs on PRs, `push` to `main`, `workflow_dispatch`): `npm ci` -> lint -> `vue-tsc --noEmit` -> `vitest run` -> static JSON schema/referential integrity check -> `VITE_BASE_PATH=/<repo>/ npm run build` -> `actions/upload-pages-artifact` (`dist/`).
-  2. `deploy` (runs only on `push` to `main` or `workflow_dispatch`): deploys via `actions/deploy-pages` with minimal permissions (`contents: read`, `pages: write`, `id-token: write`) and concurrency group `pages` (`cancel-in-progress: false`).
+  1. `quality-and-build` (runs on PRs to `master`/`push-for-deployment`, `push` to `push-for-deployment`, `workflow_dispatch`; sets `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/` at job level): `npm ci` -> lint -> `vue-tsc --noEmit` -> `vitest run` -> static JSON schema/referential integrity check -> single subpath `npm run build` -> Playwright E2E tests (`npm run test:e2e`) -> `actions/upload-pages-artifact` (`dist/`).
+  2. `deploy` (runs only on `push` to `push-for-deployment` or `workflow_dispatch`): deploys via `actions/deploy-pages` with minimal permissions (`contents: read`, `pages: write`, `id-token: write`) and concurrency group `pages` (`cancel-in-progress: false`).
 - **JSON Caching:** Vite-bundled JS/CSS use content hashes. Unhashed `public/data/*.json` files are fetched with `{ cache: 'no-cache' }` so browsers revalidate via `ETag` (`304 Not Modified` when unchanged, immediate fresh JSON after a deploy).
 - **Rationale:** Official GitHub Pages Actions eliminate legacy `gh-pages` branch force-pushes and enforce quality gates before any artifact goes live.
 - **Alternatives Considered:**
@@ -165,7 +165,7 @@ This change (`build-flashcards-app`) builds a greenfield, static multilingual fl
 
 ## Risks / Trade-offs
 
-- **[Subpath `base` path misconfiguration breaks assets or JSON fetches]** -> Drive `base` via `process.env.VITE_BASE_PATH ?? '/Flashcards-on-Git-Hub-Pages/'`, require `${import.meta.env.BASE_URL}data/...` for all runtime fetches, and verify locally with `vite preview` under the production subpath.
+- **[Subpath `base` path misconfiguration breaks assets or JSON fetches]** -> Drive `base` via `process.env.VITE_BASE_PATH ?? '/'` (with `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/` set in CI), require `${import.meta.env.BASE_URL}data/...` for all runtime fetches, and verify locally with `vite preview` under the production subpath.
 - **[Hand-edited JSON syntax errors or `topics.json` / `wordCount` drift]** -> Enforce runtime guards in `src/data/validators.ts` (graceful `ErrorState` / `EmptyState`, `validatedWords.length` authoritative) plus a CI JSON integrity check script blocking broken PRs.
 - **[`localStorage` unavailable, full, corrupted, or colliding on `username.github.io`]** -> Namespace all keys under `flashcards:v1:*`, wrap all reads/writes in `src/data/storage.ts` with `try/catch` + shape validation, and fall back to in-memory state seamlessly.
 - **[Translation flash when switching cards or WebKit 3D flip flicker]** -> Reset flip with `.no-transition` + `requestAnimationFrame` before swapping card content; include `-webkit-backface-visibility: hidden` and avoid nested `overflow: hidden` on the 3D wrapper.

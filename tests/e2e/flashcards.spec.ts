@@ -166,6 +166,16 @@ async function selectFirstTopic(page: Page): Promise<{ total: number; topicUrlPa
 }
 
 test.describe('Flashcards E2E', () => {
+  let watcher: ReturnType<typeof attachNetworkAndErrorWatchers>;
+
+  test.beforeEach(({ page }) => {
+    watcher = attachNetworkAndErrorWatchers(page);
+  });
+
+  test.afterEach(() => {
+    watcher.assertClean();
+  });
+
   test('completes full study happy path with reload persistence and restart', async ({ page }) => {
     const { total, topicUrlPattern } = await selectFirstTopic(page);
 
@@ -371,7 +381,6 @@ test.describe('Flashcards E2E', () => {
     test(`${viewport.name} (${viewport.width}x${viewport.height}): zero overflow and >=44px touch targets across TopicsView, StudyView, and SettingsModal`, async ({
       page,
     }) => {
-      const watcher = attachNetworkAndErrorWatchers(page);
       await page.setViewportSize({ width: viewport.width, height: viewport.height });
 
       await page.goto('#/');
@@ -443,15 +452,12 @@ test.describe('Flashcards E2E', () => {
         Math.max(...controlRowTops) - Math.min(...controlRowTops),
         `${viewport.name} StudyControls single-row alignment`,
       ).toBeLessThanOrEqual(2);
-
-      watcher.assertClean();
     });
   }
 
   test('Light and Dark themes update computed colors and satisfy WCAG 2.1 AA contrast', async ({
     page,
   }) => {
-    const watcher = attachNetworkAndErrorWatchers(page);
     await page.goto('#/');
     await expect(page.locator('#topics-view-heading')).toBeVisible();
 
@@ -539,12 +545,9 @@ test.describe('Flashcards E2E', () => {
     expect(samplesByTheme.light.topicCard!.bg).not.toBe(samplesByTheme.dark.topicCard!.bg);
     expect(samplesByTheme.light.primaryBtn!.bg).not.toBe(samplesByTheme.dark.primaryBtn!.bg);
     expect(samplesByTheme.light.modalDialog!.bg).not.toBe(samplesByTheme.dark.modalDialog!.bg);
-
-    watcher.assertClean();
   });
 
   test('prefers-reduced-motion: reduce disables 3D rotation on FlashcardItem', async ({ page }) => {
-    const watcher = attachNetworkAndErrorWatchers(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
 
     await selectFirstTopic(page);
@@ -570,7 +573,5 @@ test.describe('Flashcards E2E', () => {
     expect(styles[0].transitionDuration).toBe('0s');
     expect(styles[1].transform).toBe('none');
     await expect(backFace).toHaveCSS('opacity', '1');
-
-    watcher.assertClean();
   });
 });

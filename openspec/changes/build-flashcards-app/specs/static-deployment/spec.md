@@ -48,15 +48,15 @@ All bundled static assets (scripts, stylesheets, icons) and runtime JSON fetches
 ---
 
 ### Requirement: Automated CI/CD Quality Gate and GitHub Pages Deployment
-An automated CI/CD workflow SHALL validate code quality, automated tests, vocabulary JSON integrity, and the subpath production build on every pull request and push to the main branch, deploying the built static artifact to GitHub Pages only after all checks pass on the main branch or manual dispatch.
+An automated CI/CD workflow SHALL validate code quality, automated tests, vocabulary JSON integrity, and the single subpath production build on pull requests (`master` and `push-for-deployment`) and pushes to `push-for-deployment`, deploying the built static artifact to GitHub Pages only after all checks pass on `push-for-deployment` or manual dispatch.
 
 #### Scenario: Pull request triggers verification without deploying
-- **WHEN** a pull request is opened or updated against the main branch
-- **THEN** the CI workflow runs dependency installation, type-checking, linting, unit/component tests, end-to-end tests, JSON data validation, and the subpath production build
+- **WHEN** a pull request is opened or updated against `master` or `push-for-deployment`
+- **THEN** the CI workflow runs dependency installation, linting, type-checking, unit/component tests, JSON data validation, the single subpath production build, and end-to-end tests against that build
 - **AND** the deployment job does NOT run for pull requests
 
-#### Scenario: Push to main passes all checks and deploys
-- **WHEN** commits are pushed to the main branch (or the workflow is triggered manually) and all quality, test, validation, and build steps succeed
+#### Scenario: Push to deployment branch passes all checks and deploys
+- **WHEN** commits are pushed to `push-for-deployment` (or the workflow is triggered manually) and all quality, validation, build, and test steps succeed
 - **THEN** the workflow uploads the built static artifact and deploys it to GitHub Pages automatically
 
 #### Scenario: Failing check blocks deployment

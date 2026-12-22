@@ -6,8 +6,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797930955.9882135,
-    "seen": 1797931783.634509,
+    "mtime": 1797931886.3989286,
+    "seen": 1797931887.2814703,
     "ast_hash": "6fbcf11ef9ef89bd430f61769b273d09",
     "semantic_hash": ""
   },
@@ -53,57 +53,9 @@
     "ast_hash": "dd938b61864f6f1247a5babd2115779b",
     "semantic_hash": ""
   },
-  "openspec/changes/build-flashcards-app/.openspec.yaml": {
-    "mtime": 1797711135.3583446,
-    "seen": 1797712282.4449608,
-    "ast_hash": "fc7d15df01aededfd730b83149b44006",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/design.md": {
-    "mtime": 1797711266.7298396,
-    "seen": 1797712282.4449868,
-    "ast_hash": "1067e0ad69cc151e24c76f6fedb50328",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/proposal.md": {
-    "mtime": 1797711174.119189,
-    "seen": 1797712282.4449892,
-    "ast_hash": "2a3ac5831d1ef15e4677cb619947ac9c",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/specs/flashcard-study/spec.md": {
-    "mtime": 1797711250.2528996,
-    "seen": 1797712282.4449906,
-    "ast_hash": "ef8042c8ebacb310d90fc8424e3fc7cb",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/specs/settings-persistence/spec.md": {
-    "mtime": 1797711252.2988923,
-    "seen": 1797712282.444992,
-    "ast_hash": "ab78c516e081f7356bed0a836a77d19c",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/specs/static-deployment/spec.md": {
-    "mtime": 1797711250.2568996,
-    "seen": 1797712282.4449944,
-    "ast_hash": "22200db197ab1add3c68dd1baee414b2",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/specs/topic-catalog/spec.md": {
-    "mtime": 1797711252.2958922,
-    "seen": 1797712282.444999,
-    "ast_hash": "e98d4f8110bbbe1795d7b91ffe46123a",
-    "semantic_hash": ""
-  },
-  "openspec/changes/build-flashcards-app/tasks.md": {
-    "mtime": 1797716646.0974803,
-    "seen": 1797716646.9976463,
-    "ast_hash": "c20d40c332603f19304bdf99978d4d57",
-    "semantic_hash": ""
-  },
   ".github/workflows/deploy-pages.yml": {
-    "mtime": 1797931210.1997986,
-    "seen": 1797931783.6344466,
+    "mtime": 1797931886.3972034,
+    "seen": 1797931887.2814164,
     "ast_hash": "1a4606c054f6aad9843a6e8f9f6aeaee",
     "semantic_hash": ""
   },
@@ -120,8 +72,8 @@
     "semantic_hash": ""
   },
   "playwright.config.ts": {
-    "mtime": 1797931210.2117984,
-    "seen": 1797931783.6344562,
+    "mtime": 1797931886.4021876,
+    "seen": 1797931887.281426,
     "ast_hash": "5249c6eb1bd2ee52e03ac08c2a8c975f",
     "semantic_hash": ""
   },
@@ -390,9 +342,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/flashcards.spec.ts": {
-    "mtime": 1797931770.3995795,
-    "seen": 1797931783.6344883,
-    "ast_hash": "45e115e13afb5e220323311fe649eb75",
+    "mtime": 1797932292.4529967,
+    "seen": 1797932515.5954967,
+    "ast_hash": "8bc7bb4067ef298a31a58d6174503c26",
     "semantic_hash": ""
   },
   "tests/setup.ts": {
@@ -480,33 +432,105 @@
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1797931210.2307982,
-    "seen": 1797931783.6345062,
+    "mtime": 1797931886.3987048,
+    "seen": 1797931887.2814674,
     "ast_hash": "c7b672e5c3945195a0c61dfb40326dff",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
-    "mtime": 1797931210.2307982,
-    "seen": 1797931783.634507,
+    "mtime": 1797931886.3987048,
+    "seen": 1797931887.2814682,
     "ast_hash": "c7b672e5c3945195a0c61dfb40326dff",
     "semantic_hash": ""
   },
   "GEMINI.md": {
-    "mtime": 1797931210.2307982,
-    "seen": 1797931783.634508,
+    "mtime": 1797931886.3987048,
+    "seen": 1797931887.2814686,
     "ast_hash": "c7b672e5c3945195a0c61dfb40326dff",
     "semantic_hash": ""
   },
   "README.de.md": {
-    "mtime": 1797930955.9962134,
-    "seen": 1797931783.6345086,
+    "mtime": 1797931886.3988302,
+    "seen": 1797931887.2814693,
     "ast_hash": "0f1ead8fcd36a0a26202362f21d6e923",
     "semantic_hash": ""
   },
   "README.uk.md": {
-    "mtime": 1797930955.9922135,
-    "seen": 1797931783.6345098,
+    "mtime": 1797931886.3990364,
+    "seen": 1797931887.2814708,
     "ast_hash": "b261f4a56dfb436435d197396d71de44",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/.openspec.yaml": {
+    "mtime": 1797711135.3583446,
+    "seen": 1797933562.5009131,
+    "ast_hash": "fc7d15df01aededfd730b83149b44006",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/design.md": {
+    "mtime": 1797932292.4439967,
+    "seen": 1797933562.5010104,
+    "ast_hash": "0d9bb4d5daa9f9d9ad393de339db4289",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/proposal.md": {
+    "mtime": 1797711174.119189,
+    "seen": 1797933562.5010126,
+    "ast_hash": "2a3ac5831d1ef15e4677cb619947ac9c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/specs/flashcard-study/spec.md": {
+    "mtime": 1797711250.2528996,
+    "seen": 1797933562.501014,
+    "ast_hash": "ef8042c8ebacb310d90fc8424e3fc7cb",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/specs/settings-persistence/spec.md": {
+    "mtime": 1797711252.2988923,
+    "seen": 1797933562.5010157,
+    "ast_hash": "ab78c516e081f7356bed0a836a77d19c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/specs/static-deployment/spec.md": {
+    "mtime": 1797932292.4379966,
+    "seen": 1797933562.5010169,
+    "ast_hash": "58bd14809189ecb5129f3524fb284a42",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/specs/topic-catalog/spec.md": {
+    "mtime": 1797711252.2958922,
+    "seen": 1797933562.501018,
+    "ast_hash": "e98d4f8110bbbe1795d7b91ffe46123a",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-22-build-flashcards-app/tasks.md": {
+    "mtime": 1797716646.0974803,
+    "seen": 1797933562.5010192,
+    "ast_hash": "c20d40c332603f19304bdf99978d4d57",
+    "semantic_hash": ""
+  },
+  "openspec/specs/flashcard-study/spec.md": {
+    "mtime": 1797932626.959077,
+    "seen": 1797933562.5010202,
+    "ast_hash": "3442d9735fa39b6f8c8eebe06776c605",
+    "semantic_hash": ""
+  },
+  "openspec/specs/settings-persistence/spec.md": {
+    "mtime": 1797932626.9660769,
+    "seen": 1797933562.5010233,
+    "ast_hash": "2c30e8a4bcd819fe4dc6ba2fa148a5ef",
+    "semantic_hash": ""
+  },
+  "openspec/specs/static-deployment/spec.md": {
+    "mtime": 1797932626.975077,
+    "seen": 1797933562.5010245,
+    "ast_hash": "4eb722a6740dbbebe7d50e633a1c671c",
+    "semantic_hash": ""
+  },
+  "openspec/specs/topic-catalog/spec.md": {
+    "mtime": 1797932626.9830768,
+    "seen": 1797933562.5010254,
+    "ast_hash": "fee783c99fdbe37c8e0492675e0657ff",
     "semantic_hash": ""
   }
 }

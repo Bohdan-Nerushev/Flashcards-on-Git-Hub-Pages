@@ -1,0 +1,2745 @@
+{
+  "schemaVersion": 1,
+  "id": "it-software-tech-6",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Sprint",
+          "example": "Unser Sprint dauert genau zwei Wochen.",
+          "article": "der",
+          "plural": "Sprints"
+        },
+        "uk": {
+          "text": "ітерація",
+          "example": "Наша ітерація триває рівно два тижні.",
+          "plural": "ітерації"
+        },
+        "en": {
+          "text": "sprint",
+          "example": "Our sprint lasts exactly two weeks.",
+          "plural": "sprints"
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Stabilisator",
+          "article": "der",
+          "plural": "Stabilisatoren",
+          "example": "Die Kamera hat einen eingebauten Bildstabilisator."
+        },
+        "uk": {
+          "text": "стабілізатор",
+          "plural": "стабілізатори",
+          "example": "Камера має вбудований стабілізатор зображення."
+        },
+        "en": {
+          "text": "stabilizer",
+          "plural": "stabilizers",
+          "example": "The camera has a built-in image stabilizer."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Technologie-Stack",
+          "article": "der",
+          "plural": "Technologie-Stacks",
+          "example": "Unser aktueller Stack besteht aus Vue und TypeScript.",
+          "notes": "Also der Stapel (general stack)."
+        },
+        "uk": {
+          "text": "стек",
+          "plural": "стеки",
+          "example": "Наш поточний стек складається з Vue та TypeScript."
+        },
+        "en": {
+          "text": "stack",
+          "plural": "stacks",
+          "example": "Our current tech stack includes Vue and TypeScript."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Stapelüberlauf",
+          "article": "der",
+          "plural": "Stapelüberläufe",
+          "example": "Eine endlose Rekursion führt zu einem Stapelüberlauf.",
+          "notes": "Also 'Stack-Overflow' (der)."
+        },
+        "uk": {
+          "text": "переповнення стеку",
+          "example": "Нескінченна рекурсія призводить до переповнення стеку."
+        },
+        "en": {
+          "text": "stack overflow",
+          "plural": "stack overflows",
+          "example": "Infinite recursion leads to a stack overflow."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Stacktrace",
+          "example": "Der Stacktrace zeigt genau, in welcher Zeile der Fehler auftrat.",
+          "article": "der",
+          "plural": "Stacktraces"
+        },
+        "uk": {
+          "text": "трасування стеку",
+          "example": "Трасування стеку точно показує, у якому рядку виникла помилка."
+        },
+        "en": {
+          "text": "stack trace",
+          "example": "The stack trace shows the exact line where the error occurred.",
+          "plural": "stack traces"
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Staging-Umgebung",
+          "example": "Wir testen das Update zuerst in der Staging-Umgebung.",
+          "article": "die",
+          "plural": "Staging-Umgebungen",
+          "notes": "Variants also include 'передпродуктивне середовище'."
+        },
+        "uk": {
+          "text": "проміжне середовище, передпродуктивне середовище",
+          "example": "Спочатку ми тестуємо оновлення в проміжному середовищі."
+        },
+        "en": {
+          "text": "staging",
+          "example": "We test the update in staging first."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Stand-up-Meeting",
+          "article": "das",
+          "plural": "Stand-up-Meetings",
+          "example": "Unser tägliches Stand-up-Meeting dauert nur fünfzehn Minuten.",
+          "notes": "Short daily sync meeting in Agile teams. | EN: stand-up meeting"
+        },
+        "uk": {
+          "text": "щоденна зустріч",
+          "plural": "щоденні зустрічі",
+          "example": "Наша щоденна зустріч триває лише п'ятнадцять хвилин."
+        },
+        "en": {
+          "text": "stand-up",
+          "plural": "stand-ups",
+          "example": "Our daily stand-up only lasts fifteen minutes."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Startaktivität",
+          "article": "die",
+          "plural": "Startaktivitäten",
+          "example": "Der Prozess beginnt mit der definierten Startaktivität."
+        },
+        "uk": {
+          "text": "початкова активність",
+          "plural": "початкові активності",
+          "example": "Процес починається з визначеної початкової активності."
+        },
+        "en": {
+          "text": "start activity",
+          "plural": "start activities",
+          "example": "The process begins with the defined start activity."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Ladezustand",
+          "article": "der",
+          "plural": "Ladezustände",
+          "example": "Der Ladezustand des Akkus beträgt achtzig Prozent."
+        },
+        "uk": {
+          "text": "стан заряду",
+          "plural": "стани заряду",
+          "example": "Стан заряду акумулятора становить вісімдесят відсотків."
+        },
+        "en": {
+          "text": "state of charge; charge level",
+          "plural": "states of charge",
+          "example": "The battery's state of charge is eighty percent."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Zustandsübergang",
+          "article": "der",
+          "plural": "Zustandsübergänge",
+          "example": "Ein Ereignis löst den Zustandsübergang aus.",
+          "notes": "Removed trailing checkmarks from rawUk."
+        },
+        "uk": {
+          "text": "перехід стану",
+          "plural": "переходи стану",
+          "example": "Подія запускає перехід стану."
+        },
+        "en": {
+          "text": "state transition",
+          "plural": "state transitions",
+          "example": "An event triggers the state transition."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Speicherzuweisung",
+          "example": "Wir müssen die Speicherzuweisung für das Projekt erhöhen.",
+          "article": "die",
+          "plural": "Speicherzuweisungen"
+        },
+        "uk": {
+          "text": "виділення сховища",
+          "example": "Нам потрібно збільшити виділення сховища для проєкту."
+        },
+        "en": {
+          "text": "storage allocation",
+          "example": "We need to increase storage allocation for the project.",
+          "plural": "storage allocations"
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Speicherkapazität",
+          "article": "die",
+          "plural": "Speicherkapazitäten",
+          "example": "Die Speicherkapazität der Festplatte beträgt zwei Terabyte."
+        },
+        "uk": {
+          "text": "обсяг пам’яті; ємність пам’яті",
+          "plural": "обсяги пам’яті",
+          "example": "Обсяг пам’яті жорсткого диска становить два терабайти."
+        },
+        "en": {
+          "text": "storage capacity; memory capacity",
+          "plural": "storage capacities",
+          "example": "The storage capacity of the hard drive is two terabytes."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Speicherkomponente",
+          "article": "die",
+          "plural": "Speicherkomponenten",
+          "example": "Eine defekte Speicherkomponente wurde ausgetauscht."
+        },
+        "uk": {
+          "text": "компонент системи зберігання",
+          "plural": "компоненти системи зберігання",
+          "example": "Несправний компонент системи зберігання замінили."
+        },
+        "en": {
+          "text": "storage component",
+          "plural": "storage components",
+          "example": "A defective storage component was replaced."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Speicherschicht",
+          "article": "die",
+          "plural": "Speicherschichten",
+          "example": "Die Speicherschicht abstrahiert den physischen Zugriff."
+        },
+        "uk": {
+          "text": "рівень зберігання",
+          "plural": "рівні зберігання",
+          "example": "Рівень зберігання абстрагує фізичний доступ."
+        },
+        "en": {
+          "text": "storage layer",
+          "plural": "storage layers",
+          "example": "The storage layer abstracts physical access."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Speicherpool",
+          "example": "Wir fügen dem Speicherpool zwei neue Festplatten hinzu.",
+          "article": "der",
+          "plural": "Speicherpools"
+        },
+        "uk": {
+          "text": "пул сховища",
+          "example": "Ми додаємо два нові диски до пулу сховища.",
+          "plural": "пули сховища"
+        },
+        "en": {
+          "text": "storage pool",
+          "example": "We add two new drives to the storage pool.",
+          "plural": "storage pools"
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Speicherregel",
+          "article": "die",
+          "plural": "Speicherregeln",
+          "example": "Die Speicherregeln legen fest, wie lange Daten bleiben.",
+          "notes": "Input was plural 'Speicherregeln'; normalized to singular."
+        },
+        "uk": {
+          "text": "правило зберігання",
+          "plural": "правила зберігання",
+          "example": "Правила зберігання визначають, як довго залишаються дані."
+        },
+        "en": {
+          "text": "storage rule, memory rule",
+          "plural": "storage rules",
+          "example": "Storage rules determine how long data is kept."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Patchkabel",
+          "example": "Für die Verbindung zum Switch nutzt man ein gerades Patchkabel.",
+          "article": "das",
+          "plural": "Patchkabel",
+          "notes": "EN: patch cable"
+        },
+        "uk": {
+          "text": "прямий кабель",
+          "example": "Для підключення до комутатора використовують прямий кабель.",
+          "plural": "прямі кабелі"
+        },
+        "en": {
+          "text": "straight-through cable",
+          "example": "A straight-through cable is used to connect to a switch.",
+          "plural": "straight-through cables"
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Streaming",
+          "article": "das",
+          "example": "Für flüssiges Streaming braucht man schnelles Internet."
+        },
+        "uk": {
+          "text": "стримінг",
+          "example": "Для плавного стримінгу потрібен швидкий інтернет."
+        },
+        "en": {
+          "text": "streaming",
+          "example": "For smooth streaming you need fast internet."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Schnur",
+          "article": "die",
+          "plural": "Schnüre",
+          "example": "Er band das Paket mit einer festen Schnur zu.",
+          "notes": "In programming: 'Zeichenkette' (рядок)."
+        },
+        "uk": {
+          "text": "мотузка / рядок",
+          "plural": "мотузки",
+          "example": "Він перев’язав пакунок міцною мотузкою."
+        },
+        "en": {
+          "text": "string",
+          "plural": "strings",
+          "example": "He tied the package with a strong string."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Stub",
+          "article": "der",
+          "plural": "Stubs",
+          "example": "Für den Datenbankaufruf verwenden wir im Test einen Stub.",
+          "notes": "Also 'Platzhalter' or 'Test-Rumpf'."
+        },
+        "uk": {
+          "text": "заглушка",
+          "plural": "заглушки",
+          "example": "Для виклику бази даних у тесті ми використовуємо заглушку."
+        },
+        "en": {
+          "text": "stub",
+          "plural": "stubs",
+          "example": "We use a stub for the database call in the test."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "U-Boot / Unter-",
+          "article": "das",
+          "plural": "U-Boote",
+          "example": "Er hat ein Abonnement für den Kanal.",
+          "notes": "Short for submarine, subtitle, subscription, or substitute."
+        },
+        "uk": {
+          "text": "підводний / саб",
+          "example": "Він оформив підписку на канал."
+        },
+        "en": {
+          "text": "sub",
+          "plural": "subs",
+          "example": "He has a sub for the channel."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Subject-Interface",
+          "article": "das",
+          "plural": "Subject-Interfaces",
+          "example": "Das Subject-Interface definiert Methoden zum An- und Abmelden.",
+          "notes": "Source had CamelCase 'SubjectInterface' (code identifier)."
+        },
+        "uk": {
+          "text": "інтерфейс суб’єкта",
+          "plural": "інтерфейси суб’єкта",
+          "example": "Інтерфейс суб’єкта визначає методи для підписки та відписки."
+        },
+        "en": {
+          "text": "subject interface",
+          "plural": "subject interfaces",
+          "example": "The subject interface defines methods for registering and unregistering."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Teilnetz",
+          "article": "das",
+          "plural": "Teilnetze",
+          "example": "Die Server befinden sich in einem eigenen geschützten Teilnetz."
+        },
+        "uk": {
+          "text": "підмережа",
+          "plural": "підмережі",
+          "example": "Сервери розташовані в окремій захищеній підмережі."
+        },
+        "en": {
+          "text": "subnet, subnetwork",
+          "plural": "subnets",
+          "example": "The servers are located in a separate protected subnet."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Subnetzberechnung",
+          "article": "die",
+          "plural": "Subnetzberechnungen",
+          "example": "In der Prüfung üben wir die Subnetzberechnung für IPv4."
+        },
+        "uk": {
+          "text": "розрахунок підмережі",
+          "plural": "розрахунки підмережі",
+          "example": "На іспиті ми тренуємося виконувати розрахунок підмережі для IPv4."
+        },
+        "en": {
+          "text": "subnet calculation",
+          "plural": "subnet calculations",
+          "example": "In the exam, we practice subnet calculation for IPv4."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Subnetzdichte",
+          "article": "die",
+          "example": "Die Subnetzdichte beschreibt die Anzahl der Hosts pro Subnetz.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "щільність підмережі",
+          "example": "Щільність підмережі описує кількість хостів на підмережу."
+        },
+        "en": {
+          "text": "subnet density",
+          "example": "Subnet density describes the number of hosts per subnet."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Subnetzaufteilung",
+          "article": "die",
+          "plural": "Subnetzaufteilungen",
+          "example": "Die Subnetzaufteilung trennt das Gastnetz vom Firmennetz."
+        },
+        "uk": {
+          "text": "поділ на підмережі",
+          "plural": "поділи на підмережі",
+          "example": "Поділ на підмережі відокремлює гостьову мережу від корпоративної."
+        },
+        "en": {
+          "text": "subnet division; subnetting",
+          "plural": "subnet divisions",
+          "example": "Subnetting separates the guest network from the corporate network."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Subnetzfehler",
+          "article": "der",
+          "plural": "Subnetzfehler",
+          "example": "Ein Subnetzfehler blockierte die Verbindung zum Drucker."
+        },
+        "uk": {
+          "text": "помилка підмережі",
+          "plural": "помилки підмережі",
+          "example": "Помилка підмережі заблокувала з’єднання з принтером."
+        },
+        "en": {
+          "text": "subnet error",
+          "plural": "subnet errors",
+          "example": "A subnet error blocked the connection to the printer."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Subnetzüberwachung",
+          "article": "die",
+          "example": "Die Subnetzüberwachung erkennt ungewöhnlichen Datenverkehr frühzeitig.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "моніторинг підмережі",
+          "example": "Моніторинг підмережі завчасно виявляє незвичний трафік."
+        },
+        "en": {
+          "text": "subnet monitoring",
+          "example": "Subnet monitoring detects unusual traffic early."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Subnetzsegment",
+          "article": "das",
+          "plural": "Subnetzsegmente",
+          "example": "Jedes Subnetzsegment hat ein eigenes Gateway."
+        },
+        "uk": {
+          "text": "сегмент підмережі",
+          "plural": "сегменти підмережі",
+          "example": "Кожен сегмент підмережі має власний шлюз."
+        },
+        "en": {
+          "text": "subnet segment",
+          "plural": "subnet segments",
+          "example": "Each subnet segment has its own gateway."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Subnetzeinteilung",
+          "article": "die",
+          "plural": "Subnetzeinteilungen",
+          "example": "Eine sinnvolle Subnetzeinteilung erleichtert die Administration."
+        },
+        "uk": {
+          "text": "поділ підмереж",
+          "plural": "поділи підмереж",
+          "example": "Продуманий поділ підмереж полегшує адміністрування."
+        },
+        "en": {
+          "text": "subnetting; subnet partitioning",
+          "plural": "subnet partitionings",
+          "example": "Sensible subnet partitioning makes administration easier."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Subtrahierer",
+          "article": "der",
+          "plural": "Subtrahierer",
+          "example": "Ein Subtrahierer berechnet die Differenz zweier Binärzahlen."
+        },
+        "uk": {
+          "text": "віднімач",
+          "plural": "віднімачі",
+          "example": "Віднімач обчислює різницю двох двійкових чисел."
+        },
+        "en": {
+          "text": "subtractor",
+          "plural": "subtractors",
+          "example": "A subtractor computes the difference of two binary numbers."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Zuleitung",
+          "article": "die",
+          "plural": "Zuleitungen",
+          "example": "Die Zuleitung zum Herd muss separat abgesichert sein."
+        },
+        "uk": {
+          "text": "підвідний кабель / підвідна лінія",
+          "plural": "підвідні кабелі",
+          "example": "Підвідний кабель до плити має бути захищений окремим запобіжником."
+        },
+        "en": {
+          "text": "supply line / feed cable",
+          "plural": "supply lines",
+          "example": "The supply line to the stove must be fused separately."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Support",
+          "article": "der",
+          "example": "Bei technischen Problemen hilft Ihnen unser Support."
+        },
+        "uk": {
+          "text": "підтримка",
+          "example": "У разі технічних проблем вам допоможе наша підтримка."
+        },
+        "en": {
+          "text": "support",
+          "example": "In case of technical problems, our support team will help you."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Überspannungsschutz",
+          "example": "Die Steckerleiste bietet integrierten Überspannungsschutz.",
+          "article": "der"
+        },
+        "uk": {
+          "text": "захист від стрибків напруги",
+          "example": "Подовжувач має вбудований захист від стрибків напруги."
+        },
+        "en": {
+          "text": "surge suppression",
+          "example": "The power strip offers built-in surge suppression."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Schalter",
+          "article": "der",
+          "plural": "Schalter",
+          "example": "Drücken Sie den Schalter, um das Licht einzuschalten.",
+          "notes": "Variants include 'перемикач' and 'вимикач'; also verb 'wechseln'."
+        },
+        "uk": {
+          "text": "перемикач, вимикач",
+          "plural": "перемикачі",
+          "example": "Натисніть перемикач, щоб увімкнути світло."
+        },
+        "en": {
+          "text": "switch",
+          "plural": "switches",
+          "example": "Press the switch to turn on the light."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Schaltersperre",
+          "article": "die",
+          "plural": "Schaltersperren",
+          "example": "Die Schaltersperre verhindert ein versehentliches Einschalten."
+        },
+        "uk": {
+          "text": "блокування вимикача",
+          "plural": "блокування вимикачів",
+          "example": "Блокування вимикача запобігає випадковому ввімкненню."
+        },
+        "en": {
+          "text": "switch lock / lockout",
+          "plural": "switch locks",
+          "example": "The switch lock prevents accidental switching on."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Switchmatrix",
+          "article": "die",
+          "plural": "Switchmatrizen",
+          "example": "Die Switchmatrix verbindet die Ein- und Ausgänge."
+        },
+        "uk": {
+          "text": "матриця комутатора",
+          "plural": "матриці комутатора",
+          "example": "Матриця комутатора з’єднує входи та виходи."
+        },
+        "en": {
+          "text": "switch matrix",
+          "plural": "switch matrices",
+          "example": "The switch matrix connects the inputs and outputs."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Switching",
+          "article": "das",
+          "example": "Schnelles Switching reduziert die Latenz im Netzwerk.",
+          "notes": "Anglicism, uncountable."
+        },
+        "uk": {
+          "text": "комутація",
+          "example": "Швидка комутація зменшує затримку в мережі."
+        },
+        "en": {
+          "text": "switching",
+          "example": "Fast switching reduces latency in the network."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Schaltgerät",
+          "article": "das",
+          "plural": "Schaltgeräte",
+          "example": "Dieses Schaltgerät trennt den Stromkreis im Notfall sofort."
+        },
+        "uk": {
+          "text": "комутаційний пристрій",
+          "plural": "комутаційні пристрої",
+          "example": "Цей комутаційний пристрій миттєво розриває електричне коло в разі аварії."
+        },
+        "en": {
+          "text": "switching device",
+          "plural": "switching devices",
+          "example": "This switching device disconnects the circuit immediately in an emergency."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Schaltvorgang",
+          "article": "der",
+          "plural": "Schaltvorgänge",
+          "example": "Der gesamte Schaltvorgang dauert nur wenige Millisekunden."
+        },
+        "uk": {
+          "text": "процес перемикання / комутаційний процес",
+          "plural": "процеси перемикання",
+          "example": "Увесь процес перемикання триває лише кілька мілісекунд."
+        },
+        "en": {
+          "text": "switching operation",
+          "plural": "switching operations",
+          "example": "The entire switching operation takes only a few milliseconds."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Syntax",
+          "article": "die",
+          "example": "Die TypeScript-Syntax ist leicht lesbar."
+        },
+        "uk": {
+          "text": "синтаксис",
+          "example": "Перевірте синтаксис конфігураційного файлу."
+        },
+        "en": {
+          "text": "syntax",
+          "example": "The linter caught a syntax error on line 12."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Syslog-Server",
+          "example": "Alle Router senden ihre Meldungen an den Syslog-Server.",
+          "article": "der",
+          "plural": "Syslog-Server"
+        },
+        "uk": {
+          "text": "сервер журналів",
+          "example": "Усі маршрутизатори надсилають повідомлення на сервер журналів.",
+          "plural": "сервери журналів"
+        },
+        "en": {
+          "text": "syslog server",
+          "example": "All routers send their messages to the syslog server.",
+          "plural": "syslog servers"
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "System",
+          "article": "das",
+          "plural": "Systeme",
+          "example": "Das System läuft nach dem Update stabil."
+        },
+        "uk": {
+          "text": "система",
+          "plural": "системи",
+          "example": "Система працює стабільно після оновлення."
+        },
+        "en": {
+          "text": "system",
+          "plural": "systems",
+          "example": "The system runs stably after the update."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Systemhärtung",
+          "article": "die",
+          "plural": "Systemhärtungen",
+          "example": "Zur Systemhärtung werden unnötige Dienste deaktiviert."
+        },
+        "uk": {
+          "text": "загартування системи; підвищення захищеності системи",
+          "plural": "загартування систем",
+          "example": "Для підвищення захищеності системи непотрібні служби вимикають."
+        },
+        "en": {
+          "text": "system hardening",
+          "plural": "system hardenings",
+          "example": "For system hardening, unnecessary services are disabled."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Systemprotokoll",
+          "example": "Im Systemprotokoll stehen alle Fehlermeldungen.",
+          "article": "das",
+          "plural": "Systemprotokolle"
+        },
+        "uk": {
+          "text": "системний журнал",
+          "example": "У системному журналі записані всі повідомлення про помилки.",
+          "plural": "системні журнали"
+        },
+        "en": {
+          "text": "system log",
+          "example": "All error messages are recorded in the system log.",
+          "plural": "system logs"
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Tab",
+          "article": "der",
+          "example": "Öffnen Sie den Link in einem neuen Tab.",
+          "plural": "Tabs"
+        },
+        "uk": {
+          "text": "вкладка",
+          "example": "Відкрийте посилання в новій вкладці.",
+          "plural": "вкладки"
+        },
+        "en": {
+          "text": "tab",
+          "example": "Open the link in a new tab.",
+          "plural": "tabs"
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Tabellenentwurf",
+          "article": "der",
+          "plural": "Tabellenentwürfe",
+          "example": "Ein sauberer Tabellenentwurf vermeidet redundante Daten."
+        },
+        "uk": {
+          "text": "проєктування таблиці",
+          "plural": "проєкти таблиць",
+          "example": "Чисте проєктування таблиці дозволяє уникнути надлишкових даних."
+        },
+        "en": {
+          "text": "table design",
+          "plural": "table designs",
+          "example": "A clean table design avoids redundant data."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Tablet, Tablette",
+          "article": "das",
+          "plural": "Tablets",
+          "example": "Er liest die Nachrichten auf seinem Tablet.",
+          "notes": "'das Tablet' (device) vs 'die Tablette' (pill)."
+        },
+        "uk": {
+          "text": "планшет, таблетка",
+          "plural": "планшети",
+          "example": "Він читає новини на своєму планшеті."
+        },
+        "en": {
+          "text": "tablet",
+          "plural": "tablets",
+          "example": "He reads the news on his tablet."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Tag / markieren",
+          "article": "das",
+          "plural": "Tags",
+          "example": "Jedes Release bekommt ein eigenes Git-Tag.",
+          "notes": "Noun 'das Tag' (marker/label) or verb 'markieren / taggen'."
+        },
+        "uk": {
+          "text": "тег / позначати",
+          "plural": "теги",
+          "example": "Позначте версію релізу відповідним тегом."
+        },
+        "en": {
+          "text": "tag",
+          "plural": "tags",
+          "example": "Tag the commit when releasing version 1.0."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Bereinigung",
+          "article": "die",
+          "plural": "Bereinigungen",
+          "example": "Die Bereinigung löscht alle temporären Dateien nach dem Test.",
+          "notes": "Also 'Teardown' (das)."
+        },
+        "uk": {
+          "text": "очищення після тесту",
+          "example": "Очищення після тесту видаляє всі тимчасові файли."
+        },
+        "en": {
+          "text": "teardown",
+          "plural": "teardowns",
+          "example": "The teardown removes all temporary files after the test."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Technologie",
+          "example": "Diese neue Technologie spart viel Energie.",
+          "article": "die",
+          "plural": "Technologien"
+        },
+        "uk": {
+          "text": "технологія",
+          "example": "Ця технологія значно прискорює обробку даних.",
+          "plural": "технології"
+        },
+        "en": {
+          "text": "technology",
+          "example": "Artificial intelligence is a rapidly growing technology.",
+          "plural": "technologies"
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Vorlage",
+          "example": "Nutzen Sie diese Vorlage für Ihren nächsten Bericht.",
+          "article": "die",
+          "plural": "Vorlagen"
+        },
+        "uk": {
+          "text": "шаблон",
+          "example": "Використайте готовий шаблон для створення презентації.",
+          "plural": "шаблони"
+        },
+        "en": {
+          "text": "template",
+          "example": "Save this document as a template.",
+          "plural": "templates"
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Klemme",
+          "article": "die",
+          "plural": "Klemmen",
+          "example": "Schließen Sie das Kabel fest an der rechten Klemme an.",
+          "notes": "EN: clamp"
+        },
+        "uk": {
+          "text": "клема / затискач",
+          "plural": "клеми",
+          "example": "Надійно під’єднайте кабель до правої клеми."
+        },
+        "en": {
+          "text": "terminal / clamp",
+          "plural": "terminals / clamps",
+          "example": "Connect the cable firmly to the right terminal."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Terminal",
+          "article": "das",
+          "plural": "Terminals",
+          "example": "Führe die Tests direkt im Terminal aus."
+        },
+        "uk": {
+          "text": "термінал",
+          "plural": "термінали",
+          "example": "Відкрийте термінал і запустіть команду збірки."
+        },
+        "en": {
+          "text": "terminal",
+          "plural": "terminals",
+          "example": "Run npm test in your terminal."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Test",
+          "article": "der",
+          "plural": "Tests",
+          "example": "Alle Tests wurden erfolgreich bestanden.",
+          "notes": "Also verb 'testen' (тестувати)."
+        },
+        "uk": {
+          "text": "тест",
+          "plural": "тести",
+          "example": "Усі тести пройшли успішно."
+        },
+        "en": {
+          "text": "test",
+          "plural": "tests",
+          "example": "All tests passed successfully."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Messspitze",
+          "article": "die",
+          "plural": "Messspitzen",
+          "example": "Halten Sie die rote Messspitze an den Pluspol."
+        },
+        "uk": {
+          "text": "вимірювальний щуп",
+          "plural": "вимірювальні щупи",
+          "example": "Прикладіть червоний вимірювальний щуп до плюсового контакту."
+        },
+        "en": {
+          "text": "test probe",
+          "plural": "test probes",
+          "example": "Hold the red test probe against the positive terminal."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Testsuite",
+          "article": "die",
+          "plural": "Testsuiten",
+          "example": "Die gesamte Testsuite läuft in zwei Minuten durch."
+        },
+        "uk": {
+          "text": "набір тестів",
+          "plural": "набори тестів",
+          "example": "Увесь набір тестів виконується за дві хвилини."
+        },
+        "en": {
+          "text": "test suite",
+          "plural": "test suites",
+          "example": "The entire test suite finishes in two minutes."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Testbarkeit",
+          "article": "die",
+          "example": "Abhängigkeitsinjektion verbessert die Testbarkeit des Codes.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "тестованість",
+          "example": "Впровадження залежностей покращує тестованість коду."
+        },
+        "en": {
+          "text": "testability",
+          "example": "Dependency injection improves the testability of the code."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Prüfgerät",
+          "article": "das",
+          "plural": "Prüfgeräte",
+          "example": "Mit diesem Prüfgerät testen wir jede Steckdose."
+        },
+        "uk": {
+          "text": "тестовий прилад",
+          "plural": "тестові прилади",
+          "example": "Цим тестовим приладом ми перевіряємо кожну розетку."
+        },
+        "en": {
+          "text": "testing device",
+          "plural": "testing devices",
+          "example": "We test every socket with this testing device."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Prüfvorrichtung",
+          "article": "die",
+          "plural": "die Prüfvorrichtungen",
+          "example": "Mit der Prüfvorrichtung testen wir die Sicherheit des Geräts."
+        },
+        "uk": {
+          "text": "тестовий пристрій, випробувальний стенд",
+          "plural": "тестові пристрої",
+          "example": "За допомогою тестового пристрою ми перевіряємо безпеку приладу."
+        },
+        "en": {
+          "text": "testing device, test rig",
+          "plural": "testing devices",
+          "example": "We test the safety of the device with the testing rig."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Thick Provisioning",
+          "example": "Beim Thick Provisioning wird der volle Speicher sofort reserviert.",
+          "article": "das"
+        },
+        "uk": {
+          "text": "товсте виділення",
+          "example": "При товстому виділенні весь обсяг сховища резервується одразу."
+        },
+        "en": {
+          "text": "thick provisioning",
+          "example": "With thick provisioning, the full storage space is reserved immediately."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Thin Provisioning",
+          "example": "Thin Provisioning weist Speicherplatz erst bei Bedarf zu.",
+          "article": "das"
+        },
+        "uk": {
+          "text": "тонке виділення",
+          "example": "Тонке виділення надає місце у сховищі лише за потреби."
+        },
+        "en": {
+          "text": "thin provisioning",
+          "example": "Thin provisioning allocates storage space only as needed."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Durchsatz",
+          "article": "der",
+          "plural": "Durchsätze",
+          "example": "Der Durchsatz des Netzwerks wurde verdoppelt."
+        },
+        "uk": {
+          "text": "пропускна здатність",
+          "plural": "пропускні здатності",
+          "example": "Пропускну здатність мережі подвоїли."
+        },
+        "en": {
+          "text": "throughput",
+          "plural": "throughputs",
+          "example": "The network throughput was doubled."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Durchsatzrate",
+          "article": "die",
+          "plural": "Durchsatzraten",
+          "example": "Die Durchsatzrate wird in Megabit pro Sekunde gemessen."
+        },
+        "uk": {
+          "text": "пропускна здатність",
+          "plural": "пропускні здатності",
+          "example": "Пропускну здатність вимірюють у мегабітах за секунду."
+        },
+        "en": {
+          "text": "throughput rate",
+          "plural": "throughput rates",
+          "example": "The throughput rate is measured in megabits per second."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Ticketzuweisung",
+          "article": "die",
+          "plural": "Ticketzuweisungen",
+          "example": "Die automatische Ticketzuweisung spart Zeit im Support."
+        },
+        "uk": {
+          "text": "призначення заявки",
+          "plural": "призначення заявок",
+          "example": "Автоматичне призначення заявок заощаджує час у підтримці."
+        },
+        "en": {
+          "text": "ticket assignment",
+          "plural": "ticket assignments",
+          "example": "Automatic ticket assignment saves time in support."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Tilde",
+          "article": "die",
+          "plural": "Tilden",
+          "example": "Die Tilde steht oft für das Home-Verzeichnis."
+        },
+        "uk": {
+          "text": "тильда",
+          "plural": "тильди",
+          "example": "Символ тильди позначає домашній каталог."
+        },
+        "en": {
+          "text": "tilde",
+          "plural": "tildes",
+          "example": "The tilde expands to your home directory."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Zeitüberschreitung",
+          "article": "die",
+          "plural": "Zeitüberschreitungen",
+          "example": "Die Anfrage brach wegen Zeitüberschreitung ab.",
+          "notes": "Variants also list 'час очікування вичерпано'."
+        },
+        "uk": {
+          "text": "тайм-аут",
+          "plural": "тайм-аути",
+          "example": "Запит завершився через тайм-аут."
+        },
+        "en": {
+          "text": "timeout",
+          "plural": "timeouts",
+          "example": "The request failed due to a timeout."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Zeichen / Token",
+          "article": "das",
+          "plural": "Token",
+          "example": "Der Server prüft das Sicherheits-Token.",
+          "notes": "Variant in source: 'токен'."
+        },
+        "uk": {
+          "text": "знак / символ",
+          "plural": "знаки / токени",
+          "example": "Сервер перевіряє токен безпеки."
+        },
+        "en": {
+          "text": "token",
+          "plural": "tokens",
+          "example": "The server verifies the security token."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Symbolleiste",
+          "article": "die",
+          "plural": "Symbolleisten",
+          "example": "Das Speichern-Symbol befindet sich in der Symbolleiste."
+        },
+        "uk": {
+          "text": "панель інструментів",
+          "plural": "панелі інструментів",
+          "example": "Значок збереження розташований на панелі інструментів."
+        },
+        "en": {
+          "text": "toolbar",
+          "plural": "toolbars",
+          "example": "The save icon is located on the toolbar."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Topologie",
+          "article": "die",
+          "plural": "Topologien",
+          "example": "Wir besprechen heute die Netzwerk-Topologie."
+        },
+        "uk": {
+          "text": "топологія",
+          "plural": "топології",
+          "example": "Сьогодні ми обговорюємо топологію мережі."
+        },
+        "en": {
+          "text": "topology",
+          "plural": "topologies",
+          "example": "Today we are discussing network topology."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Tracking-Tool",
+          "example": "Welches Tracking-Tool nutzt ihr für eure Aufgaben?",
+          "article": "das",
+          "plural": "Tracking-Tools"
+        },
+        "uk": {
+          "text": "інструмент відстеження",
+          "example": "Який інструмент відстеження ви використовуєте для своїх завдань?",
+          "plural": "інструменти відстеження"
+        },
+        "en": {
+          "text": "tracking tool",
+          "example": "Which tracking tool do you use for your tasks?",
+          "plural": "tracking tools"
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Übertragungsgerät",
+          "article": "das",
+          "plural": "Übertragungsgeräte",
+          "example": "Das Übertragungsgerät sendet die Messwerte direkt ins Netz.",
+          "notes": "Compound noun: Übertragung + Gerät."
+        },
+        "uk": {
+          "text": "передавальний пристрій",
+          "plural": "передавальні пристрої",
+          "example": "Передавальний пристрій надсилає виміряні дані безпосередньо в мережу."
+        },
+        "en": {
+          "text": "transmission device",
+          "plural": "transmission devices",
+          "example": "The transmission device sends the measured values directly to the network."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Übertragungsdauer",
+          "article": "die",
+          "plural": "Übertragungsdauern",
+          "example": "Die Übertragungsdauer hängt von der Bandbreite ab."
+        },
+        "uk": {
+          "text": "тривалість передачі",
+          "example": "Тривалість передачі залежить від пропускної здатності."
+        },
+        "en": {
+          "text": "transmission duration",
+          "example": "The transmission duration depends on the bandwidth."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Übertragungsrate",
+          "article": "die",
+          "plural": "Übertragungsraten",
+          "example": "Die maximale Übertragungsrate beträgt ein Gigabit pro Sekunde."
+        },
+        "uk": {
+          "text": "швидкість передачі даних",
+          "plural": "швидкості передачі даних",
+          "example": "Максимальна швидкість передачі даних становить один гігабіт на секунду."
+        },
+        "en": {
+          "text": "transmission rate, transfer rate",
+          "plural": "transmission rates",
+          "example": "The maximum transfer rate is one gigabit per second."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Verseilung",
+          "article": "die",
+          "plural": "Verseilungen",
+          "example": "Die Verseilung schützt das Kabel vor Störungen."
+        },
+        "uk": {
+          "text": "скрутка (кабелів)",
+          "plural": "скрутки",
+          "example": "Скрутка захищає кабель від перешкод."
+        },
+        "en": {
+          "text": "twisting, stranding (of cables)",
+          "plural": "twistings",
+          "example": "The twisting protects the cable from interference."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Zweierkomplement",
+          "article": "das",
+          "plural": "Zweierkomplemente",
+          "example": "Negative Zahlen werden oft im Zweierkomplement dargestellt."
+        },
+        "uk": {
+          "text": "додатковий код",
+          "plural": "додаткові коди",
+          "example": "Від’ємні числа часто подають у додатковому коді."
+        },
+        "en": {
+          "text": "two's complement",
+          "plural": "two's complements",
+          "example": "Negative numbers are often represented in two's complement."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Typ, tippen",
+          "article": "der",
+          "plural": "Typen",
+          "example": "Welcher Dateityp wird hier unterstützt?",
+          "notes": "Noun 'der Typ' (type/kind) or verb 'tippen' (to type on a keyboard)."
+        },
+        "uk": {
+          "text": "тип, друкувати",
+          "plural": "типи",
+          "example": "Який тип файлу тут підтримується?"
+        },
+        "en": {
+          "text": "type",
+          "plural": "types",
+          "example": "What file type is supported here?"
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "TypeScript",
+          "article": "das",
+          "example": "TypeScript hilft dabei, Typfehler früh zu finden."
+        },
+        "uk": {
+          "text": "TypeScript",
+          "example": "TypeScript допомагає виявляти помилки типізації заздалегідь."
+        },
+        "en": {
+          "text": "TypeScript",
+          "example": "TypeScript helps catch type errors early."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Unterstrich",
+          "article": "der",
+          "plural": "Unterstriche",
+          "example": "Dateinamen trennen wir oft mit einem Unterstrich."
+        },
+        "uk": {
+          "text": "нижнє підкреслення",
+          "plural": "нижні підкреслення",
+          "example": "Використовуйте нижнє підкреслення в іменах констант."
+        },
+        "en": {
+          "text": "underscore",
+          "plural": "underscores",
+          "example": "Snake case separates words with underscores."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Unicast",
+          "article": "der",
+          "plural": "Unicasts",
+          "example": "Beim Unicast werden Daten an genau einen Empfänger gesendet."
+        },
+        "uk": {
+          "text": "одноадресна передача",
+          "plural": "одноадресні передачі",
+          "example": "Під час одноадресної передачі дані надсилаються рівно одному отримувачу."
+        },
+        "en": {
+          "text": "unicast",
+          "plural": "unicasts",
+          "example": "In unicast, data is sent to exactly one recipient."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Aktualisierung",
+          "article": "die",
+          "plural": "Aktualisierungen",
+          "example": "Nach der Aktualisierung läuft die App viel schneller.",
+          "notes": "Variant also includes verb 'оновлювати' (aktualisieren)"
+        },
+        "uk": {
+          "text": "оновлення",
+          "example": "Після оновлення застосунок працює значно швидше."
+        },
+        "en": {
+          "text": "update",
+          "plural": "updates",
+          "example": "After the update, the app runs much faster."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Upload",
+          "article": "der",
+          "plural": "Uploads",
+          "example": "Der Upload großer Dateien braucht Zeit."
+        },
+        "uk": {
+          "text": "вивантаження, передача",
+          "plural": "передачі",
+          "example": "Передача великих файлів потребує часу."
+        },
+        "en": {
+          "text": "upload",
+          "plural": "uploads",
+          "example": "Uploading large files takes time."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "USV-Schutzbedarfsanalyse",
+          "article": "die",
+          "plural": "USV-Schutzbedarfsanalysen",
+          "example": "Die USV-Schutzbedarfsanalyse bestimmt die nötige Notstromkapazität.",
+          "notes": "Normalized spelling and casing from 'USV. SCHUTZ BEDARF ANALöse' (USV = uninterruptible power supply)."
+        },
+        "uk": {
+          "text": "аналіз потреби в захисті ДБЖ",
+          "plural": "аналізи потреби в захисті ДБЖ",
+          "example": "Аналіз потреби в захисті ДБЖ визначає необхідну потужність резервного живлення."
+        },
+        "en": {
+          "text": "UPS protection needs analysis",
+          "plural": "UPS protection needs analyses",
+          "example": "The UPS protection needs analysis determines the required backup power capacity."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Bedienungsfreundlichkeit",
+          "article": "die",
+          "example": "Die Bedienungsfreundlichkeit der App wurde gelobt."
+        },
+        "uk": {
+          "text": "зручність використання",
+          "example": "Зручність використання застосунку отримала схвальні відгуки."
+        },
+        "en": {
+          "text": "usability, user-friendliness",
+          "example": "The usability of the app was praised."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Usability",
+          "article": "die",
+          "example": "Gute Usability sorgt für zufriedene Anwender.",
+          "notes": "Anglicism, uncountable."
+        },
+        "uk": {
+          "text": "зручність використання",
+          "example": "Добра зручність використання забезпечує задоволення користувачів."
+        },
+        "en": {
+          "text": "usability",
+          "example": "Good usability ensures satisfied users."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Bedienbarkeitstest",
+          "article": "der",
+          "plural": "Bedienbarkeitstests",
+          "example": "Im Bedienbarkeitstest prüfen echte Nutzer die Software."
+        },
+        "uk": {
+          "text": "тестування зручності використання",
+          "plural": "тестування зручності використання",
+          "example": "Під час тестування зручності використання реальні користувачі перевіряють програму."
+        },
+        "en": {
+          "text": "usability test",
+          "plural": "usability tests",
+          "example": "In the usability test, real users check the software."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Anwendungsfall",
+          "article": "der",
+          "plural": "Anwendungsfälle",
+          "example": "Wir testen jeden Anwendungsfall einzeln."
+        },
+        "uk": {
+          "text": "сценарій використання",
+          "plural": "сценарії використання",
+          "example": "Ми тестуємо кожен сценарій використання окремо."
+        },
+        "en": {
+          "text": "use case",
+          "plural": "use cases",
+          "example": "We test each use case individually."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Anwender",
+          "article": "der",
+          "plural": "Anwender",
+          "example": "Die Oberfläche ist für den Anwender leicht verständlich.",
+          "notes": "Also: Benutzer / Nutzer"
+        },
+        "uk": {
+          "text": "користувач",
+          "plural": "користувачі",
+          "example": "Інтерфейс легко зрозумілий для користувача."
+        },
+        "en": {
+          "text": "user",
+          "plural": "users",
+          "example": "The interface is easy to understand for the user."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Benutzerrecht",
+          "article": "das",
+          "plural": "Benutzerrechte",
+          "example": "Jeder Mitarbeiter erhält nur die nötigen Benutzerrechte.",
+          "notes": "Normalized from plural 'Benutzerrechte' in source."
+        },
+        "uk": {
+          "text": "право користувача",
+          "plural": "права користувачів",
+          "example": "Кожен працівник отримує лише необхідні права користувача."
+        },
+        "en": {
+          "text": "user right, user permission",
+          "plural": "user rights",
+          "example": "Each employee receives only the necessary user permissions."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Benutzername",
+          "article": "der",
+          "plural": "Benutzernamen",
+          "example": "Bitte geben Sie Ihren Benutzernamen und Ihr Passwort ein."
+        },
+        "uk": {
+          "text": "ім'я користувача",
+          "plural": "імена користувачів",
+          "example": "Будь ласка, введіть своє ім'я користувача та пароль."
+        },
+        "en": {
+          "text": "username",
+          "plural": "usernames",
+          "example": "Weak masculine noun (genitive: des Benutzernamens)."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Hilfsprogramm",
+          "article": "das",
+          "plural": "Hilfsprogramme",
+          "example": "Dieses Hilfsprogramm bereinigt temporäre Dateien.",
+          "notes": "Also 'Versorgungsunternehmen' (комунальна послуга)."
+        },
+        "uk": {
+          "text": "утиліта",
+          "plural": "утиліти",
+          "example": "Ця утиліта очищає тимчасові файли."
+        },
+        "en": {
+          "text": "utility",
+          "plural": "utilities",
+          "example": "This utility cleans up temporary files."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Hilfsprogramme",
+          "article": "die",
+          "example": "Alle kleinen Hilfsprogramme liegen im Ordner utils.",
+          "notes": "Common programming abbreviation for utilities."
+        },
+        "uk": {
+          "text": "утиліти",
+          "example": "Усі невеликі утиліти лежать у теці utils."
+        },
+        "en": {
+          "text": "utils",
+          "example": "All small utils are located in the utils folder."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Varchar",
+          "article": "das",
+          "example": "Für Namen verwenden wir den Datentyp Varchar.",
+          "notes": "SQL variable-length character data type."
+        },
+        "uk": {
+          "text": "рядковий тип даних (Varchar)",
+          "example": "Для імен ми використовуємо тип даних Varchar."
+        },
+        "en": {
+          "text": "varchar",
+          "example": "For names, we use the varchar data type."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Variable",
+          "article": "die",
+          "plural": "Variablen",
+          "example": "Deklariere die Variable mit const oder let."
+        },
+        "uk": {
+          "text": "змінна",
+          "plural": "змінні",
+          "example": "Надайте змінній зрозуміле ім'я."
+        },
+        "en": {
+          "text": "variable",
+          "plural": "variables",
+          "example": "Environment variables store configuration values."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Version",
+          "article": "die",
+          "plural": "Versionen",
+          "example": "Bitte installiere die neueste Version."
+        },
+        "uk": {
+          "text": "версія",
+          "plural": "версії",
+          "example": "Будь ласка, встанови найновішу версію."
+        },
+        "en": {
+          "text": "version",
+          "plural": "versions",
+          "example": "Please install the latest version."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Video",
+          "article": "das",
+          "plural": "Videos",
+          "example": "Ich schaue mir ein kurzes Video an."
+        },
+        "uk": {
+          "text": "відео",
+          "example": "Я дивлюся коротке відео."
+        },
+        "en": {
+          "text": "video",
+          "plural": "videos",
+          "example": "I am watching a short video."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Videobewertungssystem",
+          "article": "das",
+          "plural": "Videobewertungssysteme",
+          "example": "Das neue Videobewertungssystem hilft bei der Qualitätskontrolle."
+        },
+        "uk": {
+          "text": "система оцінювання відео",
+          "plural": "системи оцінювання відео",
+          "example": "Нова система оцінювання відео допомагає в контролі якості."
+        },
+        "en": {
+          "text": "video evaluation system",
+          "plural": "video evaluation systems",
+          "example": "The new video evaluation system helps with quality control."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Virtualisierung",
+          "article": "die",
+          "example": "Server-Virtualisierung spart Hardwarekosten."
+        },
+        "uk": {
+          "text": "віртуалізація",
+          "example": "Віртуалізація серверів заощаджує витрати на обладнання."
+        },
+        "en": {
+          "text": "virtualization",
+          "example": "Server virtualization saves hardware costs."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Virenschutz",
+          "article": "der",
+          "example": "Aktiver Virenschutz ist auf jedem Arbeitsrechner installiert."
+        },
+        "uk": {
+          "text": "антивірусний захист",
+          "example": "Активний антивірусний захист встановлений на кожному робочому комп’ютері."
+        },
+        "en": {
+          "text": "virus protection, antivirus",
+          "example": "Active virus protection is installed on every work computer."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Sichtbarkeit",
+          "article": "die",
+          "example": "Das Schlüsselwort private begrenzt die Sichtbarkeit einer Variable.",
+          "notes": "Uncountable. | Also: Sichtbarkeit / Sichtweite"
+        },
+        "uk": {
+          "text": "видимість",
+          "example": "Ключове слово private обмежує видимість змінної."
+        },
+        "en": {
+          "text": "visibility",
+          "example": "The keyword private limits the visibility of a variable."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Visualisierer",
+          "article": "der",
+          "plural": "Visualisierer",
+          "example": "Der Visualisierer gestaltet klare Grafiken für das Projekt."
+        },
+        "uk": {
+          "text": "візуаліст",
+          "plural": "візуалісти",
+          "example": "Візуаліст створив чіткі діаграми для презентації."
+        },
+        "en": {
+          "text": "visualist",
+          "plural": "visualists",
+          "example": "The visualist created clear diagrams for the presentation."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Spannung",
+          "article": "die",
+          "plural": "Spannungen",
+          "example": "Vor der Reparatur muss die Spannung abgeschaltet werden.",
+          "notes": "Merged duplicates: voltage; tension (напруга) | EN: tension | Variant translations: 'напруга', 'напруження'."
+        },
+        "uk": {
+          "text": "напруга",
+          "plural": "напруги",
+          "example": "Перед ремонтом необхідно вимкнути напругу."
+        },
+        "en": {
+          "text": "voltage, tension",
+          "plural": "voltages, tensions",
+          "example": "Before repairing, the voltage must be switched off."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Spannung (V)",
+          "article": "die",
+          "plural": "die Spannungen",
+          "example": "Die Spannung (V) an der Steckdose beträgt 230 Volt."
+        },
+        "uk": {
+          "text": "напруга (В)",
+          "plural": "напруги",
+          "example": "Напруга (В) у розетці становить 230 вольт."
+        },
+        "en": {
+          "text": "voltage (V)",
+          "plural": "voltages",
+          "example": "The voltage (V) at the socket is 230 volts."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Spannungslage",
+          "article": "die",
+          "plural": "Spannungslagen",
+          "example": "Das System überwacht permanent die aktuelle Spannungslage im Netz."
+        },
+        "uk": {
+          "text": "стан напруги",
+          "plural": "стани напруги",
+          "example": "Система постійно контролює поточний стан напруги в мережі."
+        },
+        "en": {
+          "text": "voltage condition / voltage state",
+          "plural": "voltage conditions",
+          "example": "The system permanently monitors the current voltage condition in the grid."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Spannungsabfall",
+          "article": "der",
+          "plural": "Spannungsabfälle",
+          "example": "Ein plötzlicher Spannungsabfall löste den Alarm aus."
+        },
+        "uk": {
+          "text": "падіння напруги",
+          "plural": "падіння напруги",
+          "example": "Раптове падіння напруги спричинило сигнал тривоги."
+        },
+        "en": {
+          "text": "voltage drop",
+          "plural": "voltage drops",
+          "example": "A sudden voltage drop triggered the alarm."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Spannungsanzeige",
+          "article": "die",
+          "plural": "Spannungsanzeigen",
+          "example": "Die grüne Spannungsanzeige leuchtet, sobald Strom anliegt."
+        },
+        "uk": {
+          "text": "індикатор напруги",
+          "plural": "індикатори напруги",
+          "example": "Зелений індикатор напруги світиться, щойно подається струм."
+        },
+        "en": {
+          "text": "voltage indicator",
+          "plural": "voltage indicators",
+          "example": "The green voltage indicator lights up as soon as power is applied."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Spannungseintrag",
+          "article": "der",
+          "plural": "Spannungseinträge",
+          "example": "Ein ungewollter Spannungseintrag kann die Elektronik beschädigen."
+        },
+        "uk": {
+          "text": "подача напруги",
+          "plural": "подачі напруги",
+          "example": "Небажана подача напруги може пошкодити електроніку."
+        },
+        "en": {
+          "text": "voltage input / voltage injection",
+          "plural": "voltage inputs",
+          "example": "An unintended voltage input can damage the electronics."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Spannungsebene",
+          "article": "die",
+          "plural": "Spannungsebenen",
+          "example": "Stromnetze sind in verschiedene Spannungsebenen unterteilt."
+        },
+        "uk": {
+          "text": "рівень напруги",
+          "plural": "рівні напруги",
+          "example": "Електромережі поділяються на різні рівні напруги."
+        },
+        "en": {
+          "text": "voltage level",
+          "plural": "voltage levels",
+          "example": "Power grids are divided into different voltage levels."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Spannungsbereich",
+          "article": "der",
+          "plural": "die Spannungsbereiche",
+          "example": "Das Messgerät deckt einen großen Spannungsbereich ab."
+        },
+        "uk": {
+          "text": "діапазон напруги",
+          "plural": "діапазони напруги",
+          "example": "Вимірювальний прилад охоплює великий діапазон напруги."
+        },
+        "en": {
+          "text": "voltage range",
+          "plural": "voltage ranges",
+          "example": "The measuring device covers a wide voltage range."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Spannungsregelung",
+          "article": "die",
+          "plural": "Spannungsregelungen",
+          "example": "Die Spannungsregelung schützt das System vor Schwankungen."
+        },
+        "uk": {
+          "text": "регулювання напруги",
+          "plural": "регулювання напруги",
+          "example": "Регулювання напруги захищає систему від коливань."
+        },
+        "en": {
+          "text": "voltage regulation",
+          "plural": "voltage regulations",
+          "example": "Voltage regulation protects the system from fluctuations."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Spannungsspitze",
+          "article": "die",
+          "plural": "Spannungsspitzen",
+          "example": "Ein Überspannungsschutz filtert kurze Spannungsspitzen heraus.",
+          "notes": "Merged duplicates: voltage spike, voltage peak (пікова напруга, стрибок напруги)"
+        },
+        "uk": {
+          "text": "пік напруги / пікове значення",
+          "plural": "піки напруги",
+          "example": "Захист від перенапруги відфільтровує короткі піки напруги."
+        },
+        "en": {
+          "text": "voltage spike / voltage peak",
+          "plural": "voltage spikes",
+          "example": "A surge protector filters out short voltage spikes."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Spannungskonstanz",
+          "article": "die",
+          "example": "Spannungskonstanz ist für empfindliche Geräte wichtig.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "стабільність напруги",
+          "example": "Стабільність напруги важлива для чутливих приладів."
+        },
+        "en": {
+          "text": "voltage stability",
+          "example": "Voltage stability is important for sensitive devices."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Umspannung",
+          "article": "die",
+          "plural": "Umspannungen",
+          "example": "Im Umspannwerk erfolgt die Umspannung auf eine niedrigere Ebene."
+        },
+        "uk": {
+          "text": "перетворення напруги / трансформація напруги",
+          "example": "На підстанції відбувається трансформація напруги на нижчий рівень."
+        },
+        "en": {
+          "text": "voltage transformation",
+          "example": "At the substation, voltage transformation to a lower level takes place."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Vue",
+          "article": "das",
+          "example": "Wir verwenden Vue für die Benutzeroberfläche.",
+          "notes": "JavaScript frontend framework (Vue.js)."
+        },
+        "uk": {
+          "text": "Vue",
+          "example": "Ми використовуємо Vue для створення інтерфейсу."
+        },
+        "en": {
+          "text": "Vue",
+          "example": "We use Vue to build the user interface."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Data-Warehouse",
+          "article": "das",
+          "plural": "Data-Warehouses",
+          "example": "Alle Verkaufsdaten fließen in das zentrale Data-Warehouse.",
+          "notes": "In logistics/retail 'Lagerhaus' (das); variants list 'сховище даних' and 'склад'."
+        },
+        "uk": {
+          "text": "сховище даних / склад",
+          "plural": "сховища даних",
+          "example": "Усі дані про продажі потрапляють до центрального сховища даних."
+        },
+        "en": {
+          "text": "warehouse",
+          "plural": "warehouses",
+          "example": "All sales data flows into the central data warehouse."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Netz, Web",
+          "article": "das",
+          "plural": "Netze",
+          "example": "Man findet fast jede Information im Web."
+        },
+        "uk": {
+          "text": "мережа, веб",
+          "plural": "мережі",
+          "example": "У мережі можна знайти майже будь-яку інформацію."
+        },
+        "en": {
+          "text": "web",
+          "plural": "webs",
+          "example": "You can find almost any information on the web."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "Webauftritt",
+          "article": "der",
+          "plural": "Webauftritte",
+          "example": "Unser Unternehmen plant einen neuen Webauftritt."
+        },
+        "uk": {
+          "text": "вебсайт, вебпредставництво",
+          "plural": "вебсайти",
+          "example": "Наша компанія планує новий вебсайт."
+        },
+        "en": {
+          "text": "web presence, website",
+          "plural": "web presences",
+          "example": "Our company is planning a new web presence."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Website / Webseite",
+          "article": "die",
+          "plural": "Websites",
+          "example": "Unsere neue Website ist jetzt online."
+        },
+        "uk": {
+          "text": "вебсайт",
+          "plural": "вебсайти",
+          "example": "Наш новий вебсайт уже онлайн."
+        },
+        "en": {
+          "text": "website",
+          "plural": "websites",
+          "example": "Our new website is now online."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Workaround",
+          "article": "der",
+          "plural": "Workarounds",
+          "example": "Bis zum Patch nutzen wir einen einfachen Workaround.",
+          "notes": "Also 'Behelfslösung' or 'Umgehungslösung'."
+        },
+        "uk": {
+          "text": "обхідний шлях",
+          "plural": "обхідні шляхи",
+          "example": "До виходу патча ми використовуємо простий обхідний шлях."
+        },
+        "en": {
+          "text": "workaround",
+          "plural": "workarounds",
+          "example": "Until the patch arrives, we are using a simple workaround."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Arbeitsbereich",
+          "example": "Jedes Projekt hat einen eigenen Arbeitsbereich.",
+          "article": "der",
+          "plural": "Arbeitsbereiche"
+        },
+        "uk": {
+          "text": "робочий простір",
+          "example": "Кожен проєкт має власний робочий простір.",
+          "plural": "робочі простори"
+        },
+        "en": {
+          "text": "workspace",
+          "example": "Each project has its own workspace.",
+          "plural": "workspaces"
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Hülle",
+          "article": "die",
+          "plural": "Hüllen",
+          "example": "Der Schokoriegel ist in einer bunten Hülle verpackt.",
+          "notes": "In software also 'Wrapper' (обгортка)."
+        },
+        "uk": {
+          "text": "обгортка",
+          "plural": "обгортки",
+          "example": "Шоколадний батончик загорнутий у яскраву обгортку."
+        },
+        "en": {
+          "text": "wrapper",
+          "plural": "wrappers",
+          "example": "The chocolate bar is packed in a colorful wrapper."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "Schreibrate",
+          "article": "die",
+          "plural": "Schreibraten",
+          "example": "Die Schreibrate sinkt bei großen Dateien kaum."
+        },
+        "uk": {
+          "text": "швидкість запису",
+          "plural": "швидкості запису",
+          "example": "Швидкість запису майже не падає для великих файлів."
+        },
+        "en": {
+          "text": "write speed; write rate",
+          "plural": "write rates",
+          "example": "The write rate barely drops for large files."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "authentifizieren",
+          "example": "Der Nutzer muss sich zuerst authentifizieren."
+        },
+        "uk": {
+          "text": "автентифікувати",
+          "example": "Система автентифікує користувача за токеном."
+        },
+        "en": {
+          "text": "authenticate",
+          "example": "Authenticate the user before loading private data."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "autorisieren",
+          "example": "Der Server prüft, ob der Nutzer autorisiert ist."
+        },
+        "uk": {
+          "text": "авторизувати",
+          "example": "Перевірте, чи авторизований користувач для цієї дії."
+        },
+        "en": {
+          "text": "authorize",
+          "example": "Authorize access based on user roles."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "geschweifte Klammern",
+          "example": "Codeblöcke stehen in geschweiften Klammern.",
+          "notes": "Plural of 'brace'; German singular 'die geschweifte Klammer'."
+        },
+        "uk": {
+          "text": "фігурні дужки",
+          "example": "Тіло функції обмежене фігурними дужками."
+        },
+        "en": {
+          "text": "braces",
+          "example": "Curly braces define an object literal."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "eckige Klammern",
+          "example": "Arrays werden mit eckigen Klammern geschrieben.",
+          "notes": "Plural of 'bracket'; German singular 'die eckige Klammer'."
+        },
+        "uk": {
+          "text": "квадратні дужки",
+          "example": "Елементи масиву записують у квадратних дужках."
+        },
+        "en": {
+          "text": "brackets",
+          "example": "Access array items using square brackets."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "committen",
+          "example": "Vergiss nicht, deine Änderungen in Git zu committen.",
+          "notes": "Also means 'to commit (a crime/oneself)' (begehen / sich verpflichten)."
+        },
+        "uk": {
+          "text": "фіксувати",
+          "example": "Не забудь зафіксувати свої зміни в Git."
+        },
+        "en": {
+          "text": "commit",
+          "example": "Do not forget to commit your changes in Git."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "kompilieren",
+          "example": "Der Compiler muss den Code zuerst kompilieren.",
+          "notes": "From input 'compile / compiles'. Also zusammenstellen (data/reports)."
+        },
+        "uk": {
+          "text": "збирати",
+          "example": "Ми повинні зібрати всі дані для річного звіту."
+        },
+        "en": {
+          "text": "compile",
+          "example": "We need to compile the data for the report."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "komprimieren",
+          "example": "Der Server komprimiert die Dateien mit Gzip."
+        },
+        "uk": {
+          "text": "стискати",
+          "example": "Стискайте статичні ресурси для швидшого завантаження."
+        },
+        "en": {
+          "text": "compress",
+          "example": "Compress assets during the production build."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "verketten / zusammenfügen",
+          "example": "Du kannst zwei Strings mit einem Pluszeichen verketten."
+        },
+        "uk": {
+          "text": "з'єднувати / конкатенувати",
+          "example": "Ми з'єднали два рядки в один заголовок."
+        },
+        "en": {
+          "text": "concatenate",
+          "example": "Concatenate the first and last name strings."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "verbunden",
+          "example": "Der Drucker ist jetzt mit dem WLAN verbunden.",
+          "notes": "EN: associated | Variant also includes 'асоційований' (assoziiert)"
+        },
+        "uk": {
+          "text": "пов’язаний, підключений",
+          "example": "Принтер тепер підключений до Wi-Fi."
+        },
+        "en": {
+          "text": "connected",
+          "example": "The printer is now connected to Wi-Fi."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "entprellen / verzögern",
+          "example": "Das Suchfeld wird um 300 ms entprellt."
+        },
+        "uk": {
+          "text": "відкладати виконання / дебаунсити",
+          "example": "Застосуйте дебаунс до поля пошуку."
+        },
+        "en": {
+          "text": "debounce",
+          "example": "Debounce search input before filtering the list."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "debuggen / Fehler beheben",
+          "example": "Mit Breakpoints lässt sich der Code leichter debuggen."
+        },
+        "uk": {
+          "text": "дебажити / налагоджувати",
+          "example": "Використовуйте DevTools, щоб дебажити стан компонента."
+        },
+        "en": {
+          "text": "debug",
+          "example": "Add unit tests to debug the edge case."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "deklarieren",
+          "example": "Deklariere alle Typen sauber in einer Datei."
+        },
+        "uk": {
+          "text": "оголошувати",
+          "example": "Оголосіть інтерфейс перед його використанням."
+        },
+        "en": {
+          "text": "declare",
+          "example": "Declare constants at the top of the module."
+        }
+      }
+    }
+  ]
+}

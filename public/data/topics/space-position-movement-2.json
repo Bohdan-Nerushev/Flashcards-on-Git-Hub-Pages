@@ -1,0 +1,2037 @@
+{
+  "schemaVersion": 1,
+  "id": "space-position-movement-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "beiseite",
+          "example": "Er legte das Buch beiseite und hörte zu.",
+          "notes": "Variants include 'осторонь' and 'убік'."
+        },
+        "uk": {
+          "text": "осторонь, убік",
+          "example": "Він відклав книжку вбік і почав слухати."
+        },
+        "en": {
+          "text": "aside",
+          "example": "He put the book aside and listened."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "weg / fort",
+          "example": "Der Bahnhof ist nicht weit weg."
+        },
+        "uk": {
+          "text": "геть / подалі",
+          "example": "Вокзал недалеко звідси."
+        },
+        "en": {
+          "text": "away",
+          "example": "The station is not far away."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "hinter",
+          "example": "Der Parkplatz liegt hinter dem Gebäude."
+        },
+        "uk": {
+          "text": "позаду / за",
+          "example": "Парковка розташована за будівлею."
+        },
+        "en": {
+          "text": "behind",
+          "example": "The parking lot is behind the building."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "jenseits",
+          "example": "Das Dorf liegt jenseits des Flusses."
+        },
+        "uk": {
+          "text": "за межами",
+          "example": "Село розташоване за межами річки."
+        },
+        "en": {
+          "text": "beyond",
+          "example": "The village lies beyond the river."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "zentral",
+          "example": "Das Hotel liegt sehr zentral in der Nähe des Bahnhofs."
+        },
+        "uk": {
+          "text": "центральний",
+          "example": "Готель має дуже центральне розташування поблизу вокзалу."
+        },
+        "en": {
+          "text": "central",
+          "example": "The hotel has a very central location near the station."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "tief",
+          "example": "Der See ist an dieser Stelle tief."
+        },
+        "uk": {
+          "text": "глибокий",
+          "example": "Озеро в цьому місці глибоке."
+        },
+        "en": {
+          "text": "deep",
+          "example": "The lake is deep at this spot."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "direkt",
+          "example": "Der Zug fährt direkt zum Hauptbahnhof.",
+          "notes": "EN: direct"
+        },
+        "uk": {
+          "text": "безпосередньо",
+          "example": "Потяг їде безпосередньо до головного вокзалу."
+        },
+        "en": {
+          "text": "directly",
+          "example": "The train goes directly to the main station."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "unten / hinunter",
+          "example": "Bitte gehen Sie die Treppe hinunter."
+        },
+        "uk": {
+          "text": "вниз",
+          "example": "Будь ласка, спустіться сходами вниз."
+        },
+        "en": {
+          "text": "down",
+          "example": "Please go down the stairs."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "östlich",
+          "example": "Wir reisen in den östlichen Teil des Landes."
+        },
+        "uk": {
+          "text": "східний",
+          "example": "Ми подорожуємо до східної частини країни."
+        },
+        "en": {
+          "text": "eastern",
+          "example": "We are traveling to the eastern part of the country."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "überall",
+          "example": "Ich habe meine Brille überall gesucht."
+        },
+        "uk": {
+          "text": "всюди",
+          "example": "Я шукав свої окуляри всюди."
+        },
+        "en": {
+          "text": "everywhere",
+          "example": "I looked for my glasses everywhere."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "extern, äußere",
+          "example": "Wir arbeiten mit einem externen Berater zusammen."
+        },
+        "uk": {
+          "text": "зовнішній",
+          "example": "Ми співпрацюємо із зовнішнім консультантом."
+        },
+        "en": {
+          "text": "external",
+          "example": "We are working with an external consultant."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "weit",
+          "example": "Der Flughafen ist nicht weit von hier.",
+          "notes": "EN: widely"
+        },
+        "uk": {
+          "text": "далеко",
+          "example": "Аеропорт недалеко звідси."
+        },
+        "en": {
+          "text": "far",
+          "example": "The airport is not far from here."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "weiter",
+          "example": "Wir müssen noch etwas weiter gehen.",
+          "notes": "Also used as an adjective meaning 'further/additional' (weiterer)."
+        },
+        "uk": {
+          "text": "далі, подальший",
+          "example": "Нам потрібно пройти ще трохи далі."
+        },
+        "en": {
+          "text": "further",
+          "example": "We need to walk a bit further."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "hier",
+          "example": "Wir sind schon hier."
+        },
+        "uk": {
+          "text": "тут",
+          "example": "Ми вже тут."
+        },
+        "en": {
+          "text": "here",
+          "example": "We are already here."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "versteckt",
+          "example": "Der Schatz lag gut versteckt im Wald."
+        },
+        "uk": {
+          "text": "прихований",
+          "example": "Скарб був добре прихований у лісі."
+        },
+        "en": {
+          "text": "hidden",
+          "example": "The treasure was well hidden in the forest."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "in",
+          "example": "Das Handy liegt in der Tasche."
+        },
+        "uk": {
+          "text": "у / в",
+          "example": "Телефон лежить у сумці."
+        },
+        "en": {
+          "text": "in",
+          "example": "The phone is in the bag."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "drinnen, im Haus",
+          "example": "Bei diesem Regen bleiben wir lieber drinnen."
+        },
+        "uk": {
+          "text": "у приміщенні",
+          "example": "У такий дощ ми краще залишимося у приміщенні."
+        },
+        "en": {
+          "text": "indoors",
+          "example": "In this rain, we prefer to stay indoors."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "drinnen / innerhalb",
+          "example": "Drinnen ist es schön warm."
+        },
+        "uk": {
+          "text": "всередині",
+          "example": "Усередині приємно тепло."
+        },
+        "en": {
+          "text": "inside",
+          "example": "It is nice and warm inside."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "intern, innere",
+          "example": "Das ist nur für den internen Gebrauch bestimmt."
+        },
+        "uk": {
+          "text": "внутрішній",
+          "example": "Це призначено лише для внутрішнього користування."
+        },
+        "en": {
+          "text": "internal",
+          "example": "This is meant for internal use only."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "isoliert",
+          "example": "Das Dorf liegt völlig isoliert in den Bergen."
+        },
+        "uk": {
+          "text": "ізольований",
+          "example": "Село розташоване зовсім ізольовано в горах."
+        },
+        "en": {
+          "text": "isolated",
+          "example": "The village is completely isolated in the mountains."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "links / verließ",
+          "example": "Biegen Sie an der nächsten Ecke links ab.",
+          "notes": "From input 'left (leave / leaves)'. Means 'left' (direction) or past tense of 'leave'."
+        },
+        "uk": {
+          "text": "ліворуч / залишив",
+          "example": "Поверніть ліворуч на наступному розі."
+        },
+        "en": {
+          "text": "left",
+          "example": "Turn left at the next corner."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "lokal",
+          "example": "Wir unterstützen gern lokale Geschäfte."
+        },
+        "uk": {
+          "text": "місцевий",
+          "example": "Ми із задоволенням підтримуємо місцеві крамниці."
+        },
+        "en": {
+          "text": "local",
+          "example": "We like to support local shops."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "mittel",
+          "example": "Die Konferenz findet Mitte Oktober statt.",
+          "notes": "Used in compounds like 'Mitte' (mid-October) or 'mittlere'."
+        },
+        "uk": {
+          "text": "середній",
+          "example": "Зустріч відбудеться у середині тижня."
+        },
+        "en": {
+          "text": "mid",
+          "example": "The meeting takes place mid-week."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "schmal",
+          "example": "Die Straße ist sehr schmal.",
+          "notes": "Also 'eng' when referring to tight spaces or clothes."
+        },
+        "uk": {
+          "text": "вузький",
+          "example": "Вулиця дуже вузька."
+        },
+        "en": {
+          "text": "narrow",
+          "example": "The street is very narrow."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "bundesweit",
+          "example": "Die Kampagne läuft ab morgen bundesweit."
+        },
+        "uk": {
+          "text": "по всій країні, загальнонаціональний",
+          "example": "Кампанія стартує по всій країні відзавтра."
+        },
+        "en": {
+          "text": "nationwide",
+          "example": "The campaign runs nationwide starting tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "nahe",
+          "example": "Der Bahnhof ist ganz nahe.",
+          "notes": "Can be adverb/adjective ('nahe') or preposition ('in der Nähe von', 'bei'). Variants also list 'біля', 'близько', 'найближчий'."
+        },
+        "uk": {
+          "text": "поруч / біля",
+          "example": "Вокзал зовсім поруч."
+        },
+        "en": {
+          "text": "near",
+          "example": "The train station is very near."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "in der Nähe",
+          "example": "Gibt es hier in der Nähe eine Apotheke?",
+          "notes": "Adverb/prepositional phrase; alternative Ukrainian: 'поруч'."
+        },
+        "uk": {
+          "text": "поблизу, поруч",
+          "example": "Поблизу нашого офісу є затишна кав'ярня."
+        },
+        "en": {
+          "text": "nearby",
+          "example": "We had lunch at a nearby restaurant."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "nirgendwo",
+          "example": "Der Schlüssel ist nirgendwo zu finden."
+        },
+        "uk": {
+          "text": "нікуди",
+          "example": "Ключ ніде неможливо знайти."
+        },
+        "en": {
+          "text": "nowhere",
+          "example": "The key is nowhere to be found."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "aus / weg",
+          "example": "Das Licht ist aus.",
+          "notes": "Also used as preposition 'von / weg' or adverb 'ausgeschaltet'."
+        },
+        "uk": {
+          "text": "вимкнений / геть",
+          "example": "Світло вимкнене."
+        },
+        "en": {
+          "text": "off",
+          "example": "The light is off."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "gegenüberliegend, entgegengesetzt",
+          "example": "Er sitzt auf der gegenüberliegenden Seite."
+        },
+        "uk": {
+          "text": "протилежний",
+          "example": "Він сидить на протилежному боці."
+        },
+        "en": {
+          "text": "opposite",
+          "example": "He is sitting on the opposite side."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "draußen / außerhalb",
+          "example": "Die Kinder spielen draußen."
+        },
+        "uk": {
+          "text": "зовні",
+          "example": "Діти граються на вулиці."
+        },
+        "en": {
+          "text": "outside",
+          "example": "The children are playing outside."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "über / vorbei",
+          "example": "Das Spiel ist endlich vorbei."
+        },
+        "uk": {
+          "text": "над / закінчено",
+          "example": "Гра нарешті закінчилася."
+        },
+        "en": {
+          "text": "over",
+          "example": "The game is finally over."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "überfüllt",
+          "example": "Der Bus war am Morgen völlig überfüllt.",
+          "notes": "EN: crowded"
+        },
+        "uk": {
+          "text": "переповнений",
+          "example": "Уранці автобус був зовсім переповнений."
+        },
+        "en": {
+          "text": "overcrowded",
+          "example": "The bus was completely overcrowded in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "überlappend",
+          "example": "Wir haben zwei überlappende Termine am Nachmittag."
+        },
+        "uk": {
+          "text": "такий, що перекривається",
+          "example": "У нас дві зустрічі по обіді, які перекриваються за часом."
+        },
+        "en": {
+          "text": "overlapping",
+          "example": "We have two overlapping appointments in the afternoon."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "in Übersee",
+          "example": "Sie arbeitet seit zwei Jahren in Übersee.",
+          "notes": "Also 'im Ausland'."
+        },
+        "uk": {
+          "text": "за кордоном",
+          "example": "Вона вже два роки працює за кордоном."
+        },
+        "en": {
+          "text": "overseas",
+          "example": "She has been working overseas for two years."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "rechts / richtig",
+          "example": "Ihre Antwort ist richtig.",
+          "notes": "Variants include 'правильно / правий / право'."
+        },
+        "uk": {
+          "text": "право / правильний",
+          "example": "Ваша відповідь правильна."
+        },
+        "en": {
+          "text": "right",
+          "example": "Your answer is right."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "rollen / Rolle",
+          "example": "Der Ball rollt über das Feld.",
+          "notes": "Also noun 'die Rolle' (roll) or 'das Brötchen' (bread roll)."
+        },
+        "uk": {
+          "text": "котитися / рулон",
+          "example": "М'яч котиться полем."
+        },
+        "en": {
+          "text": "roll",
+          "example": "The ball rolls across the field."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "saß",
+          "example": "Er saß lange am Fenster.",
+          "notes": "Past tense of 'sit'; from input 'sat (sit / sits)'."
+        },
+        "uk": {
+          "text": "сидів",
+          "example": "Він довго сидів біля вікна."
+        },
+        "en": {
+          "text": "sat",
+          "example": "He sat by the window for a long time."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "getrennt, separat",
+          "example": "Wir schlafen in getrennten Zimmern."
+        },
+        "uk": {
+          "text": "окремий",
+          "example": "Ми спимо в окремих кімнатах."
+        },
+        "en": {
+          "text": "separate",
+          "example": "We sleep in separate rooms."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "irgendwo",
+          "example": "Mein Handy muss irgendwo hier sein."
+        },
+        "uk": {
+          "text": "десь",
+          "example": "Мій телефон має бути десь тут."
+        },
+        "en": {
+          "text": "somewhere",
+          "example": "My phone must be somewhere around here."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "südlich",
+          "example": "Die südliche Küste ist im Sommer sehr beliebt."
+        },
+        "uk": {
+          "text": "південний",
+          "example": "Південне узбережжя дуже популярне влітку."
+        },
+        "en": {
+          "text": "southern",
+          "example": "The southern coast is very popular in summer."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "gerade",
+          "example": "Gehen Sie an der Kreuzung einfach geradeaus weiter."
+        },
+        "uk": {
+          "text": "прямий, прямо",
+          "example": "На перехресті йдіть просто прямо."
+        },
+        "en": {
+          "text": "straight",
+          "example": "Keep going straight ahead at the intersection."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "dort / da",
+          "example": "Das Café ist gleich dort."
+        },
+        "uk": {
+          "text": "там",
+          "example": "Кафе якраз там."
+        },
+        "en": {
+          "text": "there",
+          "example": "The café is right there."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "unter",
+          "example": "Die Katze schläft unter dem Bett.",
+          "notes": "EN: among"
+        },
+        "uk": {
+          "text": "під",
+          "example": "Кіт спить під ліжком."
+        },
+        "en": {
+          "text": "under",
+          "example": "The cat is sleeping under the bed."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "unterirdisch",
+          "example": "Die neue Station befindet sich in einem unterirdischen Tunnel."
+        },
+        "uk": {
+          "text": "підземний",
+          "example": "Нова станція розташована в підземному тунелі."
+        },
+        "en": {
+          "text": "underground",
+          "example": "The new station is located in an underground tunnel."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "hinauf",
+          "example": "Wir gehen die Treppe hinauf.",
+          "notes": "Also 'oben' / 'aufwärts'."
+        },
+        "uk": {
+          "text": "вгору",
+          "example": "Підніміться сходами вгору на другий поверх."
+        },
+        "en": {
+          "text": "up",
+          "example": "Look up at the sky."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "ober",
+          "example": "Das Buch liegt im oberen Regal."
+        },
+        "uk": {
+          "text": "верхній",
+          "example": "Книга лежить на верхній полиці."
+        },
+        "en": {
+          "text": "upper",
+          "example": "The book is on the upper shelf."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "aufwärts",
+          "example": "Die Tendenz zeigt klar aufwärts."
+        },
+        "uk": {
+          "text": "вгору",
+          "example": "Графік продажів стрімко пішов вгору."
+        },
+        "en": {
+          "text": "upward",
+          "example": "The company is on an upward trend."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "wo",
+          "example": "Wo befindet sich der Ausgang?",
+          "notes": "Also 'wohin' (куди) for direction."
+        },
+        "uk": {
+          "text": "де / куди",
+          "example": "Де знаходиться вихід?"
+        },
+        "en": {
+          "text": "where",
+          "example": "Where is the exit located?"
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "obenstehend",
+          "example": "Bitte beachten Sie die obenstehende Tabelle."
+        },
+        "uk": {
+          "text": "вищенаведений",
+          "example": "Будь ласка, зверніть увагу на вищенаведену таблицю."
+        },
+        "en": {
+          "text": "above-mentioned, stated above",
+          "example": "Please note the table above."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "anliegend",
+          "example": "Das anliegende Grundstück gehört ebenfalls zur Firma.",
+          "notes": "Participle adjective; means 'adjacent' or 'enclosed/attached' (in correspondence)."
+        },
+        "uk": {
+          "text": "прилеглий",
+          "example": "Прилегла земельна ділянка також належить компанії."
+        },
+        "en": {
+          "text": "adjacent, enclosed",
+          "example": "The adjacent property also belongs to the company."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "auftauchen",
+          "example": "Plötzlich ist ein neues Problem aufgetaucht.",
+          "notes": "Separable verb (taucht auf, tauchte auf, ist aufgetaucht)."
+        },
+        "uk": {
+          "text": "з’являтися, виринати",
+          "example": "Раптом з’явилася нова проблема."
+        },
+        "en": {
+          "text": "to appear, to emerge",
+          "example": "Suddenly, a new problem appeared."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "nähern",
+          "example": "Der Zug nähert sich langsam dem Bahnsteig.",
+          "notes": "Usually reflexive 'sich nähern' when meaning 'to approach'."
+        },
+        "uk": {
+          "text": "наближатися",
+          "example": "Поїзд повільно наближається до перону."
+        },
+        "en": {
+          "text": "to approach",
+          "example": "The train slowly approaches the platform."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "aufsteigen",
+          "example": "Die Drohne kann senkrecht aufsteigen.",
+          "notes": "Normalized from variants 'aufsteigen; Aufsteigen'."
+        },
+        "uk": {
+          "text": "підніматися, злітати",
+          "example": "Дрон може злітати вертикально."
+        },
+        "en": {
+          "text": "to ascend, to rise",
+          "example": "The drone can ascend vertically."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "rückwärts",
+          "example": "Das Auto fährt langsam rückwärts in die Parklücke."
+        },
+        "uk": {
+          "text": "назад, у зворотному напрямку",
+          "example": "Автомобіль повільно їде назад на паркувальне місце."
+        },
+        "en": {
+          "text": "backwards, in reverse",
+          "example": "The car drives slowly backwards into the parking space."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "befinden",
+          "example": "Der Ausgang befindet sich rechts neben dem Aufzug.",
+          "notes": "Usually reflexive 'sich befinden' (befindet sich, befand sich, hat sich befunden)."
+        },
+        "uk": {
+          "text": "знаходитися, перебувати",
+          "example": "Вихід знаходиться праворуч біля ліфта."
+        },
+        "en": {
+          "text": "to be located, to be situated",
+          "example": "The exit is located to the right next to the elevator."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "sich befinden",
+          "example": "Das Büro befindet sich im dritten Stock.",
+          "notes": "Merged duplicates: to be located, to find oneself (знаходитися, перебувати)"
+        },
+        "uk": {
+          "text": "знаходитися, перебувати",
+          "example": "Офіс знаходиться на третьому поверсі."
+        },
+        "en": {
+          "text": "to be located",
+          "example": "The office is located on the third floor."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "verzweigen",
+          "example": "Die Wege verzweigen sich hinter dem Wald."
+        },
+        "uk": {
+          "text": "розгалужуватися",
+          "example": "Дороги розгалужуються за лісом."
+        },
+        "en": {
+          "text": "to branch, to fork",
+          "example": "The paths branch off behind the forest."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "herbringen",
+          "example": "Kannst du die Unterlagen bitte sofort herbringen?"
+        },
+        "uk": {
+          "text": "приносити сюди",
+          "example": "Чи можеш ти негайно принести документи сюди?"
+        },
+        "en": {
+          "text": "to bring here",
+          "example": "Can you please bring the documents here right away?"
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "forttragen",
+          "example": "Wir müssen die Kisten aus dem Flur forttragen."
+        },
+        "uk": {
+          "text": "переносити далі, відносити",
+          "example": "Нам потрібно винести коробки з коридору."
+        },
+        "en": {
+          "text": "to carry away",
+          "example": "We need to carry the boxes away from the hallway."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "erklettern",
+          "example": "Die Bergsteiger erklettern den steilen Gipfel."
+        },
+        "uk": {
+          "text": "видиратися на, підніматися на",
+          "example": "Альпіністи піднімаються на стрімку вершину."
+        },
+        "en": {
+          "text": "to climb up, to scale",
+          "example": "The mountaineers scale the steep peak."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "kommen",
+          "example": "Der Zug kommt pünktlich am Bahnhof an.",
+          "notes": "EN: come | From input 'come (come / comes)'. | EN: come"
+        },
+        "uk": {
+          "text": "приходити, прибувати",
+          "example": "Поїзд прибуває на вокзал вчасно."
+        },
+        "en": {
+          "text": "to come, to arrive",
+          "example": "The train arrives at the station on time."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "zusammenlaufen",
+          "example": "Alle Fäden laufen in dieser Abteilung zusammen."
+        },
+        "uk": {
+          "text": "сходитися, збиратися разом",
+          "example": "Усі нитки сходяться в цьому відділі."
+        },
+        "en": {
+          "text": "to converge, to come together",
+          "example": "All threads converge in this department."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "absperren",
+          "example": "Die Polizei musste die gesamte Straße absperren.",
+          "notes": "Separable verb (sperrt ab, sperrte ab, hat abgesperrt)."
+        },
+        "uk": {
+          "text": "перекривати, блокувати",
+          "example": "Поліція змушена була перекрити всю вулицю."
+        },
+        "en": {
+          "text": "to cordon off, to block off",
+          "example": "The police had to cordon off the entire street."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "gerichtet",
+          "example": "Die Antenne ist genau nach Süden gerichtet."
+        },
+        "uk": {
+          "text": "спрямований",
+          "example": "Антена спрямована точно на південь."
+        },
+        "en": {
+          "text": "directed, aimed",
+          "example": "The antenna is aimed directly south."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "entfernt",
+          "example": "Der Bahnhof ist nur zehn Minuten zu Fuß entfernt.",
+          "notes": "Adjective; means 'distant/away' or 'remote'. | EN: remote | Also used in IT for remote work or remote repository."
+        },
+        "uk": {
+          "text": "віддалений",
+          "example": "Вокзал розташований лише за десять хвилин пішки."
+        },
+        "en": {
+          "text": "distant, remote",
+          "example": "The train station is only ten minutes away on foot."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "betreten",
+          "example": "Bitte betreten Sie den Raum erst nach dem Klopfen."
+        },
+        "uk": {
+          "text": "заходити, вступати на",
+          "example": "Будь ласка, заходьте до кімнати лише після стуку."
+        },
+        "en": {
+          "text": "to enter, to step onto",
+          "example": "Please enter the room only after knocking."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "fallen",
+          "example": "Im Herbst fallen die Blätter von den Bäumen.",
+          "notes": "Merged duplicates: to fall; to please (падати; сподобатися (gefallen)) | EN: fall | EN: drop | From input 'drop / drops'"
+        },
+        "uk": {
+          "text": "падати",
+          "example": "Восени листя падає з дерев."
+        },
+        "en": {
+          "text": "to fall, to drop",
+          "example": "In autumn the leaves fall from the trees."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "herunterfallen",
+          "example": "Mir ist das Glas vom Tisch heruntergefallen.",
+          "notes": "Separable verb: ich falle herunter."
+        },
+        "uk": {
+          "text": "падати вниз",
+          "example": "У мене зі столу впала склянка."
+        },
+        "en": {
+          "text": "to fall down",
+          "example": "My glass fell down from the table."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "sich zurechtfinden",
+          "example": "In der neuen Stadt musste ich mich erst zurechtfinden.",
+          "notes": "Separable reflexive verb (ich finde mich zurecht)."
+        },
+        "uk": {
+          "text": "орієнтуватися, давати собі раду",
+          "example": "У новому місті мені спершу довелося зорієнтуватися."
+        },
+        "en": {
+          "text": "to find one's way around",
+          "example": "In the new city, I first had to find my way around."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "fliehen",
+          "example": "Die Familie musste aus ihrer Heimat fliehen.",
+          "notes": "Strong verb (ich fliehe, floh, geflohen)."
+        },
+        "uk": {
+          "text": "тікати, втікати",
+          "example": "Сім'я мусила тікати зі своєї батьківщини."
+        },
+        "en": {
+          "text": "to flee, to escape",
+          "example": "The family had to flee their homeland."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "flüchten",
+          "example": "Viele Bewohner mussten vor dem Feuer flüchten.",
+          "notes": "Regular verb (ich flüchte); takes sein in Perfekt."
+        },
+        "uk": {
+          "text": "тікати, рятуватися втечею",
+          "example": "Багато мешканців мусили тікати від пожежі."
+        },
+        "en": {
+          "text": "to flee, to escape",
+          "example": "Many residents had to flee from the fire."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "vorwärts",
+          "example": "Wir müssen jetzt Schritt für Schritt vorwärts gehen."
+        },
+        "uk": {
+          "text": "вперед, прямий",
+          "example": "Ми повинні тепер рухатися вперед крок за кроком."
+        },
+        "en": {
+          "text": "forward, forwards",
+          "example": "We must now move forward step by step."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "aussteigen",
+          "example": "Ich muss am Hauptbahnhof aussteigen.",
+          "notes": "From input 'get off / gets off'. Separable verb: steige aus."
+        },
+        "uk": {
+          "text": "виходити",
+          "example": "Мені потрібно виходити на центральному вокзалі."
+        },
+        "en": {
+          "text": "get off",
+          "example": "I need to get off at the main station."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "einsteigen",
+          "example": "Wir steigen an der nächsten Haltestelle ein.",
+          "notes": "From input 'get on / gets on'. Separable verb: steige ein."
+        },
+        "uk": {
+          "text": "заходити",
+          "example": "Ми заходимо в транспорт на наступній зупинці."
+        },
+        "en": {
+          "text": "get on",
+          "example": "We get on at the next stop."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "gehen",
+          "example": "Wir gehen jeden Morgen zu Fuß zur Arbeit.",
+          "notes": "Merged duplicates: to go, to walk (йти, ходити) | EN: walk | From input 'walk (walk / walks)'. Also 'spazieren gehen'. | EN: go | From input 'go (go / goes)'. | EN: go"
+        },
+        "uk": {
+          "text": "йти",
+          "example": "Ми щоранку ходимо на роботу пішки."
+        },
+        "en": {
+          "text": "to go, to walk",
+          "example": "We walk to work every morning."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "weggehen",
+          "example": "Bitte geh noch nicht weg!",
+          "notes": "Separable verb (ich gehe weg)."
+        },
+        "uk": {
+          "text": "йти геть, відходити",
+          "example": "Будь ласка, ще не йди!"
+        },
+        "en": {
+          "text": "to go away, to leave",
+          "example": "Please do not leave yet!"
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "zurückgehen",
+          "example": "Die Verkaufszahlen sind im Sommer leicht zurückgegangen.",
+          "notes": "Separable irregular verb (geht zurück, ging zurück, ist zurückgegangen); means 'to go back' or 'to decrease'."
+        },
+        "uk": {
+          "text": "зменшуватися, повертатися",
+          "example": "Обсяги продажів улітку дещо зменшилися."
+        },
+        "en": {
+          "text": "to go back, to decline",
+          "example": "Sales figures declined slightly in the summer."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "hinaufwachsen",
+          "example": "Der Efeu kann bis zum Dach hinaufwachsen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "виростати вгору",
+          "example": "Плющ може виростати аж до даху."
+        },
+        "en": {
+          "text": "to grow upward",
+          "example": "The ivy can grow up to the roof."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "stockeln",
+          "example": "Mit dem verletzten Fuß konnte er nur langsam stockeln.",
+          "notes": "Regional/colloquial verb (cf. 'stöckeln' or 'humpeln')."
+        },
+        "uk": {
+          "text": "шкутильгати, йти невпевнено",
+          "example": "З травмованою ногою він міг лише повільно шкутильгати."
+        },
+        "en": {
+          "text": "to hobble, to walk unsteadily",
+          "example": "With the injured foot he could only hobble slowly."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "unmittelbar",
+          "example": "Das Büro liegt in unmittelbarer Nähe zum Bahnhof."
+        },
+        "uk": {
+          "text": "безпосередньо, безпосередній",
+          "example": "Офіс розташований у безпосередній близькості до вокзалу."
+        },
+        "en": {
+          "text": "immediate, directly",
+          "example": "The office is located in the immediate vicinity of the train station."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "vor einem anderen",
+          "example": "Ein Gebäude steht direkt vor einem anderen.",
+          "notes": "Prepositional phrase (masculine/neuter dative)."
+        },
+        "uk": {
+          "text": "перед іншим",
+          "example": "Одна будівля стоїть прямо перед іншою."
+        },
+        "en": {
+          "text": "in front of another",
+          "example": "One building stands directly in front of another."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "voreinander",
+          "example": "Sie standen direkt voreinander."
+        },
+        "uk": {
+          "text": "один перед одним",
+          "example": "Вони стояли прямо один перед одним."
+        },
+        "en": {
+          "text": "in front of each other",
+          "example": "They stood directly in front of each other."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "drin",
+          "example": "Was ist in diesem Paket drin?"
+        },
+        "uk": {
+          "text": "всередині, у складі",
+          "example": "Що там усередині цієї посилки?"
+        },
+        "en": {
+          "text": "inside, in it",
+          "example": "What is inside this package?"
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "drinnen",
+          "example": "Draußen ist es kalt, bleib lieber drinnen."
+        },
+        "uk": {
+          "text": "всередині",
+          "example": "Надворі холодно, краще залишайся всередині."
+        },
+        "en": {
+          "text": "inside, indoors",
+          "example": "It's cold outside, better stay inside."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "verlegen",
+          "example": "Wir mussten das Kabel unter den Boden verlegen."
+        },
+        "uk": {
+          "text": "переносити, прокладати, переміщувати",
+          "example": "Нам довелося прокласти кабель під підлогою."
+        },
+        "en": {
+          "text": "to lay, to move, to postpone",
+          "example": "We had to lay the cable under the floor."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "verlassen",
+          "example": "Bitte verlassen Sie das Gebäude über den Hauptausgang.",
+          "notes": "EN: abandoned | EN: leave | From input 'leave / leaves'; also 'weggehen' / 'losgehen'. | EN: leave"
+        },
+        "uk": {
+          "text": "залишати, покидати",
+          "example": "Будь ласка, залиште будівлю через головний вихід."
+        },
+        "en": {
+          "text": "to leave",
+          "example": "Please leave the building via the main exit."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "liegen",
+          "example": "Die Schlüssel liegen direkt neben dem Monitor.",
+          "notes": "Irregular verb (liegt, lag, hat gelegen)."
+        },
+        "uk": {
+          "text": "лежати, знаходитися",
+          "example": "Ключі лежать просто біля монітора."
+        },
+        "en": {
+          "text": "to lie, to be located",
+          "example": "The keys are lying right next to the monitor."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "durcheinander",
+          "example": "Auf meinem Schreibtisch liegt gerade alles durcheinander.",
+          "notes": "Adverb; also nominalized 'das Durcheinander' (mess/confusion)."
+        },
+        "uk": {
+          "text": "перемішано, безладно",
+          "example": "На моєму робочому столі зараз усе лежить перемішано."
+        },
+        "en": {
+          "text": "mixed up, in a mess",
+          "example": "Everything on my desk is in a mess right now."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "eng",
+          "example": "Die Straße in der Altstadt ist sehr eng.",
+          "notes": "EN: closely | Also means 'attentively/carefully' (aufmerksam / genau). | EN: tight | Also means 'щільний' (dicht / fest)"
+        },
+        "uk": {
+          "text": "вузький, тісний",
+          "example": "Вулиця у старому місті дуже вузька."
+        },
+        "en": {
+          "text": "narrow, tight",
+          "example": "The street in the old town is very narrow."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "neben",
+          "example": "Die Apotheke befindet sich direkt neben der Bank."
+        },
+        "uk": {
+          "text": "поруч",
+          "example": "Аптека розташована просто поруч із банком."
+        },
+        "en": {
+          "text": "next to",
+          "example": "The pharmacy is located right next to the bank."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "nebeneinander",
+          "example": "Die beiden Häuser stehen direkt nebeneinander."
+        },
+        "uk": {
+          "text": "поруч, один біля одного",
+          "example": "Обидва будинки стоять безпосередньо поруч."
+        },
+        "en": {
+          "text": "next to each other, side by side",
+          "example": "The two houses stand right next to each other."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "ausgehend",
+          "example": "Ausgehend von dieser Analyse planen wir die nächsten Schritte.",
+          "notes": "EN: outgoing"
+        },
+        "uk": {
+          "text": "вихідний, той що виходить з",
+          "example": "Виходячи з цього аналізу, ми плануємо наступні кроки."
+        },
+        "en": {
+          "text": "outgoing, starting from",
+          "example": "Starting from this analysis, we plan the next steps."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "außerhalb",
+          "example": "Das Hotel liegt außerhalb der Stadt.",
+          "notes": "Preposition taking genitive (or adverb)."
+        },
+        "uk": {
+          "text": "поза, за межами",
+          "example": "Готель розташований за межами міста."
+        },
+        "en": {
+          "text": "outside of",
+          "example": "The hotel is located outside the city."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "anwesend",
+          "example": "Alle Mitarbeiter waren bei der Sitzung anwesend."
+        },
+        "uk": {
+          "text": "присутній",
+          "example": "Усі працівники були присутні на нараді."
+        },
+        "en": {
+          "text": "present, attending",
+          "example": "All employees were present at the meeting."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "gelangen",
+          "example": "So gelangen Sie schnell zur gewünschten Seite."
+        },
+        "uk": {
+          "text": "потрапляти, доходити",
+          "example": "Так ви швидко потрапите на потрібну сторінку."
+        },
+        "en": {
+          "text": "to reach, to get to",
+          "example": "This is how you quickly reach the desired page."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "verlagern",
+          "example": "Die Firma will die Produktion ins Ausland verlagern."
+        },
+        "uk": {
+          "text": "переміщувати, переносити",
+          "example": "Компанія хоче перенести виробництво за кордон."
+        },
+        "en": {
+          "text": "to relocate, to shift",
+          "example": "The company wants to relocate production abroad."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "verbleiben",
+          "example": "Nach dem Treffen verbleiben wir bis nächste Woche so.",
+          "notes": "Inseparable irregular verb (verbleibt, verblieb, ist verblieben); formal for 'to remain'."
+        },
+        "uk": {
+          "text": "залишатися",
+          "example": "Після зустрічі ми залишаємося на цьому до наступного тижня."
+        },
+        "en": {
+          "text": "to remain, to stay",
+          "example": "After the meeting, we leave it at that until next week."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "zurückkehren",
+          "example": "Nach dem Urlaub kehren wir nächste Woche zurück.",
+          "notes": "EN: return | From input 'return (return / returns)'. Also 'zurückgeben'."
+        },
+        "uk": {
+          "text": "повертатися",
+          "example": "Після відпустки ми повертаємося наступного тижня."
+        },
+        "en": {
+          "text": "to return",
+          "example": "After the vacation we are returning next week."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "aufstreben",
+          "example": "Viele junge Unternehmen streben in dieser Branche schnell auf.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "підійматися вгору, розвиватися",
+          "example": "Багато молодих компаній у цій галузі швидко підіймаються вгору."
+        },
+        "en": {
+          "text": "to rise, to aspire",
+          "example": "Many young companies are rising rapidly in this industry."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "abgetrennt",
+          "example": "Der Bereich ist durch eine Wand abgetrennt.",
+          "notes": "Participle II / adjective from abtrennen."
+        },
+        "uk": {
+          "text": "відокремлений, відділений",
+          "example": "Ця кімната відокремлена від коридору."
+        },
+        "en": {
+          "text": "separated, partitioned",
+          "example": "The area is separated by a wall."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "abgesetzt",
+          "example": "Der Text ist optisch deutlich vom Rest abgesetzt."
+        },
+        "uk": {
+          "text": "відокремлений, розташований осторонь",
+          "example": "Текст візуально чітко відокремлений від решти."
+        },
+        "en": {
+          "text": "set apart, offset",
+          "example": "The text is visually clearly set apart from the rest."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "woanders",
+          "example": "Wenn hier kein Platz ist, setzen wir uns woanders hin."
+        },
+        "uk": {
+          "text": "десь в іншому місці",
+          "example": "Якщо тут немає місця, сядьмо десь в іншому місці."
+        },
+        "en": {
+          "text": "somewhere else",
+          "example": "If there is no room here, let's sit somewhere else."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "stillstehen",
+          "example": "Die Maschinen dürfen während der Produktion nicht stillstehen.",
+          "notes": "Separable irregular verb (steht still, stand still, hat/ist stillgestanden). | Merged duplicates: to stand still (стояти нерухомо, зупинятися)"
+        },
+        "uk": {
+          "text": "стояти нерухомо, простоювати",
+          "example": "Машини не повинні простоювати під час виробництва."
+        },
+        "en": {
+          "text": "to stand still",
+          "example": "The machines must not stand still during production."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "stehend",
+          "example": "Die Flüssigkeit wird in einem stehenden Behälter gelagert.",
+          "notes": "EN: standing | Adjective/participle; standing room = Stehplatz."
+        },
+        "uk": {
+          "text": "стоячий, розташований вертикально",
+          "example": "Рідина зберігається у вертикальному резервуарі."
+        },
+        "en": {
+          "text": "standing, upright",
+          "example": "The liquid is stored in an upright container."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "sich aufhalten",
+          "example": "Wie lange werden Sie sich in München aufhalten?",
+          "notes": "Reflexive separable irregular verb (hält sich auf, hielt sich auf, hat sich aufgehalten)."
+        },
+        "uk": {
+          "text": "перебувати",
+          "example": "Як довго ви перебуватимете в Мюнхені?"
+        },
+        "en": {
+          "text": "to stay, to reside temporarily",
+          "example": "How long will you be staying in Munich?"
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "heraustreten",
+          "example": "Die Details sollten klar aus dem Hintergrund heraustreten."
+        },
+        "uk": {
+          "text": "виходити назовні, виступати",
+          "example": "Деталі повинні чітко виступати на тлі."
+        },
+        "en": {
+          "text": "to step out, to stand out",
+          "example": "The details should stand out clearly from the background."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "aufrichten",
+          "example": "Nach dem Sturz konnte er sich langsam wieder aufrichten.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "випрямляти, піднімати",
+          "example": "Після падіння він зміг повільно знову випрямитися."
+        },
+        "en": {
+          "text": "to straighten up, to raise",
+          "example": "After the fall, he was able to slowly straighten up again."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "überkippen",
+          "example": "Bei zu schwerer Ladung kann der Wagen überkippen."
+        },
+        "uk": {
+          "text": "перекидатися",
+          "example": "За надто важкого вантажу візок може перекинутися."
+        },
+        "en": {
+          "text": "to tip over, to overturn",
+          "example": "With too heavy a load, the cart can tip over."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "überregional",
+          "example": "Das Unternehmen ist überregional tätig."
+        },
+        "uk": {
+          "text": "міжрегіональний",
+          "example": "Компанія працює на міжрегіональному рівні."
+        },
+        "en": {
+          "text": "transregional, nationwide",
+          "example": "The company operates transregionally."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "kehren",
+          "example": "Wir kehren am Sonntag aus dem Urlaub zurück.",
+          "notes": "Usually 'zurückkehren' for 'to return'; 'kehren' alone also means 'to sweep'."
+        },
+        "uk": {
+          "text": "повертатися, підмітати",
+          "example": "Ми повертаємося з відпустки в неділю."
+        },
+        "en": {
+          "text": "to turn, to sweep",
+          "example": "We are returning from vacation on Sunday."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "droben",
+          "example": "Droben auf dem Berg liegt noch etwas Schnee."
+        },
+        "uk": {
+          "text": "нагорі",
+          "example": "Нагорі на горі ще лежить трохи снігу."
+        },
+        "en": {
+          "text": "up there, above",
+          "example": "Up there on the mountain there is still some snow."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "herumlaufen",
+          "example": "Die Kinder laufen fröhlich im Garten herum.",
+          "notes": "Separable verb: ich laufe herum."
+        },
+        "uk": {
+          "text": "ходити навколо, бігати",
+          "example": "Діти радісно бігають у саду."
+        },
+        "en": {
+          "text": "to walk around, to run around",
+          "example": "The children are running around happily in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "westlich",
+          "example": "Das Dorf liegt westlich der Stadt.",
+          "notes": "EN: western"
+        },
+        "uk": {
+          "text": "західний, на захід",
+          "example": "Село розташоване на захід від міста."
+        },
+        "en": {
+          "text": "western, west of",
+          "example": "The village is located west of the city."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "innerhalb",
+          "example": "Bitte antworten Sie innerhalb von drei Tagen.",
+          "notes": "EN: within | Alternative Ukrainian variant: 'у межах'."
+        },
+        "uk": {
+          "text": "всередині, протягом",
+          "example": "Будь ласка, дайте відповідь протягом трьох днів."
+        },
+        "en": {
+          "text": "within, inside",
+          "example": "Please reply within three days."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "weltweit",
+          "example": "Das Unternehmen verkauft seine Produkte weltweit.",
+          "notes": "Adjective/adverb."
+        },
+        "uk": {
+          "text": "у всьому світі, світовий",
+          "example": "Компанія продає свою продукцію по всьому світу."
+        },
+        "en": {
+          "text": "worldwide, global",
+          "example": "The company sells its products worldwide."
+        }
+      }
+    }
+  ]
+}

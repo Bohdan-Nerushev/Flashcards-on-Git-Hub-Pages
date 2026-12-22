@@ -1,0 +1,2290 @@
+{
+  "schemaVersion": 1,
+  "id": "grammar-connectors-idioms-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "wir",
+          "example": "Wir arbeiten zusammen."
+        },
+        "uk": {
+          "text": "ми",
+          "example": "Ми працюємо разом."
+        },
+        "en": {
+          "text": "we",
+          "example": "We work together."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "was",
+          "example": "Was möchtest du heute machen?"
+        },
+        "uk": {
+          "text": "що",
+          "example": "Що ти хочеш сьогодні робити?"
+        },
+        "en": {
+          "text": "what",
+          "example": "What would you like to do today?"
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "was ist",
+          "example": "Was ist heute los?",
+          "notes": "From input 'whats' (informal contraction of 'what is')."
+        },
+        "uk": {
+          "text": "що є / що",
+          "example": "Що нового сьогодні?"
+        },
+        "en": {
+          "text": "what's",
+          "example": "What's on the agenda today?"
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "ob",
+          "example": "Ich weiß nicht, ob er heute kommt."
+        },
+        "uk": {
+          "text": "чи",
+          "example": "Я не знаю, чи прийде він сьогодні."
+        },
+        "en": {
+          "text": "whether",
+          "example": "I do not know whether he is coming today."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "welcher",
+          "example": "Welches Buch möchtest du lesen?",
+          "notes": "Inflects: welcher (m), welche (f/pl), welches (n)."
+        },
+        "uk": {
+          "text": "який / котрий",
+          "example": "Яку книгу ти хочеш прочитати?"
+        },
+        "en": {
+          "text": "which",
+          "example": "Which book would you like to read?"
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "welcher auch immer",
+          "example": "Nimm, welchen Weg auch immer du bevorzugst."
+        },
+        "uk": {
+          "text": "будь-який",
+          "example": "Обирай будь-який варіант, який тобі більше подобається."
+        },
+        "en": {
+          "text": "whichever",
+          "example": "Take whichever route you prefer."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "während",
+          "example": "Ich höre Musik, während ich arbeite.",
+          "notes": "EN: whereas | EN: throughout | Also spatial 'im ganzen' / 'überall in'. | EN: during"
+        },
+        "uk": {
+          "text": "поки, тоді як",
+          "example": "Я слухаю музику, поки працюю."
+        },
+        "en": {
+          "text": "while",
+          "example": "I listen to music while I work."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "wer / der",
+          "example": "Wer hat das Fenster geöffnet?"
+        },
+        "uk": {
+          "text": "хто / який",
+          "example": "Хто відчинив вікно?"
+        },
+        "en": {
+          "text": "who",
+          "example": "Who opened the window?"
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "wer ist",
+          "example": "Wer ist heute für das Protokoll zuständig?",
+          "notes": "Contraction of 'who is' or 'who has'."
+        },
+        "uk": {
+          "text": "хто є, хто",
+          "example": "Хто сьогодні відповідає за протокол?"
+        },
+        "en": {
+          "text": "who's",
+          "example": "Who's responsible for the minutes today?"
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "warum",
+          "example": "Warum kommst du so spät?"
+        },
+        "uk": {
+          "text": "чому",
+          "example": "Чому ти приходиш так пізно?"
+        },
+        "en": {
+          "text": "why",
+          "example": "Why are you coming so late?"
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "mit",
+          "example": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit."
+        },
+        "uk": {
+          "text": "з, із",
+          "example": "Я п'ю каву з молоком щоранку."
+        },
+        "en": {
+          "text": "with",
+          "example": "Come with me to the meeting room."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "ohne",
+          "example": "Ich gehe nicht ohne meinen Schirm."
+        },
+        "uk": {
+          "text": "без",
+          "example": "Я не піду без своєї парасольки."
+        },
+        "en": {
+          "text": "without",
+          "example": "I am not going without my umbrella."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "würde",
+          "example": "Ich würde gerne bleiben."
+        },
+        "uk": {
+          "text": "би",
+          "example": "Я б із задоволенням залишився."
+        },
+        "en": {
+          "text": "would",
+          "example": "I would like to stay."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "ja",
+          "example": "Ja, das stimmt genau."
+        },
+        "uk": {
+          "text": "так",
+          "example": "Так, це абсолютно правильно."
+        },
+        "en": {
+          "text": "yes",
+          "example": "Yes, that is exactly right."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "du / Sie",
+          "example": "Wie geht es dir?",
+          "notes": "'du' (informal singular), 'ihr' (informal plural), 'Sie' (formal)."
+        },
+        "uk": {
+          "text": "ти / ви",
+          "example": "Як у тебе справи?"
+        },
+        "en": {
+          "text": "you",
+          "example": "How are you?"
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "du bist",
+          "example": "Du bist auf dem richtigen Weg.",
+          "notes": "Contraction of 'you are'."
+        },
+        "uk": {
+          "text": "ти є",
+          "example": "Ти на правильному шляху."
+        },
+        "en": {
+          "text": "you're",
+          "example": "You're on the right track."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "dein / Ihr",
+          "example": "Ist das dein Rucksack?"
+        },
+        "uk": {
+          "text": "твій / ваш",
+          "example": "Це твій рюкзак?"
+        },
+        "en": {
+          "text": "your",
+          "example": "Is this your backpack?"
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "deiner",
+          "example": "Ist das mein Stift oder deiner?",
+          "notes": "Possessive pronoun; inflects by gender/number (deiner/deine/deines or Ihrer/Ihre/Ihres)."
+        },
+        "uk": {
+          "text": "твій, ваш",
+          "example": "Це моя ручка чи твоя?"
+        },
+        "en": {
+          "text": "yours",
+          "example": "Is this my pen or yours?"
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "dich selbst",
+          "example": "Du kannst stolz auf dich selbst sein."
+        },
+        "uk": {
+          "text": "себе / сам",
+          "example": "Ти можеш пишатися собою."
+        },
+        "en": {
+          "text": "yourself",
+          "example": "You can be proud of yourself."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "unbedingt",
+          "example": "Du musst diesen Film unbedingt sehen!"
+        },
+        "uk": {
+          "text": "обов’язково, неодмінно",
+          "example": "Ти обов’язково маєш подивитися цей фільм!"
+        },
+        "en": {
+          "text": "absolutely, definitely",
+          "example": "You absolutely have to see this movie!"
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "tatsächlich",
+          "example": "Das hat tatsächlich beim ersten Mal funktioniert.",
+          "notes": "EN: indeed"
+        },
+        "uk": {
+          "text": "фактично, насправді",
+          "example": "Це насправді спрацювало з першого разу."
+        },
+        "en": {
+          "text": "actually, indeed",
+          "example": "That actually worked on the first try."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "dagegen",
+          "example": "Ich habe nichts dagegen, wenn wir früher anfangen."
+        },
+        "uk": {
+          "text": "проти цього, натомість",
+          "example": "Я не маю нічого проти, якщо ми почнемо раніше."
+        },
+        "en": {
+          "text": "against it, on the other hand",
+          "example": "I have nothing against it if we start earlier."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "obgleich",
+          "example": "Sie ging spazieren, obgleich es leicht regnete."
+        },
+        "uk": {
+          "text": "хоча, попри те що",
+          "example": "Вона пішла гуляти, хоча злегка дощило."
+        },
+        "en": {
+          "text": "although, even though",
+          "example": "She went for a walk even though it was raining lightly."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "untereinander",
+          "example": "Die Kollegen helfen sich untereinander."
+        },
+        "uk": {
+          "text": "між собою, один з одним",
+          "example": "Колеги допомагають один одному."
+        },
+        "en": {
+          "text": "among each other, mutually",
+          "example": "The colleagues help each other."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "darunter",
+          "example": "Viele Gäste kamen, darunter auch alte Freunde."
+        },
+        "uk": {
+          "text": "серед них, під цим",
+          "example": "Прийшло багато гостей, серед них і старі друзі."
+        },
+        "en": {
+          "text": "among them, below it",
+          "example": "Many guests came, among them old friends."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "infolgedessen",
+          "example": "Es gab viel Regen, infolgedessen fiel das Spiel aus."
+        },
+        "uk": {
+          "text": "у результаті",
+          "example": "Йшов сильний дощ, і в результаті гру скасували."
+        },
+        "en": {
+          "text": "as a result",
+          "example": "It rained heavily, and as a result the game was canceled."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "folgendermaßen",
+          "example": "Das neue Verfahren funktioniert folgendermaßen: Zuerst melden Sie sich an."
+        },
+        "uk": {
+          "text": "таким чином, ось так",
+          "example": "Нова процедура працює таким чином: спочатку ви входите в систему."
+        },
+        "en": {
+          "text": "as follows, in the following way",
+          "example": "The new procedure works as follows: first you log in."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "sobald",
+          "example": "Ruf mich an, sobald du im Büro bist."
+        },
+        "uk": {
+          "text": "щойно",
+          "example": "Зателефонуй мені, щойно будеш в офісі."
+        },
+        "en": {
+          "text": "as soon as",
+          "example": "Call me as soon as you are in the office."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "fragen, ob",
+          "example": "Ich wollte fragen, ob Sie morgen Zeit haben."
+        },
+        "uk": {
+          "text": "запитати, чи",
+          "example": "Я хотів запитати, чи маєте ви завтра час."
+        },
+        "en": {
+          "text": "ask if",
+          "example": "I wanted to ask if you have time tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "dazugehörig",
+          "example": "Bitte legen Sie das Dokument und die dazugehörige Rechnung bei."
+        },
+        "uk": {
+          "text": "відповідний, належний до цього",
+          "example": "Будь ласка, додайте документ і відповідний рахунок."
+        },
+        "en": {
+          "text": "associated, corresponding",
+          "example": "Please enclose the document and the corresponding invoice."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "zugehörig",
+          "example": "Jede Datei hat einen zugehörigen Schlüssel."
+        },
+        "uk": {
+          "text": "відповідний, належний",
+          "example": "Кожен файл має відповідний ключ."
+        },
+        "en": {
+          "text": "associated, corresponding",
+          "example": "Each file has an associated key."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "überhaupt",
+          "example": "Hast du heute überhaupt etwas gegessen?",
+          "notes": "EN: whatsoever"
+        },
+        "uk": {
+          "text": "взагалі, зовсім",
+          "example": "Ти сьогодні взагалі щось їв?"
+        },
+        "en": {
+          "text": "at all, in general",
+          "example": "Have you eaten anything at all today?"
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "allenfalls",
+          "example": "Das Problem lässt sich allenfalls durch einen Neustart lösen."
+        },
+        "uk": {
+          "text": "у крайньому разі, щонайбільше",
+          "example": "Цю проблему можна вирішити щонайбільше перезапуском."
+        },
+        "en": {
+          "text": "at most, if at all",
+          "example": "At best, the problem can be solved by a restart."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "zur Verfügung",
+          "example": "Die Unterlagen stehen Ihnen online zur Verfügung.",
+          "notes": "Commonly used in 'zur Verfügung stehen' (to be available) or 'zur Verfügung stellen' (to provide)."
+        },
+        "uk": {
+          "text": "у розпорядження",
+          "example": "Документи є у вашому розпорядженні онлайн."
+        },
+        "en": {
+          "text": "at one's disposal, available",
+          "example": "The documents are available to you online."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "dürfen",
+          "example": "Hier darf man nicht rauchen.",
+          "notes": "Modal verb (darf, durfte, gedurft)."
+        },
+        "uk": {
+          "text": "мати право, могти (мати дозвіл)",
+          "example": "Тут не можна палити."
+        },
+        "en": {
+          "text": "to be allowed to, may",
+          "example": "You are not allowed to smoke here."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "verschont bleiben",
+          "example": "Unser Netzwerk ist von dem Angriff verschont geblieben."
+        },
+        "uk": {
+          "text": "залишитися неушкодженим, оминути лихо",
+          "example": "Наша мережа залишилася неушкодженою після атаки."
+        },
+        "en": {
+          "text": "to be spared",
+          "example": "Our network was spared from the attack."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "wegen",
+          "example": "Wegen des starken Schneefalls fiel der Zug aus.",
+          "notes": "Preposition taking genitive (standard) or dative (colloquial)."
+        },
+        "uk": {
+          "text": "через",
+          "example": "Через сильний снігопад поїзд скасували."
+        },
+        "en": {
+          "text": "because of, due to",
+          "example": "Because of the heavy snowfall, the train was canceled."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "wegen, aufgrund",
+          "example": "Wegen des starken Regens blieben wir zu Hause.",
+          "notes": "From input 'Because of'."
+        },
+        "uk": {
+          "text": "через, внаслідок",
+          "example": "Через сильний дощ ми залишилися вдома."
+        },
+        "en": {
+          "text": "because of",
+          "example": "Because of the heavy rain, we stayed at home."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "gehören",
+          "example": "Dieser Laptop gehört der Firma.",
+          "notes": "Takes dative case (gehören + Dat.) for ownership; gehören zu for belonging to a group. | Merged duplicates: to belong (належати, відноситися) | EN: belong | EN: belong | From input 'belong / belongs'."
+        },
+        "uk": {
+          "text": "належати",
+          "example": "Цей ноутбук належить компанії."
+        },
+        "en": {
+          "text": "to belong",
+          "example": "This laptop belongs to the company."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "dazugehörend",
+          "example": "Alle dazugehörenden Unterlagen liegen in diesem Ordner."
+        },
+        "uk": {
+          "text": "той, що належить до цього",
+          "example": "Усі документи, що належать до цього, лежать у цій теці."
+        },
+        "en": {
+          "text": "belonging to it, associated",
+          "example": "All associated documents are in this folder."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "darüber",
+          "example": "Darüber hinaus müssen wir die Fristen einhalten."
+        },
+        "uk": {
+          "text": "понад це, про це",
+          "example": "Крім того, ми повинні дотримуватися термінів."
+        },
+        "en": {
+          "text": "beyond that, about it",
+          "example": "Beyond that, we must meet the deadlines."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "zufällig",
+          "example": "Wir haben uns gestern zufällig in der Stadt getroffen.",
+          "notes": "EN: random"
+        },
+        "uk": {
+          "text": "випадково",
+          "example": "Ми вчора випадково зустрілися в місті."
+        },
+        "en": {
+          "text": "by chance / accidentally",
+          "example": "We met in town by chance yesterday."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "können",
+          "example": "Wir können das Meeting auf morgen verschieben.",
+          "notes": "Modal verb (kann, konnte, gekonnt). | EN: can | From input 'can (could)'. | EN: can"
+        },
+        "uk": {
+          "text": "могти",
+          "example": "Ми можемо перенести зустріч на завтра."
+        },
+        "en": {
+          "text": "can, to be able to",
+          "example": "We can postpone the meeting until tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "betreffend",
+          "example": "Die betreffenden Unterlagen liegen auf dem Tisch.",
+          "notes": "Used as an adjective ('relevant/respective') or preposition ('regarding/concerning'). | EN: re | Also email prefix 'Re:' (Aw: in German)."
+        },
+        "uk": {
+          "text": "щодо, стосовно, відповідний",
+          "example": "Відповідні документи лежать на столі."
+        },
+        "en": {
+          "text": "concerning, respective",
+          "example": "The relevant documents are lying on the table."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "bestehen (aus / in / auf)",
+          "example": "Das System besteht aus drei Modulen.",
+          "notes": "bestehen aus = consist of; bestehen in = consist in; bestehen auf = insist on."
+        },
+        "uk": {
+          "text": "складатися / полягати / наполягати",
+          "example": "Система складається з трьох модулів."
+        },
+        "en": {
+          "text": "to consist of / lie in / insist on",
+          "example": "The system consists of three modules."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "entsprechend",
+          "example": "Wir müssen unseren Zeitplan entsprechend anpassen.",
+          "notes": "Adjective/adverb ('accordingly/corresponding') or preposition taking dative."
+        },
+        "uk": {
+          "text": "відповідний, відповідно",
+          "example": "Ми повинні відповідно скоригувати наш графік."
+        },
+        "en": {
+          "text": "corresponding, accordingly",
+          "example": "We have to adjust our schedule accordingly."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "hätte können",
+          "example": "Das hätte schneller gehen können."
+        },
+        "uk": {
+          "text": "міг би мати",
+          "example": "Це могло б бути зроблено швидше."
+        },
+        "en": {
+          "text": "could have",
+          "example": "That could have been done faster."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "zutiefst",
+          "example": "Ich bin über diese Nachricht zutiefst dankbar."
+        },
+        "uk": {
+          "text": "глибоко",
+          "example": "Я глибоко вдячний за цю новину."
+        },
+        "en": {
+          "text": "deeply, profoundly",
+          "example": "I am deeply grateful for this news."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "nicht tun",
+          "example": "Das solltest du auf keinen Fall tun.",
+          "notes": "From input 'do / does not'. Auxiliary verb negation in English."
+        },
+        "uk": {
+          "text": "не робити",
+          "example": "Не варто цього робити без перевірки."
+        },
+        "en": {
+          "text": "do not",
+          "example": "Do not do that without checking."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "aufgrund",
+          "example": "Aufgrund des starken Regens wurde das Spiel abgesagt.",
+          "notes": "Preposition taking Genitive (sometimes Dative in colloquial speech). | EN: due to"
+        },
+        "uk": {
+          "text": "на підставі, через",
+          "example": "Через сильний дощ гру було скасовано."
+        },
+        "en": {
+          "text": "due to, on the basis of",
+          "example": "Due to the heavy rain, the match was canceled."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "fälschlicherweise",
+          "example": "Die Rechnung wurde fälschlicherweise zweimal verschickt."
+        },
+        "uk": {
+          "text": "помилково, хибно",
+          "example": "Рахунок було помилково надіслано двічі."
+        },
+        "en": {
+          "text": "erroneously, falsely",
+          "example": "The invoice was erroneously sent twice."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "schließlich",
+          "example": "Nach langen Verhandlungen haben wir schließlich eine Lösung gefunden.",
+          "notes": "Adverb; means 'finally/eventually' or 'after all'. | EN: eventually"
+        },
+        "uk": {
+          "text": "врешті-решт, зрештою",
+          "example": "Після тривалих переговорів ми зрештою знайшли рішення."
+        },
+        "en": {
+          "text": "finally, eventually",
+          "example": "After long negotiations, we finally found a solution."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "hierfür",
+          "example": "Hierfür brauchen wir eine schriftliche Genehmigung."
+        },
+        "uk": {
+          "text": "для цього",
+          "example": "Для цього нам потрібен письмовий дозвіл."
+        },
+        "en": {
+          "text": "for this, for this purpose",
+          "example": "For this we need written permission."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "voneinander",
+          "example": "Beide Module sind völlig unabhängig voneinander."
+        },
+        "uk": {
+          "text": "один від одного",
+          "example": "Обидва модулі повністю незалежні один від одного."
+        },
+        "en": {
+          "text": "from one another, from each other",
+          "example": "Both modules are completely independent of each other."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "grundsätzlich",
+          "example": "Grundsätzlich stimme ich diesem Vorschlag zu."
+        },
+        "uk": {
+          "text": "принципово, в принципі",
+          "example": "Принципово я погоджуюся з цією пропозицією."
+        },
+        "en": {
+          "text": "fundamentally, in principle",
+          "example": "In principle, I agree with this proposal."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Hau ab!",
+          "example": "Hau ab, ich will dich hier nicht sehen!",
+          "notes": "Rude/colloquial imperative of 'abhauen'."
+        },
+        "uk": {
+          "text": "Вали звідси!",
+          "example": "Вали звідси, я не хочу тебе тут бачити!"
+        },
+        "en": {
+          "text": "Get lost! Beat it!",
+          "example": "Get lost, I don't want to see you here!"
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "hierbei",
+          "example": "Hierbei handelt es sich um ein wichtiges Detail."
+        },
+        "uk": {
+          "text": "при цьому",
+          "example": "При цьому йдеться про важливу деталь."
+        },
+        "en": {
+          "text": "hereby, in doing so",
+          "example": "In doing so, we are dealing with an important detail."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "hierdurch",
+          "example": "Hierdurch sparen wir jedes Jahr viel Energie.",
+          "notes": "Pronominal adverb (hier + durch); formal register."
+        },
+        "uk": {
+          "text": "через це, завдяки цьому",
+          "example": "Завдяки цьому ми щороку економимо багато енергії."
+        },
+        "en": {
+          "text": "hereby, through this",
+          "example": "Through this we save a lot of energy every year."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "allerdings",
+          "example": "Das Wetter war schön, allerdings etwas kühl."
+        },
+        "uk": {
+          "text": "однак, щоправда",
+          "example": "Погода була гарна, щоправда трохи прохолодна."
+        },
+        "en": {
+          "text": "however, though",
+          "example": "The weather was nice, though a bit cool."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "doch",
+          "example": "Es hat geregnet, doch wir sind spazieren gegangen."
+        },
+        "uk": {
+          "text": "проте, однак, але ж",
+          "example": "Ішов дощ, проте ми пішли гуляти."
+        },
+        "en": {
+          "text": "however, yet, after all",
+          "example": "It rained, yet we went for a walk."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "jedenfalls",
+          "example": "Ich weiß es nicht genau, jedenfalls komme ich mit."
+        },
+        "uk": {
+          "text": "у будь-якому разі",
+          "example": "Я точно не знаю, але в будь-якому разі піду з вами."
+        },
+        "en": {
+          "text": "in any case, anyway",
+          "example": "I am not sure, but in any case I am coming along."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "im Falle von",
+          "example": "Im Falle eines Stromausfalls springt der Generator an."
+        },
+        "uk": {
+          "text": "у разі",
+          "example": "У разі відключення електроенергії запускається генератор."
+        },
+        "en": {
+          "text": "in case of",
+          "example": "In case of a power outage, the generator starts up."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "um ... zu",
+          "example": "Wir testen früh, um Fehler zu vermeiden."
+        },
+        "uk": {
+          "text": "для того, щоб",
+          "example": "Ми тестуємо рано, для того щоб уникнути помилок."
+        },
+        "en": {
+          "text": "in order to",
+          "example": "We test early in order to avoid errors."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "im engeren Sinne",
+          "example": "Marketing im engeren Sinne umfasst Werbung und Vertrieb."
+        },
+        "uk": {
+          "text": "у вузькому значенні",
+          "example": "Маркетинг у вузькому значенні охоплює рекламу та збут."
+        },
+        "en": {
+          "text": "in the narrower sense",
+          "example": "Marketing in the narrower sense includes advertising and sales."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "insofern",
+          "example": "Insofern hast du völlig recht."
+        },
+        "uk": {
+          "text": "остільки, у цьому сенсі",
+          "example": "У цьому сенсі ти цілком маєш рацію."
+        },
+        "en": {
+          "text": "insofar, in that respect",
+          "example": "In that respect you are completely right."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "statt",
+          "example": "Statt eines Kaffees trinke ich heute lieber einen Tee.",
+          "notes": "Preposition taking Genitive (in colloquial speech sometimes Dative)."
+        },
+        "uk": {
+          "text": "замість",
+          "example": "Замість кави я сьогодні краще вип'ю чаю."
+        },
+        "en": {
+          "text": "instead of",
+          "example": "Instead of a coffee, I prefer to drink tea today."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "infrage",
+          "example": "Diese Lösung kommt für uns nicht infrage."
+        },
+        "uk": {
+          "text": "під питання, до розгляду",
+          "example": "Таке рішення для нас не підходить."
+        },
+        "en": {
+          "text": "into question, as an option",
+          "example": "This solution is out of the question for us."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "es ist",
+          "example": "Es ist heute sehr kalt draußen.",
+          "notes": "EN: it's | Contraction of 'it is'."
+        },
+        "uk": {
+          "text": "це є",
+          "example": "Сьогодні надворі дуже холодно."
+        },
+        "en": {
+          "text": "it is",
+          "example": "It is very cold outside today."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "ebenso",
+          "example": "Sie ist ebenso kompetent wie ihr Kollege."
+        },
+        "uk": {
+          "text": "так само, так само як",
+          "example": "Вона так само компетентна, як і її колега."
+        },
+        "en": {
+          "text": "just as, likewise",
+          "example": "She is just as competent as her colleague."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "nur für den Fall",
+          "example": "Nimm einen Regenschirm mit, nur für den Fall."
+        },
+        "uk": {
+          "text": "про всяк випадок",
+          "example": "Візьми із собою парасольку про всяк випадок."
+        },
+        "en": {
+          "text": "just in case",
+          "example": "Take an umbrella with you, just in case."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "genauso",
+          "example": "Das sehe ich genauso wie du."
+        },
+        "uk": {
+          "text": "так само, точно так само",
+          "example": "Я бачу це так само, як і ти."
+        },
+        "en": {
+          "text": "just like, just as",
+          "example": "I see it just the same way you do."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Lass mich in Ruhe!",
+          "example": "Bitte lass mich jetzt einfach in Ruhe."
+        },
+        "uk": {
+          "text": "Залиш мене в спокої!",
+          "example": "Будь ласка, просто залиш мене зараз у спокої."
+        },
+        "en": {
+          "text": "Leave me alone!",
+          "example": "Please just leave me alone right now."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "ebenfalls",
+          "example": "Ich wünsche Ihnen ebenfalls ein schönes Wochenende."
+        },
+        "uk": {
+          "text": "також, так само",
+          "example": "Я також бажаю вам гарних вихідних."
+        },
+        "en": {
+          "text": "likewise, also",
+          "example": "I wish you a nice weekend as well."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "vielleicht",
+          "example": "Vielleicht fahren wir am Wochenende ans Meer.",
+          "notes": "EN: maybe | EN: perhaps"
+        },
+        "uk": {
+          "text": "можливо, мабуть",
+          "example": "Можливо, на вихідних ми поїдемо на море."
+        },
+        "en": {
+          "text": "maybe, perhaps",
+          "example": "Maybe we will go to the sea on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "nämlich",
+          "example": "Ich komme später, ich muss nämlich noch einkaufen.",
+          "notes": "Adverb/particle explaining a reason; never placed in position 1 when meaning 'because'."
+        },
+        "uk": {
+          "text": "а саме, тобто",
+          "example": "Я прийду пізніше, адже мені ще треба сходити за покупками."
+        },
+        "en": {
+          "text": "namely, because",
+          "example": "I'll come later, because I still have to go shopping."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "trotzdem",
+          "example": "Es regnet stark, trotzdem gehen wir spazieren.",
+          "notes": "Conjunctive adverb; triggers inversion (verb in second position)."
+        },
+        "uk": {
+          "text": "попри це, все ж таки",
+          "example": "Іде сильний дощ, попри це ми йдемо гуляти."
+        },
+        "en": {
+          "text": "nevertheless, even so",
+          "example": "It is raining heavily; nevertheless, we are going for a walk."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "auf keinen Fall",
+          "example": "Auf keinen Fall gebe ich jetzt auf!",
+          "notes": "Source entry was English 'no way'; mapped to German equivalent 'auf keinen Fall'."
+        },
+        "uk": {
+          "text": "жодним чином, у жодному разі",
+          "example": "У жодному разі я зараз не здамся!"
+        },
+        "en": {
+          "text": "no way, under no circumstances",
+          "example": "No way am I giving up now!"
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "niemand",
+          "example": "Niemand weiß genau, was morgen passieren wird.",
+          "notes": "EN: nobody"
+        },
+        "uk": {
+          "text": "ніхто",
+          "example": "Ніхто точно не знає, що станеться завтра."
+        },
+        "en": {
+          "text": "nobody, no one",
+          "example": "Nobody knows for sure what will happen tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "niemanden",
+          "example": "Ich habe heute niemanden im Büro gesehen.",
+          "notes": "Accusative form of 'niemand'."
+        },
+        "uk": {
+          "text": "нікого",
+          "example": "Я сьогодні нікого не бачив в офісі."
+        },
+        "en": {
+          "text": "nobody, no one (accusative)",
+          "example": "I saw no one in the office today."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "selbstverständlich",
+          "example": "Selbstverständlich helfe ich dir beim Umzug."
+        },
+        "uk": {
+          "text": "звичайно, само собою зрозуміло",
+          "example": "Звичайно, я допоможу тобі з переїздом."
+        },
+        "en": {
+          "text": "of course, naturally",
+          "example": "Of course I will help you with the move."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "aufeinander",
+          "example": "Die beiden Abteilungen sind aufeinander angewiesen."
+        },
+        "uk": {
+          "text": "один на одного, один з одним",
+          "example": "Обидва відділи залежать один від одного."
+        },
+        "en": {
+          "text": "on each other, one after another",
+          "example": "The two departments depend on each other."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "anhand",
+          "example": "Anhand der Daten können wir den Fehler genau finden.",
+          "notes": "Preposition taking Genitive."
+        },
+        "uk": {
+          "text": "на підставі, за допомогою",
+          "example": "На підставі даних ми можемо точно знайти помилку."
+        },
+        "en": {
+          "text": "on the basis of, using",
+          "example": "Based on the data, we can find the exact error."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "obendrein",
+          "example": "Das Hotel war günstig und obendrein sehr sauber."
+        },
+        "uk": {
+          "text": "до того ж, крім того",
+          "example": "Готель був недорогим і до того ж дуже чистим."
+        },
+        "en": {
+          "text": "on top of that, moreover",
+          "example": "The hotel was cheap and, on top of that, very clean."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "gegenüber",
+          "example": "Die Apotheke liegt direkt gegenüber dem Bahnhof.",
+          "notes": "Preposition taking dative (can precede or follow the noun) or adverb. | Merged duplicates: opposite, across from (навпроти)"
+        },
+        "uk": {
+          "text": "навпроти, щодо, порівняно з",
+          "example": "Аптека розташована просто навпроти вокзалу."
+        },
+        "en": {
+          "text": "opposite, toward, compared to",
+          "example": "The pharmacy is located directly opposite the train station."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Verpiss dich!",
+          "example": "Verpiss dich und lass mich endlich in Ruhe!",
+          "notes": "Vulgar/very rude imperative of 'sich verpissen'."
+        },
+        "uk": {
+          "text": "Відчепися! Провалюй! (грубо)",
+          "example": "Відчепися і нарешті дай мені спокій!"
+        },
+        "en": {
+          "text": "Piss off! Fuck off! (vulgar)",
+          "example": "Piss off and finally leave me alone!"
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "eventuell",
+          "example": "Eventuell verschieben wir den Termin auf Freitag."
+        },
+        "uk": {
+          "text": "можливо",
+          "example": "Можливо, ми перенесемо зустріч на п’ятницю."
+        },
+        "en": {
+          "text": "possibly, perhaps",
+          "example": "Perhaps we will move the appointment to Friday."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "vorwiegend",
+          "example": "Wir arbeiten vorwiegend mit offenen Standards."
+        },
+        "uk": {
+          "text": "переважно, здебільшого",
+          "example": "Ми працюємо переважно з відкритими стандартами."
+        },
+        "en": {
+          "text": "predominantly, mainly",
+          "example": "We work predominantly with open standards."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "vermutlich",
+          "example": "Der Zug hat vermutlich zehn Minuten Verspätung."
+        },
+        "uk": {
+          "text": "ймовірно, мабуть",
+          "example": "Поїзд, мабуть, запізнюється на десять хвилин."
+        },
+        "en": {
+          "text": "presumably, probably",
+          "example": "The train is presumably ten minutes late."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "aufbinden",
+          "example": "Lass dir doch keinen Bären aufbinden!",
+          "notes": "Often in idiom 'jemandem einen Bären aufbinden'."
+        },
+        "uk": {
+          "text": "нав’язувати (брехню), прив’язувати",
+          "example": "Не дозволяй вішати собі локшину на вуха!"
+        },
+        "en": {
+          "text": "to pull someone's leg, to tie on",
+          "example": "Don't let them pull your leg!"
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "sich in jemanden hineinversetzen",
+          "example": "Versuch doch mal, dich in mich hineinzuversetzen."
+        },
+        "uk": {
+          "text": "поставити себе на місце когось",
+          "example": "Спробуй поставити себе на моє місце."
+        },
+        "en": {
+          "text": "to put oneself in someone's shoes",
+          "example": "Try putting yourself in my shoes."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "hinsichtlich",
+          "example": "Hinsichtlich der Kosten müssen wir noch eine Lösung finden.",
+          "notes": "Preposition taking Genitive."
+        },
+        "uk": {
+          "text": "щодо, стосовно",
+          "example": "Щодо витрат нам ще потрібно знайти рішення."
+        },
+        "en": {
+          "text": "regarding, with respect to",
+          "example": "Regarding the costs, we still need to find a solution."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "bezogen",
+          "example": "Auf die Kosten bezogen war die Lösung günstig."
+        },
+        "uk": {
+          "text": "пов’язаний, стосовно",
+          "example": "Стосовно витрат рішення було вигідним."
+        },
+        "en": {
+          "text": "related to, regarding",
+          "example": "Regarding the costs, the solution was affordable."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "ausgesprochen",
+          "example": "Das Essen war ausgesprochen lecker."
+        },
+        "uk": {
+          "text": "виразно, надзвичайно",
+          "example": "Їжа була надзвичайно смачною."
+        },
+        "en": {
+          "text": "remarkably, exceptionally",
+          "example": "The food was exceptionally delicious."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "jeweilig",
+          "example": "Die Kosten richten sich nach dem jeweiligen Tarif.",
+          "notes": "Attributive adjective only (never used predicatively)."
+        },
+        "uk": {
+          "text": "відповідний, кожен окремий",
+          "example": "Витрати залежать від відповідного тарифу."
+        },
+        "en": {
+          "text": "respective, particular",
+          "example": "The costs depend on the respective tariff."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "beziehungsweise",
+          "example": "Wir treffen uns am Montag beziehungsweise Dienstag."
+        },
+        "uk": {
+          "text": "відповідно, тобто, або",
+          "example": "Ми зустрінемося в понеділок або відповідно у вівторок."
+        },
+        "en": {
+          "text": "respectively, or rather",
+          "example": "We will meet on Monday or Tuesday respectively."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "jeweils",
+          "example": "Die Teams arbeiten jeweils an einem eigenen Modul."
+        },
+        "uk": {
+          "text": "відповідно, у кожному випадку",
+          "example": "Команди працюють відповідно над власним модулем."
+        },
+        "en": {
+          "text": "respectively, in each case",
+          "example": "The teams each work on their own module."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "dasselbe",
+          "example": "Sie hat genau dasselbe Problem wie ich.",
+          "notes": "Neuter form of 'derselbe' (the same)."
+        },
+        "uk": {
+          "text": "те саме",
+          "example": "У неї точно та сама проблема, що й у мене."
+        },
+        "en": {
+          "text": "the same (thing)",
+          "example": "She has the exact same problem as me."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "sagen, dass",
+          "example": "Er sagte, dass er später kommt."
+        },
+        "uk": {
+          "text": "сказати, що",
+          "example": "Він сказав, що прийде пізніше."
+        },
+        "en": {
+          "text": "say that",
+          "example": "He said that he would come later."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "zweiter übergebener",
+          "example": "Der zweite übergebene Parameter steuert das Format.",
+          "notes": "Normalized from accusative/dative 'zweiten übergebenen'."
+        },
+        "uk": {
+          "text": "другий переданий",
+          "example": "Другий переданий параметр керує форматом."
+        },
+        "en": {
+          "text": "second passed / handed-over",
+          "example": "The second passed parameter controls the format."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "scheinbar",
+          "example": "Das Problem war scheinbar gelöst, trat aber wieder auf.",
+          "notes": "Adjective/adverb; means 'seemingly/ostensibly' (contrasted with 'anscheinend' = apparently). | EN: seemingly"
+        },
+        "uk": {
+          "text": "нібито, на перший погляд",
+          "example": "Проблема на перший погляд була вирішена, але знову виникла."
+        },
+        "en": {
+          "text": "seemingly, ostensibly",
+          "example": "The problem was seemingly solved, but appeared again."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "sie ist",
+          "example": "Sie ist heute früher nach Hause gegangen."
+        },
+        "uk": {
+          "text": "вона є",
+          "example": "Вона є дуже досвідченою спеціалісткою."
+        },
+        "en": {
+          "text": "she is",
+          "example": "She is a very experienced specialist."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "hätte sollen",
+          "example": "Wir hätten das früher testen sollen."
+        },
+        "uk": {
+          "text": "слід було",
+          "example": "Нам слід було протестувати це раніше."
+        },
+        "en": {
+          "text": "should have",
+          "example": "We should have tested that earlier."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Halt die Fresse!",
+          "example": "Halt die Fresse, ich will nichts mehr hören!",
+          "notes": "Very vulgar/offensive slang."
+        },
+        "uk": {
+          "text": "Закрий пельку! (дуже грубо)",
+          "example": "Закрий пельку, я більше не хочу нічого чути!"
+        },
+        "en": {
+          "text": "Shut the fuck up! Shut your trap! (vulgar)",
+          "example": "Shut your trap, I don't want to hear anything else!"
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "damit",
+          "example": "Ich schreibe es auf, damit ich es nicht vergesse.",
+          "notes": "Can be a subordinating conjunction ('so that') or a pronominal adverb ('with it / thereby')."
+        },
+        "uk": {
+          "text": "щоб, таким чином",
+          "example": "Я записую це, щоб не забути."
+        },
+        "en": {
+          "text": "so that, therewith",
+          "example": "I am writing it down so that I do not forget it."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "sprich",
+          "example": "Der Termin ist am Montag, sprich übermorgen.",
+          "notes": "Normalized from 'sprich / sich sprich'; imperative of 'sprechen' used as 'that is / i.e.'."
+        },
+        "uk": {
+          "text": "тобто, іншими словами",
+          "example": "Зустріч у понеділок, тобто післязавтра."
+        },
+        "en": {
+          "text": "that is, in other words",
+          "example": "The appointment is on Monday, that is, the day after tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Das ist doch Schwachsinn!",
+          "example": "Das ist doch Schwachsinn, das funktioniert so nie!"
+        },
+        "uk": {
+          "text": "Та це ж нісенітниця!",
+          "example": "Та це ж нісенітниця, так воно ніколи не запрацює!"
+        },
+        "en": {
+          "text": "That's total nonsense!",
+          "example": "That's total nonsense, it will never work like that!"
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "es gibt",
+          "example": "Es gibt hier ein gutes Café.",
+          "notes": "Existential phrase; plural form is 'there are'."
+        },
+        "uk": {
+          "text": "є / існує",
+          "example": "Тут є гарне кафе."
+        },
+        "en": {
+          "text": "there is",
+          "example": "There is a good café here."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "dadurch",
+          "example": "Wir automatisieren den Prozess und sparen dadurch viel Zeit."
+        },
+        "uk": {
+          "text": "таким чином, завдяки цьому",
+          "example": "Ми автоматизуємо процес і завдяки цьому економимо багато часу."
+        },
+        "en": {
+          "text": "thereby, as a result",
+          "example": "We automate the process and thereby save a lot of time."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "diejenigen",
+          "example": "Diejenigen, die Fragen haben, können sich jetzt melden.",
+          "notes": "Demonstrative pronoun (plural; singular: derjenige, diejenige, dasjenige)."
+        },
+        "uk": {
+          "text": "ті, хто",
+          "example": "Ті, хто має запитання, можуть зараз звернутися."
+        },
+        "en": {
+          "text": "those (who)",
+          "example": "Those who have questions can speak up now."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "durch",
+          "example": "Wir gehen zu Fuß durch den Park.",
+          "notes": "Preposition taking accusative. | EN: through"
+        },
+        "uk": {
+          "text": "через, крізь",
+          "example": "Ми йдемо пішки через парк."
+        },
+        "en": {
+          "text": "through, by",
+          "example": "We are walking through the park."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "somit",
+          "example": "Der Vertrag ist unterschrieben und somit gültig.",
+          "notes": "EN: thus"
+        },
+        "uk": {
+          "text": "таким чином, отже",
+          "example": "Договір підписано, і таким чином він є чинним."
+        },
+        "en": {
+          "text": "thus, therefore",
+          "example": "The contract is signed and thus valid."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "so gerichtet",
+          "example": "Der Antrag ist so gerichtet, dass alle Fristen eingehalten werden."
+        },
+        "uk": {
+          "text": "так спрямовано, так оформлено",
+          "example": "Заяву оформлено так, щоб дотриматися всіх строків."
+        },
+        "en": {
+          "text": "thus directed, thus structured",
+          "example": "The application is structured so that all deadlines are met."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "so gereicht",
+          "example": "Das Verhalten wurde ihm so gereicht, dass er reagieren musste.",
+          "notes": "Elevated/archaic phrase from 'gereichen' (to redound/serve)."
+        },
+        "uk": {
+          "text": "так слугує, так подано",
+          "example": "Така поведінка була подана йому так, що він мусив відреагувати."
+        },
+        "en": {
+          "text": "thus serves, thus presented",
+          "example": "The matter was presented in such a way that he had to react."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "ungefragt",
+          "example": "Er mischte sich ungefragt in das Gespräch ein."
+        },
+        "uk": {
+          "text": "без запиту, без дозволу",
+          "example": "Він без дозволу втрутився в розмову."
+        },
+        "en": {
+          "text": "unasked, unsolicited",
+          "example": "He interfered in the conversation unasked."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "unabsichtlich",
+          "example": "Ich habe die Datei unabsichtlich gelöscht.",
+          "notes": "EN: unintentionally"
+        },
+        "uk": {
+          "text": "ненавмисний, ненавмисно",
+          "example": "Я ненавмисно видалив файл."
+        },
+        "en": {
+          "text": "unintentional, unintentionally",
+          "example": "I accidentally deleted the file."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "dennoch verwenden",
+          "example": "Die Funktion ist veraltet, man kann sie dennoch verwenden."
+        },
+        "uk": {
+          "text": "все ж використовувати",
+          "example": "Функція застаріла, але її все ж можна використовувати."
+        },
+        "en": {
+          "text": "to use nevertheless",
+          "example": "The feature is outdated, yet you can still use it."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "umgekehrt",
+          "example": "Es funktioniert sowohl vorwärts als auch umgekehrt.",
+          "notes": "EN: versa | Almost always used in the Latin phrase 'vice versa'. | EN: conversely"
+        },
+        "uk": {
+          "text": "навпаки, у зворотному порядку",
+          "example": "Це працює як уперед, так і навпаки."
+        },
+        "en": {
+          "text": "vice versa, the other way around",
+          "example": "It works both forward and the other way around."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "wir sind",
+          "example": "Wir sind bereit für das nächste Kapitel."
+        },
+        "uk": {
+          "text": "ми є",
+          "example": "Ми готові до наступного етапу."
+        },
+        "en": {
+          "text": "we are",
+          "example": "We are ready for the next chapter."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "wir werden",
+          "example": "Wir werden das Problem gemeinsam lösen."
+        },
+        "uk": {
+          "text": "ми будемо",
+          "example": "Ми будемо вирішувати цю проблему разом."
+        },
+        "en": {
+          "text": "we will",
+          "example": "We will solve the problem together."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "So ein Mist!",
+          "example": "Der Zug ist gerade abgefahren – so ein Mist!",
+          "notes": "Colloquial exclamation of frustration."
+        },
+        "uk": {
+          "text": "От халепа! Оце дурня!",
+          "example": "Потяг щойно поїхав — от халепа!"
+        },
+        "en": {
+          "text": "What a bummer! What crap!",
+          "example": "The train just left – what a bummer!"
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Was für ein Arsch!",
+          "example": "Was für ein Arsch, er hat nicht einmal geholfen!",
+          "notes": "Vulgar/rude colloquial exclamation."
+        },
+        "uk": {
+          "text": "Який же ідіот! (грубо)",
+          "example": "Який же він покидьок, навіть не допоміг!"
+        },
+        "en": {
+          "text": "What a jerk! What an ass! (vulgar)",
+          "example": "What a jerk, he didn't even help!"
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "inwiefern",
+          "example": "Inwiefern betrifft diese Änderung unseren Bereich?"
+        },
+        "uk": {
+          "text": "якою мірою, наскільки",
+          "example": "Якою мірою ця зміна стосується нашого відділу?"
+        },
+        "en": {
+          "text": "to what extent, how far",
+          "example": "To what extent does this change affect our department?"
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Was für ein Quatsch!",
+          "example": "Was für ein Quatsch, das stimmt überhaupt nicht!"
+        },
+        "uk": {
+          "text": "Яка нісенітниця!",
+          "example": "Яка нісенітниця, це зовсім неправда!"
+        },
+        "en": {
+          "text": "What nonsense!",
+          "example": "What nonsense, that's not true at all!"
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "wodurch",
+          "example": "Wodurch wurde der Systemfehler eigentlich verursacht?",
+          "notes": "Interrogative/relative pronominal adverb (wo + durch)."
+        },
+        "uk": {
+          "text": "через що, завдяки чому",
+          "example": "Чим власне була спричинена системна помилка?"
+        },
+        "en": {
+          "text": "whereby, through what",
+          "example": "What actually caused the system error?"
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "weshalb",
+          "example": "Ich weiß nicht, weshalb er fehlt."
+        },
+        "uk": {
+          "text": "через що, чому",
+          "example": "Я не знаю, чому його немає."
+        },
+        "en": {
+          "text": "why, for which reason",
+          "example": "I do not know why he is absent."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "miteinander",
+          "example": "Wir sollten offen miteinander sprechen."
+        },
+        "uk": {
+          "text": "разом, між собою",
+          "example": "Нам варто відверто поговорити між собою."
+        },
+        "en": {
+          "text": "with each other, together",
+          "example": "We should speak openly with each other."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "womit",
+          "example": "Womit können wir Ihnen heute helfen?"
+        },
+        "uk": {
+          "text": "чим, за допомогою чого",
+          "example": "Чим ми можемо вам сьогодні допомогти?"
+        },
+        "en": {
+          "text": "with what, whereby",
+          "example": "How (with what) can we help you today?"
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "ohne es zu merken",
+          "example": "Er hat das Fenster offen gelassen, ohne es zu merken.",
+          "notes": "Infinitive clause with 'ohne ... zu'."
+        },
+        "uk": {
+          "text": "не помічаючи цього",
+          "example": "Він залишив вікно відчиненим, не помічаючи цього."
+        },
+        "en": {
+          "text": "without noticing it",
+          "example": "He left the window open without noticing it."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "hätte",
+          "example": "Ohne deine Hilfe hätte ich es nicht geschafft."
+        },
+        "uk": {
+          "text": "зробив би",
+          "example": "Без твоєї допомоги я б не впорався."
+        },
+        "en": {
+          "text": "would have",
+          "example": "Without your help, I would not have managed it."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "du",
+          "example": "Kannst du mir bitte kurz helfen?",
+          "notes": "Informal 2nd person singular personal pronoun."
+        },
+        "uk": {
+          "text": "ти",
+          "example": "Ти можеш мені, будь ласка, коротко допомогти?"
+        },
+        "en": {
+          "text": "you (singular informal)",
+          "example": "Can you please help me briefly?"
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "aber hallo",
+          "example": "Kommst du heute zur Party? — Aber hallo!",
+          "notes": "Colloquial interjection."
+        },
+        "uk": {
+          "text": "ще б пак, та звісно",
+          "example": "Ти прийдеш сьогодні на вечірку? — Ще б пак!"
+        },
+        "en": {
+          "text": "you bet, oh yes",
+          "example": "Are you coming to the party today? — You bet!"
+        }
+      }
+    }
+  ]
+}

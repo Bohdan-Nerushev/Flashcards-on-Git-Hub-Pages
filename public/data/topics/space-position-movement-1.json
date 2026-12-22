@@ -1,0 +1,2310 @@
+{
+  "schemaVersion": 1,
+  "id": "space-position-movement-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Gasse",
+          "article": "die",
+          "plural": "Gassen",
+          "example": "Die kleine Bäckerei liegt in einer ruhigen Gasse.",
+          "notes": "EN: alley"
+        },
+        "uk": {
+          "text": "провулок",
+          "plural": "провулки",
+          "example": "Маленька пекарня розташована в тихому провулку."
+        },
+        "en": {
+          "text": "alley, lane",
+          "plural": "alleys",
+          "example": "The small bakery is located in a quiet alley."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Winkel",
+          "article": "der",
+          "plural": "Winkel",
+          "example": "Betrachte das Problem aus einem anderen Winkel."
+        },
+        "uk": {
+          "text": "кут",
+          "plural": "кути",
+          "example": "Подивися на проблему під іншим кутом."
+        },
+        "en": {
+          "text": "angle",
+          "plural": "angles",
+          "example": "Look at the problem from a different angle."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Gebiet / Bereich",
+          "article": "das",
+          "plural": "Gebiete",
+          "example": "In diesem Gebiet gibt es viele Parks.",
+          "notes": "Also means 'surface area' (площа / die Fläche)."
+        },
+        "uk": {
+          "text": "область / ділянка",
+          "plural": "ділянки",
+          "example": "У цьому районі є багато парків."
+        },
+        "en": {
+          "text": "area",
+          "plural": "areas",
+          "example": "There are many parks in this area."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Anordnung",
+          "article": "die",
+          "plural": "Anordnungen",
+          "example": "Die Anordnung der Tische erleichtert die Gruppenarbeit."
+        },
+        "uk": {
+          "text": "розташування",
+          "plural": "розташування",
+          "example": "Розташування столів полегшує групову роботу."
+        },
+        "en": {
+          "text": "arrangement, layout",
+          "plural": "arrangements",
+          "example": "The arrangement of the tables facilitates group work."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Pfeil",
+          "article": "der",
+          "plural": "Pfeile",
+          "example": "Der rote Pfeil zeigt nach rechts."
+        },
+        "uk": {
+          "text": "стріла, стрілка",
+          "plural": "стріли",
+          "example": "Червона стрілка вказує праворуч."
+        },
+        "en": {
+          "text": "arrow",
+          "plural": "arrows",
+          "example": "The red arrow points to the right."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Allee",
+          "article": "die",
+          "plural": "Alleen",
+          "example": "Die breite Allee ist von alten Bäumen gesäumt."
+        },
+        "uk": {
+          "text": "проспект",
+          "plural": "проспекти",
+          "example": "Широкий проспект обрамлений старими деревами."
+        },
+        "en": {
+          "text": "avenue",
+          "plural": "avenues",
+          "example": "The wide avenue is lined with old trees."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "zurück / Rücken",
+          "article": "der",
+          "plural": "Rücken",
+          "example": "Ich komme gleich zurück.",
+          "notes": "Adverb 'zurück' (back) or noun 'der Rücken' (back of body)."
+        },
+        "uk": {
+          "text": "назад / спина",
+          "example": "Поверніться на попередню сторінку."
+        },
+        "en": {
+          "text": "back",
+          "plural": "backs",
+          "example": "Go back to the main menu."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Block",
+          "article": "der",
+          "plural": "Blöcke",
+          "example": "Das Büro liegt zwei Blocks weiter nördlich."
+        },
+        "uk": {
+          "text": "блок / квартал",
+          "plural": "блоки",
+          "example": "Офіс розташований на два квартали північніше."
+        },
+        "en": {
+          "text": "block",
+          "plural": "blocks",
+          "example": "The office is two blocks further north."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Boulevard",
+          "article": "der",
+          "plural": "Boulevards",
+          "example": "Am Abend spazieren viele Leute über den Boulevard."
+        },
+        "uk": {
+          "text": "бульвар",
+          "plural": "бульвари",
+          "example": "Увечері багато людей прогулюються бульваром."
+        },
+        "en": {
+          "text": "boulevard",
+          "plural": "boulevards",
+          "example": "In the evening, many people stroll along the boulevard."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Abzweig",
+          "article": "der",
+          "plural": "Abzweige",
+          "example": "Am nächsten Abzweig müssen wir rechts abbiegen."
+        },
+        "uk": {
+          "text": "відгалуження / поворот",
+          "plural": "відгалуження",
+          "example": "На наступному відгалуженні нам потрібно повернути праворуч."
+        },
+        "en": {
+          "text": "branch / turn-off",
+          "plural": "branches",
+          "example": "At the next turn-off, we have to turn right."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Brücke",
+          "article": "die",
+          "plural": "Brücken",
+          "example": "Die Brücke führt über den Fluss."
+        },
+        "uk": {
+          "text": "міст",
+          "plural": "мости",
+          "example": "Міст веде через річку."
+        },
+        "en": {
+          "text": "bridge",
+          "plural": "bridges",
+          "example": "The bridge crosses the river."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Rand",
+          "article": "der",
+          "plural": "Ränder",
+          "example": "Das Unternehmen stand kurz vor dem Rand des Ruins."
+        },
+        "uk": {
+          "text": "край",
+          "plural": "краї",
+          "example": "Компанія опинилася на краю банкрутства."
+        },
+        "en": {
+          "text": "brink",
+          "plural": "brinks",
+          "example": "The company was on the brink of bankruptcy."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Stoß",
+          "article": "der",
+          "plural": "Stöße",
+          "example": "Ich spürte einen leichten Stoß, als das Auto anhielt."
+        },
+        "uk": {
+          "text": "поштовх",
+          "plural": "поштовхи",
+          "example": "Я відчув легкий поштовх, коли машина зупинилася."
+        },
+        "en": {
+          "text": "bump",
+          "plural": "bumps",
+          "example": "I felt a slight bump when the car stopped."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Zentrum",
+          "article": "das",
+          "plural": "Zentren",
+          "example": "Das Museum liegt direkt im Zentrum der Stadt."
+        },
+        "uk": {
+          "text": "центр",
+          "plural": "центри",
+          "example": "Музей розташований просто в центрі міста."
+        },
+        "en": {
+          "text": "center",
+          "plural": "centers",
+          "example": "The museum is located right in the center of the city."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Kreis",
+          "article": "der",
+          "plural": "Kreise",
+          "example": "Die Kinder stehen im Kreis."
+        },
+        "uk": {
+          "text": "коло",
+          "plural": "кола",
+          "example": "Діти стоять у колі."
+        },
+        "en": {
+          "text": "circle",
+          "plural": "circles",
+          "example": "The children are standing in a circle."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Verbindungspunkt",
+          "article": "der",
+          "plural": "Verbindungspunkte",
+          "example": "Dieser Router dient als zentraler Verbindungspunkt."
+        },
+        "uk": {
+          "text": "точка з’єднання",
+          "plural": "точки з’єднання",
+          "example": "Цей маршрутизатор слугує центральною точкою з’єднання."
+        },
+        "en": {
+          "text": "connection point; junction",
+          "plural": "connection points",
+          "example": "This router serves as a central connection point."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Ecke",
+          "article": "die",
+          "plural": "Ecken",
+          "example": "Das Café ist gleich um die Ecke."
+        },
+        "uk": {
+          "text": "кут",
+          "plural": "кути",
+          "example": "Кафе розташоване просто за рогом."
+        },
+        "en": {
+          "text": "corner",
+          "plural": "corners",
+          "example": "The cafe is just around the corner."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Land, ländliche Gegend",
+          "article": "das",
+          "example": "Am Wochenende fahren wir oft aufs Land."
+        },
+        "uk": {
+          "text": "сільська місцевість",
+          "example": "На вихідних ми часто їздимо в сільську місцевість."
+        },
+        "en": {
+          "text": "countryside",
+          "example": "On weekends we often go to the countryside."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Spalt, Ritze",
+          "article": "der",
+          "plural": "Spalten",
+          "example": "Aus dem kleinen Spalt in der Mauer wuchs eine Pflanze."
+        },
+        "uk": {
+          "text": "тріщина, щілина",
+          "plural": "тріщини",
+          "example": "З невеликої тріщини в стіні виросла рослина."
+        },
+        "en": {
+          "text": "crevice",
+          "plural": "crevices",
+          "example": "A plant grew out of the small crevice in the wall."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Kreuzung / Scheideweg",
+          "article": "die",
+          "plural": "Kreuzungen",
+          "example": "An der nächsten Kreuzung biegen wir links ab.",
+          "notes": "Singular and plural are identical in English ('crossroads')."
+        },
+        "uk": {
+          "text": "перехрестя",
+          "example": "На наступному перехресті ми повернемо ліворуч."
+        },
+        "en": {
+          "text": "crossroads",
+          "example": "At the next crossroads we turn left."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Zebrastreifen",
+          "article": "der",
+          "plural": "Zebrastreifen",
+          "example": "Überqueren Sie die Straße am Zebrastreifen."
+        },
+        "uk": {
+          "text": "пішохідний перехід",
+          "plural": "пішохідні переходи",
+          "example": "Переходьте вулицю на пішохідному переході."
+        },
+        "en": {
+          "text": "crosswalk",
+          "plural": "crosswalks",
+          "example": "Cross the street at the crosswalk."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Richtung",
+          "article": "die",
+          "plural": "Richtungen",
+          "example": "Die Daten fließen in beide Richtungen."
+        },
+        "uk": {
+          "text": "напрямок",
+          "plural": "напрямки",
+          "example": "Дані передаються в обох напрямках."
+        },
+        "en": {
+          "text": "direction",
+          "plural": "directions",
+          "example": "Data flows in both directions."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Entfernung",
+          "article": "die",
+          "plural": "Entfernungen",
+          "example": "Die Entfernung zwischen den beiden Städten beträgt hundert Kilometer.",
+          "notes": "Means 'distance' or 'removal' (derived from 'entfernen'). | EN: distance | EN: removal"
+        },
+        "uk": {
+          "text": "відстань, видалення",
+          "plural": "відстані, видалення",
+          "example": "Відстань між двома містами становить сто кілометрів."
+        },
+        "en": {
+          "text": "distance, removal",
+          "plural": "distances, removals",
+          "example": "The distance between the two cities is one hundred kilometers."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Revier",
+          "article": "das",
+          "plural": "Reviere",
+          "example": "Jeder Techniker betreut sein eigenes Revier."
+        },
+        "uk": {
+          "text": "район, дільниця, зона відповідальності",
+          "plural": "дільниці",
+          "example": "Кожен технік обслуговує власну дільницю."
+        },
+        "en": {
+          "text": "district, territory, beat",
+          "plural": "districts",
+          "example": "Each technician looks after their own territory."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Stadtzentrum",
+          "article": "das",
+          "plural": "Stadtzentren",
+          "example": "Wir treffen uns am Abend im Stadtzentrum."
+        },
+        "uk": {
+          "text": "центр міста",
+          "example": "Ми зустрінемося ввечері в центрі міста."
+        },
+        "en": {
+          "text": "downtown",
+          "example": "We are meeting downtown in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Osten",
+          "article": "der",
+          "example": "Die Sonne geht im Osten auf."
+        },
+        "uk": {
+          "text": "схід",
+          "example": "Сонце сходить на сході."
+        },
+        "en": {
+          "text": "east",
+          "example": "The sun rises in the east."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Notausgang",
+          "article": "der",
+          "plural": "die Notausgänge",
+          "example": "Der Notausgang muss immer frei zugänglich bleiben."
+        },
+        "uk": {
+          "text": "аварійний вихід",
+          "plural": "аварійні виходи",
+          "example": "Аварійний вихід завжди має залишатися вільним."
+        },
+        "en": {
+          "text": "emergency exit",
+          "plural": "emergency exits",
+          "example": "The emergency exit must always remain unobstructed."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Ausgang",
+          "article": "der",
+          "plural": "Ausgänge",
+          "example": "Der Ausgang befindet sich rechts neben dem Aufzug."
+        },
+        "uk": {
+          "text": "вихід",
+          "plural": "виходи",
+          "example": "Вихід розташований праворуч від ліфта."
+        },
+        "en": {
+          "text": "exit",
+          "plural": "exits",
+          "example": "The exit is located to the right of the elevator."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Vorderseite / Front",
+          "article": "die",
+          "plural": "Fronten",
+          "example": "Der Eingang ist auf der Vorderseite."
+        },
+        "uk": {
+          "text": "перед / фронт",
+          "plural": "фронти",
+          "example": "Вхід розташований спереду."
+        },
+        "en": {
+          "text": "front",
+          "plural": "fronts",
+          "example": "The entrance is at the front."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Gang, Gangart",
+          "article": "der",
+          "plural": "Gangarten",
+          "example": "Ich erkannte ihn sofort an seinem Gang."
+        },
+        "uk": {
+          "text": "хода",
+          "plural": "ходи",
+          "example": "Я одразу впізнав його за ходою."
+        },
+        "en": {
+          "text": "gait",
+          "plural": "gaits",
+          "example": "I recognized him immediately by his gait."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Lücke",
+          "article": "die",
+          "plural": "Lücken",
+          "example": "Es gibt eine große Lücke zwischen den Zahlen."
+        },
+        "uk": {
+          "text": "розрив / прогалина",
+          "plural": "прогалини",
+          "example": "Між цифрами є великий розрив."
+        },
+        "en": {
+          "text": "gap",
+          "plural": "gaps",
+          "example": "There is a big gap between the numbers."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Unpassierbarkeit",
+          "article": "die",
+          "example": "Wegen der Unpassierbarkeit der Straße mussten wir umkehren."
+        },
+        "uk": {
+          "text": "непрохідність",
+          "example": "Через непрохідність дороги нам довелося повернути назад."
+        },
+        "en": {
+          "text": "impassability",
+          "example": "Due to the impassability of the road, we had to turn back."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Kreuzung",
+          "article": "die",
+          "example": "Biegen Sie an der nächsten Kreuzung links ab.",
+          "plural": "Kreuzungen"
+        },
+        "uk": {
+          "text": "перехрестя",
+          "example": "Поверніть ліворуч на наступному перехресті.",
+          "plural": "перехрестя"
+        },
+        "en": {
+          "text": "intersection",
+          "example": "Turn left at the next intersection.",
+          "plural": "intersections"
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Fahrspur",
+          "article": "die",
+          "example": "Bitte bleiben Sie auf der rechten Fahrspur.",
+          "plural": "Fahrspuren"
+        },
+        "uk": {
+          "text": "смуга",
+          "example": "Будь ласка, тримайтеся правої смуги.",
+          "plural": "смуги"
+        },
+        "en": {
+          "text": "lane",
+          "example": "Please stay in the right lane.",
+          "plural": "lanes"
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Sprung",
+          "article": "der",
+          "plural": "Sprünge",
+          "example": "Das war ein großer Sprung nach vorn."
+        },
+        "uk": {
+          "text": "стрибок",
+          "plural": "стрибки",
+          "example": "Це був великий стрибок уперед."
+        },
+        "en": {
+          "text": "leap",
+          "plural": "leaps",
+          "example": "That was a big leap forward."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Standort",
+          "article": "der",
+          "plural": "Standorte",
+          "example": "Der neue Standort des Unternehmens liegt im Süden der Stadt."
+        },
+        "uk": {
+          "text": "місцезнаходження, локація",
+          "plural": "локації",
+          "example": "Нове місцезнаходження компанії розташоване на півдні міста."
+        },
+        "en": {
+          "text": "location, site",
+          "plural": "locations",
+          "example": "The new location of the company is in the south of the city."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Standort / Ort",
+          "article": "der",
+          "plural": "Standorte",
+          "example": "Der Standort des Büros ist sehr zentral."
+        },
+        "uk": {
+          "text": "місцезнаходження / локація",
+          "plural": "місцезнаходження",
+          "example": "Перевірте точне місцезнаходження файлу."
+        },
+        "en": {
+          "text": "location",
+          "plural": "locations",
+          "example": "Select your preferred office location."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Unterteil",
+          "article": "der",
+          "plural": "die Unterteile",
+          "example": "Der Unterteil des Schranks bietet viel Stauraum.",
+          "notes": "Can also be 'das Unterteil'."
+        },
+        "uk": {
+          "text": "нижня частина",
+          "plural": "нижні частини",
+          "example": "Нижня частина шафи пропонує багато місця для зберігання."
+        },
+        "en": {
+          "text": "lower part, bottom",
+          "plural": "lower parts",
+          "example": "The lower part of the cabinet offers plenty of storage space."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Mitte",
+          "article": "die",
+          "example": "Der Tisch steht in der Mitte des Raumes."
+        },
+        "uk": {
+          "text": "середина",
+          "example": "Стіл стоїть посередині кімнати."
+        },
+        "en": {
+          "text": "middle",
+          "example": "The table stands in the middle of the room."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Mobilität",
+          "article": "die",
+          "example": "Elektrische Fahrräder fördern die urbane Mobilität."
+        },
+        "uk": {
+          "text": "мобільність",
+          "example": "Електровелосипеди сприяють міській мобільності."
+        },
+        "en": {
+          "text": "mobility",
+          "example": "Electric bicycles promote urban mobility."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Bewegung",
+          "article": "die",
+          "plural": "Bewegungen",
+          "example": "Jede Bewegung wird gemessen.",
+          "notes": "EN: movement"
+        },
+        "uk": {
+          "text": "рух",
+          "plural": "рухи",
+          "example": "Кожен рух вимірюється."
+        },
+        "en": {
+          "text": "motion",
+          "plural": "motions",
+          "example": "Every motion is measured."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Enge",
+          "article": "die",
+          "example": "In der Enge des Aufzugs fühlte er sich unwohl."
+        },
+        "uk": {
+          "text": "тіснота",
+          "example": "У тісноті ліфта він почувався некомфортно."
+        },
+        "en": {
+          "text": "narrowness, tightness",
+          "example": "In the tightness of the elevator he felt uncomfortable."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Norden",
+          "article": "der",
+          "example": "Im Norden ist es im Winter oft kälter."
+        },
+        "uk": {
+          "text": "північ",
+          "example": "На півночі взимку часто холодніше."
+        },
+        "en": {
+          "text": "north",
+          "example": "In the north it is often colder in winter."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Nordwesten",
+          "article": "der",
+          "example": "Der Wind weht heute aus Nordwesten."
+        },
+        "uk": {
+          "text": "північний захід",
+          "example": "Сьогодні вітер дме з північного заходу."
+        },
+        "en": {
+          "text": "northwest",
+          "example": "The wind is blowing from the northwest today."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Gegenanordnung",
+          "article": "die",
+          "plural": "Gegenanordnungen",
+          "example": "Die Gegenanordnung der Bauteile spart Platz."
+        },
+        "uk": {
+          "text": "протилежне розташування",
+          "plural": "протилежні розташування",
+          "example": "Протилежне розташування деталей економить місце."
+        },
+        "en": {
+          "text": "opposite arrangement, counter-order",
+          "plural": "opposite arrangements",
+          "example": "The opposite arrangement of components saves space."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Reihenfolge",
+          "article": "die",
+          "plural": "Reihenfolgen",
+          "example": "Die Schritte müssen in der richtigen Reihenfolge ausgeführt werden.",
+          "notes": "Merged duplicates: sequence, order (послідовність, порядок) | EN: sequence"
+        },
+        "uk": {
+          "text": "послідовність, порядок",
+          "plural": "послідовності",
+          "example": "Кроки потрібно виконувати у правильній послідовності."
+        },
+        "en": {
+          "text": "order, sequence",
+          "plural": "orders, sequences",
+          "example": "The steps must be carried out in the correct order."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Stadtrand",
+          "article": "der",
+          "plural": "Stadtränder",
+          "example": "Sie wohnen am Stadtrand in einem ruhigen Haus.",
+          "notes": "English 'outskirts' is always plural."
+        },
+        "uk": {
+          "text": "околиці",
+          "example": "Вони живуть на околицях міста в тихому будинку."
+        },
+        "en": {
+          "text": "outskirts",
+          "example": "They live on the outskirts of the city in a quiet house."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Überschneidung",
+          "article": "die",
+          "plural": "Überschneidungen",
+          "example": "Es gibt eine Überschneidung bei den beiden Terminen."
+        },
+        "uk": {
+          "text": "перетин; перекриття",
+          "plural": "перетини",
+          "example": "Є перекриття між цими двома зустрічами."
+        },
+        "en": {
+          "text": "overlap; intersection",
+          "plural": "overlaps",
+          "example": "There is an overlap between the two appointments."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Pfad",
+          "article": "der",
+          "plural": "Pfade",
+          "example": "Ein schmaler Pfad führt durch den ruhigen Wald."
+        },
+        "uk": {
+          "text": "шлях, стежка",
+          "plural": "шляхи",
+          "example": "Вузька стежка веде через тихий ліс."
+        },
+        "en": {
+          "text": "path",
+          "plural": "paths",
+          "example": "A narrow path leads through the quiet forest."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Gipfel / Höhepunkt",
+          "article": "der",
+          "plural": "Gipfel",
+          "example": "Wir erreichten den Gipfel des Berges am Mittag."
+        },
+        "uk": {
+          "text": "пік",
+          "plural": "піки",
+          "example": "Ми досягли вершини гори опівдні."
+        },
+        "en": {
+          "text": "peak",
+          "plural": "peaks",
+          "example": "We reached the mountain peak at noon."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Ort",
+          "article": "der",
+          "plural": "Orte",
+          "example": "Der Ort des Treffens wird noch bekannt gegeben."
+        },
+        "uk": {
+          "text": "місце",
+          "plural": "місця",
+          "example": "Місце зустрічі ще буде оголошено."
+        },
+        "en": {
+          "text": "place, location",
+          "plural": "places",
+          "example": "The location of the meeting will still be announced."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Ort / Platz",
+          "article": "der",
+          "plural": "Orte",
+          "example": "Das ist ein schöner Ort."
+        },
+        "uk": {
+          "text": "місце",
+          "plural": "місця",
+          "example": "Це гарне місце."
+        },
+        "en": {
+          "text": "place",
+          "plural": "places",
+          "example": "This is a nice place."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Stellung",
+          "article": "die",
+          "plural": "die Stellungen",
+          "example": "Er hat zu dem Vorschlag noch keine Stellung genommen."
+        },
+        "uk": {
+          "text": "положення, позиція",
+          "plural": "позиції",
+          "example": "Він ще не висловив своєї позиції щодо цієї пропозиції."
+        },
+        "en": {
+          "text": "position, stance",
+          "plural": "positions",
+          "example": "He has not yet taken a stance on the proposal."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Anwesenheit / Präsenz",
+          "article": "die",
+          "example": "Ihre Anwesenheit bei der Besprechung ist wichtig."
+        },
+        "uk": {
+          "text": "присутність",
+          "example": "Ваша присутність на нараді є важливою."
+        },
+        "en": {
+          "text": "presence",
+          "example": "Your presence at the meeting is important."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Region",
+          "article": "die",
+          "plural": "Regionen",
+          "example": "Diese Region ist für ihren Wein bekannt."
+        },
+        "uk": {
+          "text": "регіон",
+          "plural": "регіони",
+          "example": "Цей регіон відомий своїм вином."
+        },
+        "en": {
+          "text": "region",
+          "plural": "regions",
+          "example": "This region is known for its wine."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Verlagerung",
+          "article": "die",
+          "plural": "Verlagerungen",
+          "example": "Die Verlagerung der Produktion ins Ausland spart Kosten."
+        },
+        "uk": {
+          "text": "перенесення / переміщення",
+          "plural": "перенесення",
+          "example": "Перенесення виробництва за кордон економить витрати."
+        },
+        "en": {
+          "text": "relocation / shift",
+          "plural": "relocations",
+          "example": "Relocating production abroad saves costs."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Rückzug",
+          "article": "der",
+          "plural": "Rückzüge",
+          "example": "Nach dem Rückzug des Gegners kehrte Ruhe ein.",
+          "notes": "EN: retreat"
+        },
+        "uk": {
+          "text": "відступ, відхід",
+          "plural": "відступи",
+          "example": "Після відступу супротивника запанував спокій."
+        },
+        "en": {
+          "text": "retreat, withdrawal",
+          "plural": "retreats",
+          "example": "After the opponent's retreat, calm returned."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Drehbarkeit",
+          "article": "die",
+          "example": "Die Drehbarkeit des Bildschirms erleichtert das Lesen."
+        },
+        "uk": {
+          "text": "можливість обертання, поворотність",
+          "example": "Можливість обертання екрана полегшує читання."
+        },
+        "en": {
+          "text": "rotatability",
+          "example": "The rotatability of the screen makes reading easier."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Reihe",
+          "article": "die",
+          "plural": "Reihen",
+          "example": "Wir sitzen in der ersten Reihe."
+        },
+        "uk": {
+          "text": "ряд",
+          "plural": "ряди",
+          "example": "Ми сидимо в першому ряду."
+        },
+        "en": {
+          "text": "row",
+          "plural": "rows",
+          "example": "We are sitting in the front row."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Sitzplatz",
+          "article": "der",
+          "plural": "Sitzplätze",
+          "example": "Ist dieser Sitzplatz noch frei?"
+        },
+        "uk": {
+          "text": "сидіння / місце",
+          "plural": "місця",
+          "example": "Це місце ще вільне?"
+        },
+        "en": {
+          "text": "seat",
+          "plural": "seats",
+          "example": "Is this seat still free?"
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Schacht",
+          "article": "der",
+          "plural": "Schächte",
+          "example": "Der Techniker steigt zur Wartung in den Schacht."
+        },
+        "uk": {
+          "text": "шахта, колодязь",
+          "plural": "шахти",
+          "example": "Технік спускається в шахту для обслуговування."
+        },
+        "en": {
+          "text": "shaft, pit",
+          "plural": "shafts",
+          "example": "The technician climbs into the shaft for maintenance."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Wolkenkratzer",
+          "article": "der",
+          "plural": "Wolkenkratzer",
+          "example": "In der Innenstadt stehen viele moderne Wolkenkratzer."
+        },
+        "uk": {
+          "text": "хмарочос",
+          "plural": "хмарочоси",
+          "example": "У центрі міста стоїть багато сучасних хмарочосів."
+        },
+        "en": {
+          "text": "skyscraper",
+          "plural": "skyscrapers",
+          "example": "There are many modern skyscrapers in the city center."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Abhang / Steigung",
+          "article": "der",
+          "plural": "Abhänge",
+          "example": "Die Skifahrer fahren den steilen Abhang hinunter."
+        },
+        "uk": {
+          "text": "схил",
+          "plural": "схили",
+          "example": "Лижники спускаються крутим схилом."
+        },
+        "en": {
+          "text": "slope",
+          "plural": "slopes",
+          "example": "The skiers are going down the steep slope."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Süden",
+          "article": "der",
+          "example": "Viele Vögel fliegen im Herbst nach Süden."
+        },
+        "uk": {
+          "text": "південь",
+          "example": "Восени багато птахів летять на південь."
+        },
+        "en": {
+          "text": "south",
+          "example": "Many birds fly south in autumn."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Raum",
+          "article": "der",
+          "plural": "Räume",
+          "example": "Auf der Festplatte ist noch genug Raum frei.",
+          "notes": "Also Platz (room/space) or Speicherplatz."
+        },
+        "uk": {
+          "text": "простір",
+          "plural": "простори",
+          "example": "Для комфортної роботи потрібен вільний простір."
+        },
+        "en": {
+          "text": "space",
+          "plural": "spaces",
+          "example": "There is still enough space on the disk."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Stelle / Fleck",
+          "article": "die",
+          "plural": "Stellen",
+          "example": "Das ist eine schöne Stelle für ein Picknick.",
+          "notes": "'die Stelle' (place) or 'der Fleck' (stain/spot)."
+        },
+        "uk": {
+          "text": "місце / пляма",
+          "plural": "місця / плями",
+          "example": "Це гарне місце для пікніка."
+        },
+        "en": {
+          "text": "spot",
+          "plural": "spots",
+          "example": "This is a nice spot for a picnic."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Platz, Quadrat",
+          "article": "der",
+          "plural": "Plätze",
+          "example": "Viele Touristen treffen sich auf dem alten Platz.",
+          "notes": "Noun: 'der Platz' (city square, площа) or 'das Quadrat' (shape, квадрат)."
+        },
+        "uk": {
+          "text": "площа, квадрат",
+          "plural": "площі",
+          "example": "Багато туристів зустрічаються на старій площі."
+        },
+        "en": {
+          "text": "square",
+          "plural": "squares",
+          "example": "Many tourists meet at the old square."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Ausgangspunkt",
+          "article": "der",
+          "plural": "Ausgangspunkte",
+          "example": "Diese Analyse ist ein guter Ausgangspunkt für das Projekt."
+        },
+        "uk": {
+          "text": "вихідна точка",
+          "plural": "вихідні точки",
+          "example": "Цей аналіз є хорошою вихідною точкою для проєкту."
+        },
+        "en": {
+          "text": "starting point",
+          "plural": "starting points",
+          "example": "This analysis is a good starting point for the project."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Straße",
+          "article": "die",
+          "plural": "Straßen",
+          "example": "Diese Straße führt direkt zum Zentrum.",
+          "notes": "EN: road"
+        },
+        "uk": {
+          "text": "вулиця",
+          "plural": "вулиці",
+          "example": "Ця вулиця веде прямо до центру."
+        },
+        "en": {
+          "text": "street",
+          "plural": "streets",
+          "example": "This street leads straight to the center."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Bauwerk",
+          "article": "das",
+          "plural": "Bauwerke",
+          "example": "Diese alte Brücke ist ein beeindruckendes Bauwerk.",
+          "notes": "Compound noun: Bau + Werk."
+        },
+        "uk": {
+          "text": "споруда, будівля",
+          "plural": "споруди, будівлі",
+          "example": "Цей старий міст є вражаючою спорудою."
+        },
+        "en": {
+          "text": "structure, building",
+          "plural": "structures, buildings",
+          "example": "This old bridge is an impressive structure."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Vorort",
+          "article": "der",
+          "plural": "Vororte",
+          "example": "Viele Familien wohnen lieber in einem ruhigen Vorort.",
+          "notes": "From input 'suburbs'."
+        },
+        "uk": {
+          "text": "передмістя",
+          "example": "Багато сімей воліють жити в тихому передмісті."
+        },
+        "en": {
+          "text": "suburb",
+          "plural": "suburbs",
+          "example": "Many families prefer living in a quiet suburb."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Oberfläche",
+          "article": "die",
+          "plural": "Oberflächen",
+          "example": "Die Oberfläche des Tisches ist sehr glatt.",
+          "notes": "Also used in IT as 'Benutzeroberfläche' (user interface)."
+        },
+        "uk": {
+          "text": "поверхня",
+          "plural": "поверхні",
+          "example": "Поверхня стола дуже гладка."
+        },
+        "en": {
+          "text": "surface",
+          "plural": "surfaces",
+          "example": "The surface of the table is very smooth."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Neigung / kippen",
+          "article": "die",
+          "plural": "Neigungen",
+          "example": "Das Bild hängt leicht schief und hat eine Neigung.",
+          "notes": "Also verb 'neigen / kippen' (нахиляти)."
+        },
+        "uk": {
+          "text": "нахил / нахиляти",
+          "plural": "нахили",
+          "example": "Він злегка нахилив екран ноутбука."
+        },
+        "en": {
+          "text": "tilt",
+          "plural": "tilts",
+          "example": "He gave the laptop screen a slight tilt."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Spitze",
+          "article": "die",
+          "plural": "die Spitzen",
+          "example": "Sie steht seit vielen Jahren an der Spitze des Unternehmens.",
+          "notes": "EN: top | Also used as an adjective meaning 'top/best' (oberste / beste)."
+        },
+        "uk": {
+          "text": "верхівка, вершина",
+          "plural": "верхівки",
+          "example": "Вона вже багато років стоїть на чолі компанії."
+        },
+        "en": {
+          "text": "top, peak",
+          "plural": "tops",
+          "example": "She has been at the top of the company for many years."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Ampel",
+          "article": "die",
+          "plural": "Ampeln",
+          "example": "Bei roter Ampel müssen alle Autos halten."
+        },
+        "uk": {
+          "text": "світлофор",
+          "plural": "світлофори",
+          "example": "На червоний світлофор усі машини мають зупинитися."
+        },
+        "en": {
+          "text": "traffic light",
+          "plural": "traffic lights",
+          "example": "At a red traffic light all cars must stop."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Tunnel",
+          "article": "der",
+          "plural": "Tunnel",
+          "example": "Der Zug fährt durch einen langen Tunnel."
+        },
+        "uk": {
+          "text": "тунель",
+          "plural": "тунелі",
+          "example": "Поїзд їде крізь довгий тунель."
+        },
+        "en": {
+          "text": "tunnel",
+          "plural": "tunnels",
+          "example": "The train goes through a long tunnel."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Wendung",
+          "article": "die",
+          "plural": "Wendungen",
+          "example": "Die Diskussion nahm plötzlich eine unerwartete Wendung.",
+          "notes": "Also means 'expression/idiom' in linguistics."
+        },
+        "uk": {
+          "text": "поворот, зворот",
+          "plural": "повороти, звороти",
+          "example": "Дискусія раптово набула несподіваного повороту."
+        },
+        "en": {
+          "text": "turn, phrase",
+          "plural": "turns, phrases",
+          "example": "The discussion suddenly took an unexpected turn."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Rand, Schwelle",
+          "article": "der",
+          "plural": "Ränder",
+          "example": "Das Unternehmen stand am Rand des Ruins."
+        },
+        "uk": {
+          "text": "край, межа",
+          "plural": "краї",
+          "example": "Компанія стояла на краю банкрутства."
+        },
+        "en": {
+          "text": "verge",
+          "plural": "verges",
+          "example": "The company was on the verge of ruin."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Weg / Weise",
+          "article": "der",
+          "plural": "Wege",
+          "example": "Kennen Sie den kürzesten Weg zum Bahnhof?"
+        },
+        "uk": {
+          "text": "шлях / спосіб",
+          "plural": "шляхи",
+          "example": "Чи знаєте ви найкоротший шлях до вокзалу?"
+        },
+        "en": {
+          "text": "way",
+          "plural": "ways",
+          "example": "Do you know the shortest way to the station?"
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Westen",
+          "article": "der",
+          "example": "Die Sonne geht im Westen unter."
+        },
+        "uk": {
+          "text": "захід",
+          "example": "Сонце сідає на заході."
+        },
+        "en": {
+          "text": "west",
+          "example": "The sun sets in the west."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Zone",
+          "article": "die",
+          "plural": "Zonen",
+          "example": "Hier beginnt die Fußgängerzone."
+        },
+        "uk": {
+          "text": "зона",
+          "plural": "зони",
+          "example": "Тут починається пішохідна зона."
+        },
+        "en": {
+          "text": "zone",
+          "plural": "zones",
+          "example": "The pedestrian zone starts here."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "anordnen",
+          "example": "Wir können die Möbel im Zimmer anders anordnen.",
+          "notes": "From input 'arrange / arranges'; also 'ordnen' or 'arrangieren'."
+        },
+        "uk": {
+          "text": "розставляти / впорядковувати",
+          "example": "Ми можемо інакше розставити меблі в кімнаті."
+        },
+        "en": {
+          "text": "arrange",
+          "example": "We can arrange the furniture differently in the room."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "unten",
+          "example": "Weitere Details finden Sie weiter unten im Text."
+        },
+        "uk": {
+          "text": "нижче",
+          "example": "Дивіться детальну інформацію нижче."
+        },
+        "en": {
+          "text": "below",
+          "example": "Please sign your name below the line."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "zwischen",
+          "example": "Der Tisch steht zwischen dem Sofa und dem Fenster."
+        },
+        "uk": {
+          "text": "між",
+          "example": "Стіл стоїть між диваном і вікном."
+        },
+        "en": {
+          "text": "between",
+          "example": "The table is between the sofa and the window."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "klettern",
+          "example": "Wir wollen am Wochenende auf den Berg klettern."
+        },
+        "uk": {
+          "text": "підніматися, лазити",
+          "example": "На вихідних ми хочемо піднятися на гору."
+        },
+        "en": {
+          "text": "climb",
+          "example": "We want to climb the mountain on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "überqueren",
+          "example": "Bitte überqueren Sie die Straße am Zebrastreifen.",
+          "notes": "From input 'cross / crosses'."
+        },
+        "uk": {
+          "text": "перетинати",
+          "example": "Будь ласка, переходьте вулицю на пішохідному переході."
+        },
+        "en": {
+          "text": "cross",
+          "example": "Please cross the street at the crosswalk."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "verschwinden",
+          "example": "Die Wolken verschwinden langsam."
+        },
+        "uk": {
+          "text": "зникати",
+          "example": "Хмари повільно зникають."
+        },
+        "en": {
+          "text": "disappear",
+          "example": "The clouds are slowly disappearing."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "betreten, eingeben",
+          "example": "Bitte geben Sie Ihr Passwort ein.",
+          "notes": "'betreten' (enter a room) vs 'eingeben' (enter data/password)."
+        },
+        "uk": {
+          "text": "входити, вводити",
+          "example": "Будь ласка, введіть ваш пароль."
+        },
+        "en": {
+          "text": "enter",
+          "example": "Please enter your password."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "fliegen",
+          "example": "Vögel können hoch fliegen.",
+          "notes": "From input 'fly (fly / flies)'."
+        },
+        "uk": {
+          "text": "літати",
+          "example": "Птахи вміють високо літати."
+        },
+        "en": {
+          "text": "fly",
+          "example": "Birds can fly high."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "gleiten",
+          "example": "Die Schlittschuhläufer gleiten mühelos über das Eis."
+        },
+        "uk": {
+          "text": "ковзати",
+          "example": "Ковзанярі легко ковзають по льоду."
+        },
+        "en": {
+          "text": "glide",
+          "example": "The ice skaters glide effortlessly across the ice."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "sich beeilen",
+          "example": "Wir müssen uns beeilen, sonst verpassen wir den Bus."
+        },
+        "uk": {
+          "text": "поспішати",
+          "example": "Нам треба поспішати, інакше ми запізнимося на автобус."
+        },
+        "en": {
+          "text": "hurry",
+          "example": "We need to hurry, otherwise we will miss the bus."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "springen",
+          "example": "Der Hund kann sehr hoch springen.",
+          "notes": "From input 'jump (jump / jumps)'."
+        },
+        "uk": {
+          "text": "стрибати",
+          "example": "Діти весело стрибали через скакалку."
+        },
+        "en": {
+          "text": "jump",
+          "example": "How high can you jump?"
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "verlassen / abfahren",
+          "example": "Der Zug fährt pünktlich um acht Uhr ab.",
+          "notes": "From input 'leave (leave / leaves)'."
+        },
+        "uk": {
+          "text": "залишати / вирушати",
+          "example": "Поїзд вирушає точно о восьмій."
+        },
+        "en": {
+          "text": "leave",
+          "example": "The train leaves promptly at eight o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "lokalisieren",
+          "example": "Wir konnten den Fehler im System schnell lokalisieren."
+        },
+        "uk": {
+          "text": "розташовувати",
+          "example": "Нам вдалося швидко локалізувати помилку в системі."
+        },
+        "en": {
+          "text": "locate",
+          "example": "We were able to locate the error in the system quickly."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "gelegen",
+          "example": "Das Hotel ist zentral gelegen.",
+          "notes": "EN: situated"
+        },
+        "uk": {
+          "text": "розташований",
+          "example": "Готель розташований у центрі міста."
+        },
+        "en": {
+          "text": "located",
+          "example": "The hotel is centrally located."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "bewegen",
+          "example": "Wir müssen den Tisch etwas nach links bewegen.",
+          "notes": "Alternative Ukrainian variant: 'переміщати'."
+        },
+        "uk": {
+          "text": "рухатися, переміщати",
+          "example": "Потрібно обережно переміщати ці меблі."
+        },
+        "en": {
+          "text": "move",
+          "example": "Please move your car from the entrance."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "navigieren",
+          "example": "Mit dieser App kann man leicht durch die Stadt navigieren.",
+          "notes": "From input 'navigate / navigates'."
+        },
+        "uk": {
+          "text": "орієнтуватися, навігувати",
+          "example": "За допомогою цього додатка легко орієнтуватися в місті."
+        },
+        "en": {
+          "text": "navigate",
+          "example": "With this app you can easily navigate through the city."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "orientieren",
+          "example": "Wir müssen uns neu orientieren."
+        },
+        "uk": {
+          "text": "орієнтувати",
+          "example": "Карта допоможе зорієнтуватися в місті."
+        },
+        "en": {
+          "text": "orient",
+          "example": "The onboarding session helps orient new hires."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "hinaus / draußen",
+          "example": "Gehen wir heute Abend hinaus?"
+        },
+        "uk": {
+          "text": "назовні / ззовні",
+          "example": "Вийдемо сьогодні ввечері назовні?"
+        },
+        "en": {
+          "text": "out",
+          "example": "Shall we go out tonight?"
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "draußen",
+          "example": "Wir verbringen viel Zeit bei Aktivitäten draußen."
+        },
+        "uk": {
+          "text": "зовнішній",
+          "example": "Ми проводимо багато часу на зовнішніх активностях."
+        },
+        "en": {
+          "text": "outdoor",
+          "example": "We spend a lot of time on outdoor activities."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "draußen, im Freien",
+          "example": "Bei schönem Wetter essen wir gern draußen."
+        },
+        "uk": {
+          "text": "надворі, на вулиці",
+          "example": "У гарну погоду ми любимо їсти надворі."
+        },
+        "en": {
+          "text": "outdoors",
+          "example": "In nice weather, we like to eat outdoors."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "sitzen",
+          "example": "Wir sitzen im Garten.",
+          "notes": "From input 'sit (sit / sits)'."
+        },
+        "uk": {
+          "text": "сидіти",
+          "example": "Ми сидимо в саду."
+        },
+        "en": {
+          "text": "sit",
+          "example": "We sit in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "stehen",
+          "example": "Bitte stehen Sie nicht im Eingang.",
+          "notes": "From input 'stand (stand / stands)'. | Also: stehen / Standpunkt | Verb 'stehen' (to stand) or noun 'der Standpunkt'."
+        },
+        "uk": {
+          "text": "стояти",
+          "example": "Люди стояли в черзі біля каси."
+        },
+        "en": {
+          "text": "stand",
+          "example": "Stand up when your name is called."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "stolpern",
+          "example": "Pass auf, dass du nicht über die Stufe stolperst."
+        },
+        "uk": {
+          "text": "спіткнутися",
+          "example": "Обережно, не спіткнися через сходинку."
+        },
+        "en": {
+          "text": "stumble",
+          "example": "Be careful not to stumble over the step."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "umgeben",
+          "example": "Ein schöner Garten umgibt das Haus."
+        },
+        "uk": {
+          "text": "оточувати",
+          "example": "Нас оточують талановиті люди."
+        },
+        "en": {
+          "text": "surround",
+          "example": "Trees surround the office building."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "auf Zehenspitzen gehen",
+          "example": "Er ging auf Zehenspitzen durch das dunkle Zimmer."
+        },
+        "uk": {
+          "text": "ходити навшпиньки",
+          "example": "Він пройшов навшпиньки через темну кімнату."
+        },
+        "en": {
+          "text": "tiptoe",
+          "example": "He tiptoed through the dark room."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "abbiegen / drehen",
+          "example": "Bitte drehen Sie sich um.",
+          "notes": "From input 'turn (turn / turns)'. | Also: drehen | Also used as a noun meaning 'turn/queue' (die Reihe / die Wende)."
+        },
+        "uk": {
+          "text": "повертати",
+          "example": "Будь ласка, поверніться."
+        },
+        "en": {
+          "text": "turn",
+          "example": "Please turn around."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "oben",
+          "example": "Das Schlafzimmer befindet sich oben."
+        },
+        "uk": {
+          "text": "нагорі",
+          "example": "Спальня розташована нагорі."
+        },
+        "en": {
+          "text": "upstairs",
+          "example": "The bedroom is located upstairs."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "gehen / spazieren",
+          "example": "Wir gehen jeden Abend spazieren.",
+          "notes": "Also used as noun 'der Spaziergang' (walk)."
+        },
+        "uk": {
+          "text": "ходити / гуляти",
+          "example": "Ми гуляємо щовечора."
+        },
+        "en": {
+          "text": "walk",
+          "example": "We walk every evening."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "oberhalb",
+          "example": "Die Lampe hängt oberhalb des Schreibtisches.",
+          "notes": "Preposition taking the genitive case. | Also: über, oben"
+        },
+        "uk": {
+          "text": "вище, над",
+          "example": "Лампа висить над письмовим столом."
+        },
+        "en": {
+          "text": "above",
+          "example": "The lamp hangs above the desk."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "über, quer durch",
+          "example": "Wir gingen über die Brücke."
+        },
+        "uk": {
+          "text": "через",
+          "example": "Ми перейшли через міст."
+        },
+        "en": {
+          "text": "across",
+          "example": "We walked across the bridge."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "angrenzend",
+          "example": "Die Besprechung findet im angrenzenden Raum statt."
+        },
+        "uk": {
+          "text": "сусідній",
+          "example": "Нарада відбудеться в сусідній кімнаті."
+        },
+        "en": {
+          "text": "adjacent",
+          "example": "The meeting takes place in the adjacent room."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "voraus, vorne",
+          "example": "Geht schon mal voraus, ich komme gleich nach."
+        },
+        "uk": {
+          "text": "попереду",
+          "example": "Ідіть уперед, я скоро наздожену."
+        },
+        "en": {
+          "text": "ahead",
+          "example": "Go ahead, I will catch up soon."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "entlang",
+          "example": "Wir spazieren am Fluss entlang.",
+          "notes": "Variants also include 'разом' (zusammen / mit)."
+        },
+        "uk": {
+          "text": "вздовж, разом",
+          "example": "Ми гуляємо вздовж річки."
+        },
+        "en": {
+          "text": "along",
+          "example": "We are walking along the river."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "inmitten / unter",
+          "example": "Das Haus steht inmitten eines Waldes."
+        },
+        "uk": {
+          "text": "серед",
+          "example": "Будинок стоїть серед густого лісу."
+        },
+        "en": {
+          "text": "amid",
+          "example": "The house stands amid a dense forest."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "überall / irgendwo",
+          "example": "Du kannst dich setzen, wo auch immer du möchtest."
+        },
+        "uk": {
+          "text": "будь-де",
+          "example": "Ти можеш сісти будь-де, де забажаєш."
+        },
+        "en": {
+          "text": "anywhere",
+          "example": "You can sit anywhere you like."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "um ... herum / ungefähr",
+          "example": "Wir sitzen um den Tisch herum."
+        },
+        "uk": {
+          "text": "навколо",
+          "example": "Ми сидимо навколо столу."
+        },
+        "en": {
+          "text": "around",
+          "example": "We are sitting around the table."
+        }
+      }
+    }
+  ]
+}

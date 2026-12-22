@@ -1,0 +1,2461 @@
+{
+  "schemaVersion": 1,
+  "id": "communication-speech-3",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "zu viel preisgeben",
+          "example": "Man sollte im Internet nicht zu viel preisgeben."
+        },
+        "uk": {
+          "text": "надмірно ділитися",
+          "example": "Не варто надмірно ділитися особистим в інтернеті."
+        },
+        "en": {
+          "text": "overshare",
+          "example": "You shouldn't overshare personal details online."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "überreden, überzeugen",
+          "example": "Es gelang ihr, ihn von dem Plan zu überzeugen."
+        },
+        "uk": {
+          "text": "переконувати",
+          "example": "Їй вдалося переконати його в цьому плані."
+        },
+        "en": {
+          "text": "persuade",
+          "example": "She managed to persuade him to join the plan."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "darstellen / porträtieren",
+          "example": "Der Film stellt das Leben realistisch dar."
+        },
+        "uk": {
+          "text": "зображувати",
+          "example": "Книга реалістично зображує події того часу."
+        },
+        "en": {
+          "text": "portray",
+          "example": "The article portrays the team in a positive light."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "veröffentlichen / schicken",
+          "example": "Sie hat ein neues Foto veröffentlicht.",
+          "notes": "Also noun 'der Beitrag' (social post) or 'die Post' (mail)."
+        },
+        "uk": {
+          "text": "публікувати / надсилати",
+          "example": "Вона опублікувала нове фото."
+        },
+        "en": {
+          "text": "post",
+          "example": "She posted a new photo."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "loben",
+          "example": "Die Lehrerin lobte die Klasse für ihre Mühe.",
+          "notes": "Also used as a noun meaning 'praise' (das Lob)."
+        },
+        "uk": {
+          "text": "хвалити",
+          "example": "Учителька похвалила клас за старання."
+        },
+        "en": {
+          "text": "praise",
+          "example": "The teacher praised the class for their effort."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "aussprechen",
+          "example": "Wie spricht man dieses Wort aus?",
+          "notes": "Normalized from input 'pronounce / pronounces'."
+        },
+        "uk": {
+          "text": "вимовляти",
+          "example": "Як вимовляється це слово?"
+        },
+        "en": {
+          "text": "pronounce",
+          "example": "How do you pronounce this word?"
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Korrektur lesen",
+          "example": "Bitte lies den Text vor der Veröffentlichung Korrektur."
+        },
+        "uk": {
+          "text": "вичитувати / перевіряти текст",
+          "example": "Обов'язково вичитайте статтю перед публікацією."
+        },
+        "en": {
+          "text": "proofread",
+          "example": "Always proofread your emails before sending."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "beruhigen",
+          "example": "Ich möchte dich beruhigen, alles wird gut.",
+          "notes": "From input 'reassure / reassures'. Variants also list 'заспокоювати'."
+        },
+        "uk": {
+          "text": "заспокоювати",
+          "example": "Я хочу тебе заспокоїти: усе буде добре."
+        },
+        "en": {
+          "text": "reassure",
+          "example": "I want to reassure you that everything will be fine."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "verweisen, sich beziehen",
+          "example": "Ich beziehe mich auf Ihre letzte E-Mail."
+        },
+        "uk": {
+          "text": "посилатися",
+          "example": "Я посилаюся на ваш останній електронний лист."
+        },
+        "en": {
+          "text": "refer",
+          "example": "I refer to your last email."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "ablehnen",
+          "example": "Er musste das Angebot leider ablehnen.",
+          "notes": "From input 'refuse (refuse / refuses)'. Also 'sich weigern'. | EN: reject | EN: reject | Normalized from input 'reject / rejects'. | EN: decline | From input 'decline / declines'; variants also list 'відхиляти'."
+        },
+        "uk": {
+          "text": "відмовлятися",
+          "example": "Він вирішив відмовитися від додаткової поїздки."
+        },
+        "en": {
+          "text": "refuse",
+          "example": "They refuse to compromise on quality."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "beziehen / zusammenhängen",
+          "example": "Diese Frage bezieht sich auf das Budget."
+        },
+        "uk": {
+          "text": "стосуватися / пов'язувати",
+          "example": "Ці дві події тісно пов'язані."
+        },
+        "en": {
+          "text": "relate",
+          "example": "I can relate to your situation."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "umformulieren",
+          "example": "Könnten Sie diesen Satz bitte etwas einfacher umformulieren?"
+        },
+        "uk": {
+          "text": "переформульовувати",
+          "example": "Чи могли б ви переформулювати це речення простіше?"
+        },
+        "en": {
+          "text": "rephrase",
+          "example": "Could you please rephrase this sentence more simply?"
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "antworten",
+          "example": "Bitte antworten Sie so schnell wie möglich auf diese E-Mail.",
+          "notes": "EN: reply | Variant noted: 'replies'. | From input 'respond / responds'; also 'reagieren' (variants list 'реагувати')."
+        },
+        "uk": {
+          "text": "відповідати",
+          "example": "Клієнт швидко відповів на наш запит."
+        },
+        "en": {
+          "text": "respond",
+          "example": "He did not respond to my message."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "nacherzählen",
+          "example": "Kannst du die Geschichte in eigenen Worten nacherzählen?"
+        },
+        "uk": {
+          "text": "переказувати",
+          "example": "Чи можеш ти переказати історію власними словами?"
+        },
+        "en": {
+          "text": "retell",
+          "example": "Can you retell the story in your own words?"
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "enthüllen / offenbaren",
+          "example": "Der Bericht wird neue Fakten enthüllen."
+        },
+        "uk": {
+          "text": "розкривати",
+          "example": "Звіт розкриє нові факти."
+        },
+        "en": {
+          "text": "reveal",
+          "example": "The report will reveal new facts."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "senden / schicken",
+          "example": "Bitte schick mir die Datei.",
+          "notes": "Also: senden | From input 'send / sends'. Also schicken."
+        },
+        "uk": {
+          "text": "відправляти / надсилати",
+          "example": "Будь ласка, надішли мені файл."
+        },
+        "en": {
+          "text": "send",
+          "example": "Please send me the file."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "schreien",
+          "example": "Bitte schrei nicht so laut.",
+          "notes": "EN: scream"
+        },
+        "uk": {
+          "text": "кричати",
+          "example": "Будь ласка, не кричи так голосно."
+        },
+        "en": {
+          "text": "shout",
+          "example": "Please do not shout so loudly."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Kontakte knüpfen",
+          "example": "Auf der Konferenz kann man gut Kontakte knüpfen."
+        },
+        "uk": {
+          "text": "спілкуватися",
+          "example": "На конференції можна легко спілкуватися з людьми."
+        },
+        "en": {
+          "text": "socialize",
+          "example": "You can easily socialize at the conference."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "angeben / festlegen",
+          "example": "Bitte geben Sie die genaue Version in der Datei an."
+        },
+        "uk": {
+          "text": "вказувати / уточнювати",
+          "example": "Вкажіть точну версію бібліотеки в залежностях."
+        },
+        "en": {
+          "text": "specify",
+          "example": "Specify the base path in the Vite config."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "abonnieren",
+          "example": "Ich möchte diesen Kanal abonnieren.",
+          "notes": "Also used for subscribing to events in software."
+        },
+        "uk": {
+          "text": "підписуватися",
+          "example": "Я хочу підписатися на цей канал."
+        },
+        "en": {
+          "text": "subscribe",
+          "example": "I want to subscribe to this channel."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "reden / sprechen",
+          "example": "Wir müssen über das Projekt reden.",
+          "notes": "From input 'talk (talk / talks)'."
+        },
+        "uk": {
+          "text": "говорити / розмовляти",
+          "example": "Нам потрібно поговорити про проєкт."
+        },
+        "en": {
+          "text": "talk",
+          "example": "We need to talk about the project."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "danken",
+          "example": "Ich danke Ihnen für die Hilfe.",
+          "notes": "From input 'thank (thank / thanks)'. Takes dative in German."
+        },
+        "uk": {
+          "text": "дякувати",
+          "example": "Я дякую вам за допомогу."
+        },
+        "en": {
+          "text": "thank",
+          "example": "I thank you for your help."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "unterstreichen",
+          "example": "Bitte unterstreiche die wichtigsten Wörter im Text."
+        },
+        "uk": {
+          "text": "підкреслювати",
+          "example": "Будь ласка, підкресли найважливіші слова в тексті."
+        },
+        "en": {
+          "text": "underline",
+          "example": "Please underline the most important words in the text."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Stummschaltung aufheben",
+          "example": "Heben Sie die Stummschaltung auf, wenn Sie sprechen möchten.",
+          "notes": "From input 'unmute / unmutes'."
+        },
+        "uk": {
+          "text": "увімкнути звук",
+          "example": "Увімкніть звук, коли будете готові говорити."
+        },
+        "en": {
+          "text": "unmute",
+          "example": "Please unmute yourself when you are ready to speak."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "ungelesen",
+          "example": "In meinem Posteingang liegen zehn ungelesene Nachrichten."
+        },
+        "uk": {
+          "text": "непрочитаний",
+          "example": "У моїй поштовій скриньці десять непрочитаних листів."
+        },
+        "en": {
+          "text": "unread",
+          "example": "I have ten unread messages in my inbox."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "enthüllen",
+          "example": "Die Firma wird morgen ein neues Produkt enthüllen.",
+          "notes": "From input 'unveil / unveils'."
+        },
+        "uk": {
+          "text": "відкривати / представляти",
+          "example": "Завтра компанія представить новий продукт."
+        },
+        "en": {
+          "text": "unveil",
+          "example": "The company will unveil a new product tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "begrüßen",
+          "example": "Wir begrüßen alle neuen Gäste herzlich.",
+          "notes": "Also used as interjection/adjective 'willkommen' (welcome). | EN: greet | From input 'greet / greets'."
+        },
+        "uk": {
+          "text": "вітати",
+          "example": "Ми щиро вітаємо всіх нових гостей."
+        },
+        "en": {
+          "text": "welcome",
+          "example": "We warmly welcome all new guests."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "bekannt, vertraut",
+          "example": "Sind Sie mit den neuen Regeln vertraut?",
+          "notes": "Cleaned '+=' artifact from raw Ukrainian input."
+        },
+        "uk": {
+          "text": "знайомий",
+          "example": "Чи знайомі ви з новими правилами?"
+        },
+        "en": {
+          "text": "acquainted",
+          "example": "Are you acquainted with the new rules?"
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "zweideutig",
+          "example": "Seine Aussage war leider ziemlich zweideutig.",
+          "notes": "Variant translation: 'двозначний' (also 'mehrdeutig')."
+        },
+        "uk": {
+          "text": "неоднозначний",
+          "example": "Його висловлювання було досить неоднозначним."
+        },
+        "en": {
+          "text": "ambiguous",
+          "example": "His statement was rather ambiguous."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "anscheinend / offenbar",
+          "example": "Anscheinend hat sich der Plan geändert."
+        },
+        "uk": {
+          "text": "очевидно / мабуть",
+          "example": "Очевидно, план змінився."
+        },
+        "en": {
+          "text": "apparently",
+          "example": "Apparently, the plan has changed."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "kurz, knapp",
+          "example": "Bitte geben Sie mir eine kurze Zusammenfassung."
+        },
+        "uk": {
+          "text": "короткий, стислий",
+          "example": "Будь ласка, дайте мені короткий підсумок."
+        },
+        "en": {
+          "text": "brief",
+          "example": "Please give me a brief summary."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "tschüss",
+          "example": "Tschüss, bis morgen!"
+        },
+        "uk": {
+          "text": "бувай",
+          "example": "Бувай, до завтра!"
+        },
+        "en": {
+          "text": "bye",
+          "example": "Bye, see you tomorrow!"
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "beiläufig / zwanglos",
+          "example": "Sie erwähnte es nur beiläufig."
+        },
+        "uk": {
+          "text": "неформально / мимохідь",
+          "example": "Вона згадала про це лише мимохідь."
+        },
+        "en": {
+          "text": "casually",
+          "example": "She mentioned it only casually."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "danke",
+          "example": "Danke für deine schnelle Hilfe!",
+          "notes": "Informal British English for 'thank you'; also used as a toast ('Prost!')"
+        },
+        "uk": {
+          "text": "дякую",
+          "example": "Дякую за твою швидку допомогу!"
+        },
+        "en": {
+          "text": "cheers",
+          "example": "Cheers for your quick help!"
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "klar / deutlich",
+          "example": "Er spricht sehr deutlich."
+        },
+        "uk": {
+          "text": "чітко",
+          "example": "Він говорить дуже чітко."
+        },
+        "en": {
+          "text": "clearly",
+          "example": "He speaks very clearly."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "umgangssprachlich",
+          "example": "Dieses Wort verwendet man nur umgangssprachlich."
+        },
+        "uk": {
+          "text": "розмовний",
+          "example": "Це слово вживається лише в розмовній мові."
+        },
+        "en": {
+          "text": "colloquial",
+          "example": "This word is only used in colloquial speech."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "vertraulich",
+          "example": "Diese Informationen sind streng vertraulich zu behandeln."
+        },
+        "uk": {
+          "text": "конфіденційний",
+          "example": "Цю інформацію слід розглядати як суворо конфіденційну."
+        },
+        "en": {
+          "text": "confidential",
+          "example": "This information must be treated as strictly confidential."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "konstruktiv",
+          "example": "Vielen Dank für Ihr konstruktives Feedback.",
+          "notes": "EN: constructively"
+        },
+        "uk": {
+          "text": "конструктивний",
+          "example": "Щиро дякуємо за ваш конструктивний відгук."
+        },
+        "en": {
+          "text": "constructive",
+          "example": "Thank you very much for your constructive feedback."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "äh / ähm",
+          "example": "Ähm, lassen Sie mich kurz nachdenken.",
+          "notes": "Hesitation interjection / filler word."
+        },
+        "uk": {
+          "text": "е-е / хм",
+          "example": "Е-е, дайте мені секунду подумати."
+        },
+        "en": {
+          "text": "er",
+          "example": "Er, I think we should check the logs first."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "ausdrücklich / explizit",
+          "example": "Sie hat eine ausdrückliche Anweisung gegeben."
+        },
+        "uk": {
+          "text": "явний",
+          "example": "Вона дала чітку та явну вказівку."
+        },
+        "en": {
+          "text": "explicit",
+          "example": "She gave an explicit instruction."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "ausdrücken / Express",
+          "example": "Es ist schwer, dieses Gefühl auszudrücken.",
+          "notes": "Verb 'ausdrücken' (to express) or adjective/noun 'Express-' (fast)."
+        },
+        "uk": {
+          "text": "виражати / експрес",
+          "example": "Важко виразити це почуття."
+        },
+        "en": {
+          "text": "express",
+          "example": "It is hard to express this feeling."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "fließend",
+          "example": "Sie spricht fließend Deutsch.",
+          "notes": "EN: fluent"
+        },
+        "uk": {
+          "text": "вільно",
+          "example": "Вона вільно розмовляє німецькою."
+        },
+        "en": {
+          "text": "fluently",
+          "example": "She speaks German fluently."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "formell",
+          "example": "Das ist ein formeller Brief.",
+          "notes": "EN: formally"
+        },
+        "uk": {
+          "text": "формальний",
+          "example": "Це формальний лист."
+        },
+        "en": {
+          "text": "formal",
+          "example": "This is a formal letter."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "offen gesagt, freimütig",
+          "example": "Offen gesagt bin ich mit dem Vorschlag nicht einverstanden."
+        },
+        "uk": {
+          "text": "відверто",
+          "example": "Відверто кажучи, я не погоджуюся з цією пропозицією."
+        },
+        "en": {
+          "text": "frankly",
+          "example": "Frankly, I do not agree with the proposal."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "hallo",
+          "example": "Hallo, schön Sie heute kennenzulernen!"
+        },
+        "uk": {
+          "text": "привіт",
+          "example": "Привіт, радий познайомитися!"
+        },
+        "en": {
+          "text": "hello",
+          "example": "Hello, nice to meet you today!"
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "hitzig",
+          "example": "Das Thema wird im Parlament hitzig diskutiert."
+        },
+        "uk": {
+          "text": "гаряче",
+          "example": "Цю тему гаряче обговорюють у парламенті."
+        },
+        "en": {
+          "text": "hotly",
+          "example": "The topic is hotly debated in parliament."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "unleserlich",
+          "example": "Die Handschrift des Arztes war völlig unleserlich."
+        },
+        "uk": {
+          "text": "нерозбірливий",
+          "example": "Почерк лікаря був зовсім нерозбірливим."
+        },
+        "en": {
+          "text": "illegible",
+          "example": "The doctor's handwriting was completely illegible."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "indirekt",
+          "example": "Das war eine indirekte Antwort auf meine Frage."
+        },
+        "uk": {
+          "text": "непрямий",
+          "example": "Це була непряма відповідь на моє запитання."
+        },
+        "en": {
+          "text": "indirect",
+          "example": "That was an indirect answer to my question."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "informell",
+          "example": "Wir hatten ein informelles Gespräch."
+        },
+        "uk": {
+          "text": "неформальний",
+          "example": "У нас була неформальна розмова."
+        },
+        "en": {
+          "text": "informal",
+          "example": "We had an informal conversation."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "informativ",
+          "example": "Der Vortrag war sehr klar und informativ."
+        },
+        "uk": {
+          "text": "інформативний",
+          "example": "Доповідь була дуже чіткою та інформативною."
+        },
+        "en": {
+          "text": "informative",
+          "example": "The presentation was very clear and informative."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Instagram",
+          "example": "Sie teilt Fotos auf Instagram.",
+          "notes": "Proper noun (social media platform)."
+        },
+        "uk": {
+          "text": "Instagram",
+          "example": "Вона публікує історії в Instagram."
+        },
+        "en": {
+          "text": "Instagram",
+          "example": "They promote their brand on Instagram."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "interessanterweise",
+          "example": "Interessanterweise stimmten alle dem Plan zu."
+        },
+        "uk": {
+          "text": "цікаво",
+          "example": "Цікаво, що всі погодилися з цим планом."
+        },
+        "en": {
+          "text": "interestingly",
+          "example": "Interestingly, everyone agreed with the plan."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "freundlicherweise",
+          "example": "Könnten Sie mir das Dokument freundlicherweise zusenden?",
+          "notes": "Also 'bitte' or 'freundlich'."
+        },
+        "uk": {
+          "text": "люб’язно",
+          "example": "Чи не могли б ви люб’язно надіслати мені цей документ?"
+        },
+        "en": {
+          "text": "kindly",
+          "example": "Could you kindly send me the document?"
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "buchstäblich, wörtlich",
+          "example": "Man sollte nicht jedes Wort wörtlich nehmen."
+        },
+        "uk": {
+          "text": "буквально",
+          "example": "Не варто сприймати кожне слово буквально."
+        },
+        "en": {
+          "text": "literally",
+          "example": "You shouldn't take every word literally."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "laut",
+          "example": "Die Kinder lachten laut.",
+          "notes": "EN: noisy | EN: according to"
+        },
+        "uk": {
+          "text": "голосно",
+          "example": "Діти голосно сміялися."
+        },
+        "en": {
+          "text": "loudly",
+          "example": "The children laughed loudly."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Marcus",
+          "example": "Marcus arbeitet als Softwareentwickler.",
+          "notes": "Proper noun (personal name)."
+        },
+        "uk": {
+          "text": "Маркус",
+          "example": "Маркус надіслав оновлений файл."
+        },
+        "en": {
+          "text": "Marcus",
+          "example": "Marcus reviewed the pull request."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Matt",
+          "example": "Matt arbeitet als Frontend-Entwickler im Team.",
+          "notes": "Proper first name (Matt)."
+        },
+        "uk": {
+          "text": "Метт",
+          "example": "Метт працює фронтенд-розробником у нашій команді."
+        },
+        "en": {
+          "text": "Matt",
+          "example": "Matt works as a frontend developer on our team."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "verpasst",
+          "example": "Auf meinem Handy ist ein verpasster Anruf."
+        },
+        "uk": {
+          "text": "пропущений",
+          "example": "На моєму телефоні є пропущений дзвінок."
+        },
+        "en": {
+          "text": "missed",
+          "example": "There is a missed call on my phone."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "beleidigend",
+          "example": "Er hat sich im Gespräch beleidigend geäußert.",
+          "notes": "EN: insulting"
+        },
+        "uk": {
+          "text": "образливо",
+          "example": "Він висловився в розмові образливо."
+        },
+        "en": {
+          "text": "offensively",
+          "example": "He spoke offensively during the meeting."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "okay / in Ordnung",
+          "example": "Ist es okay, wenn wir morgen telefonieren?"
+        },
+        "uk": {
+          "text": "гаразд / добре",
+          "example": "Чи гаразд, якщо ми зателефонуємо завтра?"
+        },
+        "en": {
+          "text": "okay",
+          "example": "Is it okay if we call tomorrow?"
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "bitte",
+          "example": "Gib mir bitte das Buch.",
+          "notes": "EN: you're welcome, please | Italian word 'prego' used for 'please' or 'you're welcome'"
+        },
+        "uk": {
+          "text": "будь ласка",
+          "example": "Дай мені, будь ласка, книгу."
+        },
+        "en": {
+          "text": "please",
+          "example": "Please give me the book."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "höflich",
+          "example": "Er hat höflich nach dem Weg gefragt.",
+          "notes": "EN: polite"
+        },
+        "uk": {
+          "text": "ввічливо",
+          "example": "Він ввічливо запитав дорогу."
+        },
+        "en": {
+          "text": "politely",
+          "example": "He politely asked for directions."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "leise",
+          "example": "Bitte sprechen Sie hier leise.",
+          "notes": "EN: softly | EN: silent | Also 'still' or 'geräuschlos'; variants list 'беззвучний'."
+        },
+        "uk": {
+          "text": "тихо",
+          "example": "Будь ласка, говоріть тут тихо."
+        },
+        "en": {
+          "text": "quietly",
+          "example": "Please speak quietly here."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "reaktionsschnell",
+          "example": "Unser Support ist sehr reaktionsschnell.",
+          "notes": "Variants also list 'адаптивний' (responsive design)."
+        },
+        "uk": {
+          "text": "чуйний",
+          "example": "Служба підтримки дуже чуйна до запитів клієнтів."
+        },
+        "en": {
+          "text": "responsive",
+          "example": "Our support team is very responsive to requests."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "rhetorisch",
+          "example": "Das war nur eine rhetorische Frage."
+        },
+        "uk": {
+          "text": "риторичний",
+          "example": "Це було лише риторичне запитання."
+        },
+        "en": {
+          "text": "rhetorical",
+          "example": "That was just a rhetorical question."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Ronan",
+          "example": "Ronan leitet das heutige Meeting.",
+          "notes": "Proper noun (personal name)."
+        },
+        "uk": {
+          "text": "Ронан",
+          "example": "Ронан приєднався до нашої команди."
+        },
+        "en": {
+          "text": "Ronan",
+          "example": "Ronan will present the demo today."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "schweigend, leise",
+          "example": "Er verließ den Raum schweigend."
+        },
+        "uk": {
+          "text": "мовчки, тихо",
+          "example": "Він мовчки вийшов із кімнати."
+        },
+        "en": {
+          "text": "silently",
+          "example": "He left the room silently."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "aufrichtig",
+          "example": "Ich danke Ihnen aufrichtig für Ihre Unterstützung."
+        },
+        "uk": {
+          "text": "щиро",
+          "example": "Я щиро дякую вам за підтримку."
+        },
+        "en": {
+          "text": "sincerely",
+          "example": "I sincerely thank you for your support."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Entschuldigung / leid",
+          "example": "Es tut mir leid, dass ich zu spät bin."
+        },
+        "uk": {
+          "text": "вибач / шкода",
+          "example": "Вибач, що я запізнився."
+        },
+        "en": {
+          "text": "sorry",
+          "example": "I am sorry that I am late."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "einstimmig",
+          "example": "Der Vorschlag wurde einstimmig angenommen.",
+          "notes": "EN: unanimous"
+        },
+        "uk": {
+          "text": "одностайно",
+          "example": "Пропозицію було прийнято одностайно."
+        },
+        "en": {
+          "text": "unanimously",
+          "example": "The proposal was accepted unanimously."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "undeutlich, unklar",
+          "example": "Die Anweisung war leider sehr unklar formuliert."
+        },
+        "uk": {
+          "text": "неясно",
+          "example": "Інструкція, на жаль, була сформульована неясно."
+        },
+        "en": {
+          "text": "unclearly",
+          "example": "The instruction was phrased very unclearly."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "uninformativ",
+          "example": "Der Bericht war leider uninformativ."
+        },
+        "uk": {
+          "text": "неінформативний",
+          "example": "Звіт був, на жаль, неінформативним."
+        },
+        "en": {
+          "text": "uninformative",
+          "example": "The report was unfortunately uninformative."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "mündlich",
+          "example": "Eine mündliche Zusage reicht hier nicht aus.",
+          "notes": "EN: verbally"
+        },
+        "uk": {
+          "text": "усний",
+          "example": "Усної домовленості в цьому випадку недостатньо."
+        },
+        "en": {
+          "text": "verbal",
+          "example": "A verbal agreement is not enough here."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "wortreich",
+          "example": "Die Erklärung war mir etwas zu wortreich.",
+          "notes": "Alternative Ukrainian variant: 'детальний'."
+        },
+        "uk": {
+          "text": "багатослівний",
+          "example": "Його звіт був занадто багатослівним."
+        },
+        "en": {
+          "text": "verbose",
+          "example": "Enable verbose logging to debug the issue."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "stimmhaft",
+          "example": "Im Deutschen ist dieser Laut stimmhaft."
+        },
+        "uk": {
+          "text": "озвучений",
+          "example": "У німецькій мові цей звук озвучений."
+        },
+        "en": {
+          "text": "voiced",
+          "example": "In German this sound is voiced."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "abkürzen",
+          "example": "Wir können diesen langen Namen einfach abkürzen.",
+          "notes": "Separable verb (kürzt ab, kürzte ab, hat abgekürzt)."
+        },
+        "uk": {
+          "text": "скорочувати",
+          "example": "Ми можемо просто скоротити цю довгу назву."
+        },
+        "en": {
+          "text": "to abbreviate, to shorten",
+          "example": "We can simply abbreviate this long name."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "akzeptieren",
+          "example": "Wir akzeptieren alle gängigen Zahlungsmethoden."
+        },
+        "uk": {
+          "text": "приймати, погоджуватися",
+          "example": "Ми приймаємо всі поширені способи оплати."
+        },
+        "en": {
+          "text": "to accept",
+          "example": "We accept all common payment methods."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Mühe anerkennen",
+          "example": "Es ist wichtig, die Mühe des Teams anzuerkennen.",
+          "notes": "From input 'acknowledge effort / acknowledges effort'."
+        },
+        "uk": {
+          "text": "визнавати зусилля",
+          "example": "Важливо визнавати зусилля всієї команди."
+        },
+        "en": {
+          "text": "acknowledge effort",
+          "example": "It is important to acknowledge the team's effort."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Beitrag würdigen",
+          "example": "Gute Moderatoren würdigen jeden Beitrag im Meeting.",
+          "notes": "From input 'acknowledge input / acknowledges input'."
+        },
+        "uk": {
+          "text": "визнавати внесок",
+          "example": "Хороші модератори визнають кожен внесок на зустрічі."
+        },
+        "en": {
+          "text": "acknowledge input",
+          "example": "Good facilitators acknowledge input from everyone in the meeting."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Fehler eingestehen",
+          "example": "Es zeigt Stärke, einen eigenen Fehler einzugestehen.",
+          "notes": "From input 'acknowledge mistake / acknowledges mistake'."
+        },
+        "uk": {
+          "text": "визнавати помилку",
+          "example": "Визнавати власну помилку — це ознака сили."
+        },
+        "en": {
+          "text": "acknowledge mistake",
+          "example": "It shows strength to acknowledge a mistake."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Perspektive anerkennen",
+          "example": "Wir sollten auch die Perspektive des Kunden anerkennen.",
+          "notes": "From input 'acknowledge perspective / acknowledges perspective'."
+        },
+        "uk": {
+          "text": "визнавати точку зору",
+          "example": "Нам також варто визнавати точку зору клієнта."
+        },
+        "en": {
+          "text": "acknowledge perspective",
+          "example": "We should also acknowledge the customer's perspective."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "aktives Zuhören",
+          "example": "Aktives Zuhören vermeidet viele Missverständnisse."
+        },
+        "uk": {
+          "text": "активне слухання",
+          "example": "Активне слухання допомагає уникати багатьох непорозумінь."
+        },
+        "en": {
+          "text": "active listening",
+          "example": "Active listening prevents many misunderstandings."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "ansprechen",
+          "example": "Ich möchte heute ein wichtiges Thema ansprechen.",
+          "notes": "Separable verb (ich spreche an)."
+        },
+        "uk": {
+          "text": "звертатися, порушувати тему",
+          "example": "Сьогодні я хочу порушити важливу тему."
+        },
+        "en": {
+          "text": "to address, to bring up",
+          "example": "I would like to bring up an important topic today."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "duzen",
+          "example": "In unserem Team duzen wir uns alle."
+        },
+        "uk": {
+          "text": "звертатися на «ти»",
+          "example": "У нашій команді ми всі звертаємося одне до одного на «ти»."
+        },
+        "en": {
+          "text": "to address informally (with 'du')",
+          "example": "In our team, we all address each other informally."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "zugeben",
+          "example": "Er musste zugeben, dass er einen Fehler gemacht hat.",
+          "notes": "EN: admit"
+        },
+        "uk": {
+          "text": "визнавати",
+          "example": "Він мусив визнати, що припустився помилки."
+        },
+        "en": {
+          "text": "to admit",
+          "example": "He had to admit that he made a mistake."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "beraten",
+          "example": "Wir beraten unsere Kunden bei jeder Entscheidung.",
+          "notes": "EN: consult"
+        },
+        "uk": {
+          "text": "консультувати, радити",
+          "example": "Ми консультуємо наших клієнтів щодо кожного рішення."
+        },
+        "en": {
+          "text": "to advise, to consult",
+          "example": "We advise our clients on every decision."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "sich einigen",
+          "example": "Wir konnten uns schnell auf einen Termin einigen.",
+          "notes": "Reflexive verb (ich einige mich)."
+        },
+        "uk": {
+          "text": "домовлятися, доходити згоди",
+          "example": "Ми змогли швидко домовитися про дату."
+        },
+        "en": {
+          "text": "to agree, to come to an agreement",
+          "example": "We were able to agree on a date quickly."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "vereinbaren",
+          "example": "Wir vereinbaren einen Termin für nächste Woche."
+        },
+        "uk": {
+          "text": "домовлятися, узгоджувати",
+          "example": "Ми домовляємося про зустріч на наступний тиждень."
+        },
+        "en": {
+          "text": "to agree upon, to arrange",
+          "example": "We arrange an appointment for next week."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "einverstanden",
+          "example": "Ich bin mit diesem Vorschlag vollkommen einverstanden.",
+          "notes": "Predicative adjective; used with 'mit' + Dat."
+        },
+        "uk": {
+          "text": "згодний, погоджений",
+          "example": "Я повністю згоден із цією пропозицією."
+        },
+        "en": {
+          "text": "agreed, in agreement",
+          "example": "I completely agree with this proposal."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "alarmieren",
+          "example": "Bei Rauch sofort die Feuerwehr alarmieren!"
+        },
+        "uk": {
+          "text": "піднімати тривогу, сповіщати",
+          "example": "При появі диму негайно сповістіть пожежну службу!"
+        },
+        "en": {
+          "text": "to alert, to alarm",
+          "example": "In case of smoke, alert the fire department immediately!"
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "ankündigen",
+          "example": "Die Firma hat ein neues Produkt für Herbst angekündigt.",
+          "notes": "Separable verb (kündigt an, kündigte an, hat angekündigt). | EN: announce"
+        },
+        "uk": {
+          "text": "оголошувати, анонсувати",
+          "example": "Компанія анонсувала новий продукт на осінь."
+        },
+        "en": {
+          "text": "to announce",
+          "example": "The company announced a new product for autumn."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "bekannt geben",
+          "example": "Die Firma wird die Ergebnisse morgen bekannt geben."
+        },
+        "uk": {
+          "text": "оголошувати, повідомляти",
+          "example": "Компанія оголосить результати завтра."
+        },
+        "en": {
+          "text": "to announce",
+          "example": "The company will announce the results tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Bist du doof?",
+          "example": "Warum machst du das, bist du doof?",
+          "notes": "Colloquial/informal phrase; avoid in polite contexts."
+        },
+        "uk": {
+          "text": "Ти дурний?",
+          "example": "Навіщо ти це робиш, ти дурний?"
+        },
+        "en": {
+          "text": "Are you stupid?",
+          "example": "Why are you doing that, are you stupid?"
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "direkt fragen",
+          "example": "Wenn etwas unklar ist, kannst du direkt fragen."
+        },
+        "uk": {
+          "text": "питати напряму",
+          "example": "Якщо щось незрозуміло, можеш питати напряму."
+        },
+        "en": {
+          "text": "ask directly",
+          "example": "If something is unclear, you can ask directly."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "höflich bitten",
+          "example": "Man sollte immer höflich um Unterstützung bitten."
+        },
+        "uk": {
+          "text": "чемно попросити",
+          "example": "Завжди варто чемно попросити про підтримку."
+        },
+        "en": {
+          "text": "ask politely",
+          "example": "One should always ask politely for support."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Missverständnisse vermeiden",
+          "example": "Klare Namen helfen, Missverständnisse zu vermeiden."
+        },
+        "uk": {
+          "text": "уникати плутанини",
+          "example": "Чіткі назви допомагають уникати плутанини."
+        },
+        "en": {
+          "text": "avoid confusion",
+          "example": "Clear names help avoid confusion."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "wetten",
+          "example": "Ich wette, dass er heute pünktlich kommt."
+        },
+        "uk": {
+          "text": "сперечатися, закладатись",
+          "example": "Б'юся об заклад, що він сьогодні прийде вчасно."
+        },
+        "en": {
+          "text": "to bet",
+          "example": "I bet that he will arrive on time today."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "kurzer Überblick",
+          "example": "Hier ist ein kurzer Überblick über die Ergebnisse."
+        },
+        "uk": {
+          "text": "короткий огляд",
+          "example": "Ось короткий огляд результатів."
+        },
+        "en": {
+          "text": "brief overview",
+          "example": "Here is a brief overview of the results."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "nahebringen",
+          "example": "Der Lehrer versucht, den Schülern Geschichte nahebringen zu können."
+        },
+        "uk": {
+          "text": "доносити, пояснювати, прищеплювати",
+          "example": "Учитель намагається донести учням історію."
+        },
+        "en": {
+          "text": "to bring closer, to explain",
+          "example": "The teacher tries to bring history closer to the students."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "näherbringen",
+          "example": "Der Kurs möchte den Teilnehmern das Thema näherbringen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "ознайомлювати, пояснювати ближче",
+          "example": "Курс має на меті ближче ознайомити учасників із темою."
+        },
+        "en": {
+          "text": "to bring closer, to introduce",
+          "example": "The course aims to introduce the topic to participants."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "abwimmeln",
+          "example": "Er wollte den lästigen Verkäufer schnell abwimmeln."
+        },
+        "uk": {
+          "text": "відкараскатися від когось",
+          "example": "Він хотів швидко відкараскатися від надокучливого продавця."
+        },
+        "en": {
+          "text": "to brush off, to fend off",
+          "example": "He wanted to brush off the annoying salesperson quickly."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "rufen",
+          "example": "Die Demonstranten riefen nach Freiheit.",
+          "notes": "Normalized from past plural 'riefen' to infinitive 'rufen'."
+        },
+        "uk": {
+          "text": "кликати, закликати",
+          "example": "Демонстранти закликали до свободи."
+        },
+        "en": {
+          "text": "to call, to shout",
+          "example": "The demonstrators called for freedom."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Übergang nennen",
+          "example": "Man könnte diese Phase einen Übergang nennen.",
+          "notes": "Verb-noun phrase."
+        },
+        "uk": {
+          "text": "називати переходом",
+          "example": "Цей етап можна було б назвати переходом."
+        },
+        "en": {
+          "text": "to call a transition",
+          "example": "One could call this phase a transition."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "auffordern",
+          "example": "Die Polizei forderte die Fahrer zum Anhalten auf.",
+          "notes": "Merged duplicates: to request, to call upon (закликати, вимагати, просити) | to ask, to call upon (закликати, вимагати)"
+        },
+        "uk": {
+          "text": "закликати, вимагати",
+          "example": "Поліція закликала водіїв зупинитися."
+        },
+        "en": {
+          "text": "to call upon, to urge",
+          "example": "The police urged the drivers to stop."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "anführen",
+          "example": "Im Bericht werden mehrere Beispiele für den Erfolg anführen.",
+          "notes": "Separable verb; means 'to lead' (a team) or 'to cite/state' (arguments). | Merged duplicates: to cite, to state (наводити, зазначати)"
+        },
+        "uk": {
+          "text": "наводити, очолювати",
+          "example": "У звіті наводяться кілька прикладів успіху."
+        },
+        "en": {
+          "text": "to cite, to lead",
+          "example": "Several examples of success are cited in the report."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "verdeutlichen",
+          "example": "Ein Beispiel kann diesen Punkt gut verdeutlichen."
+        },
+        "uk": {
+          "text": "пояснювати, уточнювати",
+          "example": "Приклад може добре пояснити цей момент."
+        },
+        "en": {
+          "text": "to clarify, to illustrate",
+          "example": "An example can clarify this point well."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Erwartung klären",
+          "example": "Es hilft enorm, jede Erwartung frühzeitig zu klären.",
+          "notes": "From input 'clarify expectation / clarifies expectation'."
+        },
+        "uk": {
+          "text": "уточнювати очікування",
+          "example": "Дуже допомагає вчасно уточнювати кожне очікування."
+        },
+        "en": {
+          "text": "clarify expectation",
+          "example": "It helps enormously to clarify every expectation early."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "weiter klären",
+          "example": "Wir müssen diesen Punkt noch weiter klären.",
+          "notes": "Normalized from input 'to clarify further' by removing infinitive marker 'to'."
+        },
+        "uk": {
+          "text": "уточнювати додатково",
+          "example": "Нам потрібно додатково уточнити цей пункт."
+        },
+        "en": {
+          "text": "clarify further",
+          "example": "We need to clarify this point further."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Ziel klären",
+          "example": "Zu Beginn sollten wir das gemeinsame Ziel klären.",
+          "notes": "From input 'clarify objective / clarifies objective'."
+        },
+        "uk": {
+          "text": "уточнювати ціль",
+          "example": "На початку варто уточнити спільну ціль."
+        },
+        "en": {
+          "text": "clarify objective",
+          "example": "At the beginning, we should clarify the objective."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "kommunizieren",
+          "example": "Teams müssen offen miteinander kommunizieren.",
+          "notes": "EN: communicate"
+        },
+        "uk": {
+          "text": "спілкуватися, комунікувати",
+          "example": "Команди повинні відкрито спілкуватися між собою."
+        },
+        "en": {
+          "text": "to communicate",
+          "example": "Teams must communicate openly with each other."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "sich verständigen",
+          "example": "Wir konnten uns trotz Sprachbarriere gut verständigen."
+        },
+        "uk": {
+          "text": "порозумітися, домовлятися",
+          "example": "Попри мовний бар’єр ми змогли добре порозумітися."
+        },
+        "en": {
+          "text": "to communicate, to come to an understanding",
+          "example": "We were able to communicate well despite the language barrier."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Problem kommunizieren",
+          "example": "Wichtig ist, jedes Problem offen zu kommunizieren."
+        },
+        "uk": {
+          "text": "повідомляти про проблему",
+          "example": "Важливо відкрито повідомляти про кожну проблему."
+        },
+        "en": {
+          "text": "communicate issue",
+          "example": "It is important to communicate an issue openly."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "sich beschweren",
+          "example": "Der Kunde hat sich über den schlechten Service beschwert.",
+          "notes": "EN: complain"
+        },
+        "uk": {
+          "text": "скаржитися",
+          "example": "Клієнт поскаржився на погане обслуговування."
+        },
+        "en": {
+          "text": "to complain",
+          "example": "The customer complained about the poor service."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "verfassen",
+          "example": "Er muss bis morgen eine offizielle Stellungnahme verfassen.",
+          "notes": "Inseparable verb (verfasst, verfasste, hat verfasst); formal register for writing texts. | Merged duplicates: to compose, to write (писати, складати (текст)) | EN: compose"
+        },
+        "uk": {
+          "text": "складати, писати",
+          "example": "До завтра він має скласти офіційну заяву."
+        },
+        "en": {
+          "text": "to compose, to draft",
+          "example": "He has to draft an official statement by tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "angehen",
+          "example": "Dieses Problem geht die gesamte Abteilung an.",
+          "notes": "Separable verb; also means 'to approach/tackle' a task."
+        },
+        "uk": {
+          "text": "стосуватися",
+          "example": "Ця проблема стосується всього відділу."
+        },
+        "en": {
+          "text": "to concern, to tackle",
+          "example": "This problem concerns the entire department."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Besprechung durchführen",
+          "example": "Sie führt die wöchentliche Besprechung sehr effizient durch."
+        },
+        "uk": {
+          "text": "проводити зустріч",
+          "example": "Вона дуже ефективно проводить щотижневу зустріч."
+        },
+        "en": {
+          "text": "conduct meeting",
+          "example": "She conducts the weekly meeting very efficiently."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "verwirrende Nachricht",
+          "example": "Die Fehlermeldung war für die Nutzer eine verwirrende Nachricht."
+        },
+        "uk": {
+          "text": "заплутане повідомлення",
+          "example": "Повідомлення про помилку було заплутаним для користувачів."
+        },
+        "en": {
+          "text": "confusing message",
+          "example": "The error notice was a confusing message for users."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Feedback formulieren",
+          "example": "Lernen Sie, hilfreiches Feedback präzise zu formulieren.",
+          "notes": "From input 'construct feedback / constructs feedback'."
+        },
+        "uk": {
+          "text": "формувати відгук",
+          "example": "Навчіться чітко формувати корисний відгук."
+        },
+        "en": {
+          "text": "construct feedback",
+          "example": "Learn to construct helpful feedback clearly."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "konstruktive Kritik",
+          "example": "Ich bin immer offen für konstruktive Kritik."
+        },
+        "uk": {
+          "text": "конструктивна критика",
+          "example": "Я завжди відкритий до конструктивної критики."
+        },
+        "en": {
+          "text": "constructive criticism",
+          "example": "I am always open to constructive criticism."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "überzeugen",
+          "example": "Deine Argumente haben mich wirklich überzeugt.",
+          "notes": "Inseparable verb (überzeugt, überzeugte, hat überzeugt). | EN: persuade | From input 'persuade / persuades'."
+        },
+        "uk": {
+          "text": "переконувати",
+          "example": "Твої аргументи мене справді переконали."
+        },
+        "en": {
+          "text": "to convince",
+          "example": "Your arguments really convinced me."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "abstimmen",
+          "example": "Wir müssen den Termin noch mit den anderen Kollegen abstimmen.",
+          "notes": "Separable verb; also means 'to vote' ('über etwas abstimmen'). | EN: vote | EN: align | Normalized from input 'align / aligns'."
+        },
+        "uk": {
+          "text": "узгоджувати",
+          "example": "Нам ще потрібно узгодити дату з іншими колегами."
+        },
+        "en": {
+          "text": "to coordinate, to vote",
+          "example": "We still need to coordinate the appointment with the other colleagues."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "untereinander abstimmen",
+          "example": "Wir müssen die Termine noch untereinander abstimmen."
+        },
+        "uk": {
+          "text": "узгоджувати між собою",
+          "example": "Нам ще потрібно узгодити дати між собою."
+        },
+        "en": {
+          "text": "to coordinate with each other",
+          "example": "We still need to coordinate the dates with each other."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "höflich ablehnen",
+          "example": "Ich musste die Einladung leider höflich ablehnen.",
+          "notes": "EN: refuse politely"
+        },
+        "uk": {
+          "text": "чемно відмовляти",
+          "example": "На жаль, мені довелося чемно відмовити у запрошенні."
+        },
+        "en": {
+          "text": "decline politely",
+          "example": "Unfortunately, I had to decline the invitation politely."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "überbringen",
+          "example": "Ich soll Ihnen herzliche Grüße überbringen."
+        },
+        "uk": {
+          "text": "передавати, доставляти",
+          "example": "Я маю передати вам щирі вітання."
+        },
+        "en": {
+          "text": "to deliver, to convey",
+          "example": "I am supposed to convey warm regards to you."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "Nachricht überbringen",
+          "example": "Ich werde ihm Ihre Nachricht persönlich überbringen."
+        },
+        "uk": {
+          "text": "передавати повідомлення",
+          "example": "Я передам йому ваше повідомлення особисто."
+        },
+        "en": {
+          "text": "deliver message",
+          "example": "I will deliver your message to him in person."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Update liefern",
+          "example": "Wir liefern jeden Freitag ein kurzes Update zum Projektstand."
+        },
+        "uk": {
+          "text": "надавати оновлення",
+          "example": "Щочетверга ми надаємо коротке оновлення щодо статусу проєкту."
+        },
+        "en": {
+          "text": "deliver update",
+          "example": "We deliver a brief update on the project status every Friday."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "verlangen",
+          "example": "Die Aufgabe verlangt viel Geduld und Präzision.",
+          "notes": "Inseparable verb (verlangt, verlangte, hat verlangt)."
+        },
+        "uk": {
+          "text": "вимагати",
+          "example": "Це завдання вимагає багато терпіння та точності."
+        },
+        "en": {
+          "text": "to demand, to require",
+          "example": "The task requires a lot of patience and precision."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "leugnen",
+          "example": "Man darf historische Fakten nicht leugnen."
+        },
+        "uk": {
+          "text": "заперечувати",
+          "example": "Не можна заперечувати історичні факти."
+        },
+        "en": {
+          "text": "to deny",
+          "example": "One must not deny historical facts."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "darstellen",
+          "example": "Die Tabelle stellt die monatlichen Ausgaben sehr übersichtlich dar.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "відображати, зображати",
+          "example": "Таблиця дуже наочно відображає щомісячні витрати."
+        },
+        "en": {
+          "text": "to depict, to represent",
+          "example": "The table represents the monthly expenses very clearly."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "dargestellt",
+          "example": "Die Daten sind in der Tabelle übersichtlich dargestellt.",
+          "notes": "Corrected typo from 'dargestelten' (past participle of darstellen)."
+        },
+        "uk": {
+          "text": "представлений, зображений",
+          "example": "Дані наочно представлені в таблиці."
+        },
+        "en": {
+          "text": "depicted, presented",
+          "example": "The data are clearly presented in the table."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "beschreiben",
+          "example": "Bitte beschreiben Sie das Problem so genau wie möglich.",
+          "notes": "EN: describe | EN: describe | From input 'describe / describes'."
+        },
+        "uk": {
+          "text": "описувати",
+          "example": "Будь ласка, опишіть проблему якомога точніше."
+        },
+        "en": {
+          "text": "to describe",
+          "example": "Please describe the problem as accurately as possible."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "schildern",
+          "example": "Bitte schildern Sie uns den genauen Ablauf des Vorfalls."
+        },
+        "uk": {
+          "text": "описувати",
+          "example": "Будь ласка, опишіть нам точний перебіг інциденту."
+        },
+        "en": {
+          "text": "to describe, to depict",
+          "example": "Please describe the exact course of the incident to us."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "bezeichnen",
+          "example": "Man kann diesen Zustand als stabil bezeichnen.",
+          "notes": "Inseparable verb (bezeichnet, bezeichnete, hat bezeichnet); often used with 'als'."
+        },
+        "uk": {
+          "text": "позначати, називати",
+          "example": "Цей стан можна назвати стабільним."
+        },
+        "en": {
+          "text": "to designate, to describe as",
+          "example": "One can describe this state as stable."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "detaillierte Beschreibung",
+          "example": "Bitte fügen Sie eine detaillierte Beschreibung des Fehlers hinzu."
+        },
+        "uk": {
+          "text": "детальний опис",
+          "example": "Будь ласка, додайте детальний опис помилки."
+        },
+        "en": {
+          "text": "detailed description",
+          "example": "Please add a detailed description of the bug."
+        }
+      }
+    },
+    {
+      "id": "word-135",
+      "translations": {
+        "de": {
+          "text": "besprechen",
+          "example": "Wir müssen das Problem morgen im Team besprechen.",
+          "notes": "Inseparable irregular verb (bespricht, besprach, hat besprochen). | EN: discuss"
+        },
+        "uk": {
+          "text": "обговорювати",
+          "example": "Нам потрібно обговорити цю проблему завтра в команді."
+        },
+        "en": {
+          "text": "to discuss",
+          "example": "We need to discuss the problem in the team tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-136",
+      "translations": {
+        "de": {
+          "text": "Feedback besprechen",
+          "example": "Lassen Sie uns Ihr Feedback morgen persönlich besprechen.",
+          "notes": "From input 'discuss feedback / discusses feedback'."
+        },
+        "uk": {
+          "text": "обговорювати відгук",
+          "example": "Давайте обговоримо ваш відгук завтра особисто."
+        },
+        "en": {
+          "text": "discuss feedback",
+          "example": "Let us discuss your feedback in person tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-137",
+      "translations": {
+        "de": {
+          "text": "Ideen besprechen",
+          "example": "Im Workshop besprechen wir neue Ideen.",
+          "notes": "From input 'discuss ideas / discusses ideas'."
+        },
+        "uk": {
+          "text": "обговорювати ідеї",
+          "example": "На воркшопі ми обговорюємо нові ідеї."
+        },
+        "en": {
+          "text": "discuss ideas",
+          "example": "In the workshop, we discuss new ideas."
+        }
+      }
+    },
+    {
+      "id": "word-138",
+      "translations": {
+        "de": {
+          "text": "Verbesserung besprechen",
+          "example": "Im Team besprechen wir mögliche Verbesserungen.",
+          "notes": "From input 'discuss improvement / discusses improvement'."
+        },
+        "uk": {
+          "text": "обговорювати покращення",
+          "example": "У команді ми обговорюємо можливі покращення."
+        },
+        "en": {
+          "text": "discuss improvement",
+          "example": "In the team, we discuss potential improvements."
+        }
+      }
+    },
+    {
+      "id": "word-139",
+      "translations": {
+        "de": {
+          "text": "angezeigt",
+          "example": "Eine Überprüfung ist in diesem Fall angezeigt.",
+          "notes": "Past participle of 'anzeigen'; also means 'advisable' or 'displayed'."
+        },
+        "uk": {
+          "text": "показаний; доцільний",
+          "example": "У цьому випадку доцільно провести перевірку."
+        },
+        "en": {
+          "text": "displayed; advisable",
+          "example": "A review is advisable in this case."
+        }
+      }
+    },
+    {
+      "id": "word-140",
+      "translations": {
+        "de": {
+          "text": "hervorheben",
+          "example": "Im Bericht möchte ich die wichtigsten Ergebnisse hervorheben.",
+          "notes": "EN: highlight | From input 'highlight / highlights'. Variant translation: 'підкреслювати'. | EN: highlight"
+        },
+        "uk": {
+          "text": "підкреслювати, виділяти",
+          "example": "У звіті я хочу підкреслити найважливіші результати."
+        },
+        "en": {
+          "text": "to emphasize, to highlight",
+          "example": "In the report I would like to highlight the most important results."
+        }
+      }
+    }
+  ]
+}

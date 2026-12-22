@@ -1,0 +1,2248 @@
+{
+  "schemaVersion": 1,
+  "id": "labor-law-hr-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Fähigkeit",
+          "article": "die",
+          "plural": "Fähigkeiten",
+          "example": "Sie besitzt hervorragende analytische Fähigkeiten.",
+          "notes": "Feminine noun. | Merged duplicates: ability, capability (здатність) | EN: ability | EN: capability"
+        },
+        "uk": {
+          "text": "здібність, навичка",
+          "plural": "здібності, навички",
+          "example": "Вона має чудові аналітичні здібності."
+        },
+        "en": {
+          "text": "ability, skill",
+          "plural": "abilities, skills",
+          "example": "She possesses outstanding analytical skills."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Abwesende",
+          "article": "der",
+          "plural": "Abwesenden",
+          "example": "Die Namen der Abwesenden wurden auf der Liste notiert."
+        },
+        "uk": {
+          "text": "відсутній",
+          "plural": "відсутні",
+          "example": "Імена відсутніх записали до списку."
+        },
+        "en": {
+          "text": "absentee",
+          "plural": "absentees",
+          "example": "The names of the absentees were noted on the list."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Tätigkeit",
+          "article": "die",
+          "plural": "Tätigkeiten",
+          "example": "Diese Tätigkeit erfordert viel Konzentration.",
+          "notes": "Formal word for job/activity/occupation."
+        },
+        "uk": {
+          "text": "діяльність, робота",
+          "plural": "діяльності, роботи",
+          "example": "Ця діяльність потребує великої концентрації."
+        },
+        "en": {
+          "text": "activity, occupation",
+          "plural": "activities, occupations",
+          "example": "This activity requires a lot of concentration."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Weiterentwicklung",
+          "article": "die",
+          "plural": "Weiterentwicklungen",
+          "example": "Das Unternehmen bietet gute Möglichkeiten zur beruflichen Weiterentwicklung."
+        },
+        "uk": {
+          "text": "просування, розвиток",
+          "example": "Компанія пропонує гарні можливості для кар’єрного просування."
+        },
+        "en": {
+          "text": "advancement",
+          "example": "The company offers good opportunities for career advancement."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Bewerber",
+          "example": "Jeder Bewerber wird zu einem Gespräch eingeladen.",
+          "article": "der",
+          "plural": "Bewerber",
+          "notes": "Alternative Ukrainian variant: 'кандидат'."
+        },
+        "uk": {
+          "text": "заявник, кандидат",
+          "example": "Заявник подав усі необхідні документи.",
+          "plural": "заявники"
+        },
+        "en": {
+          "text": "applicant",
+          "example": "The company interviewed five applicants today.",
+          "plural": "applicants"
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Auszubildende / Lehrling",
+          "article": "der",
+          "plural": "Lehrlinge",
+          "example": "Der Lehrling lernt das Handwerk von Grund auf."
+        },
+        "uk": {
+          "text": "учень",
+          "plural": "учні",
+          "example": "Учень вивчає ремесло з нуля."
+        },
+        "en": {
+          "text": "apprentice",
+          "plural": "apprentices",
+          "example": "The apprentice is learning the trade from scratch."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Ausbildung",
+          "example": "Eine duale Ausbildung verbindet Theorie und Praxis.",
+          "article": "die",
+          "plural": "Ausbildungen"
+        },
+        "uk": {
+          "text": "учнівство",
+          "example": "Дуальне учнівство поєднує теорію і практику."
+        },
+        "en": {
+          "text": "apprenticeship",
+          "example": "A dual apprenticeship combines theory and practice.",
+          "plural": "apprenticeships"
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Lehrstelle",
+          "article": "die",
+          "plural": "die Lehrstellen",
+          "example": "Er bewirbt sich um eine Lehrstelle als Mechatroniker."
+        },
+        "uk": {
+          "text": "місце для професійного навчання",
+          "plural": "місця для навчання",
+          "example": "Він подає заявку на місце професійного навчання мехатроніка."
+        },
+        "en": {
+          "text": "apprenticeship position",
+          "plural": "apprenticeship positions",
+          "example": "He is applying for an apprenticeship position as a mechatronics technician."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Assistent",
+          "article": "der",
+          "plural": "Assistenten",
+          "example": "Mein Assistent bereitet die Unterlagen vor."
+        },
+        "uk": {
+          "text": "асистент / помічник",
+          "plural": "асистенти",
+          "example": "Мій асистент готує документи."
+        },
+        "en": {
+          "text": "assistant",
+          "plural": "assistants",
+          "example": "My assistant is preparing the documents."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Weisungsbefugnis",
+          "article": "die",
+          "plural": "Weisungsbefugnisse",
+          "example": "Die Teamleiterin hat volle fachliche Weisungsbefugnis."
+        },
+        "uk": {
+          "text": "повноваження давати вказівки",
+          "plural": "повноваження давати вказівки",
+          "example": "Керівниця команди має повні фахові повноваження давати вказівки."
+        },
+        "en": {
+          "text": "authority to issue instructions",
+          "example": "The team leader has full functional authority to issue instructions."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Sperrzeit",
+          "article": "die",
+          "plural": "Sperrzeiten",
+          "example": "Bei eigener Kündigung droht oft eine Sperrzeit beim Arbeitslosengeld."
+        },
+        "uk": {
+          "text": "період блокування виплат",
+          "plural": "періоди блокування",
+          "example": "У разі звільнення за власним бажанням часто загрожує період блокування виплат з безробіття."
+        },
+        "en": {
+          "text": "blocking period, suspension period",
+          "plural": "blocking periods",
+          "example": "Resigning voluntarily often leads to a blocking period for unemployment benefits."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Bauarbeiter",
+          "article": "der",
+          "plural": "Bauarbeiter",
+          "example": "Die Bauarbeiter beginnen morgens um sieben Uhr."
+        },
+        "uk": {
+          "text": "будівельник",
+          "plural": "будівельники",
+          "example": "Будівельники починають роботу о сьомій ранку."
+        },
+        "en": {
+          "text": "builder",
+          "plural": "builders",
+          "example": "The builders start work at seven in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Kandidat",
+          "article": "der",
+          "plural": "Kandidaten",
+          "example": "Der Kandidat hat viel Erfahrung."
+        },
+        "uk": {
+          "text": "кандидат",
+          "plural": "кандидати",
+          "example": "Цей кандидат має великий досвід."
+        },
+        "en": {
+          "text": "candidate",
+          "plural": "candidates",
+          "example": "The candidate has a lot of experience."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Karriere",
+          "article": "die",
+          "plural": "Karrieren",
+          "example": "Sie plant ihre berufliche Karriere sehr sorgfältig."
+        },
+        "uk": {
+          "text": "кар’єра",
+          "plural": "кар’єри",
+          "example": "Вона дуже ретельно планує свою професійну кар’єру."
+        },
+        "en": {
+          "text": "career",
+          "plural": "careers",
+          "example": "She plans her professional career very carefully."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Karrierebeschleunigung",
+          "article": "die",
+          "example": "Ein gutes Netzwerk dient oft der Karrierebeschleunigung."
+        },
+        "uk": {
+          "text": "прискорення кар’єри",
+          "example": "Гарна мережа контактів часто сприяє прискоренню кар’єри."
+        },
+        "en": {
+          "text": "career acceleration",
+          "example": "A strong network often supports career acceleration."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Karrierewachstum",
+          "example": "Mentoring unterstützt das langfristige Karrierewachstum.",
+          "article": "das"
+        },
+        "uk": {
+          "text": "кар’єрне зростання",
+          "example": "Менторство підтримує довгострокове кар’єрне зростання."
+        },
+        "en": {
+          "text": "career growth",
+          "example": "Mentoring supports long-term career growth."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Karriereweg",
+          "example": "Es gibt verschiedene Karrierewege in der IT-Branche.",
+          "article": "der",
+          "plural": "Karrierewege"
+        },
+        "uk": {
+          "text": "кар’єрний шлях",
+          "example": "У сфері ІТ існують різні кар’єрні шляхи.",
+          "plural": "кар’єрні шляхи"
+        },
+        "en": {
+          "text": "career path",
+          "example": "There are various career paths in the IT industry.",
+          "plural": "career paths"
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Berufswechsel",
+          "article": "der",
+          "plural": "Berufswechsel",
+          "example": "Nach zehn Jahren im Marketing wagte sie einen Berufswechsel in die IT."
+        },
+        "uk": {
+          "text": "зміна кар’єри",
+          "example": "Після десяти років у маркетингу вона наважилася на зміну кар’єри в ІТ."
+        },
+        "en": {
+          "text": "career shift",
+          "plural": "career shifts",
+          "example": "After ten years in marketing, she made a career shift into IT."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Küchenchef / Chefkoch",
+          "article": "der",
+          "plural": "Chefkochs",
+          "example": "Der Chefkoch des Restaurants bereitet heute ein Spezialmenü zu."
+        },
+        "uk": {
+          "text": "шеф-кухар",
+          "plural": "шеф-кухарі",
+          "example": "Шеф-кухар ресторану сьогодні готує особливе меню."
+        },
+        "en": {
+          "text": "chef",
+          "plural": "chefs",
+          "example": "The restaurant's chef is preparing a special menu today."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Reinigungskraft",
+          "article": "die",
+          "plural": "Reinigungskräfte",
+          "example": "Die Reinigungskraft kommt jeden Abend nach Büroschluss."
+        },
+        "uk": {
+          "text": "прибиральник",
+          "plural": "прибиральники",
+          "example": "Прибиральник приходить щовечора після закриття офісу."
+        },
+        "en": {
+          "text": "cleaner",
+          "plural": "cleaners",
+          "example": "The cleaner comes every evening after the office closes."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Mitbestimmung",
+          "article": "die",
+          "example": "Der Betriebsrat hat ein gesetzliches Recht auf Mitbestimmung.",
+          "notes": "Uncountable. Variants also translate as 'участь у прийнятті рішень' / 'співучасть'."
+        },
+        "uk": {
+          "text": "участь працівників в управлінні; співучасть",
+          "example": "Виробнича рада має законодавче право на участь в управлінні."
+        },
+        "en": {
+          "text": "co-determination; employee participation",
+          "example": "The works council has a statutory right to co-determination."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Coaching",
+          "article": "das",
+          "example": "Regelmäßiges Coaching unterstützt die berufliche Entwicklung."
+        },
+        "uk": {
+          "text": "коучинг",
+          "example": "Регулярний коучинг підтримує професійний розвиток."
+        },
+        "en": {
+          "text": "coaching",
+          "example": "Regular coaching supports professional development."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Tarifbindung",
+          "article": "die",
+          "example": "Durch die Tarifbindung gelten feste Gehaltsstufen.",
+          "notes": "Uncountable. Variants also translate as 'прив’язаність до тарифної угоди'."
+        },
+        "uk": {
+          "text": "підпорядкування тарифній угоді",
+          "example": "Завдяки тарифній угоді діють фіксовані рівні оплати праці."
+        },
+        "en": {
+          "text": "collective bargaining coverage",
+          "example": "Due to collective bargaining coverage, fixed salary scales apply."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Kompetenz",
+          "article": "die",
+          "plural": "Kompetenzen",
+          "example": "Ihre fachliche Kompetenz steht außer Frage.",
+          "notes": "EN: competentness | EN: proficiency | EN: competency"
+        },
+        "uk": {
+          "text": "компетентність",
+          "example": "Її професійна компетентність не викликає сумнівів."
+        },
+        "en": {
+          "text": "competence",
+          "example": "Her professional competence is beyond question."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Kompetenzrahmen",
+          "example": "Der Kompetenzrahmen definiert alle Entwicklungsstufen.",
+          "article": "der",
+          "plural": "Kompetenzrahmen"
+        },
+        "uk": {
+          "text": "рамка компетентностей",
+          "example": "Рамка компетентностей визначає всі рівні розвитку.",
+          "plural": "рамки компетентностей"
+        },
+        "en": {
+          "text": "competency framework",
+          "example": "The competency framework defines all development levels.",
+          "plural": "competency frameworks"
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Einigungsstelle",
+          "article": "die",
+          "plural": "Einigungsstellen",
+          "example": "Bei Streitigkeiten entscheidet die betriebliche Einigungsstelle."
+        },
+        "uk": {
+          "text": "примирна комісія; погоджувальний орган",
+          "plural": "примирні комісії",
+          "example": "У разі спорів рішення приймає примирна комісія підприємства."
+        },
+        "en": {
+          "text": "conciliation committee",
+          "plural": "conciliation committees",
+          "example": "In case of disputes, the company conciliation committee decides."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Gewerkschaftsbund",
+          "article": "der",
+          "plural": "die Gewerkschaftsbünde",
+          "example": "Der Deutsche Gewerkschaftsbund umfasst mehrere Einzelgewerkschaften."
+        },
+        "uk": {
+          "text": "профспілкове об'єднання",
+          "plural": "профспілкові об'єднання",
+          "example": "Німецьке об'єднання профспілок охоплює кілька окремих профспілок."
+        },
+        "en": {
+          "text": "confederation of trade unions",
+          "plural": "confederations of trade unions",
+          "example": "The German Trade Union Confederation comprises several individual unions."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Handwerk",
+          "article": "das",
+          "plural": "Handwerke",
+          "example": "Das Handwerk sucht dringend junge Fachkräfte."
+        },
+        "uk": {
+          "text": "ремесло",
+          "plural": "ремесла",
+          "example": "Ремесла терміново шукають молодих фахівців."
+        },
+        "en": {
+          "text": "craft, trade",
+          "plural": "crafts",
+          "example": "The skilled trades are urgently looking for young specialists."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Stressphase",
+          "article": "die",
+          "plural": "Stressphasen",
+          "example": "Kurz vor dem Release gab es eine kurze Stressphase.",
+          "notes": "Also Crunch-Time (overtime/deadline rush)."
+        },
+        "uk": {
+          "text": "авральна робота",
+          "example": "Перед релізом команді довелося пережити авральну роботу."
+        },
+        "en": {
+          "text": "crunch",
+          "example": "We avoided crunch time by planning early."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Stellvertretung",
+          "article": "die",
+          "plural": "Stellvertretungen",
+          "example": "Sie übernimmt während der Elternzeit die Stellvertretung."
+        },
+        "uk": {
+          "text": "заміщення / заступництво",
+          "plural": "заміщення",
+          "example": "Вона бере на себе заміщення на час декретної відпустки."
+        },
+        "en": {
+          "text": "deputyship / substitution",
+          "plural": "substitutions",
+          "example": "She is taking over as deputy during parental leave."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Erwerbswunsch",
+          "article": "der",
+          "plural": "Erwerbswünsche",
+          "example": "Viele Eltern äußern einen starken Erwerbswunsch.",
+          "notes": "Removed leading article 'der'."
+        },
+        "uk": {
+          "text": "бажання працювати",
+          "plural": "бажання працювати",
+          "example": "Багато батьків висловлюють сильне бажання працювати."
+        },
+        "en": {
+          "text": "desire to work",
+          "plural": "desires to work",
+          "example": "Many parents express a strong desire to work."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Entlassung",
+          "article": "die",
+          "plural": "Entlassungen",
+          "example": "Die Entlassung erfolgte nach mehreren Abmahnungen."
+        },
+        "uk": {
+          "text": "звільнення",
+          "plural": "звільнення",
+          "example": "Звільнення відбулося після кількох попереджень."
+        },
+        "en": {
+          "text": "dismissal / termination",
+          "plural": "dismissals",
+          "example": "The dismissal took place after several formal warnings."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Elektroarbeiter",
+          "article": "der",
+          "plural": "die Elektroarbeiter",
+          "example": "Der Elektroarbeiter prüft die neuen Anschlüsse."
+        },
+        "uk": {
+          "text": "електромонтажник, працівник-електрик",
+          "plural": "електромонтажники",
+          "example": "Електромонтажник перевіряє нові підключення."
+        },
+        "en": {
+          "text": "electrical worker",
+          "plural": "electrical workers",
+          "example": "The electrical worker checks the new connections."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Elektriker",
+          "article": "der",
+          "plural": "die Elektriker",
+          "example": "Der Elektriker repariert heute die Steckdose."
+        },
+        "uk": {
+          "text": "електрик",
+          "plural": "електрики",
+          "example": "Сьогодні електрик ремонтує розетку."
+        },
+        "en": {
+          "text": "electrician",
+          "plural": "electricians",
+          "example": "The electrician is repairing the socket today."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Angestellte",
+          "article": "der",
+          "plural": "Angestellten",
+          "example": "Alle Angestellten erhalten im Dezember ein Weihnachtsgeld.",
+          "notes": "Nominalized participle: 'der Angestellte' (m.) / 'die Angestellte' (f.). | Merged duplicates: employee, salaried worker (службовець, найманий працівник) | employee, salaried staff member (працівник, службовець)"
+        },
+        "uk": {
+          "text": "найманий працівник, службовець",
+          "plural": "наймані працівники, службовці",
+          "example": "Усі наймані працівники в грудні отримують різдвяну премію."
+        },
+        "en": {
+          "text": "employee, salaried staff",
+          "plural": "employees",
+          "example": "All employees receive a Christmas bonus in December."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Arbeitnehmer",
+          "article": "der",
+          "plural": "Arbeitnehmer",
+          "example": "Jeder Arbeitnehmer hat Anspruch auf Urlaub.",
+          "notes": "Also: Mitarbeiter / Angestellter"
+        },
+        "uk": {
+          "text": "працівник",
+          "plural": "працівники",
+          "example": "Кожен працівник має право на відпустку."
+        },
+        "en": {
+          "text": "employee",
+          "plural": "employees",
+          "example": "Every employee is entitled to vacation."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Beschäftigte",
+          "article": "der",
+          "plural": "Beschäftigten",
+          "example": "Das Unternehmen zählt über fünfhundert Beschäftigte.",
+          "notes": "Nominalized participle: 'der/die Beschäftigte'."
+        },
+        "uk": {
+          "text": "працівник, зайнята особа",
+          "plural": "працівники, зайняті особи",
+          "example": "Компанія налічує понад п’ятсот працівників."
+        },
+        "en": {
+          "text": "employee",
+          "plural": "employees",
+          "example": "The company has over five hundred employees."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Mitarbeiter",
+          "article": "der",
+          "plural": "Mitarbeiter",
+          "example": "Jeder neue Mitarbeiter bekommt am ersten Tag eine Einführung."
+        },
+        "uk": {
+          "text": "працівник, співробітник",
+          "plural": "працівники, співробітники",
+          "example": "Кожен новий працівник отримує інструктаж у перший день."
+        },
+        "en": {
+          "text": "employee, staff member",
+          "plural": "employees, staff members",
+          "example": "Every new employee receives an onboarding session on the first day."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Arbeitnehmerpflicht",
+          "article": "die",
+          "plural": "Arbeitnehmerpflichten",
+          "example": "Pünktliches Erscheinen gehört zu den Arbeitnehmerpflichten."
+        },
+        "uk": {
+          "text": "обов’язок працівника",
+          "plural": "обов’язки працівника",
+          "example": "Вчасна поява на роботі належить до обов’язків працівника."
+        },
+        "en": {
+          "text": "employee obligation",
+          "plural": "employee obligations",
+          "example": "Punctual attendance is one of the employee obligations."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Arbeitgeber",
+          "article": "der",
+          "plural": "Arbeitgeber",
+          "example": "Der Arbeitgeber zahlt einen Zuschuss zum Ticket.",
+          "notes": "From possessive input \"employer's\"; normalized to base noun."
+        },
+        "uk": {
+          "text": "роботодавець",
+          "plural": "роботодавці",
+          "example": "Роботодавець виплачує доплату на проїзний."
+        },
+        "en": {
+          "text": "employer",
+          "plural": "employers",
+          "example": "The employer pays a subsidy for the transit pass."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Arbeitgeberinteresse",
+          "article": "das",
+          "plural": "die Arbeitgeberinteressen",
+          "example": "Der Verband vertritt die wirtschaftlichen Arbeitgeberinteressen.",
+          "notes": "Usually used in plural: 'die Arbeitgeberinteressen'."
+        },
+        "uk": {
+          "text": "інтерес роботодавця",
+          "plural": "інтереси роботодавців",
+          "example": "Об'єднання представляє економічні інтереси роботодавців."
+        },
+        "en": {
+          "text": "employer interest",
+          "plural": "employer interests",
+          "example": "The association represents the economic interests of employers."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Arbeitgeberpflicht",
+          "article": "die",
+          "plural": "Arbeitgeberpflichten",
+          "example": "Der Schutz der Gesundheit ist eine wichtige Arbeitgeberpflicht."
+        },
+        "uk": {
+          "text": "обов’язок роботодавця",
+          "plural": "обов’язки роботодавця",
+          "example": "Охорона здоров’я є важливим обов’язком роботодавця."
+        },
+        "en": {
+          "text": "employer obligation",
+          "plural": "employer obligations",
+          "example": "Protecting health is an important employer obligation."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Arbeitgeberverband",
+          "article": "der",
+          "plural": "die Arbeitgeberverbände",
+          "example": "Der Arbeitgeberverband verhandelt mit den Gewerkschaften."
+        },
+        "uk": {
+          "text": "об'єднання роботодавців",
+          "plural": "об'єднання роботодавців",
+          "example": "Об'єднання роботодавців веде переговори з профспілками."
+        },
+        "en": {
+          "text": "employers' association",
+          "plural": "employers' associations",
+          "example": "The employers' association negotiates with the trade unions."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Beschäftigung",
+          "article": "die",
+          "plural": "Beschäftigungen",
+          "example": "Eine feste Beschäftigung gibt vielen Menschen Sicherheit.",
+          "notes": "Means 'employment' or 'occupation/activity'."
+        },
+        "uk": {
+          "text": "зайнятість, діяльність",
+          "plural": "зайнятості, діяльності",
+          "example": "Постійна зайнятість дає багатьом людям упевненість."
+        },
+        "en": {
+          "text": "employment, occupation",
+          "plural": "employments, occupations",
+          "example": "Steady employment gives many people security."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Beschäftigung, Anstellung",
+          "article": "die",
+          "example": "Sie hat eine feste Anstellung gefunden."
+        },
+        "uk": {
+          "text": "зайнятість, працевлаштування",
+          "example": "Вона знайшла постійне працевлаштування."
+        },
+        "en": {
+          "text": "employment",
+          "example": "She found permanent employment."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Beschäftigungsverbot",
+          "article": "das",
+          "plural": "Beschäftigungsverbote",
+          "example": "Für Schwangere gilt vor der Geburt ein Beschäftigungsverbot."
+        },
+        "uk": {
+          "text": "заборона на роботу",
+          "plural": "заборони на роботу",
+          "example": "Для вагітних перед пологами діє заборона на роботу."
+        },
+        "en": {
+          "text": "employment ban; prohibition of employment",
+          "plural": "employment bans",
+          "example": "An employment ban applies to pregnant women before childbirth."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Arbeitsvertrag",
+          "article": "der",
+          "plural": "Arbeitsverträge",
+          "example": "Beide Seiten haben den Arbeitsvertrag gestern unterschrieben."
+        },
+        "uk": {
+          "text": "трудовий договір",
+          "plural": "трудові договори",
+          "example": "Обидві сторони вчора підписали трудовий договір."
+        },
+        "en": {
+          "text": "employment contract",
+          "plural": "employment contracts",
+          "example": "Both sides signed the employment contract yesterday."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Arbeitsverhältnis",
+          "article": "das",
+          "plural": "Arbeitsverhältnisse",
+          "example": "Das Arbeitsverhältnis beginnt am ersten Oktober."
+        },
+        "uk": {
+          "text": "трудові відносини",
+          "plural": "трудові відносини",
+          "example": "Трудові відносини починаються першого жовтня."
+        },
+        "en": {
+          "text": "employment relationship",
+          "plural": "employment relationships",
+          "example": "The employment relationship begins on October 1st."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Erfahrung",
+          "article": "die",
+          "plural": "Erfahrungen",
+          "example": "Er hat bereits viel Erfahrung in der Softwareentwicklung.",
+          "notes": "Feminine noun."
+        },
+        "uk": {
+          "text": "досвід",
+          "plural": "досвіди",
+          "example": "Він уже має великий досвід у розробці програмного забезпечення."
+        },
+        "en": {
+          "text": "experience",
+          "plural": "experiences",
+          "example": "He already has a lot of experience in software development."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Expertise, Fachwissen",
+          "article": "die",
+          "example": "Wir schätzen Ihre fachliche Expertise sehr."
+        },
+        "uk": {
+          "text": "експертиза, компетентність",
+          "example": "Ми дуже цінуємо вашу професійну компетентність."
+        },
+        "en": {
+          "text": "expertise",
+          "example": "We greatly value your professional expertise."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Meldeversäumnis",
+          "article": "das",
+          "plural": "Meldeversäumnisse",
+          "example": "Ein Meldeversäumnis bei der Arbeitsagentur kann zu Kürzungen führen."
+        },
+        "uk": {
+          "text": "пропуск обов’язкової явки",
+          "plural": "пропуски явки",
+          "example": "Пропуск обов’язкової явки до центру зайнятості може призвести до скорочення виплат."
+        },
+        "en": {
+          "text": "failure to report",
+          "plural": "failures to report",
+          "example": "Failure to report to the employment agency can lead to benefit cuts."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Außendienstmitarbeiter",
+          "article": "der",
+          "plural": "Außendienstmitarbeiter",
+          "example": "Der Außendienstmitarbeiter besucht heute drei Kunden."
+        },
+        "uk": {
+          "text": "працівник виїзної служби",
+          "plural": "працівники виїзної служби",
+          "example": "Працівник виїзної служби сьогодні відвідує трьох клієнтів."
+        },
+        "en": {
+          "text": "field service representative",
+          "plural": "field service representatives",
+          "example": "The field service representative is visiting three clients today."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Besetzung",
+          "article": "die",
+          "plural": "Besetzungen",
+          "example": "Die Besetzung der offenen Stelle dauert noch an.",
+          "notes": "Means 'filling (a position)', 'cast (in film/theater)', or 'occupation (military)'."
+        },
+        "uk": {
+          "text": "зайняття, заповнення (посади)",
+          "plural": "зайняття",
+          "example": "Заповнення вакантної посади ще триває."
+        },
+        "en": {
+          "text": "filling (a role), cast, occupation",
+          "plural": "fillings, casts, occupations",
+          "example": "The filling of the open position is still ongoing."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Befristung",
+          "article": "die",
+          "plural": "Befristungen",
+          "example": "Die Befristung des Arbeitsvertrags endet im Dezember.",
+          "notes": "Variants also translate as 'обмеження строку / строковість'."
+        },
+        "uk": {
+          "text": "обмеження строку; тимчасовий термін дії",
+          "plural": "обмеження строку",
+          "example": "Строк дії тимчасового трудового договору закінчується в грудні."
+        },
+        "en": {
+          "text": "fixed-term limitation; time limit",
+          "example": "The fixed term of the employment contract ends in December."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Auslandseinsatz",
+          "article": "der",
+          "plural": "Auslandseinsätze",
+          "example": "Nächsten Monat beginnt ihr Auslandseinsatz in Wien.",
+          "notes": "Merged duplicates: foreign assignment (відрядження за кордон, місія за кордоном)"
+        },
+        "uk": {
+          "text": "закордонне відрядження",
+          "plural": "закордонні відрядження",
+          "example": "Наступного місяця починається її відрядження у Відень."
+        },
+        "en": {
+          "text": "foreign assignment",
+          "plural": "foreign assignments",
+          "example": "Her foreign assignment in Vienna begins next month."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Abmahnung",
+          "article": "die",
+          "plural": "Abmahnungen",
+          "example": "Wegen wiederholter Verspätung erhielt er eine schriftliche Abmahnung."
+        },
+        "uk": {
+          "text": "попередження; догана",
+          "plural": "попередження",
+          "example": "Через систематичні запізнення він отримав письмове попередження."
+        },
+        "en": {
+          "text": "formal warning; written warning",
+          "plural": "formal warnings",
+          "example": "Due to repeated lateness, he received a written warning."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Freiberufler",
+          "article": "der",
+          "plural": "Freiberufler",
+          "example": "Als Freiberufler arbeitet er oft von zu Hause."
+        },
+        "uk": {
+          "text": "фрилансер",
+          "plural": "фрилансери",
+          "example": "Як фрилансер він часто працює з дому."
+        },
+        "en": {
+          "text": "freelancer",
+          "plural": "freelancers",
+          "example": "As a freelancer, he often works from home."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Vollzeitarbeit",
+          "article": "die",
+          "example": "Sie arbeitet in Vollzeitarbeit mit vierzig Stunden pro Woche.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "повний робочий день; повна зайнятість",
+          "example": "Вона працює на умовах повної зайнятості сорок годин на тиждень."
+        },
+        "en": {
+          "text": "full-time work",
+          "example": "She works full-time for forty hours a week."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Wächter / Wachmann",
+          "article": "der",
+          "plural": "Wächter",
+          "example": "Der Wachmann kontrolliert alle Ausweise am Eingang."
+        },
+        "uk": {
+          "text": "охоронець",
+          "plural": "охоронці",
+          "example": "Охоронець перевіряє перепустки на вході."
+        },
+        "en": {
+          "text": "guard",
+          "plural": "guards",
+          "example": "The guard checks all IDs at the entrance."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Personalbestand",
+          "article": "der",
+          "plural": "Personalbestände",
+          "example": "Der Personalbestand soll im nächsten Quartal stabil bleiben."
+        },
+        "uk": {
+          "text": "чисельність персоналу",
+          "plural": "чисельності персоналу",
+          "example": "Чисельність персоналу в наступному кварталі має залишатися стабільною."
+        },
+        "en": {
+          "text": "headcount / staff level",
+          "plural": "staff levels",
+          "example": "Headcount is expected to remain stable in the next quarter."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Helfer",
+          "article": "der",
+          "plural": "Helfer",
+          "example": "Viele freiwillige Helfer unterstützten das Festival."
+        },
+        "uk": {
+          "text": "помічник",
+          "plural": "помічники",
+          "example": "Багато добровільних помічників підтримали фестиваль."
+        },
+        "en": {
+          "text": "helper",
+          "plural": "helpers",
+          "example": "Many volunteer helpers supported the festival."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Personalwesen / HR",
+          "article": "das",
+          "example": "Die HR-Abteilung organisiert das Vorstellungsgespräch."
+        },
+        "uk": {
+          "text": "управління персоналом / HR",
+          "example": "Відділ HR проведе співбесіду завтра."
+        },
+        "en": {
+          "text": "HR",
+          "example": "Please send your documents to HR."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Personalwesen",
+          "article": "das",
+          "example": "Das Personalwesen kümmert sich um Einstellungen und Verträge.",
+          "notes": "Uncountable noun. | Merged duplicates: human resources (відділ кадрів, HR)"
+        },
+        "uk": {
+          "text": "управління персоналом, відділ кадрів",
+          "example": "Відділ кадрів займається наймом і договорами."
+        },
+        "en": {
+          "text": "human resources (HR)",
+          "example": "Human resources takes care of hiring and contracts."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Personalabteilung",
+          "article": "die",
+          "plural": "Personalabteilungen",
+          "example": "Bitte senden Sie Ihre Unterlagen an die Personalabteilung."
+        },
+        "uk": {
+          "text": "відділ кадрів",
+          "plural": "відділи кадрів",
+          "example": "Будь ласка, надішліть ваші документи до відділу кадрів."
+        },
+        "en": {
+          "text": "human resources department",
+          "plural": "HR departments",
+          "example": "Please send your documents to the HR department."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Arbeitsunfähigkeit",
+          "article": "die",
+          "example": "Bei Krankheit muss die Arbeitsunfähigkeit gemeldet werden.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "непрацездатність",
+          "example": "У разі хвороби потрібно повідомити про непрацездатність."
+        },
+        "en": {
+          "text": "incapacity for work; unfitness for work",
+          "example": "In case of illness, incapacity for work must be reported."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Arbeitskampf",
+          "article": "der",
+          "plural": "Arbeitskämpfe",
+          "example": "Der Arbeitskampf dauerte mehrere Tage."
+        },
+        "uk": {
+          "text": "трудовий конфлікт",
+          "plural": "трудові конфлікти",
+          "example": "Трудовий конфлікт тривав кілька днів."
+        },
+        "en": {
+          "text": "industrial dispute; labor dispute",
+          "plural": "industrial disputes",
+          "example": "The labor dispute lasted several days."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Unerfahrenheit",
+          "article": "die",
+          "example": "Wegen seiner Unerfahrenheit machte er einen Fehler."
+        },
+        "uk": {
+          "text": "недосвідченість",
+          "example": "Через свою недосвідченість він припустився помилки."
+        },
+        "en": {
+          "text": "inexperience",
+          "example": "Because of his inexperience, he made a mistake."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Weisung",
+          "article": "die",
+          "plural": "Weisungen",
+          "example": "Die Mitarbeiter müssen der Weisung des Vorgesetzten folgen."
+        },
+        "uk": {
+          "text": "вказівка / розпорядження",
+          "plural": "вказівки",
+          "example": "Працівники повинні виконувати вказівки керівника."
+        },
+        "en": {
+          "text": "instruction / directive",
+          "plural": "instructions / directives",
+          "example": "Employees must follow the supervisor's instruction."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Zwischenschicht",
+          "article": "die",
+          "plural": "Zwischenschichten",
+          "example": "Er arbeitet diese Woche in der Zwischenschicht."
+        },
+        "uk": {
+          "text": "проміжна зміна",
+          "plural": "проміжні зміни",
+          "example": "Цього тижня він працює у проміжну зміну."
+        },
+        "en": {
+          "text": "intermediate shift, middle shift",
+          "plural": "intermediate shifts",
+          "example": "He is working the middle shift this week."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Interviewer",
+          "article": "der",
+          "plural": "Interviewer",
+          "example": "Der Interviewer stellte viele technische Fragen."
+        },
+        "uk": {
+          "text": "інтерв'юер",
+          "plural": "інтерв'юери",
+          "example": "Інтерв'юер поставив кілька технічних запитань."
+        },
+        "en": {
+          "text": "interviewer",
+          "plural": "interviewers",
+          "example": "The interviewer asked several technical questions."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Arbeitsstelle",
+          "article": "die",
+          "plural": "die Arbeitsstellen",
+          "example": "Sie hat endlich eine gute Arbeitsstelle gefunden."
+        },
+        "uk": {
+          "text": "робоче місце, посада",
+          "plural": "робочі місця",
+          "example": "Вона нарешті знайшла хорошу роботу."
+        },
+        "en": {
+          "text": "job, workplace",
+          "plural": "jobs",
+          "example": "She has finally found a good job."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Job / Arbeit",
+          "article": "der",
+          "plural": "Jobs",
+          "example": "Sie hat einen neuen Job gefunden."
+        },
+        "uk": {
+          "text": "робота",
+          "plural": "роботи",
+          "example": "Вона знайшла нову роботу."
+        },
+        "en": {
+          "text": "job",
+          "plural": "jobs",
+          "example": "She found a new job."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Stellenanzeige",
+          "article": "die",
+          "plural": "Stellenanzeigen",
+          "example": "Ich habe eine interessante Stellenanzeige online entdeckt.",
+          "notes": "Compound noun: Stelle + Anzeige."
+        },
+        "uk": {
+          "text": "оголошення про вакансію",
+          "plural": "оголошення про вакансії",
+          "example": "Я знайшов цікаве оголошення про вакансію онлайн."
+        },
+        "en": {
+          "text": "job advertisement",
+          "plural": "job advertisements",
+          "example": "I discovered an interesting job advertisement online."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Arbeitsbewertung",
+          "article": "die",
+          "plural": "Arbeitsbewertungen",
+          "example": "Die Arbeitsbewertung dient einer gerechten Bezahlung."
+        },
+        "uk": {
+          "text": "оцінка роботи (праці)",
+          "plural": "оцінки роботи",
+          "example": "Оцінка праці слугує справедливій оплаті."
+        },
+        "en": {
+          "text": "job evaluation",
+          "plural": "job evaluations",
+          "example": "Job evaluation serves fair compensation."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Stelleninhaber",
+          "article": "der",
+          "plural": "Stelleninhaber",
+          "example": "Der bisherige Stelleninhaber geht Ende des Monats in Rente."
+        },
+        "uk": {
+          "text": "особа, яка займає посаду",
+          "plural": "особи, які займають посади",
+          "example": "Попередній працівник на цій посаді виходить на пенсію наприкінці місяця."
+        },
+        "en": {
+          "text": "job holder / incumbent",
+          "plural": "incumbents",
+          "example": "The current job holder is retiring at the end of the month."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Vorstellungsgespräch",
+          "article": "das",
+          "plural": "Vorstellungsgespräche",
+          "example": "Morgen habe ich ein Vorstellungsgespräch bei einer IT-Firma.",
+          "notes": "Compound noun: Vorstellung + Gespräch. | EN: interview | Also 'das Interview' for media interviews."
+        },
+        "uk": {
+          "text": "співбесіда",
+          "plural": "співбесіди",
+          "example": "Завтра в мене співбесіда в IT-компанії."
+        },
+        "en": {
+          "text": "job interview",
+          "plural": "job interviews",
+          "example": "Tomorrow I have a job interview at an IT company."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Stellenangebot",
+          "article": "das",
+          "plural": "Stellenangebote",
+          "example": "Ich habe ein interessantes Stellenangebot gefunden."
+        },
+        "uk": {
+          "text": "вакансія",
+          "plural": "вакансії",
+          "example": "Я знайшов цікаву вакансію."
+        },
+        "en": {
+          "text": "job offer, vacancy",
+          "plural": "job offers",
+          "example": "I found an interesting job offer."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Jobrotation",
+          "article": "die",
+          "plural": "Jobrotationen",
+          "example": "Durch Jobrotation lernen Mitarbeitende verschiedene Bereiche kennen."
+        },
+        "uk": {
+          "text": "ротація ролей",
+          "example": "Завдяки ротації ролей працівники знайомляться з різними напрямами."
+        },
+        "en": {
+          "text": "job rotation",
+          "example": "Through job rotation, employees get to know different areas."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Arbeitsgericht",
+          "article": "das",
+          "plural": "die Arbeitsgerichte",
+          "example": "Bei einer ungerechten Kündigung hilft das Arbeitsgericht."
+        },
+        "uk": {
+          "text": "трудовий суд",
+          "plural": "трудові суди",
+          "example": "У разі несправедливого звільнення допомагає трудовий суд."
+        },
+        "en": {
+          "text": "labor court",
+          "plural": "labor courts",
+          "example": "In the event of an unfair dismissal, the labor court helps."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Arbeitsmarktforscherin",
+          "article": "die",
+          "plural": "Arbeitsmarktforscherinnen",
+          "example": "Die Arbeitsmarktforscherin präsentierte neue Daten zur Beschäftigung."
+        },
+        "uk": {
+          "text": "дослідниця ринку праці",
+          "plural": "дослідниці ринку праці",
+          "example": "Дослідниця ринку праці представила нові дані щодо зайнятості."
+        },
+        "en": {
+          "text": "labor market researcher (female)",
+          "plural": "labor market researchers",
+          "example": "The labor market researcher presented new employment data."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Führungspotenzial",
+          "article": "das",
+          "example": "Er zeigt schon früh großes Führungspotenzial."
+        },
+        "uk": {
+          "text": "лідерський потенціал",
+          "example": "Він уже на ранньому етапі демонструє великий лідерський потенціал."
+        },
+        "en": {
+          "text": "leadership potential",
+          "example": "He shows great leadership potential early on."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Betriebszugehörigkeit",
+          "article": "die",
+          "example": "Nach zehn Jahren Betriebszugehörigkeit erhält man einen Bonus.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "стаж на підприємстві",
+          "example": "Після десяти років стажу на підприємстві отримують бонус."
+        },
+        "en": {
+          "text": "length of service; company tenure",
+          "example": "After ten years of company tenure, you receive a bonus."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Meister",
+          "article": "der",
+          "plural": "Meister",
+          "example": "Sie ist eine wahre Meisterin ihres Fachs.",
+          "notes": "Also verb 'meistern / beherrschen' (опанувати)."
+        },
+        "uk": {
+          "text": "майстер",
+          "plural": "майстри",
+          "example": "Він справжній майстер своєї справи."
+        },
+        "en": {
+          "text": "master",
+          "plural": "masters",
+          "example": "He is a true master of his craft."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Mentoring",
+          "article": "das",
+          "example": "Unser Mentoring-Programm unterstützt Junior-Entwickler."
+        },
+        "uk": {
+          "text": "наставництво",
+          "example": "Наша програма наставництва підтримує молодших розробників."
+        },
+        "en": {
+          "text": "mentorship",
+          "example": "Our mentorship program supports junior developers."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Mentoring-Kultur",
+          "article": "die",
+          "example": "Eine offene Mentoring-Kultur erleichtert neuen Kollegen den Einstieg."
+        },
+        "uk": {
+          "text": "культура наставництва",
+          "example": "Відкрита культура наставництва полегшує старт новим колегам."
+        },
+        "en": {
+          "text": "mentorship culture",
+          "example": "An open mentorship culture makes onboarding easier for new colleagues."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Berufsbindung",
+          "article": "die",
+          "plural": "Berufsbindungen",
+          "example": "Eine starke Berufsbindung fördert die Zufriedenheit im Job."
+        },
+        "uk": {
+          "text": "професійна прив’язаність, зв’язок із професією",
+          "example": "Сильна професійна прив’язаність сприяє задоволенню роботою."
+        },
+        "en": {
+          "text": "occupational commitment",
+          "example": "Strong occupational commitment promotes job satisfaction."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Arbeitssicherheit",
+          "article": "die",
+          "example": "Arbeitssicherheit steht in unserem Betrieb an erster Stelle."
+        },
+        "uk": {
+          "text": "безпека праці",
+          "example": "Безпека праці стоїть на нашому підприємстві на першому місці."
+        },
+        "en": {
+          "text": "occupational safety",
+          "example": "Occupational safety comes first in our company."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Arbeitsschutzregel",
+          "article": "die",
+          "plural": "die Arbeitsschutzregeln",
+          "example": "Auf der Baustelle muss jede Arbeitsschutzregel beachtet werden."
+        },
+        "uk": {
+          "text": "правило охорони праці",
+          "plural": "правила охорони праці",
+          "example": "На будівельному майданчику потрібно дотримуватися кожного правила охорони праці."
+        },
+        "en": {
+          "text": "occupational safety rule",
+          "plural": "occupational safety rules",
+          "example": "Every occupational safety rule must be observed on the construction site."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Einarbeitung",
+          "article": "die",
+          "plural": "Einarbeitungen",
+          "example": "Eine strukturierte Einarbeitung hilft neuen Kolleginnen und Kollegen.",
+          "notes": "EN: onboarding | Also das Onboarding."
+        },
+        "uk": {
+          "text": "адаптація / введення в посаду",
+          "example": "Структуроване введення в посаду допомагає новим колегам."
+        },
+        "en": {
+          "text": "onboarding / familiarization",
+          "example": "Structured onboarding helps new colleagues."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Onboarding",
+          "article": "das",
+          "plural": "Onboardings",
+          "example": "Ein gutes Onboarding dauert meist mehrere Wochen."
+        },
+        "uk": {
+          "text": "введення в посаду / онбординг",
+          "plural": "онбординги",
+          "example": "Якісний онбординг зазвичай триває кілька тижнів."
+        },
+        "en": {
+          "text": "onboarding",
+          "plural": "onboardings",
+          "example": "Good onboarding usually takes several weeks."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Bediener, Betreiber",
+          "article": "der",
+          "plural": "Betreiber",
+          "example": "Der Bediener überwacht die Maschine."
+        },
+        "uk": {
+          "text": "оператор",
+          "plural": "оператори",
+          "example": "Оператор контролює роботу машини."
+        },
+        "en": {
+          "text": "operator",
+          "plural": "operators",
+          "example": "The operator monitors the machine."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Orientierung",
+          "article": "die",
+          "example": "Am ersten Tag findet eine kurze Orientierung statt."
+        },
+        "uk": {
+          "text": "орієнтація",
+          "example": "Першого дня проводиться коротка орієнтація для новачків."
+        },
+        "en": {
+          "text": "orientation",
+          "example": "A brief orientation takes place on the first day."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Überstunden",
+          "article": "die",
+          "example": "Vor dem Release mussten wir Überstunden machen.",
+          "notes": "Usually plural in German (die Überstunden)."
+        },
+        "uk": {
+          "text": "понаднормова робота",
+          "example": "Перед релізом нам довелося виконувати понаднормову роботу."
+        },
+        "en": {
+          "text": "overtime",
+          "example": "We had to work overtime before the release."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Maler",
+          "article": "der",
+          "example": "Der Maler streicht heute alle Wände weiß.",
+          "plural": "Maler"
+        },
+        "uk": {
+          "text": "маляр",
+          "example": "Маляр сьогодні фарбує всі стіни в білий колір.",
+          "plural": "маляри"
+        },
+        "en": {
+          "text": "painter",
+          "example": "The painter is painting all the walls white today.",
+          "plural": "painters"
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Teilzeitkraft",
+          "article": "die",
+          "plural": "Teilzeitkräfte",
+          "example": "Wir suchen eine Teilzeitkraft für den Empfang."
+        },
+        "uk": {
+          "text": "працівник на неповну ставку",
+          "plural": "працівники на неповну ставку",
+          "example": "Ми шукаємо працівника на неповну ставку на рецепцію."
+        },
+        "en": {
+          "text": "part-time worker",
+          "plural": "part-time workers",
+          "example": "We are looking for a part-time worker for reception."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Leistungsbeurteilung",
+          "example": "Nächste Woche habe ich meine jährliche Leistungsbeurteilung.",
+          "article": "die",
+          "plural": "Leistungsbeurteilungen"
+        },
+        "uk": {
+          "text": "оцінка продуктивності",
+          "example": "Наступного тижня в мене щорічна оцінка продуктивності.",
+          "plural": "оцінки продуктивності"
+        },
+        "en": {
+          "text": "performance review",
+          "example": "Next week I have my annual performance review.",
+          "plural": "performance reviews"
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Leistungsentgelt",
+          "article": "das",
+          "plural": "Leistungsentgelte",
+          "example": "Das Leistungsentgelt wird zusätzlich zum Grundgehalt gezahlt."
+        },
+        "uk": {
+          "text": "виплата за результатами роботи",
+          "plural": "виплати",
+          "example": "Виплата за результатами роботи нараховується додатково до базової зарплати."
+        },
+        "en": {
+          "text": "performance-based pay",
+          "plural": "performance-based payments",
+          "example": "Performance-based pay is paid in addition to the base salary."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Abwesenheitszeit",
+          "article": "die",
+          "plural": "Abwesenheitszeiten",
+          "example": "Bitte tragen Sie Ihre Abwesenheitszeit im Kalender ein.",
+          "notes": "Compound noun: Abwesenheit + Zeit."
+        },
+        "uk": {
+          "text": "час відсутності, період відсутності",
+          "plural": "періоди відсутності",
+          "example": "Будь ласка, внесіть ваш час відсутності до календаря."
+        },
+        "en": {
+          "text": "period of absence",
+          "plural": "periods of absence",
+          "example": "Please enter your period of absence in the calendar."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Zusatzleistung",
+          "article": "die",
+          "plural": "Zusatzleistungen",
+          "example": "Kostenloses Mittagessen ist eine nette Zusatzleistung im Büro."
+        },
+        "uk": {
+          "text": "перевага / привілей",
+          "plural": "переваги / привілеї",
+          "example": "Безкоштовний обід — приємний привілей на роботі."
+        },
+        "en": {
+          "text": "perk",
+          "plural": "perks",
+          "example": "Free lunch is a nice perk at the office."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Festanstellung",
+          "article": "die",
+          "plural": "die Festanstellungen",
+          "example": "Nach der Probezeit bekam sie eine Festanstellung."
+        },
+        "uk": {
+          "text": "постійне працевлаштування",
+          "example": "Після випробувального терміну вона отримала постійну роботу."
+        },
+        "en": {
+          "text": "permanent employment",
+          "plural": "permanent employments",
+          "example": "After the probation period, she got a permanent position."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Eigenbemühung",
+          "article": "die",
+          "plural": "Eigenbemühungen",
+          "example": "Sie müssen Ihre Eigenbemühungen bei der Jobsuche nachweisen.",
+          "notes": "Normalized from plural 'Eigenbemühungen'."
+        },
+        "uk": {
+          "text": "власні зусилля (щодо пошуку роботи)",
+          "plural": "власні зусилля",
+          "example": "Ви повинні підтвердити власні зусилля з пошуку роботи."
+        },
+        "en": {
+          "text": "personal effort",
+          "plural": "personal efforts",
+          "example": "You must document your own efforts in searching for a job."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Personalentwicklung",
+          "article": "die",
+          "example": "Weiterbildung ist ein wichtiger Teil der Personalentwicklung."
+        },
+        "uk": {
+          "text": "розвиток персоналу",
+          "example": "Підвищення кваліфікації є важливою частиною розвитку персоналу."
+        },
+        "en": {
+          "text": "personnel development",
+          "example": "Further training is an important part of personnel development."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Klempner",
+          "article": "der",
+          "plural": "Klempner",
+          "example": "Wir müssen einen Klempner für den tropfenden Wasserhahn rufen.",
+          "notes": "Also 'Installateur' (der)."
+        },
+        "uk": {
+          "text": "сантехнік",
+          "plural": "сантехніки",
+          "example": "Нам потрібно викликати сантехніка через протікання крана."
+        },
+        "en": {
+          "text": "plumber",
+          "plural": "plumbers",
+          "example": "We need to call a plumber for the dripping faucet."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Stelle",
+          "article": "die",
+          "plural": "Stellen",
+          "example": "Er bewirbt sich auf eine offene Stelle als Entwickler.",
+          "notes": "Means 'job/position' or 'place/spot'. | Merged duplicates: position, job (посада, вакансія)"
+        },
+        "uk": {
+          "text": "посада, місце",
+          "plural": "посади, місця",
+          "example": "Він подається на відкриту посаду розробника."
+        },
+        "en": {
+          "text": "position, job, place",
+          "plural": "positions, places",
+          "example": "He is applying for an open position as a developer."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Stellenzuordnung",
+          "article": "die",
+          "plural": "Stellenzuordnungen",
+          "example": "Nach der Umstrukturierung änderte sich die Stellenzuordnung."
+        },
+        "uk": {
+          "text": "розподіл посад / прив’язка посади",
+          "plural": "розподіли посад",
+          "example": "Після реструктуризації змінився розподіл посад."
+        },
+        "en": {
+          "text": "position assignment / job allocation",
+          "plural": "position assignments",
+          "example": "After the restructuring, the position assignment changed."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Praktiker",
+          "article": "der",
+          "plural": "Praktiker",
+          "example": "Als erfahrener Praktiker kennt er viele Lösungen."
+        },
+        "uk": {
+          "text": "практик",
+          "plural": "практики",
+          "example": "Як досвідчений практик, він знає багато рішень."
+        },
+        "en": {
+          "text": "practitioner",
+          "plural": "practitioners",
+          "example": "As an experienced practitioner, he knows many solutions."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Beruf",
+          "article": "der",
+          "plural": "Berufe",
+          "example": "Welchen Beruf üben Sie aus?",
+          "notes": "EN: profession | EN: occupation | Also 'Tätigkeit' (die)."
+        },
+        "uk": {
+          "text": "професія",
+          "plural": "професії",
+          "example": "Яка у вас професія?"
+        },
+        "en": {
+          "text": "profession, occupation",
+          "plural": "professions",
+          "example": "What is your profession?"
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Professionalität",
+          "article": "die",
+          "example": "Wir schätzen ihre hohe Professionalität."
+        },
+        "uk": {
+          "text": "професіоналізм",
+          "example": "Ми цінуємо її високий професіоналізм."
+        },
+        "en": {
+          "text": "professionalism",
+          "example": "We appreciate her high level of professionalism."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Beförderung",
+          "article": "die",
+          "plural": "Beförderungen",
+          "example": "Nach drei Jahren harter Arbeit erhielt er eine Beförderung.",
+          "notes": "Also: Beförderung, Werbeaktion | Variants include 'акція' (campaign), 'підвищення' (job promotion), 'просування' (marketing)."
+        },
+        "uk": {
+          "text": "підвищення",
+          "plural": "підвищення",
+          "example": "Після трьох років наполегливої праці він отримав підвищення."
+        },
+        "en": {
+          "text": "promotion",
+          "plural": "promotions",
+          "example": "After three years of hard work, he received a promotion."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2109 @@
+{
+  "schemaVersion": 1,
+  "id": "emotions-character-4",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "reserviert, zurückhaltend",
+          "example": "Dieser Platz ist bereits reserviert.",
+          "notes": "Means both 'booked/reserved' and 'shy/reserved' in character."
+        },
+        "uk": {
+          "text": "зарезервований, стриманий",
+          "example": "Це місце вже зарезервоване."
+        },
+        "en": {
+          "text": "reserved",
+          "example": "This seat is already reserved."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "widerstandsfähig",
+          "example": "Das Team erwies sich in schwierigen Zeiten als sehr widerstandsfähig."
+        },
+        "uk": {
+          "text": "стійкий",
+          "example": "Команда виявилася дуже стійкою у складні часи."
+        },
+        "en": {
+          "text": "resilient",
+          "example": "The team proved to be very resilient in difficult times."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "einfallsreich",
+          "example": "Ein einfallsreicher Entwickler findet immer einen Weg."
+        },
+        "uk": {
+          "text": "кмітливий",
+          "example": "Кмітливий інженер швидко знаходить вихід із ситуації."
+        },
+        "en": {
+          "text": "resourceful",
+          "example": "A resourceful engineer always finds a solution."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "respektvoll",
+          "example": "Alle Kollegen gehen respektvoll miteinander um."
+        },
+        "uk": {
+          "text": "шанобливий, ввічливий",
+          "example": "Усі колеги ставляться одне до одного з повагою."
+        },
+        "en": {
+          "text": "respectful",
+          "example": "All colleagues treat each other respectfully."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "verantwortungsbewusst",
+          "example": "Sie geht mit ihrer Aufgabe sehr verantwortungsbewusst um."
+        },
+        "uk": {
+          "text": "відповідально",
+          "example": "Вона дуже відповідально ставиться до свого завдання."
+        },
+        "en": {
+          "text": "responsibly",
+          "example": "She handles her task very responsibly."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "romantisch",
+          "example": "Sie machten einen romantischen Spaziergang am Meer.",
+          "notes": "EN: romantically"
+        },
+        "uk": {
+          "text": "романтичний",
+          "example": "Вони влаштували романтичну прогулянку біля моря."
+        },
+        "en": {
+          "text": "romantic",
+          "example": "They took a romantic walk by the sea."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "unhöflich, grob",
+          "example": "Es ist unhöflich, jemanden zu unterbrechen.",
+          "notes": "EN: rudely"
+        },
+        "uk": {
+          "text": "грубий, неввічливий",
+          "example": "Перебивати когось — це неввічливо."
+        },
+        "en": {
+          "text": "rude",
+          "example": "It is rude to interrupt someone."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "rücksichtslos",
+          "example": "Im Geschäft handelt er oft rücksichtslos."
+        },
+        "uk": {
+          "text": "безжальний",
+          "example": "У бізнесі він часто діє безжально."
+        },
+        "en": {
+          "text": "ruthless",
+          "example": "He is often ruthless in business."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "traurig",
+          "example": "Warum schaust du so traurig aus?"
+        },
+        "uk": {
+          "text": "сумний",
+          "example": "Чому ти виглядаєш таким сумним?"
+        },
+        "en": {
+          "text": "sad",
+          "example": "Why do you look so sad?"
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "verängstigt",
+          "example": "Das Kind hatte Angst im Dunkeln.",
+          "notes": "EN: terrified"
+        },
+        "uk": {
+          "text": "наляканий",
+          "example": "Дитина була налякана в темряві."
+        },
+        "en": {
+          "text": "scared",
+          "example": "The child was scared in the dark."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "verächtlich",
+          "example": "Sie warf ihm einen verächtlichen Blick zu."
+        },
+        "uk": {
+          "text": "зневажливий",
+          "example": "Вона кинула на нього зневажливий погляд."
+        },
+        "en": {
+          "text": "scornful",
+          "example": "She gave him a scornful look."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "gewissenhaft / akribisch",
+          "example": "Sie prüft jeden Vertrag sehr gewissenhaft."
+        },
+        "uk": {
+          "text": "сумлінно",
+          "example": "Вона дуже сумлінно перевіряє кожен договір."
+        },
+        "en": {
+          "text": "scrupulously",
+          "example": "She checks every contract scrupulously."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "selbstbewusst",
+          "example": "Sie tritt bei Präsentationen sehr selbstbewusst auf."
+        },
+        "uk": {
+          "text": "впевнений у собі",
+          "example": "Вона дуже впевнено поводиться під час презентацій."
+        },
+        "en": {
+          "text": "self-confident",
+          "example": "She comes across as very self-confident in presentations."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "sensibel, empfindlich",
+          "example": "Er reagiert sehr empfindlich auf Kritik.",
+          "notes": "Variants also include 'чуйний'."
+        },
+        "uk": {
+          "text": "чутливий, чуйний",
+          "example": "Він дуже чутливо реагує на критику."
+        },
+        "en": {
+          "text": "sensitive",
+          "example": "He is very sensitive to criticism."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "ernst / seriös",
+          "example": "Das ist ein ernstes Problem."
+        },
+        "uk": {
+          "text": "серйозний",
+          "example": "Це серйозна проблема."
+        },
+        "en": {
+          "text": "serious",
+          "example": "This is a serious problem."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "ernsthaft",
+          "example": "Wir müssen ernsthaft darüber sprechen."
+        },
+        "uk": {
+          "text": "серйозно",
+          "example": "Нам потрібно серйозно про це поговорити."
+        },
+        "en": {
+          "text": "seriously",
+          "example": "We need to talk about it seriously."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "schockiert",
+          "example": "Alle waren über den Unfall schockiert."
+        },
+        "uk": {
+          "text": "шокований",
+          "example": "Усі були шоковані аварією."
+        },
+        "en": {
+          "text": "shocked",
+          "example": "Everyone was shocked by the accident."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "schockierend",
+          "example": "Die Nachricht war für alle schockierend."
+        },
+        "uk": {
+          "text": "шокуючий",
+          "example": "Новина була шокуючою для всіх."
+        },
+        "en": {
+          "text": "shocking",
+          "example": "The news was shocking for everyone."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "aufrichtig, ehrlich",
+          "example": "Ich danke dir für deine aufrichtige Hilfe."
+        },
+        "uk": {
+          "text": "щирий",
+          "example": "Дякую тобі за щиру допомогу."
+        },
+        "en": {
+          "text": "sincere",
+          "example": "I thank you for your sincere help."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "ernüchternd",
+          "example": "Das Ergebnis des Tests war ziemlich ernüchternd."
+        },
+        "uk": {
+          "text": "тверезий, розчаровуючий",
+          "example": "Результат тесту був доволі розчаровуючим."
+        },
+        "en": {
+          "text": "sobering",
+          "example": "The result of the test was quite sobering."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "gesellig, kontaktfreudig",
+          "example": "Mein neuer Kollege ist sehr gesellig."
+        },
+        "uk": {
+          "text": "товариський",
+          "example": "Мій новий колега дуже товариський."
+        },
+        "en": {
+          "text": "sociable",
+          "example": "My new colleague is very sociable."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "sprachlos",
+          "example": "Nach dieser Nachricht war ich völlig sprachlos."
+        },
+        "uk": {
+          "text": "безмовний, онімілий",
+          "example": "Після цієї новини я буквально втратив дар мови."
+        },
+        "en": {
+          "text": "speechless",
+          "example": "After this news I was completely speechless."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "seltsamerweise",
+          "example": "Seltsamerweise war die Tür offen."
+        },
+        "uk": {
+          "text": "дивно",
+          "example": "Дивно, але двері були відчинені."
+        },
+        "en": {
+          "text": "strangely",
+          "example": "Strangely, the door was open."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "gestresst",
+          "example": "Vor wichtigen Abgaben bin ich oft gestresst."
+        },
+        "uk": {
+          "text": "напружений",
+          "example": "Перед важливими дедлайнами я часто напружений."
+        },
+        "en": {
+          "text": "stressed",
+          "example": "Before important deadlines I am often stressed."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "stressig",
+          "example": "Die letzte Woche war ziemlich stressig."
+        },
+        "uk": {
+          "text": "стресовий",
+          "example": "Минулий тиждень був досить стресовим."
+        },
+        "en": {
+          "text": "stressful",
+          "example": "Last week was quite stressful."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "willensstark",
+          "example": "Sie ist eine sehr willensstarke Führungspersönlichkeit."
+        },
+        "uk": {
+          "text": "вольовий / цілеспрямований",
+          "example": "Це вольовий і рішучий керівник."
+        },
+        "en": {
+          "text": "strong-willed",
+          "example": "Strong-willed learners reach their goals faster."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "dumm",
+          "example": "Ich habe meinen Schlüssel dumm im Büro vergessen.",
+          "notes": "EN: stupid"
+        },
+        "uk": {
+          "text": "дурно, по-дурному",
+          "example": "Я по-дурному забув свій ключ в офісі."
+        },
+        "en": {
+          "text": "stupidly",
+          "example": "I stupidly forgot my key at the office."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "unterstützend",
+          "example": "Meine Familie war immer sehr unterstützend."
+        },
+        "uk": {
+          "text": "підтримувальний",
+          "example": "Моя родина завжди дуже підтримувала мене."
+        },
+        "en": {
+          "text": "supportive",
+          "example": "My family has always been very supportive."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "überrascht",
+          "example": "Ich war über deinen Besuch positiv überrascht."
+        },
+        "uk": {
+          "text": "здивований",
+          "example": "Я був приємно здивований твоїм візитом."
+        },
+        "en": {
+          "text": "surprised",
+          "example": "I was pleasantly surprised by your visit."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "überraschend",
+          "example": "Das Ergebnis war wirklich überraschend.",
+          "notes": "EN: surprisingly"
+        },
+        "uk": {
+          "text": "дивовижний / несподіваний",
+          "example": "Результат був справді несподіваним."
+        },
+        "en": {
+          "text": "surprising",
+          "example": "The result was really surprising."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "misstrauisch / verdächtig",
+          "example": "Er schaute mich misstrauisch an."
+        },
+        "uk": {
+          "text": "підозріло",
+          "example": "Він підозріло подивився на мене."
+        },
+        "en": {
+          "text": "suspiciously",
+          "example": "He looked at me suspiciously."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "talentiert",
+          "example": "Sie ist eine sehr talentierte Designerin."
+        },
+        "uk": {
+          "text": "талановитий",
+          "example": "Вона дуже талановита дизайнерка."
+        },
+        "en": {
+          "text": "talented",
+          "example": "She is a very talented designer."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "nachdenklich, aufmerksam",
+          "example": "Sie blickte nachdenklich aus dem Fenster."
+        },
+        "uk": {
+          "text": "задумливий",
+          "example": "Вона задумливо дивилася у вікно."
+        },
+        "en": {
+          "text": "thoughtful",
+          "example": "She looked thoughtfully out the window."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "tragisch",
+          "example": "Der Verlust war ein tragisches Ereignis für die ganze Stadt."
+        },
+        "uk": {
+          "text": "трагічний",
+          "example": "Ця втрата стала трагічною подією для всього міста."
+        },
+        "en": {
+          "text": "tragic",
+          "example": "The loss was a tragic event for the entire city."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "ohne Ehrgeiz / unambitioniert",
+          "example": "Er wirkte bei der Projektplanung ziemlich unambitioniert."
+        },
+        "uk": {
+          "text": "некар’єристський",
+          "example": "Він був досить некар’єристським і не прагнув підвищення."
+        },
+        "en": {
+          "text": "unambitious",
+          "example": "He seemed rather unambitious in his career."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "unerträglich",
+          "example": "Die Hitze im Büro war gestern fast unerträglich.",
+          "notes": "Adjective; antonym of 'erträglich'. | EN: intolerable"
+        },
+        "uk": {
+          "text": "нестерпний",
+          "example": "Спека в офісі вчора була майже нестерпною."
+        },
+        "en": {
+          "text": "unbearable",
+          "example": "The heat in the office yesterday was almost unbearable."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "emotionslos",
+          "example": "Er reagierte völlig emotionslos auf die Nachricht."
+        },
+        "uk": {
+          "text": "беземоційний",
+          "example": "Він відреагував на новину зовсім беземоційно."
+        },
+        "en": {
+          "text": "unemotional",
+          "example": "He reacted in a completely unemotional way to the news."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "unerwartet",
+          "example": "Wir bekamen einen unerwarteten Besuch.",
+          "notes": "EN: unexpectedly"
+        },
+        "uk": {
+          "text": "несподіваний / неочікуваний",
+          "example": "Ми отримали несподіваний візит."
+        },
+        "en": {
+          "text": "unexpected",
+          "example": "We received an unexpected visit."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "unfair",
+          "example": "Er fühlte sich von seinen Kollegen unfair behandelt."
+        },
+        "uk": {
+          "text": "несправедливо",
+          "example": "Він почувався так, ніби колеги поставилися до нього несправедливо."
+        },
+        "en": {
+          "text": "unfairly",
+          "example": "He felt treated unfairly by his colleagues."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "unvergesslich",
+          "example": "Diese Reise war ein unvergessliches Erlebnis."
+        },
+        "uk": {
+          "text": "незабутній",
+          "example": "Ця подорож була незабутньою."
+        },
+        "en": {
+          "text": "unforgettable",
+          "example": "This trip was an unforgettable experience."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "leider",
+          "example": "Leider habe ich keine Zeit.",
+          "notes": "EN: sadly"
+        },
+        "uk": {
+          "text": "на жаль",
+          "example": "На жаль, я не маю часу."
+        },
+        "en": {
+          "text": "unfortunately",
+          "example": "Unfortunately, I do not have time."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "unfreundlich",
+          "example": "Der Verkäufer war leider sehr unfreundlich."
+        },
+        "uk": {
+          "text": "непривітний, недружній",
+          "example": "Продавець був, на жаль, дуже непривітним."
+        },
+        "en": {
+          "text": "unfriendly",
+          "example": "The salesperson was unfortunately very unfriendly."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "undankbar",
+          "example": "Es ist undankbar, Hilfe einfach zu vergessen."
+        },
+        "uk": {
+          "text": "невдячний",
+          "example": "Невдячно просто забувати про допомогу."
+        },
+        "en": {
+          "text": "ungrateful",
+          "example": "It is ungrateful to simply forget help."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "uninteressiert, desinteressiert",
+          "example": "Er wirkte am Thema völlig uninteressiert."
+        },
+        "uk": {
+          "text": "незацікавлений",
+          "example": "Він виглядав зовсім незацікавленим у цій темі."
+        },
+        "en": {
+          "text": "uninterested",
+          "example": "He seemed completely uninterested in the topic."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "unwillig, nicht bereit",
+          "example": "Er war nicht bereit, einen Kompromiss einzugehen."
+        },
+        "uk": {
+          "text": "неохочий",
+          "example": "Він був неохочий іти на компроміс."
+        },
+        "en": {
+          "text": "unwilling",
+          "example": "He was unwilling to compromise."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "verärgert / bestürzt",
+          "example": "Er war über die Nachricht bestürzt."
+        },
+        "uk": {
+          "text": "засмучений",
+          "example": "Він був засмучений цією новиною."
+        },
+        "en": {
+          "text": "upset",
+          "example": "He was upset about the news."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "bösartig / grausam",
+          "example": "Das war ein bösartiger Angriff."
+        },
+        "uk": {
+          "text": "злий / підступний",
+          "example": "Це був підступний напад."
+        },
+        "en": {
+          "text": "vicious",
+          "example": "That was a vicious attack."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "visionär",
+          "example": "Sie hat einen visionären Blick für neue Technologien."
+        },
+        "uk": {
+          "text": "далекоглядний",
+          "example": "Він має далекоглядне бачення розвитку галузі."
+        },
+        "en": {
+          "text": "visionary",
+          "example": "She has a visionary outlook on new technology."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "bereit, willig",
+          "example": "Bist du bereit, uns dabei zu helfen?"
+        },
+        "uk": {
+          "text": "готовий",
+          "example": "Ти готовий допомогти нам із цим?"
+        },
+        "en": {
+          "text": "willing",
+          "example": "Are you willing to help us with this?"
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "bereitwillig",
+          "example": "Er hat seine Hilfe sofort bereitwillig angeboten."
+        },
+        "uk": {
+          "text": "охоче",
+          "example": "Він одразу охоче запропонував свою допомогу."
+        },
+        "en": {
+          "text": "willingly",
+          "example": "He immediately offered his help willingly."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "weise, klug",
+          "example": "Das war eine sehr weise Entscheidung."
+        },
+        "uk": {
+          "text": "мудрий",
+          "example": "Це було дуже мудре рішення."
+        },
+        "en": {
+          "text": "wise",
+          "example": "That was a very wise decision."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "besorgt",
+          "example": "Sie ist besorgt um ihre Gesundheit.",
+          "notes": "EN: concerned"
+        },
+        "uk": {
+          "text": "стурбований",
+          "example": "Вона стурбована своїм здоров'ям."
+        },
+        "en": {
+          "text": "worried",
+          "example": "She is worried about her health."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "hinnehmen",
+          "example": "Wir können diese ständigen Verzögerungen nicht länger hinnehmen.",
+          "notes": "Separable verb; implies reluctantly accepting something unpleasant."
+        },
+        "uk": {
+          "text": "приймати, терпіти",
+          "example": "Ми більше не можемо терпіти ці постійні затримки."
+        },
+        "en": {
+          "text": "to accept, to tolerate",
+          "example": "We can no longer tolerate these constant delays."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "betroffen",
+          "example": "Alle betroffenen Kunden wurden per E-Mail informiert."
+        },
+        "uk": {
+          "text": "зачеплений, постраждалий",
+          "example": "Усіх зачеплених клієнтів поінформували електронною поштою."
+        },
+        "en": {
+          "text": "affected, concerned",
+          "example": "All affected customers were informed by email."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "erstaunt",
+          "example": "Sie war über seine Antwort sehr erstaunt.",
+          "notes": "Adjective/participle; variant also references verb erstaunen (ich erstaune - to amaze)."
+        },
+        "uk": {
+          "text": "здивований, вражений",
+          "example": "Вона була дуже здивована його відповіддю."
+        },
+        "en": {
+          "text": "amazed, astonished",
+          "example": "She was very astonished at his answer."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "verwundern",
+          "example": "Es würde mich nicht verwundern, wenn er absagt."
+        },
+        "uk": {
+          "text": "дивувати",
+          "example": "Мене б не здивувало, якби він відмовився."
+        },
+        "en": {
+          "text": "to astonish, to surprise",
+          "example": "It wouldn't surprise me if he cancels."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "verwundert",
+          "example": "Er schaute mich verwundert an."
+        },
+        "uk": {
+          "text": "здивований",
+          "example": "Він здивовано подивився на мене."
+        },
+        "en": {
+          "text": "astonished / surprised",
+          "example": "He looked at me in astonishment."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "zugewandt",
+          "example": "Sie hörte ihm mit einer sehr zugewandten Haltung zu."
+        },
+        "uk": {
+          "text": "прихильний, уважний",
+          "example": "Вона слухала його з дуже прихильним ставленням."
+        },
+        "en": {
+          "text": "attentive, sympathetic",
+          "example": "She listened to him with a very attentive attitude."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "erwecken",
+          "example": "Die Werbung soll Vertrauen erwecken."
+        },
+        "uk": {
+          "text": "пробуджувати, викликати",
+          "example": "Реклама має викликати довіру."
+        },
+        "en": {
+          "text": "to awaken, to evoke",
+          "example": "The advertisement is meant to evoke trust."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "sich schämen",
+          "example": "Du musst dich für diesen Fehler nicht schämen."
+        },
+        "uk": {
+          "text": "соромитися",
+          "example": "Тобі не потрібно соромитися цієї помилки."
+        },
+        "en": {
+          "text": "to be ashamed",
+          "example": "You don't need to be ashamed of this mistake."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Rücksicht nehmen",
+          "example": "Im Haus sollte man auf seine Nachbarn Rücksicht nehmen.",
+          "notes": "Fixed phrase (ich nehme Rücksicht); used with 'auf + Akk'."
+        },
+        "uk": {
+          "text": "зважати на інших",
+          "example": "У будинку слід зважати на своїх сусідів."
+        },
+        "en": {
+          "text": "to be considerate, to show consideration",
+          "example": "In the building, one should be considerate of one's neighbors."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "sich wundern",
+          "example": "Ich wundere mich über seine schnelle Entscheidung.",
+          "notes": "Reflexive verb (ich wundere mich)."
+        },
+        "uk": {
+          "text": "дивуватися",
+          "example": "Я дивуюся його швидкому рішенню."
+        },
+        "en": {
+          "text": "to be surprised, to wonder",
+          "example": "I am surprised at his quick decision."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "sich verhalten",
+          "example": "Wie soll man sich in dieser Situation verhalten?",
+          "notes": "Inseparable reflexive verb (ich verhalte mich). | EN: behave"
+        },
+        "uk": {
+          "text": "поводитися",
+          "example": "Як слід поводитися в цій ситуації?"
+        },
+        "en": {
+          "text": "to behave, to act",
+          "example": "How should one behave in this situation?"
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "trostlos",
+          "example": "Die graue Landschaft wirkte im Winter ziemlich trostlos."
+        },
+        "uk": {
+          "text": "безнадійний, безрадісний",
+          "example": "Сірий краєвид узимку здавався досить безрадісним."
+        },
+        "en": {
+          "text": "bleak, hopeless",
+          "example": "The gray landscape seemed rather bleak in winter."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "vorlaut",
+          "example": "Seine vorlaute Bemerkung sorgte für Unmut."
+        },
+        "uk": {
+          "text": "зухвалий, нахабний",
+          "example": "Його зухвале зауваження викликало невдоволення."
+        },
+        "en": {
+          "text": "cheeky, impertinent",
+          "example": "His cheeky remark caused displeasure."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "schlau",
+          "example": "Das war eine wirklich schlaue Idee von dir.",
+          "notes": "Adjective; means 'clever/smart' or 'cunning'."
+        },
+        "uk": {
+          "text": "розумний, кмітливий, хитрий",
+          "example": "Це була справді кмітлива ідея з твого боку."
+        },
+        "en": {
+          "text": "clever, smart",
+          "example": "That was a really clever idea of yours."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "trösten",
+          "example": "Sie versuchte, das weinende Kind zu trösten.",
+          "notes": "Regular verb (ich tröste)."
+        },
+        "uk": {
+          "text": "втішати, заспокоювати",
+          "example": "Вона намагалася втішити дитину, яка плакала."
+        },
+        "en": {
+          "text": "to comfort, to console",
+          "example": "She tried to comfort the crying child."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "engagiert",
+          "example": "Sie ist eine sehr engagierte Mitarbeiterin.",
+          "notes": "EN: dedicated | Also 'hingebungsvoll' or 'dediziert' (in IT, e.g. dedicated server). | EN: committed | EN: engaged"
+        },
+        "uk": {
+          "text": "відданий справі, активний",
+          "example": "Вона дуже залучена й віддана справі працівниця."
+        },
+        "en": {
+          "text": "committed, dedicated",
+          "example": "She is a very committed employee."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "verwirrt",
+          "example": "Die widersprüchlichen Anweisungen haben mich verwirrt.",
+          "notes": "EN: confused | EN: puzzled"
+        },
+        "uk": {
+          "text": "спантеличений, розгублений",
+          "example": "Суперечливі інструкції мене спантеличили."
+        },
+        "en": {
+          "text": "confused, perplexed",
+          "example": "The contradictory instructions confused me."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "pflichtbewusst",
+          "example": "Sie ist eine sehr pflichtbewusste Mitarbeiterin."
+        },
+        "uk": {
+          "text": "сумлінний, відповідальний",
+          "example": "Вона дуже сумлінна працівниця."
+        },
+        "en": {
+          "text": "conscientious, dutiful",
+          "example": "She is a very conscientious employee."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "sich begnügen",
+          "example": "Wir begnügen uns nicht mit dem Minimum.",
+          "notes": "Fixed Cyrillic 'н' in source 'begнügen'. Reflexive verb: sich begnügen mit (+ Dat.)."
+        },
+        "uk": {
+          "text": "задовольнятися",
+          "example": "Ми не задовольняємося мінімумом."
+        },
+        "en": {
+          "text": "to content oneself, to settle for",
+          "example": "We do not settle for the minimum."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "eingeengt",
+          "example": "In dem kleinen Büro fühlte er sich eingeengt.",
+          "notes": "Participle II / adjective from einengen."
+        },
+        "uk": {
+          "text": "обмежений, стиснений",
+          "example": "У маленькому офісі він почувався скутим."
+        },
+        "en": {
+          "text": "cramped, restricted",
+          "example": "He felt restricted in the small office."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "entschlossen",
+          "example": "Sie ist fest entschlossen, das Ziel zu erreichen."
+        },
+        "uk": {
+          "text": "рішучий",
+          "example": "Вона твердо налаштована досягти мети."
+        },
+        "en": {
+          "text": "determined, resolute",
+          "example": "She is firmly determined to reach the goal."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "enttäuschen",
+          "example": "Ich möchte dich auf keinen Fall enttäuschen."
+        },
+        "uk": {
+          "text": "розчаровувати",
+          "example": "Я в жодному разі не хочу тебе розчарувати."
+        },
+        "en": {
+          "text": "to disappoint",
+          "example": "I do not want to disappoint you under any circumstances."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "distanziert",
+          "example": "Am Anfang wirkte er etwas distanziert."
+        },
+        "uk": {
+          "text": "відсторонений, стриманий",
+          "example": "Спочатку він здавався дещо відстороненим."
+        },
+        "en": {
+          "text": "distant, aloof",
+          "example": "At first he seemed a bit distant."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "verstört",
+          "example": "Nach dem plötzlichen Lärm wirkte das Kind völlig verstört."
+        },
+        "uk": {
+          "text": "збентежений, приголомшений",
+          "example": "Після раптового шуму дитина виглядала зовсім приголомшеною."
+        },
+        "en": {
+          "text": "distraught, shaken",
+          "example": "After the sudden noise, the child seemed completely shaken."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "peinlich",
+          "example": "Die Situation war mir wirklich peinlich."
+        },
+        "uk": {
+          "text": "ніяковий, незручний",
+          "example": "Мені було справді ніяково через цю ситуацію."
+        },
+        "en": {
+          "text": "embarrassing, awkward",
+          "example": "The situation was really embarrassing for me."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "emotionale Intelligenz",
+          "example": "Emotionale Intelligenz ist für Teamleiter besonders wichtig."
+        },
+        "uk": {
+          "text": "емоційний інтелект",
+          "example": "Емоційний інтелект особливо важливий для керівників команд."
+        },
+        "en": {
+          "text": "emotional intelligence",
+          "example": "Emotional intelligence is especially important for team leads."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "bemüht",
+          "example": "Das Team ist stets bemüht, gute Lösungen zu finden.",
+          "notes": "Participle adjective; often used in 'bemüht sein, etwas zu tun'."
+        },
+        "uk": {
+          "text": "старанний",
+          "example": "Команда завжди намагається знаходити хороші рішення."
+        },
+        "en": {
+          "text": "endeavoring, diligent",
+          "example": "The team always strives to find good solutions."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "ertragen",
+          "example": "Sie kann diesen ständigen Lärm kaum noch ertragen.",
+          "notes": "Inseparable irregular verb (erträgt, ertrug, hat ertragen). | EN: endure | Also 'durchhalten' (to endure/persevere)."
+        },
+        "uk": {
+          "text": "терпіти, витримувати",
+          "example": "Вона вже ледве може терпіти цей постійний шум."
+        },
+        "en": {
+          "text": "to endure, to bear",
+          "example": "She can hardly bear this constant noise anymore."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "begeistert",
+          "example": "Die Kunden waren von dem Ergebnis begeistert.",
+          "notes": "EN: enthusiastic | EN: thrilled"
+        },
+        "uk": {
+          "text": "захоплений",
+          "example": "Клієнти були в захваті від результату."
+        },
+        "en": {
+          "text": "enthusiastic, thrilled",
+          "example": "The customers were thrilled with the result."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "anstrengend",
+          "example": "Die lange Reise war für alle Beteiligten sehr anstrengend."
+        },
+        "uk": {
+          "text": "напружений, виснажливий",
+          "example": "Довга подорож була дуже виснажливою для всіх учасників."
+        },
+        "en": {
+          "text": "exhausting, strenuous",
+          "example": "The long journey was very exhausting for everyone involved."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "erleben",
+          "example": "Wir haben im Urlaub viel Schönes erlebt."
+        },
+        "uk": {
+          "text": "переживати, зазнавати",
+          "example": "У відпустці ми пережили багато гарного."
+        },
+        "en": {
+          "text": "to experience",
+          "example": "We experienced many nice things on vacation."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "befürchten",
+          "example": "Experten befürchten weitere Verzögerungen bei der Lieferung."
+        },
+        "uk": {
+          "text": "побоюватися",
+          "example": "Експерти побоюються подальших затримок із доставкою."
+        },
+        "en": {
+          "text": "to fear, to apprehend",
+          "example": "Experts fear further delays in delivery."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "empfinden",
+          "example": "Wie empfinden Sie diese Situation?",
+          "notes": "Inseparable verb (ich empfinde)."
+        },
+        "uk": {
+          "text": "відчувати, сприймати",
+          "example": "Як ви сприймаєте цю ситуацію?"
+        },
+        "en": {
+          "text": "to feel, to perceive",
+          "example": "How do you perceive this situation?"
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "spüren",
+          "example": "Ich spüre heute eine leichte Müdigkeit."
+        },
+        "uk": {
+          "text": "відчувати",
+          "example": "Я відчуваю сьогодні легку втому."
+        },
+        "en": {
+          "text": "to feel, to sense",
+          "example": "I feel a slight tiredness today."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "sich wohlfühlen",
+          "example": "Ich fühle mich in meiner neuen Wohnung sehr wohl.",
+          "notes": "Separable reflexive verb (ich fühle mich wohl)."
+        },
+        "uk": {
+          "text": "почуватися комфортно",
+          "example": "Я почуваюся дуже комфортно у своїй новій квартирі."
+        },
+        "en": {
+          "text": "to feel comfortable, to feel well",
+          "example": "I feel very comfortable in my new apartment."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "freizügig",
+          "example": "Er geht sehr freizügig mit seinem Geld um."
+        },
+        "uk": {
+          "text": "щедрий, вільний",
+          "example": "Він дуже щедро поводиться зі своїми грошима."
+        },
+        "en": {
+          "text": "generous, liberal",
+          "example": "He is very generous with his money."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "entsetzen",
+          "example": "Die Nachrichten haben uns alle entsetzt."
+        },
+        "uk": {
+          "text": "жахати",
+          "example": "Ці новини нас усіх жахнули."
+        },
+        "en": {
+          "text": "to horrify, to appall",
+          "example": "The news horrified us all."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "beeindrucken",
+          "example": "Ihre Leistung hat alle sehr beeindruckt.",
+          "notes": "Inseparable verb (ich beeindrucke). | EN: impress"
+        },
+        "uk": {
+          "text": "вражати, справляти враження",
+          "example": "Її досягнення справило на всіх велике враження."
+        },
+        "en": {
+          "text": "to impress",
+          "example": "Her performance impressed everyone very much."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "begeistern",
+          "example": "Der Lehrer konnte die Schüler für Physik begeistern.",
+          "notes": "Inseparable verb (ich begeistere). | EN: excite | Input rawUk lists noun 'хвилювання', but 'excite' is a verb."
+        },
+        "uk": {
+          "text": "захоплювати, надихати",
+          "example": "Учитель зміг захопити учнів фізикою."
+        },
+        "en": {
+          "text": "to inspire, to thrill",
+          "example": "The teacher was able to inspire the students for physics."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "interessieren",
+          "example": "Ich interessiere mich für Softwareentwicklung.",
+          "notes": "Often reflexive: sich interessieren für (+ Akk.)."
+        },
+        "uk": {
+          "text": "цікавити, цікавитися",
+          "example": "Я цікавлюся розробкою програмного забезпечення."
+        },
+        "en": {
+          "text": "to interest, to be interested",
+          "example": "I am interested in software development."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "irritieren",
+          "example": "Sein Verhalten hat mich etwas irritiert."
+        },
+        "uk": {
+          "text": "дратувати, збивати з пантелику",
+          "example": "Його поведінка мене дещо збила з пантелику."
+        },
+        "en": {
+          "text": "to irritate, to confuse",
+          "example": "His behavior confused me a bit."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "faul",
+          "example": "Am Sonntag bin ich manchmal gern ein bisschen faul.",
+          "notes": "EN: lazy"
+        },
+        "uk": {
+          "text": "лінивий, гнилий",
+          "example": "У неділю я іноді люблю бути трохи лінивим."
+        },
+        "en": {
+          "text": "lazy, rotten",
+          "example": "On Sunday, I sometimes like to be a bit lazy."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "mögen",
+          "example": "Ich mag ruhige Abende mit einem guten Buch."
+        },
+        "uk": {
+          "text": "любити, подобатися",
+          "example": "Мені подобаються спокійні вечори з гарною книжкою."
+        },
+        "en": {
+          "text": "to like",
+          "example": "I like quiet evenings with a good book."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "mit Druck umgehen",
+          "example": "Sie kann auch in Krisen ruhig mit Druck umgehen.",
+          "notes": "From input 'manage pressure / manages pressure'."
+        },
+        "uk": {
+          "text": "керувати тиском",
+          "example": "Навіть під час кризи вона вміє спокійно керувати тиском."
+        },
+        "en": {
+          "text": "manage pressure",
+          "example": "She can manage pressure calmly even in a crisis."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "verschmitzt",
+          "example": "Er antwortete mit einem verschmitzten Lächeln."
+        },
+        "uk": {
+          "text": "хитруватий, лукавий",
+          "example": "Він відповів із хитруватою посмішкою."
+        },
+        "en": {
+          "text": "mischievous, sly",
+          "example": "He answered with a mischievous smile."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "vermissen",
+          "example": "Ich vermisse meine Familie sehr."
+        },
+        "uk": {
+          "text": "сумувати за кимось, бракувати",
+          "example": "Я дуже сумую за своєю родиною."
+        },
+        "en": {
+          "text": "to miss",
+          "example": "I miss my family very much."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "motivieren",
+          "example": "Lob und Vertrauen motivieren die ganze Gruppe.",
+          "notes": "EN: motivate | From input 'motivate (motivate / motivates)'. | EN: motivate"
+        },
+        "uk": {
+          "text": "мотивувати",
+          "example": "Похвала й довіра мотивують усю групу."
+        },
+        "en": {
+          "text": "to motivate",
+          "example": "Praise and trust motivate the whole group."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "rühren",
+          "example": "Die Geschichte hat alle Zuschauer tief gerührt.",
+          "notes": "Means both 'to stir' (cooking) and 'to touch emotionally'."
+        },
+        "uk": {
+          "text": "зворушувати, мішати",
+          "example": "Ця історія глибоко зворушила всіх глядачів."
+        },
+        "en": {
+          "text": "to move emotionally, to stir",
+          "example": "The story deeply moved all the viewers."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "wunderlich",
+          "example": "Der alte Nachbar hat manchmal etwas wunderliche Gewohnheiten."
+        },
+        "uk": {
+          "text": "дивний, химерний",
+          "example": "Старий сусід іноді має дещо дивні звички."
+        },
+        "en": {
+          "text": "odd, peculiar",
+          "example": "The old neighbor sometimes has somewhat peculiar habits."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "hartnäckig",
+          "example": "Sie verfolgt ihre beruflichen Ziele sehr hartnäckig.",
+          "notes": "Adjective/adverb; can be positive ('persistent') or negative ('stubborn')."
+        },
+        "uk": {
+          "text": "наполегливий, упертий",
+          "example": "Вона дуже наполегливо йде до своїх професійних цілей."
+        },
+        "en": {
+          "text": "persistent, stubborn",
+          "example": "She pursues her professional goals very persistently."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "spießig",
+          "example": "Manche finden diese Regeln etwas spießig.",
+          "notes": "Normalized Swiss 'spiessig' to standard 'spießig'."
+        },
+        "uk": {
+          "text": "дріб’язковий, міщанський",
+          "example": "Дехто вважає ці правила дещо міщанськими."
+        },
+        "en": {
+          "text": "petty-minded, stuffy",
+          "example": "Some people find these rules a bit stuffy."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "angenehm",
+          "example": "Die Atmosphäre im Team ist sehr angenehm.",
+          "notes": "Adjective/adverb. | EN: pleasant | EN: pleasantly"
+        },
+        "uk": {
+          "text": "приємний",
+          "example": "Атмосфера в команді дуже приємна."
+        },
+        "en": {
+          "text": "pleasant, agreeable",
+          "example": "The atmosphere in the team is very pleasant."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "gefallen",
+          "example": "Das neue Lied gefällt mir wirklich gut.",
+          "notes": "Strong verb (es gefällt); takes dative. | Merged duplicates: to please, to be liked (подобатися)"
+        },
+        "uk": {
+          "text": "подобатися",
+          "example": "Нова пісня мені справді дуже подобається."
+        },
+        "en": {
+          "text": "to please, to be liked by",
+          "example": "I really like the new song."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "machtlos",
+          "example": "Gegen diese Naturgewalt waren wir völlig machtlos."
+        },
+        "uk": {
+          "text": "безсилий",
+          "example": "Проти цієї стихії ми були абсолютно безсилі."
+        },
+        "en": {
+          "text": "powerless, helpless",
+          "example": "We were completely powerless against this force of nature."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "ohnmächtig",
+          "example": "Sie fühlte sich gegenüber der Situation völlig ohnmächtig.",
+          "notes": "Typo/archaic form 'unmächtig' corrected to 'ohnmächtig'. Means 'powerless' or 'unconscious'."
+        },
+        "uk": {
+          "text": "безсилий, непритомний",
+          "example": "Вона почувалася абсолютно безсилою перед цією ситуацією."
+        },
+        "en": {
+          "text": "powerless, unconscious",
+          "example": "She felt completely powerless in the face of the situation."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "proaktives Verhalten",
+          "example": "Proaktives Verhalten hilft, Probleme frühzeitig zu lösen."
+        },
+        "uk": {
+          "text": "проактивна поведінка",
+          "example": "Проактивна поведінка допомагає вирішувати проблеми на ранньому етапі."
+        },
+        "en": {
+          "text": "proactive behavior",
+          "example": "Proactive behavior helps solve problems early."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "sich verlassen",
+          "example": "Du kannst dich voll und ganz auf mich verlassen.",
+          "notes": "Reflexive separable/inseparable? Inseparable verb with 'auf + Akkusativ' (verlässt sich, verließ sich, hat sich verlassen). | EN: rely | Used with 'auf' (sich verlassen auf)."
+        },
+        "uk": {
+          "text": "покладатися (на когось)",
+          "example": "Ти можеш повністю на мене покластися."
+        },
+        "en": {
+          "text": "to rely on",
+          "example": "You can rely on me completely."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "geachtet",
+          "example": "Sie ist eine in der Branche hoch geachtete Expertin."
+        },
+        "uk": {
+          "text": "шанований, поважний",
+          "example": "Вона є високо шанованою експерткою у своїй галузі."
+        },
+        "en": {
+          "text": "respected, esteemed",
+          "example": "She is a highly respected expert in the industry."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "zufrieden",
+          "example": "Der Kunde ist mit dem Service sehr zufrieden.",
+          "notes": "EN: satisfied"
+        },
+        "uk": {
+          "text": "задоволений",
+          "example": "Клієнт дуже задоволений сервісом."
+        },
+        "en": {
+          "text": "satisfied, content",
+          "example": "The customer is very satisfied with the service."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "heimlich",
+          "example": "Sie hat heimlich ein Geschenk für ihn gekauft."
+        },
+        "uk": {
+          "text": "таємний, потайний",
+          "example": "Вона потайки купила для нього подарунок."
+        },
+        "en": {
+          "text": "secret, secretly",
+          "example": "She secretly bought a gift for him."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "selbstbestimmt",
+          "example": "Ältere Menschen möchten möglichst lange selbstbestimmt leben."
+        },
+        "uk": {
+          "text": "самостійний, самовизначений",
+          "example": "Літні люди хочуть якомога довше жити самостійно."
+        },
+        "en": {
+          "text": "self-determined, independent",
+          "example": "Older people want to live independently for as long as possible."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "zusammenhalten",
+          "example": "In schwierigen Zeiten muss die Familie zusammenhalten.",
+          "notes": "Separable irregular verb (hält zusammen, hielt zusammen, hat zusammengehalten)."
+        },
+        "uk": {
+          "text": "триматися разом",
+          "example": "У складні часи родина має триматися разом."
+        },
+        "en": {
+          "text": "to stick together",
+          "example": "In difficult times, the family has to stick together."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "geizig",
+          "example": "Er ist so geizig, dass er nie ein Trinkgeld gibt."
+        },
+        "uk": {
+          "text": "скупий, жадібний",
+          "example": "Він настільки скупий, що ніколи не дає чайових."
+        },
+        "en": {
+          "text": "stingy, miserly",
+          "example": "He is so stingy that he never leaves a tip."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "überraschen",
+          "example": "Das schnelle Ergebnis hat uns alle überrascht.",
+          "notes": "Inseparable verb (überrascht, überraschte, hat überrascht). | Merged duplicates: to surprise (дивувати, робити сюрприз)"
+        },
+        "uk": {
+          "text": "дивувати",
+          "example": "Швидкий результат здивував нас усіх."
+        },
+        "en": {
+          "text": "to surprise",
+          "example": "The quick result surprised us all."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "kümmern",
+          "example": "Ich kümmere mich um die Organisation.",
+          "notes": "Almost always reflexive: sich kümmern um (+ Akk.)."
+        },
+        "uk": {
+          "text": "піклуватися, дбати",
+          "example": "Я подбаю про організацію."
+        },
+        "en": {
+          "text": "to take care of, to look after",
+          "example": "I will take care of the organization."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "tolerieren",
+          "example": "Solche Fehler können wir im System nicht tolerieren."
+        },
+        "uk": {
+          "text": "допускати, терпіти",
+          "example": "Ми не можемо допускати таких помилок у системі."
+        },
+        "en": {
+          "text": "to tolerate",
+          "example": "We cannot tolerate such errors in the system."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "gewissenlos",
+          "example": "Das war eine völlig gewissenlose Entscheidung."
+        },
+        "uk": {
+          "text": "безсовісний",
+          "example": "Це було абсолютно безсовісне рішення."
+        },
+        "en": {
+          "text": "unscrupulous, conscienceless",
+          "example": "That was a completely unscrupulous decision."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "wünschen",
+          "example": "Wir wünschen Ihnen viel Erfolg!",
+          "notes": "Regular verb (ich wünsche)."
+        },
+        "uk": {
+          "text": "бажати, хотіти",
+          "example": "Ми бажаємо вам великого успіху!"
+        },
+        "en": {
+          "text": "to wish",
+          "example": "We wish you much success!"
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "genüsslich",
+          "example": "Er trank am Morgen genüsslich seinen ersten Kaffee.",
+          "notes": "Adjective/adverb derived from 'Genuss' (enjoyment)."
+        },
+        "uk": {
+          "text": "із задоволенням, смакуючи",
+          "example": "Уранці він із задоволенням випив свою першу каву."
+        },
+        "en": {
+          "text": "with relish, pleasurably",
+          "example": "He drank his first coffee in the morning with relish."
+        }
+      }
+    }
+  ]
+}

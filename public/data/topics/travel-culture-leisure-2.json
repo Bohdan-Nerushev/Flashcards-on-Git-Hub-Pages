@@ -1,0 +1,2759 @@
+{
+  "schemaVersion": 1,
+  "id": "travel-culture-leisure-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Grab",
+          "article": "das",
+          "plural": "die Gräber",
+          "example": "Sie legten Blumen auf das Grab.",
+          "notes": "Normalized from 'Grave'; also adjective 'ernst / schwerwiegend' (серйозний, тяжкий, e.g. 'a grave mistake')."
+        },
+        "uk": {
+          "text": "могила",
+          "plural": "могили",
+          "example": "Вони поклали квіти на могилу."
+        },
+        "en": {
+          "text": "grave",
+          "plural": "graves",
+          "example": "They laid flowers on the grave."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Reiseführer",
+          "article": "der",
+          "plural": "Reiseführer",
+          "example": "Unser Reiseführer zeigte uns die schönsten Orte der Stadt.",
+          "notes": "Also used as a verb: 'to guide' (führen)."
+        },
+        "uk": {
+          "text": "гід",
+          "plural": "гіди",
+          "example": "Наш гід показав нам найкрасивіші місця міста."
+        },
+        "en": {
+          "text": "guide",
+          "plural": "guides",
+          "example": "Our guide showed us the most beautiful places in the city."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Gitarre",
+          "article": "die",
+          "plural": "Gitarren",
+          "example": "Er spielt jeden Abend Gitarre."
+        },
+        "uk": {
+          "text": "гітара",
+          "plural": "гітари",
+          "example": "Він щовечора грає на гітарі."
+        },
+        "en": {
+          "text": "guitar",
+          "plural": "guitars",
+          "example": "He plays the guitar every evening."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Gitarrist",
+          "article": "der",
+          "plural": "Gitarristen",
+          "example": "Der Gitarrist spielte ein langes Solo."
+        },
+        "uk": {
+          "text": "гітарист",
+          "plural": "гітаристи",
+          "example": "Гітарист зіграв довге соло."
+        },
+        "en": {
+          "text": "guitarist",
+          "plural": "guitarists",
+          "example": "The guitarist played a long solo."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Hubschrauber",
+          "article": "der",
+          "plural": "die Hubschrauber",
+          "example": "Der Hubschrauber brachte den Verletzten ins Krankenhaus."
+        },
+        "uk": {
+          "text": "гвинтокрил, вертоліт",
+          "plural": "гвинтокрили",
+          "example": "Гвинтокрил доставив пораненого до лікарні."
+        },
+        "en": {
+          "text": "helicopter",
+          "plural": "helicopters",
+          "example": "The helicopter took the injured person to the hospital."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Helm",
+          "article": "der",
+          "example": "Beim Fahrradfahren sollte man immer einen Helm tragen.",
+          "plural": "Helme"
+        },
+        "uk": {
+          "text": "шолом",
+          "example": "Під час їзди на велосипеді завжди варто носити шолом.",
+          "plural": "шоломи"
+        },
+        "en": {
+          "text": "helmet",
+          "example": "You should always wear a helmet when cycling.",
+          "plural": "helmets"
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Erbe, Kulturerbe",
+          "article": "das",
+          "example": "Die Altstadt gehört zum kulturellen Erbe des Landes."
+        },
+        "uk": {
+          "text": "спадщина",
+          "example": "Старе місто належить до культурної спадщини країни."
+        },
+        "en": {
+          "text": "heritage",
+          "example": "The old town is part of the country's cultural heritage."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Autobahn",
+          "article": "die",
+          "plural": "Autobahnen",
+          "example": "Auf der Autobahn herrscht viel Verkehr.",
+          "notes": "EN: motorway"
+        },
+        "uk": {
+          "text": "шосе",
+          "example": "На шосе сьогодні жвавий рух."
+        },
+        "en": {
+          "text": "highway",
+          "plural": "highways",
+          "example": "Traffic is heavy on the highway."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Wandern",
+          "article": "das",
+          "example": "Im Sommer gehen wir oft in den Bergen wandern."
+        },
+        "uk": {
+          "text": "піші походи",
+          "example": "Улітку ми часто ходимо в піші походи в гори."
+        },
+        "en": {
+          "text": "hiking",
+          "example": "In summer we often go hiking in the mountains."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Hobby",
+          "article": "das",
+          "plural": "Hobbys",
+          "example": "Fotografie ist mein liebstes Hobby."
+        },
+        "uk": {
+          "text": "хобі",
+          "plural": "хобі",
+          "example": "Фотографія — моє улюблене хобі."
+        },
+        "en": {
+          "text": "hobby",
+          "plural": "hobbies",
+          "example": "Photography is my favorite hobby."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Feiertag",
+          "example": "Am Montag ist ein gesetzlicher Feiertag.",
+          "article": "der",
+          "plural": "Feiertage",
+          "notes": "Also 'der Urlaub' ('відпустка')."
+        },
+        "uk": {
+          "text": "свято, відпустка",
+          "example": "На свято вся родина зібралася вдома.",
+          "plural": "свята"
+        },
+        "en": {
+          "text": "holiday",
+          "example": "We are planning a trip for the summer holiday.",
+          "plural": "holidays"
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Festtag",
+          "article": "der",
+          "plural": "die Festtage",
+          "example": "An den Festtagen besuchen wir unsere Verwandten."
+        },
+        "uk": {
+          "text": "святковий день",
+          "plural": "святкові дні",
+          "example": "У святкові дні ми відвідуємо наших родичів."
+        },
+        "en": {
+          "text": "holiday, festive day",
+          "plural": "holidays",
+          "example": "On holidays we visit our relatives."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Gastfreundschaft",
+          "article": "die",
+          "example": "Die Gastfreundschaft der Einheimischen war beeindruckend."
+        },
+        "uk": {
+          "text": "гостинність",
+          "example": "Гостинність місцевих жителів вразила нас."
+        },
+        "en": {
+          "text": "hospitality",
+          "example": "The hospitality of the locals was impressive."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Hotel",
+          "article": "das",
+          "plural": "Hotels",
+          "example": "Das Hotel liegt direkt am Strand."
+        },
+        "uk": {
+          "text": "готель",
+          "plural": "готелі",
+          "example": "Готель розташований прямо на пляжі."
+        },
+        "en": {
+          "text": "hotel",
+          "plural": "hotels",
+          "example": "The hotel is located right on the beach."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Illustration",
+          "article": "die",
+          "plural": "Illustrationen",
+          "example": "Das Kinderbuch enthält schöne Illustrationen."
+        },
+        "uk": {
+          "text": "ілюстрація",
+          "plural": "ілюстрації",
+          "example": "Дитяча книга містить гарні ілюстрації."
+        },
+        "en": {
+          "text": "illustration",
+          "plural": "illustrations",
+          "example": "The children's book contains lovely illustrations."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Informationsschalter",
+          "article": "der",
+          "plural": "Informationsschalter",
+          "example": "Fragen Sie bitte am Informationsschalter nach."
+        },
+        "uk": {
+          "text": "інформаційна стійка",
+          "plural": "інформаційні стійки",
+          "example": "Запитайте, будь ласка, на інформаційній стійці."
+        },
+        "en": {
+          "text": "information desk",
+          "plural": "information desks",
+          "example": "Please ask at the information desk."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Instrument",
+          "article": "das",
+          "plural": "Instrumente",
+          "example": "Spielst du ein Musikinstrument?"
+        },
+        "uk": {
+          "text": "інструмент",
+          "plural": "інструменти",
+          "example": "Ти граєш на якомусь музичному інструменті?"
+        },
+        "en": {
+          "text": "instrument",
+          "plural": "instruments",
+          "example": "Do you play a musical instrument?"
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Reiseplan",
+          "article": "der",
+          "example": "Unser Reiseplan für die Woche steht schon fest.",
+          "plural": "Reisepläne"
+        },
+        "uk": {
+          "text": "маршрут",
+          "example": "Наш маршрут на цей тиждень уже затверджено.",
+          "plural": "маршрути"
+        },
+        "en": {
+          "text": "itinerary",
+          "example": "Our itinerary for the week is already set.",
+          "plural": "itineraries"
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Reisezeit",
+          "article": "die",
+          "plural": "Reisezeiten",
+          "example": "Die gesamte Reisezeit beträgt drei Stunden."
+        },
+        "uk": {
+          "text": "час у дорозі",
+          "example": "Загальний час у дорозі становить три години."
+        },
+        "en": {
+          "text": "journey time",
+          "plural": "journey times",
+          "example": "The total journey time is three hours."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Karate",
+          "article": "das",
+          "example": "Mein Sohn trainiert seit zwei Jahren Karate."
+        },
+        "uk": {
+          "text": "карате",
+          "example": "Мій син займається карате вже два роки."
+        },
+        "en": {
+          "text": "karate",
+          "example": "My son has been training karate for two years."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Drachen",
+          "article": "der",
+          "plural": "Drachen",
+          "example": "Bei starkem Wind lassen wir den Drachen steigen."
+        },
+        "uk": {
+          "text": "повітряний змій",
+          "plural": "повітряні змії",
+          "example": "За сильного вітру ми запускаємо повітряного змія."
+        },
+        "en": {
+          "text": "kite",
+          "plural": "kites",
+          "example": "In strong wind we fly the kite."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Wahrzeichen",
+          "article": "das",
+          "plural": "Wahrzeichen",
+          "example": "Der Turm ist das bekannteste Wahrzeichen der Stadt."
+        },
+        "uk": {
+          "text": "визначна пам’ятка",
+          "plural": "визначні пам’ятки",
+          "example": "Вежа — найвідоміша визначна пам’ятка міста."
+        },
+        "en": {
+          "text": "landmark",
+          "plural": "landmarks",
+          "example": "The tower is the most famous landmark of the city."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Freizeit",
+          "article": "die",
+          "example": "In meiner Freizeit lese ich gerne oder fahre Rad."
+        },
+        "uk": {
+          "text": "вільний час",
+          "example": "У вільний час я люблю читати або кататися на велосипеді."
+        },
+        "en": {
+          "text": "leisure",
+          "example": "In my leisure time, I like to read or cycle."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Freizeitgestaltung",
+          "article": "die",
+          "example": "Sport spielt bei meiner Freizeitgestaltung eine große Rolle."
+        },
+        "uk": {
+          "text": "організація дозвілля",
+          "example": "Спорт відіграє велику роль в організації мого дозвілля."
+        },
+        "en": {
+          "text": "leisure activities, free-time planning",
+          "example": "Sports play a big role in my leisure activities."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Freizeitangebot",
+          "article": "das",
+          "plural": "die Freizeitangebote",
+          "example": "In dieser Stadt gibt es ein tolles Freizeitangebot."
+        },
+        "uk": {
+          "text": "пропозиція для дозвілля",
+          "plural": "пропозиції для дозвілля",
+          "example": "У цьому місті є чудова пропозиція для дозвілля."
+        },
+        "en": {
+          "text": "leisure activity offer",
+          "plural": "leisure activity offers",
+          "example": "In this city there is a great range of leisure activities."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Leseausweis",
+          "article": "der",
+          "plural": "die Leseausweise",
+          "example": "Für die Bibliothek brauchen Sie einen gültigen Leseausweis."
+        },
+        "uk": {
+          "text": "читацький квиток",
+          "plural": "читацькі квитки",
+          "example": "Для бібліотеки вам потрібен дійсний читацький квиток."
+        },
+        "en": {
+          "text": "library card",
+          "plural": "library cards",
+          "example": "You need a valid library card for the library."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Verladung",
+          "article": "die",
+          "plural": "Verladungen",
+          "example": "Die Verladung der Waren beginnt um sechs Uhr.",
+          "notes": "Logistics term for loading cargo/goods."
+        },
+        "uk": {
+          "text": "завантаження, навантаження",
+          "plural": "завантаження",
+          "example": "Завантаження товарів починається о шостій годині."
+        },
+        "en": {
+          "text": "loading (of goods)",
+          "plural": "loadings",
+          "example": "The loading of the goods begins at six o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Fundbüro",
+          "article": "das",
+          "plural": "Fundbüros",
+          "example": "Meine verlorene Tasche lag im Fundbüro."
+        },
+        "uk": {
+          "text": "бюро знахідок",
+          "example": "Мою загублену сумку передали в бюро знахідок."
+        },
+        "en": {
+          "text": "lost and found",
+          "example": "My lost bag was turned in to lost and found."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Zeitschrift",
+          "article": "die",
+          "plural": "Zeitschriften",
+          "example": "Im Wartezimmer liegen verschiedene Zeitschriften auf dem Tisch.",
+          "notes": "EN: magazine | Also 'das Magazin'."
+        },
+        "uk": {
+          "text": "журнал",
+          "plural": "журнали",
+          "example": "У кімнаті очікування на столі лежать різні журнали."
+        },
+        "en": {
+          "text": "magazine, journal",
+          "plural": "magazines, journals",
+          "example": "There are various magazines on the table in the waiting room."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Manga",
+          "article": "der",
+          "plural": "Mangas",
+          "example": "Er liest gern japanische Mangas."
+        },
+        "uk": {
+          "text": "манґа",
+          "plural": "манґи",
+          "example": "Він любить читати японську манґу."
+        },
+        "en": {
+          "text": "manga",
+          "plural": "mangas",
+          "example": "He likes reading Japanese manga."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Karte, Landkarte",
+          "article": "die",
+          "plural": "Karten",
+          "example": "Auf dieser Karte sieht man alle Wanderwege."
+        },
+        "uk": {
+          "text": "карта, мапа",
+          "plural": "карти",
+          "example": "На цій мапі видно всі пішохідні маршрути."
+        },
+        "en": {
+          "text": "map",
+          "plural": "maps",
+          "example": "You can see all the hiking trails on this map."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Kampfkunst",
+          "article": "die",
+          "plural": "Kampfkünste",
+          "example": "Sie trainiert seit Jahren asiatische Kampfkunst."
+        },
+        "uk": {
+          "text": "бойові мистецтва",
+          "example": "Вона вже багато років тренує бойові мистецтва."
+        },
+        "en": {
+          "text": "martial arts",
+          "example": "She has been training martial arts for years."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Meisterwerk",
+          "article": "das",
+          "plural": "Meisterwerke",
+          "example": "Dieses Gemälde ist ein echtes Meisterwerk."
+        },
+        "uk": {
+          "text": "шедевр",
+          "plural": "шедеври",
+          "example": "Ця картина — справжній шедевр."
+        },
+        "en": {
+          "text": "masterpiece",
+          "plural": "masterpieces",
+          "example": "This painting is a true masterpiece."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Spiel",
+          "example": "Das Spiel am Samstag war sehr spannend.",
+          "article": "das",
+          "plural": "Spiele",
+          "notes": "Also verb 'passen' / 'übereinstimmen' ('відповідати', 'збігатися'). | EN: game"
+        },
+        "uk": {
+          "text": "матч, збігатися",
+          "example": "Футбольний матч завершився перемогою нашої команди.",
+          "plural": "матчі"
+        },
+        "en": {
+          "text": "match",
+          "example": "The colors of the shirt and tie match well.",
+          "plural": "matches"
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Gedenkstätte",
+          "article": "die",
+          "plural": "die Gedenkstätten",
+          "example": "Viele Schulklassen besuchen die Gedenkstätte.",
+          "notes": "Merged duplicates: memorial site (меморіал, пам'ятне місце)"
+        },
+        "uk": {
+          "text": "меморіал, місце пам'яті",
+          "plural": "меморіали",
+          "example": "Багато шкільних класів відвідують меморіал."
+        },
+        "en": {
+          "text": "memorial site",
+          "plural": "memorial sites",
+          "example": "Many school classes visit the memorial site."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Mexiko",
+          "article": "das",
+          "example": "Mexiko ist bekannt für seine reiche Kultur."
+        },
+        "uk": {
+          "text": "Мексика",
+          "example": "Мексика відома своєю багатою культурою."
+        },
+        "en": {
+          "text": "Mexico",
+          "example": "Mexico is known for its rich culture."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Mittelfeld",
+          "article": "das",
+          "plural": "Mittelfelder",
+          "example": "Der Spieler kontrolliert das gesamte Mittelfeld."
+        },
+        "uk": {
+          "text": "середина поля, півзахист",
+          "plural": "півзахисти",
+          "example": "Гравець контролює всю середину поля."
+        },
+        "en": {
+          "text": "midfield",
+          "plural": "midfields",
+          "example": "Sports term (especially football); also used figuratively for mid-table rankings."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Modernist",
+          "article": "der",
+          "plural": "Modernisten",
+          "example": "Er war ein bekannter Modernist in der Architektur.",
+          "notes": "Also adjective 'modernistisch'."
+        },
+        "uk": {
+          "text": "модерніст",
+          "plural": "модерністи",
+          "example": "Він був відомим модерністом в архітектурі."
+        },
+        "en": {
+          "text": "modernist",
+          "plural": "modernists",
+          "example": "He was a well-known modernist in architecture."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Monster / Ungeheuer",
+          "article": "das",
+          "plural": "Monster",
+          "example": "Das Kind hatte Angst vor dem Monster unter dem Bett."
+        },
+        "uk": {
+          "text": "монстр",
+          "plural": "монстри",
+          "example": "Дитина боялася монстра під ліжком."
+        },
+        "en": {
+          "text": "monster",
+          "plural": "monsters",
+          "example": "The child was afraid of the monster under the bed."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Monatskarte",
+          "article": "die",
+          "plural": "Monatskarten",
+          "example": "Eine Monatskarte lohnt sich für Pendler."
+        },
+        "uk": {
+          "text": "місячний проїзний",
+          "plural": "місячні проїзні",
+          "example": "Місячний проїзний вигідний для щоденних поїздок."
+        },
+        "en": {
+          "text": "monthly pass",
+          "plural": "monthly passes",
+          "example": "A monthly pass is worthwhile for commuters."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Denkmal",
+          "article": "das",
+          "plural": "Denkmäler",
+          "example": "Auf dem Platz steht ein berühmtes Denkmal."
+        },
+        "uk": {
+          "text": "пам’ятник",
+          "plural": "пам’ятники",
+          "example": "На площі стоїть відомий пам’ятник."
+        },
+        "en": {
+          "text": "monument",
+          "plural": "monuments",
+          "example": "There is a famous monument on the square."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Völkerschlachtdenkmal",
+          "article": "das",
+          "example": "Das Völkerschlachtdenkmal steht in Leipzig."
+        },
+        "uk": {
+          "text": "пам'ятник Битві народів",
+          "example": "Пам'ятник Битві народів розташований у Лейпцигу."
+        },
+        "en": {
+          "text": "Monument to the Battle of the Nations",
+          "example": "The Monument to the Battle of the Nations stands in Leipzig."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Moschee",
+          "article": "die",
+          "plural": "die Moscheen",
+          "example": "Im Zentrum der Stadt steht eine große Moschee."
+        },
+        "uk": {
+          "text": "мечеть",
+          "plural": "мечеті",
+          "example": "У центрі міста стоїть велика мечеть."
+        },
+        "en": {
+          "text": "mosque",
+          "plural": "mosques",
+          "example": "A large mosque stands in the city center."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Motorrad",
+          "article": "das",
+          "plural": "Motorräder",
+          "example": "Er fährt im Sommer gern mit dem Motorrad."
+        },
+        "uk": {
+          "text": "мотоцикл",
+          "plural": "мотоцикли",
+          "example": "Улітку він любить їздити на мотоциклі."
+        },
+        "en": {
+          "text": "motorcycle",
+          "plural": "motorcycles",
+          "example": "He likes to ride his motorcycle in summer."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Muse",
+          "example": "Die Natur war schon immer seine größte Muse.",
+          "article": "die",
+          "plural": "Musen",
+          "notes": "Also verb 'nachdenken' (to muse)."
+        },
+        "uk": {
+          "text": "муза",
+          "example": "Музика стала для художника справжньою музою.",
+          "plural": "музи"
+        },
+        "en": {
+          "text": "muse",
+          "example": "She was the poet's lifelong muse.",
+          "plural": "muses"
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Museum",
+          "example": "Am Sonntag besuchen wir das historische Museum.",
+          "article": "das",
+          "plural": "Museen"
+        },
+        "uk": {
+          "text": "музей",
+          "example": "У центрі міста відкрили новий музей.",
+          "plural": "музеї"
+        },
+        "en": {
+          "text": "museum",
+          "example": "The art museum is closed on Mondays.",
+          "plural": "museums"
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Musik",
+          "article": "die",
+          "example": "Beim Lernen höre ich gern ruhige Musik."
+        },
+        "uk": {
+          "text": "музика",
+          "example": "Під час навчання я люблю слухати спокійну музику."
+        },
+        "en": {
+          "text": "music",
+          "example": "When studying, I like listening to calm music."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Musiker",
+          "article": "der",
+          "plural": "Musiker",
+          "example": "Der Musiker spielt hervorragend Klavier."
+        },
+        "uk": {
+          "text": "музикант",
+          "plural": "музиканти",
+          "example": "Музикант чудово грає на піаніно."
+        },
+        "en": {
+          "text": "musician",
+          "plural": "musicians",
+          "example": "The musician plays the piano brilliantly."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Nachtclub",
+          "article": "der",
+          "plural": "Nachtclubs",
+          "example": "Am Samstag gingen sie tanzen in einen Nachtclub."
+        },
+        "uk": {
+          "text": "нічний клуб",
+          "plural": "нічні клуби",
+          "example": "У суботу вони пішли танцювати в нічний клуб."
+        },
+        "en": {
+          "text": "nightclub",
+          "plural": "nightclubs",
+          "example": "On Saturday they went dancing at a nightclub."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Nachtleben",
+          "article": "das",
+          "example": "Berlin ist bekannt für sein lebendiges Nachtleben."
+        },
+        "uk": {
+          "text": "нічне життя",
+          "example": "Берлін відомий своїм жвавим нічним життям."
+        },
+        "en": {
+          "text": "nightlife",
+          "example": "Berlin is known for its lively nightlife."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Ninja",
+          "article": "der",
+          "plural": "Ninjas",
+          "example": "Im Film bewegt sich der Ninja völlig lautlos."
+        },
+        "uk": {
+          "text": "ніндзя",
+          "example": "У фільмі ніндзя рухається зовсім безшумно."
+        },
+        "en": {
+          "text": "ninja",
+          "plural": "ninjas",
+          "example": "In the movie, the ninja moves completely silently."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Roman",
+          "article": "der",
+          "plural": "Romane",
+          "example": "Ich lese gerade einen spannenden historischen Roman."
+        },
+        "uk": {
+          "text": "роман",
+          "plural": "романи",
+          "example": "Я зараз читаю захопливий історичний роман."
+        },
+        "en": {
+          "text": "novel",
+          "plural": "novels",
+          "example": "I am currently reading an exciting historical novel."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Obelisk",
+          "article": "der",
+          "plural": "Obelisken",
+          "example": "Auf dem Platz steht ein alter Obelisk."
+        },
+        "uk": {
+          "text": "обеліск",
+          "plural": "обеліски",
+          "example": "На площі стоїть старий обеліск."
+        },
+        "en": {
+          "text": "obelisk",
+          "plural": "obelisks",
+          "example": "An old obelisk stands in the square."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Orchester",
+          "article": "das",
+          "plural": "Orchester",
+          "example": "Das Orchester spielt heute Abend eine Sinfonie."
+        },
+        "uk": {
+          "text": "оркестр",
+          "plural": "оркестри",
+          "example": "Сьогодні ввечері оркестр грає симфонію."
+        },
+        "en": {
+          "text": "orchestra",
+          "plural": "orchestras",
+          "example": "The orchestra is playing a symphony tonight."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Landweg",
+          "article": "der",
+          "plural": "die Landwege",
+          "example": "Die Waren wurden auf dem Landweg transportiert."
+        },
+        "uk": {
+          "text": "сухопутний шлях",
+          "plural": "сухопутні шляхи",
+          "example": "Товари транспортували сухопутним шляхом."
+        },
+        "en": {
+          "text": "overland route",
+          "plural": "overland routes",
+          "example": "The goods were transported by overland route."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Pauschalreise",
+          "article": "die",
+          "plural": "Pauschalreisen",
+          "example": "Wir haben eine Pauschalreise nach Spanien gebucht."
+        },
+        "uk": {
+          "text": "пакетний тур",
+          "plural": "пакетні тури",
+          "example": "Ми забронювали пакетний тур до Іспанії."
+        },
+        "en": {
+          "text": "package tour",
+          "plural": "package tours",
+          "example": "We booked a package tour to Spain."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Pagode",
+          "article": "die",
+          "plural": "Pagoden",
+          "example": "In Japan besichtigten wir eine jahrhundertealte Pagode."
+        },
+        "uk": {
+          "text": "пагода",
+          "plural": "пагоди",
+          "example": "У Японії ми оглянули багатовікову пагоду."
+        },
+        "en": {
+          "text": "pagoda",
+          "plural": "pagodas",
+          "example": "In Japan we visited a centuries-old pagoda."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Gemälde, Malen",
+          "article": "das",
+          "plural": "Gemälde",
+          "example": "Das Streichen der Wände dauerte zwei Tage.",
+          "notes": "'das Streichen/Malen' (activity of painting) vs 'das Gemälde' (a painting)."
+        },
+        "uk": {
+          "text": "фарбування, картина",
+          "plural": "картини",
+          "example": "Фарбування стін тривало два дні."
+        },
+        "en": {
+          "text": "painting",
+          "plural": "paintings",
+          "example": "Painting the walls took two days."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Palast / Schloss",
+          "article": "der",
+          "plural": "Paläste",
+          "example": "Der Palast wurde im 18. Jahrhundert erbaut."
+        },
+        "uk": {
+          "text": "палац",
+          "plural": "палаци",
+          "example": "Палац був побудований у XVIII столітті."
+        },
+        "en": {
+          "text": "palace",
+          "plural": "palaces",
+          "example": "The palace was built in the 18th century."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Palette",
+          "article": "die",
+          "plural": "Paletten",
+          "example": "Die Künstlerin mischt Farben auf der Palette.",
+          "notes": "Normalized from plural input 'palettes (palette)'. | EN: pallet"
+        },
+        "uk": {
+          "text": "палітра",
+          "plural": "палітри",
+          "example": "Художниця змішує фарби на палітрі."
+        },
+        "en": {
+          "text": "palette",
+          "plural": "palettes",
+          "example": "The artist mixes colors on the palette."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Paradies",
+          "article": "das",
+          "plural": "Paradiese",
+          "example": "Diese Insel ist ein echtes Paradies für Urlauber."
+        },
+        "uk": {
+          "text": "рай",
+          "example": "Цей острів — справжній рай для відпочивальників."
+        },
+        "en": {
+          "text": "paradise",
+          "plural": "paradises",
+          "example": "This island is a true paradise for vacationers."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Park",
+          "article": "der",
+          "plural": "Parks",
+          "example": "Wir machen einen Spaziergang im Park.",
+          "notes": "Also verb 'parken' (паркувати)."
+        },
+        "uk": {
+          "text": "парк",
+          "plural": "парки",
+          "example": "Ми гуляємо в парку."
+        },
+        "en": {
+          "text": "park",
+          "plural": "parks",
+          "example": "We are taking a walk in the park."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Parken",
+          "article": "das",
+          "example": "Das Parken vor dem Eingang ist verboten."
+        },
+        "uk": {
+          "text": "паркування",
+          "example": "Паркування перед входом заборонено."
+        },
+        "en": {
+          "text": "parking",
+          "example": "Parking in front of the entrance is prohibited."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Party",
+          "example": "Am Samstag feiern wir eine kleine Party.",
+          "article": "die",
+          "plural": "Partys",
+          "notes": "Also 'die Partei' (political party)."
+        },
+        "uk": {
+          "text": "вечірка",
+          "example": "Друзі влаштували вечірку з нагоди переїзду.",
+          "plural": "вечірки"
+        },
+        "en": {
+          "text": "party",
+          "example": "Are you coming to the birthday party?",
+          "plural": "parties"
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Passagier, Fahrgast",
+          "article": "der",
+          "plural": "Passagiere",
+          "example": "Alle Passagiere müssen sich anschnallen."
+        },
+        "uk": {
+          "text": "пасажир",
+          "plural": "пасажири",
+          "example": "Усі пасажири повинні пристебнути ремені безпеки."
+        },
+        "en": {
+          "text": "passenger",
+          "plural": "passengers",
+          "example": "All passengers must fasten their seatbelts."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Reisepass",
+          "article": "der",
+          "plural": "Reisepässe",
+          "example": "Vergiss deinen Reisepass am Flughafen nicht."
+        },
+        "uk": {
+          "text": "паспорт",
+          "plural": "паспорти",
+          "example": "Не забудь свій паспорт в аеропорту."
+        },
+        "en": {
+          "text": "passport",
+          "plural": "passports",
+          "example": "Do not forget your passport at the airport."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Nutzlast",
+          "article": "die",
+          "plural": "Nutzlasten",
+          "example": "Die maximale Nutzlast beträgt fünf Kilogramm.",
+          "notes": "Also: Nutzlast, Payload | Variant also notes 'тіло даних' (data body in API/network requests)."
+        },
+        "uk": {
+          "text": "корисне навантаження",
+          "plural": "корисні навантаження",
+          "example": "Максимальне корисне навантаження становить п’ять кілограмів."
+        },
+        "en": {
+          "text": "payload",
+          "plural": "payloads",
+          "example": "The maximum payload is five kilograms."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Fußgänger",
+          "article": "der",
+          "plural": "Fußgänger",
+          "example": "Autos müssen am Zebrastreifen für Fußgänger anhalten."
+        },
+        "uk": {
+          "text": "пішохід",
+          "plural": "пішоходи",
+          "example": "Автомобілі повинні пропускати пішоходів на переході."
+        },
+        "en": {
+          "text": "pedestrian",
+          "plural": "pedestrians",
+          "example": "Cars must stop for pedestrians at the crosswalk."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Pfingsten",
+          "article": "das",
+          "example": "An Pfingsten haben viele Arbeitnehmer am Montag frei.",
+          "notes": "Often used without article (or plural/neuter singular)."
+        },
+        "uk": {
+          "text": "П'ятидесятниця, Трійця",
+          "example": "На Трійцю багато працівників мають вихідний у понеділок."
+        },
+        "en": {
+          "text": "Pentecost, Whitsun",
+          "example": "At Pentecost, many employees have Monday off."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Benzin",
+          "article": "das",
+          "example": "Wir müssen an der nächsten Tankstelle Benzin tanken."
+        },
+        "uk": {
+          "text": "бензин",
+          "example": "Нам потрібно заправитися бензином на найближчій заправці."
+        },
+        "en": {
+          "text": "petrol",
+          "example": "We need to fill up with petrol at the next station."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Foto",
+          "article": "das",
+          "plural": "Fotos",
+          "example": "Ich mache ein Foto von der Stadt.",
+          "notes": "EN: photograph"
+        },
+        "uk": {
+          "text": "фото",
+          "plural": "фото",
+          "example": "Я роблю фото міста."
+        },
+        "en": {
+          "text": "photo",
+          "plural": "photos",
+          "example": "I am taking a photo of the city."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Fotografie",
+          "article": "die",
+          "example": "Fotografie ist ihr liebstes Hobby."
+        },
+        "uk": {
+          "text": "фотографія",
+          "example": "Фотографія — її улюблене хобі."
+        },
+        "en": {
+          "text": "photography",
+          "example": "Photography is her favorite hobby."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Sprachführer",
+          "article": "der",
+          "plural": "Sprachführer",
+          "example": "Für die Reise habe ich einen kleinen Sprachführer eingepackt."
+        },
+        "uk": {
+          "text": "розмовник",
+          "plural": "розмовники",
+          "example": "У подорож я взяв із собою кишеньковий розмовник."
+        },
+        "en": {
+          "text": "phrasebook",
+          "plural": "phrasebooks",
+          "example": "I packed a small phrasebook for the trip."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Klavier",
+          "article": "das",
+          "plural": "Klaviere",
+          "example": "Meine Schwester spielt Klavier."
+        },
+        "uk": {
+          "text": "піаніно",
+          "example": "Моя сестра грає на піаніно."
+        },
+        "en": {
+          "text": "piano",
+          "plural": "pianos",
+          "example": "My sister plays the piano."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Picknick",
+          "example": "Bei schönem Wetter machen wir ein Picknick im Park.",
+          "article": "das",
+          "plural": "Picknicks"
+        },
+        "uk": {
+          "text": "пікнік",
+          "example": "У неділю ми влаштували сімейний пікнік біля озера.",
+          "plural": "пікніки"
+        },
+        "en": {
+          "text": "picnic",
+          "example": "We packed sandwiches for a picnic.",
+          "plural": "picnics"
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Bild",
+          "article": "das",
+          "plural": "Bilder",
+          "example": "Im Museum hängen viele berühmte Bilder.",
+          "notes": "EN: image | Also 'Image' (das) in the sense of public reputation/brand."
+        },
+        "uk": {
+          "text": "зображення / картина",
+          "plural": "картини",
+          "example": "У музеї висить багато відомих картин."
+        },
+        "en": {
+          "text": "picture",
+          "plural": "pictures",
+          "example": "Many famous pictures hang in the museum."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Pilger",
+          "article": "der",
+          "plural": "Pilger",
+          "example": "Viele Pilger wandern auf dem Jakobsweg."
+        },
+        "uk": {
+          "text": "паломник",
+          "plural": "паломники",
+          "example": "Багато паломників вирушають у далеку дорогу."
+        },
+        "en": {
+          "text": "pilgrim",
+          "plural": "pilgrims",
+          "example": "Many pilgrims travel along the ancient route."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Pilot",
+          "article": "der",
+          "plural": "Piloten",
+          "example": "Der Pilot landete das Flugzeug sicher."
+        },
+        "uk": {
+          "text": "пілот",
+          "plural": "пілоти",
+          "example": "Пілот безпечно посадив літак."
+        },
+        "en": {
+          "text": "pilot",
+          "plural": "pilots",
+          "example": "The pilot landed the plane safely."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Spielfeld / Tonhöhe",
+          "article": "das",
+          "plural": "Spielfelder",
+          "example": "Die Spieler stehen auf dem Spielfeld.",
+          "notes": "Multiple meanings in variants: 'поле / тон' (sports field / musical pitch) and 'кидок / тон' (throw / presentation pitch)."
+        },
+        "uk": {
+          "text": "поле / тон",
+          "example": "Гравці стоять на полі."
+        },
+        "en": {
+          "text": "pitch",
+          "plural": "pitches",
+          "example": "The players are on the pitch."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Flugzeug, Ebene",
+          "article": "das",
+          "plural": "Flugzeuge",
+          "example": "Das Flugzeug landet in zehn Minuten.",
+          "notes": "'das Flugzeug' (aircraft) vs 'die Ebene' (flat surface / geometric plane)."
+        },
+        "uk": {
+          "text": "літак, площина",
+          "plural": "літаки",
+          "example": "Літак приземлиться за десять хвилин."
+        },
+        "en": {
+          "text": "plane",
+          "plural": "planes",
+          "example": "The plane lands in ten minutes."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Wiedergabe",
+          "article": "die",
+          "plural": "Wiedergaben",
+          "example": "Die Wiedergabe des Videos startet automatisch."
+        },
+        "uk": {
+          "text": "відтворення",
+          "plural": "відтворення",
+          "example": "Відтворення відео починається автоматично."
+        },
+        "en": {
+          "text": "playback, reproduction",
+          "plural": "reproductions",
+          "example": "Video playback starts automatically."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Spieler",
+          "article": "der",
+          "plural": "Spieler",
+          "example": "Jeder Spieler hat sein Bestes gegeben."
+        },
+        "uk": {
+          "text": "гравець",
+          "plural": "гравці",
+          "example": "Кожен гравець виклався на повну."
+        },
+        "en": {
+          "text": "player",
+          "plural": "players",
+          "example": "Every player gave their best."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Spielplatz",
+          "article": "der",
+          "plural": "Spielplätze",
+          "example": "Die Kinder spielen nachmittags auf dem Spielplatz."
+        },
+        "uk": {
+          "text": "дитячий майданчик",
+          "plural": "дитячі майданчики",
+          "example": "Діти граються вдень на дитячому майданчику."
+        },
+        "en": {
+          "text": "playground",
+          "plural": "playgrounds",
+          "example": "The children play on the playground in the afternoon."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Podcast",
+          "example": "Ich höre auf dem Weg zur Arbeit einen Podcast.",
+          "article": "der",
+          "plural": "Podcasts"
+        },
+        "uk": {
+          "text": "подкаст",
+          "example": "Він веде популярний подкаст про технології.",
+          "plural": "подкасти"
+        },
+        "en": {
+          "text": "podcast",
+          "example": "I listened to an interesting podcast yesterday.",
+          "plural": "podcasts"
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Schwimmbad / Pool",
+          "article": "das",
+          "plural": "Schwimmbäder",
+          "example": "Das Hotel hat einen großen Pool."
+        },
+        "uk": {
+          "text": "басейн",
+          "plural": "басейни",
+          "example": "У готелі є великий басейн."
+        },
+        "en": {
+          "text": "pool",
+          "plural": "pools",
+          "example": "The hotel has a big pool."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Poster / Plakat",
+          "article": "das",
+          "plural": "Poster",
+          "example": "An der Wand hängt ein großes Konzertposter."
+        },
+        "uk": {
+          "text": "постер",
+          "plural": "постери",
+          "example": "На стіні висить великий концертний постер."
+        },
+        "en": {
+          "text": "poster",
+          "plural": "posters",
+          "example": "A large concert poster hangs on the wall."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Zaubertrank, Trank",
+          "article": "der",
+          "plural": "Tränke",
+          "example": "Im Märchen braute die Hexe einen geheimen Trank."
+        },
+        "uk": {
+          "text": "зілля",
+          "example": "У казці відьма зварила таємне зілля."
+        },
+        "en": {
+          "text": "potion",
+          "plural": "potions",
+          "example": "In the fairy tale, the witch brewed a secret potion."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Keramik",
+          "article": "die",
+          "example": "Sie besucht am Wochenende einen Kurs für Keramik."
+        },
+        "uk": {
+          "text": "кераміка",
+          "example": "На вихідних вона відвідує курс із кераміки."
+        },
+        "en": {
+          "text": "pottery",
+          "example": "She attends a pottery class on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Gebet",
+          "article": "das",
+          "plural": "die Gebete",
+          "example": "Vor dem Essen sprechen manche Familien ein kurzes Gebet."
+        },
+        "uk": {
+          "text": "молитва",
+          "plural": "молитви",
+          "example": "Перед їжею деякі сім'ї читають коротку молитву."
+        },
+        "en": {
+          "text": "prayer",
+          "plural": "prayers",
+          "example": "Before eating, some families say a short prayer."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Premiere",
+          "article": "die",
+          "plural": "Premieren",
+          "example": "Die Premiere des Theaterstücks war ein großer Erfolg."
+        },
+        "uk": {
+          "text": "прем’єра",
+          "plural": "прем’єри",
+          "example": "Прем’єра вистави мала великий успіх."
+        },
+        "en": {
+          "text": "premiere",
+          "plural": "premieres",
+          "example": "The premiere of the play was a great success."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Verlag",
+          "article": "der",
+          "plural": "Verlage",
+          "example": "Der Verlag veröffentlicht jedes Jahr hundert Bücher."
+        },
+        "uk": {
+          "text": "видавництво",
+          "plural": "видавництва",
+          "example": "Видавництво щороку публікує сто книжок."
+        },
+        "en": {
+          "text": "publishing house, publisher",
+          "plural": "publishers",
+          "example": "The publishing house publishes a hundred books every year."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Rennen, Rasse",
+          "article": "das",
+          "plural": "Rennen",
+          "example": "Das Rennen findet am Sonntag statt.",
+          "notes": "'das Rennen' (sporting race) vs 'die Rasse' (race/breed)."
+        },
+        "uk": {
+          "text": "гонка, раса",
+          "plural": "гонки",
+          "example": "Гонка відбудеться в неділю."
+        },
+        "en": {
+          "text": "race",
+          "plural": "races",
+          "example": "The race takes place on Sunday."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Radio",
+          "article": "das",
+          "plural": "Radios",
+          "example": "Im Auto höre ich morgens immer Radio."
+        },
+        "uk": {
+          "text": "радіо",
+          "plural": "радіо",
+          "example": "У машині вранці я завжди слухаю радіо."
+        },
+        "en": {
+          "text": "radio",
+          "plural": "radios",
+          "example": "In the car I always listen to the radio in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Eisenbahn",
+          "article": "die",
+          "plural": "die Eisenbahnen",
+          "example": "Die Eisenbahn verbindet alle großen Städte.",
+          "notes": "EN: railroad | EN: railway"
+        },
+        "uk": {
+          "text": "залізниця",
+          "plural": "залізниці",
+          "example": "Залізниця сполучає всі великі міста."
+        },
+        "en": {
+          "text": "railway, railroad",
+          "plural": "railways",
+          "example": "The railway connects all major cities."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Probe",
+          "article": "die",
+          "plural": "Proben",
+          "example": "Die letzte Probe vor der Premiere war erfolgreich.",
+          "notes": "EN: sample"
+        },
+        "uk": {
+          "text": "репетиція",
+          "plural": "репетиції",
+          "example": "Остання репетиція перед прем’єрою пройшла успішно."
+        },
+        "en": {
+          "text": "rehearsal",
+          "plural": "rehearsals",
+          "example": "The final rehearsal before the premiere was successful."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Entspannung",
+          "article": "die",
+          "example": "Musik hören hilft mir bei der Entspannung."
+        },
+        "uk": {
+          "text": "відпочинок",
+          "example": "Прослуховування музики допомагає мені з відпочинком."
+        },
+        "en": {
+          "text": "relaxation",
+          "example": "Listening to music helps me with relaxation."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Ersatzverkehr",
+          "article": "der",
+          "example": "Wegen Bauarbeiten fährt am Wochenende ein Ersatzverkehr.",
+          "notes": "Often refers to rail replacement bus service (Schienenersatzverkehr)."
+        },
+        "uk": {
+          "text": "замінний транспорт",
+          "example": "Через ремонтні роботи на вихідних курсує замінний транспорт."
+        },
+        "en": {
+          "text": "replacement transport",
+          "example": "Due to construction work, a replacement service runs on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Rettungskorb",
+          "article": "der",
+          "plural": "die Rettungskörbe",
+          "example": "Die Feuerwehr holte die Person mit dem Rettungskorb herunter."
+        },
+        "uk": {
+          "text": "рятувальний кошик",
+          "plural": "рятувальні кошики",
+          "example": "Пожежники спустили людину за допомогою рятувального кошика."
+        },
+        "en": {
+          "text": "rescue basket",
+          "plural": "rescue baskets",
+          "example": "The fire department brought the person down with the rescue basket."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Reservierung",
+          "article": "die",
+          "plural": "Reservierungen",
+          "example": "Ich habe eine Reservierung für zwei Personen."
+        },
+        "uk": {
+          "text": "бронювання",
+          "plural": "бронювання",
+          "example": "У мене є бронювання на двох осіб."
+        },
+        "en": {
+          "text": "reservation",
+          "plural": "reservations",
+          "example": "I have a reservation for two people."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Ferienort / Resort",
+          "article": "das",
+          "plural": "Resorts",
+          "example": "Das Resort liegt direkt am Strand."
+        },
+        "uk": {
+          "text": "курорт",
+          "plural": "курорти",
+          "example": "Курорт розташований прямо на пляжі."
+        },
+        "en": {
+          "text": "resort",
+          "plural": "resorts",
+          "example": "The resort is right on the beach."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Auferstehung",
+          "article": "die",
+          "example": "An Ostern feiern Christen die Auferstehung Jesu."
+        },
+        "uk": {
+          "text": "воскресіння",
+          "example": "На Великдень християни святкують воскресіння Ісуса."
+        },
+        "en": {
+          "text": "resurrection",
+          "example": "At Easter, Christians celebrate the resurrection of Jesus."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Rückkehr",
+          "article": "die",
+          "example": "Nach ihrer Rückkehr berichtete sie von der Reise."
+        },
+        "uk": {
+          "text": "повернення",
+          "example": "Після повернення вона розповіла про подорож."
+        },
+        "en": {
+          "text": "return",
+          "example": "After her return, she told us about the trip."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Rückfahrkarte",
+          "article": "die",
+          "plural": "Rückfahrkarten",
+          "example": "Eine Rückfahrkarte ist oft günstiger."
+        },
+        "uk": {
+          "text": "зворотний квиток",
+          "plural": "зворотні квитки",
+          "example": "Зворотний квиток часто коштує дешевше."
+        },
+        "en": {
+          "text": "return ticket",
+          "plural": "return tickets",
+          "example": "A return ticket is often cheaper."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Straßenverkehr",
+          "article": "der",
+          "example": "Im morgendlichen Straßenverkehr gibt es oft Stau."
+        },
+        "uk": {
+          "text": "дорожній рух",
+          "example": "У ранковому дорожньому русі часто бувають затори."
+        },
+        "en": {
+          "text": "road traffic",
+          "example": "There are often traffic jams in morning road traffic."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Achterbahn",
+          "example": "Die neue Achterbahn ist wirklich sehr schnell.",
+          "article": "die",
+          "plural": "Achterbahnen"
+        },
+        "uk": {
+          "text": "американські гірки",
+          "example": "Ми каталися на американських гірках тричі поспіль."
+        },
+        "en": {
+          "text": "roller coaster",
+          "example": "Riding a roller coaster is exciting.",
+          "plural": "roller coasters"
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Streckennetz",
+          "article": "das",
+          "example": "Auf dem Streckennetz sind alle Linien eingezeichnet.",
+          "plural": "Streckennetze"
+        },
+        "uk": {
+          "text": "карта маршруту",
+          "example": "На карті маршруту позначені всі лінії.",
+          "plural": "карти маршруту"
+        },
+        "en": {
+          "text": "route map",
+          "example": "All lines are shown on the route map.",
+          "plural": "route maps"
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Läufer",
+          "article": "der",
+          "plural": "Läufer",
+          "example": "Der Läufer erreichte als Erster das Ziel."
+        },
+        "uk": {
+          "text": "бігун",
+          "plural": "бігуни",
+          "example": "Бігун першим дістався фінішу."
+        },
+        "en": {
+          "text": "runner",
+          "plural": "runners",
+          "example": "The runner reached the finish line first."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Sattel",
+          "article": "der",
+          "plural": "Sättel",
+          "example": "Der Sattel meines Fahrrads ist etwas zu hoch eingestellt.",
+          "notes": "Used for horses, bicycles, and motorcycles."
+        },
+        "uk": {
+          "text": "сідло",
+          "plural": "сідла",
+          "example": "Сідло мого велосипеда налаштоване трохи зависоко."
+        },
+        "en": {
+          "text": "saddle, seat",
+          "plural": "saddles, seats",
+          "example": "The saddle of my bicycle is set a bit too high."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Szene",
+          "article": "die",
+          "plural": "Szenen",
+          "example": "Die erste Szene des Films war sehr spannend."
+        },
+        "uk": {
+          "text": "сцена",
+          "plural": "сцени",
+          "example": "Перша сцена фільму була дуже напруженою."
+        },
+        "en": {
+          "text": "scene",
+          "plural": "scenes",
+          "example": "The first scene of the movie was very exciting."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Punktestand",
+          "article": "der",
+          "plural": "Punktestände",
+          "example": "Wie ist der aktuelle Punktestand im Spiel?",
+          "notes": "EN: score | Also 'die Punktzahl' or 'die Rechnung' ('рахунок')."
+        },
+        "uk": {
+          "text": "рахунок, кількість балів",
+          "plural": "рахунки",
+          "example": "Який поточний рахунок у грі?"
+        },
+        "en": {
+          "text": "score, points tally",
+          "plural": "scores",
+          "example": "What is the current score in the game?"
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Meeresküste",
+          "article": "die",
+          "example": "Wir verbringen unseren Urlaub an der Meeresküste."
+        },
+        "uk": {
+          "text": "узбережжя",
+          "example": "Ми проводимо відпустку на морському узбережжі."
+        },
+        "en": {
+          "text": "seaside",
+          "example": "We spend our vacation at the seaside."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Sitzplatzreservierung",
+          "article": "die",
+          "plural": "Sitzplatzreservierungen",
+          "example": "Im Fernzug empfiehlt sich eine Sitzplatzreservierung."
+        },
+        "uk": {
+          "text": "бронювання місця",
+          "example": "У поїзді далекого сполучення варто зробити бронювання місця."
+        },
+        "en": {
+          "text": "seat reservation",
+          "plural": "seat reservations",
+          "example": "A seat reservation is recommended on long trains."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Sicherheitsgurt",
+          "article": "der",
+          "example": "Bitte legen Sie Ihren Sicherheitsgurt an.",
+          "plural": "Sicherheitsgurte"
+        },
+        "uk": {
+          "text": "пасок безпеки",
+          "example": "Будь ласка, пристебніть пасок безпеки.",
+          "plural": "паски безпеки"
+        },
+        "en": {
+          "text": "seatbelt",
+          "example": "Please fasten your seatbelt.",
+          "plural": "seatbelts"
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Serie / Reihe",
+          "article": "die",
+          "plural": "Serien",
+          "example": "Diese Serie hat drei Staffeln.",
+          "notes": "Singular and plural are identical in English ('series')."
+        },
+        "uk": {
+          "text": "серія / серіал",
+          "example": "Цей серіал має три сезони."
+        },
+        "en": {
+          "text": "series",
+          "example": "This series has three seasons."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Schattierung",
+          "article": "die",
+          "plural": "Schattierungen",
+          "example": "Das Kleid gibt es in verschiedenen blauen Schattierungen."
+        },
+        "uk": {
+          "text": "відтінок / градація кольору",
+          "plural": "відтінки",
+          "example": "Сукня доступна в різних відтінках синього."
+        },
+        "en": {
+          "text": "shade / nuance",
+          "plural": "shades / nuances",
+          "example": "The dress is available in various shades of blue."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Schiff",
+          "article": "das",
+          "plural": "Schiffe",
+          "example": "Das große Schiff fährt in den Hafen ein."
+        },
+        "uk": {
+          "text": "корабель",
+          "plural": "кораблі",
+          "example": "Великий корабель заходить у порт."
+        },
+        "en": {
+          "text": "ship",
+          "plural": "ships",
+          "example": "The large ship is entering the harbor."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "Show",
+          "article": "die",
+          "plural": "Shows",
+          "example": "Die neue Show im Fernsehen beginnt um acht.",
+          "notes": "Also verb 'zeigen' (показувати)."
+        },
+        "uk": {
+          "text": "шоу / показувати",
+          "plural": "шоу",
+          "example": "Нове шоу на телебаченні починається о восьмій."
+        },
+        "en": {
+          "text": "show",
+          "plural": "shows",
+          "example": "The new show on television starts at eight."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Shuttle",
+          "article": "der",
+          "plural": "Shuttles",
+          "example": "Der Shuttle fährt direkt zum Flughafen.",
+          "notes": "Also Pendelbus."
+        },
+        "uk": {
+          "text": "шатл",
+          "plural": "шатли",
+          "example": "Шатл прямує безпосередньо до аеропорту."
+        },
+        "en": {
+          "text": "shuttle",
+          "plural": "shuttles",
+          "example": "The shuttle goes directly to the airport."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Bürgersteig",
+          "article": "der",
+          "plural": "Bürgersteige",
+          "example": "Fahrräder dürfen auf diesem schmalen Bürgersteig nicht fahren.",
+          "notes": "EN: pavement | EN: sidewalk"
+        },
+        "uk": {
+          "text": "тротуар",
+          "plural": "тротуари",
+          "example": "Велосипедам заборонено їздити цим вузьким тротуаром."
+        },
+        "en": {
+          "text": "sidewalk, pavement",
+          "plural": "sidewalks",
+          "example": "Bicycles are not allowed to ride on this narrow sidewalk."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Besichtigung",
+          "article": "die",
+          "plural": "Besichtigungen",
+          "example": "Am Nachmittag planen wir eine kurze Besichtigung."
+        },
+        "uk": {
+          "text": "огляд визначних пам’яток",
+          "example": "У другій половині дня ми плануємо короткий огляд визначних пам’яток."
+        },
+        "en": {
+          "text": "sightseeing",
+          "example": "In the afternoon we are planning some sightseeing."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Singen / Gesang",
+          "article": "das",
+          "example": "Ihr Gesang klingt wunderschön.",
+          "notes": "From input 'singing (sing / sings)' (gerund/noun)."
+        },
+        "uk": {
+          "text": "спів",
+          "example": "Її спів звучить чудово."
+        },
+        "en": {
+          "text": "singing",
+          "example": "Her singing sounds wonderful."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "Einzelfahrschein",
+          "article": "der",
+          "plural": "Einzelfahrscheine",
+          "example": "Ich hätte gern einen Einzelfahrschein für Zone A."
+        },
+        "uk": {
+          "text": "разовий квиток",
+          "plural": "разові квитки",
+          "example": "Я хотів би купити разовий квиток."
+        },
+        "en": {
+          "text": "single ticket",
+          "plural": "single tickets",
+          "example": "I would like a single ticket for zone A."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Skateboard",
+          "article": "das",
+          "plural": "Skateboards",
+          "example": "Er fährt jeden Nachmittag mit seinem Skateboard."
+        },
+        "uk": {
+          "text": "скейтборд",
+          "plural": "скейтборди",
+          "example": "Він катається на своєму скейтборді щодня після обіду."
+        },
+        "en": {
+          "text": "skateboard",
+          "plural": "skateboards",
+          "example": "He rides his skateboard every afternoon."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "Skateboardfahren",
+          "article": "das",
+          "example": "Skateboardfahren macht ihm großen Spaß."
+        },
+        "uk": {
+          "text": "скейтбординг",
+          "example": "Скейтбординг приносить йому велике задоволення."
+        },
+        "en": {
+          "text": "skateboarding",
+          "example": "Skateboarding is a lot of fun for him."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "Schlittschuhlaufen",
+          "article": "das",
+          "example": "Im Winter gehen wir oft zum Schlittschuhlaufen."
+        },
+        "uk": {
+          "text": "катання на ковзанах",
+          "example": "Узимку ми часто ходимо на катання на ковзанах."
+        },
+        "en": {
+          "text": "skating",
+          "example": "In winter we often go ice skating."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Schlitten",
+          "article": "der",
+          "plural": "Schlitten",
+          "example": "Die Kinder fahren mit dem Schlitten den Hügel hinab."
+        },
+        "uk": {
+          "text": "санки",
+          "example": "Діти катаються на санках з пагорба."
+        },
+        "en": {
+          "text": "sled",
+          "plural": "sleds",
+          "example": "The children ride the sled down the hill."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "Snowboard",
+          "article": "das",
+          "plural": "Snowboards",
+          "example": "Er hat ein neues Snowboard gekauft."
+        },
+        "uk": {
+          "text": "сноуборд",
+          "plural": "сноуборди",
+          "example": "Він купив новий сноуборд."
+        },
+        "en": {
+          "text": "snowboard",
+          "plural": "snowboards",
+          "example": "He bought a new snowboard."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "Schneemann",
+          "article": "der",
+          "plural": "Schneemänner",
+          "example": "Die Kinder bauen im Garten einen großen Schneemann."
+        },
+        "uk": {
+          "text": "сніговик",
+          "plural": "сніговики",
+          "example": "Діти ліплять у саду великого сніговика."
+        },
+        "en": {
+          "text": "snowman",
+          "plural": "snowmen",
+          "example": "The children are building a big snowman in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "Lied",
+          "article": "das",
+          "plural": "Lieder",
+          "example": "Dieses Lied ist sehr bekannt."
+        },
+        "uk": {
+          "text": "пісня",
+          "plural": "пісні",
+          "example": "Ця пісня дуже відома."
+        },
+        "en": {
+          "text": "song",
+          "plural": "songs",
+          "example": "This song is very well known."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "Götterfunken",
+          "article": "der",
+          "example": "„Freude, schöner Götterfunken“ stammt aus Beethovens Neunter Symphonie."
+        },
+        "uk": {
+          "text": "іскра богів",
+          "example": "«Радість, прекрасна іскра богів» походить із Дев'ятої симфонії Бетховена."
+        },
+        "en": {
+          "text": "spark of the gods",
+          "example": "'Joy, beautiful spark of the gods' comes from Beethoven's Ninth Symphony."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "Sparring",
+          "article": "das",
+          "plural": "Sparrings",
+          "example": "Heute steht im Boxclub ein intensives Sparring auf dem Plan."
+        },
+        "uk": {
+          "text": "спаринг",
+          "plural": "спаринги",
+          "example": "Сьогодні в боксерському клубі заплановано інтенсивний спаринг."
+        },
+        "en": {
+          "text": "sparring",
+          "example": "An intense sparring session is scheduled at the boxing club today."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "Zuschauer",
+          "article": "der",
+          "plural": "Zuschauer",
+          "example": "Viele Zuschauer verfolgten das Spiel im Stadion.",
+          "notes": "EN: onlooker | EN: viewer | In software also 'Betrachter' (переглядач)."
+        },
+        "uk": {
+          "text": "глядач",
+          "plural": "глядачі",
+          "example": "Багато глядачів стежили за грою на стадіоні."
+        },
+        "en": {
+          "text": "spectator, viewer",
+          "plural": "spectators",
+          "example": "Many spectators watched the game in the stadium."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "Rennstrecke, Schnellstraße",
+          "article": "die",
+          "plural": "Rennstrecken",
+          "example": "Am Sonntag findet ein Rennen auf der Rennstrecke statt."
+        },
+        "uk": {
+          "text": "автотрек",
+          "plural": "автотреки",
+          "example": "У неділю на автотреку відбудуться перегони."
+        },
+        "en": {
+          "text": "speedway",
+          "plural": "speedways",
+          "example": "On Sunday there will be a race at the speedway."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "Zauberspruch",
+          "article": "der",
+          "plural": "Zaubersprüche",
+          "example": "Der Magier sprach einen mächtigen Zauberspruch.",
+          "notes": "Also used as a verb: 'to spell' (buchstabieren)."
+        },
+        "uk": {
+          "text": "заклинання",
+          "plural": "заклинання",
+          "example": "Чарівник промовив могутнє заклинання."
+        },
+        "en": {
+          "text": "spell",
+          "plural": "spells",
+          "example": "The wizard cast a powerful spell."
+        }
+      }
+    }
+  ]
+}

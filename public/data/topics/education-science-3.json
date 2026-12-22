@@ -1,0 +1,2128 @@
+{
+  "schemaVersion": 1,
+  "id": "education-science-3",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Statistik / Kennzahl",
+          "article": "die",
+          "plural": "Statistiken",
+          "example": "Diese Kennzahl zeigt unseren Lernfortschritt."
+        },
+        "uk": {
+          "text": "статистика / статистичний показник",
+          "plural": "статистики",
+          "example": "Статистика відвідувань зросла на двадцять відсотків."
+        },
+        "en": {
+          "text": "statistic",
+          "plural": "statistics",
+          "example": "Every statistic is updated in real time."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Statistik",
+          "article": "die",
+          "plural": "Statistiken",
+          "example": "Die aktuelle Statistik zeigt einen klaren Trend."
+        },
+        "uk": {
+          "text": "статистика",
+          "example": "Актуальна статистика показує чіткий тренд."
+        },
+        "en": {
+          "text": "statistics",
+          "example": "The latest statistics show a clear trend."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Student",
+          "article": "der",
+          "plural": "Studenten",
+          "example": "Der Student bereitet sich auf die Prüfung vor.",
+          "notes": "Feminine: 'die Studentin'. Variants also list 'учень / студент'."
+        },
+        "uk": {
+          "text": "студент / учень",
+          "plural": "студенти",
+          "example": "Студент готується до іспиту."
+        },
+        "en": {
+          "text": "student",
+          "plural": "students",
+          "example": "The student is preparing for the exam."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Studium",
+          "article": "das",
+          "plural": "Studien",
+          "example": "Sein Studium dauert drei Jahre.",
+          "notes": "Normalized from plural input 'studies (study)'. | Also verb 'studieren' / 'lernen' (вивчати)."
+        },
+        "uk": {
+          "text": "навчання",
+          "example": "Його навчання триває три роки."
+        },
+        "en": {
+          "text": "study",
+          "plural": "studies",
+          "example": "His studies take three years."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Lernpause",
+          "example": "Nach einer Stunde machen wir eine kurze Lernpause.",
+          "article": "die",
+          "plural": "Lernpausen"
+        },
+        "uk": {
+          "text": "перерва в навчанні",
+          "example": "Після години занять ми робимо коротку перерву в навчанні.",
+          "plural": "перерви в навчанні"
+        },
+        "en": {
+          "text": "study break",
+          "example": "After an hour, we take a short study break.",
+          "plural": "study breaks"
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Lernleitfaden",
+          "example": "Der Lernleitfaden fasst alle wichtigen Formeln zusammen.",
+          "article": "der",
+          "plural": "Lernleitfäden"
+        },
+        "uk": {
+          "text": "посібник для навчання",
+          "example": "Посібник для навчання узагальнює всі важливі формули.",
+          "plural": "посібники для навчання"
+        },
+        "en": {
+          "text": "study guide",
+          "example": "The study guide summarizes all key formulas.",
+          "plural": "study guides"
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Lernstoff",
+          "article": "der",
+          "example": "Vor der Prüfung müssen wir den ganzen Lernstoff wiederholen."
+        },
+        "uk": {
+          "text": "навчальний матеріал",
+          "example": "Перед іспитом ми повинні повторити весь навчальний матеріал."
+        },
+        "en": {
+          "text": "study material, curriculum",
+          "example": "Before the exam, we have to review all the study material."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Fach / Thema",
+          "article": "das",
+          "plural": "Fächer",
+          "example": "Physik ist ein schwieriges Fach."
+        },
+        "uk": {
+          "text": "предмет / тема",
+          "plural": "предмети",
+          "example": "Фізика — складний предмет."
+        },
+        "en": {
+          "text": "subject",
+          "plural": "subjects",
+          "example": "Physics is a difficult subject."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Substanz / Stoff",
+          "article": "die",
+          "plural": "Substanzen",
+          "example": "Diese chemische Substanz ist völlig harmlos."
+        },
+        "uk": {
+          "text": "речовина",
+          "plural": "речовини",
+          "example": "Ця хімічна речовина є абсолютно безпечною."
+        },
+        "en": {
+          "text": "substance",
+          "plural": "substances",
+          "example": "This chemical substance is completely harmless."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Summe",
+          "article": "die",
+          "plural": "Summen",
+          "example": "Die Summe aller Zahlen ergibt hundert."
+        },
+        "uk": {
+          "text": "сума",
+          "plural": "суми",
+          "example": "Обчисліть суму всіх елементів масиву."
+        },
+        "en": {
+          "text": "sum",
+          "plural": "sums",
+          "example": "The sum of 4 and 6 is 10."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Lehrplanthema",
+          "example": "Heute behandeln wir das letzte Lehrplanthema.",
+          "article": "das",
+          "plural": "Lehrplanthemen"
+        },
+        "uk": {
+          "text": "тема курсу",
+          "example": "Сьогодні ми розглядаємо останню тему курсу.",
+          "plural": "теми курсу"
+        },
+        "en": {
+          "text": "syllabus topic",
+          "example": "Today we cover the final syllabus topic.",
+          "plural": "syllabus topics"
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Aufgabenstellung",
+          "article": "die",
+          "plural": "Aufgabenstellungen",
+          "example": "Bitte lesen Sie die Aufgabenstellung genau durch."
+        },
+        "uk": {
+          "text": "постановка завдання",
+          "plural": "постановки завдань",
+          "example": "Будь ласка, уважно прочитайте постановку завдання."
+        },
+        "en": {
+          "text": "task description, problem statement",
+          "plural": "task descriptions",
+          "example": "Please read the task description carefully."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Aufgabensatz",
+          "article": "der",
+          "plural": "Aufgabensätze",
+          "example": "Jeder Prüfling erhält einen vollständigen Aufgabensatz."
+        },
+        "uk": {
+          "text": "комплект завдань, набір завдань",
+          "plural": "комплекти завдань",
+          "example": "Кожен учасник іспиту отримує повний комплект завдань."
+        },
+        "en": {
+          "text": "task set, set of exercises",
+          "plural": "task sets",
+          "example": "Each examinee receives a complete set of exercises."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Lehrer",
+          "article": "der",
+          "plural": "Lehrer",
+          "example": "Unser Lehrer erklärt komplexe Themen sehr verständlich."
+        },
+        "uk": {
+          "text": "вчитель",
+          "plural": "вчителі",
+          "example": "Наш вчитель пояснює складні теми дуже зрозуміло."
+        },
+        "en": {
+          "text": "teacher",
+          "plural": "teachers",
+          "example": "Our teacher explains complex topics very clearly."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Unterrichten",
+          "article": "das",
+          "example": "Das Unterrichten macht ihr jeden Tag große Freude."
+        },
+        "uk": {
+          "text": "викладання",
+          "example": "Викладання приносить їй велику радість щодня."
+        },
+        "en": {
+          "text": "teaching",
+          "example": "Teaching brings her great joy every day."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Lehrmittel",
+          "article": "das",
+          "plural": "die Lehrmittel",
+          "example": "Die Schule stellt alle Lehrmittel kostenlos bereit."
+        },
+        "uk": {
+          "text": "навчальний засіб",
+          "plural": "навчальні засоби",
+          "example": "Школа безкоштовно надає всі навчальні засоби."
+        },
+        "en": {
+          "text": "teaching aid, learning material",
+          "plural": "teaching aids",
+          "example": "The school provides all teaching materials free of charge."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Fachbegriff",
+          "article": "der",
+          "plural": "Fachbegriffe",
+          "example": "Dieser Fachbegriff wird im Glossar erklärt.",
+          "notes": "Removed leading article 'der'."
+        },
+        "uk": {
+          "text": "спеціальний термін, фаховий термін",
+          "plural": "спеціальні терміни",
+          "example": "Цей спеціальний термін пояснюється в глосарії."
+        },
+        "en": {
+          "text": "technical term",
+          "plural": "technical terms",
+          "example": "This technical term is explained in the glossary."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Teleskop",
+          "article": "das",
+          "plural": "Teleskope",
+          "example": "Durch das Teleskop sieht man viele Sterne."
+        },
+        "uk": {
+          "text": "телескоп",
+          "plural": "телескопи",
+          "example": "Крізь телескоп видно багато зірок."
+        },
+        "en": {
+          "text": "telescope",
+          "plural": "telescopes",
+          "example": "Through the telescope you can see many stars."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Lehrbuch",
+          "article": "das",
+          "plural": "Lehrbücher",
+          "example": "Das neue Lehrbuch erklärt die Grammatik gut."
+        },
+        "uk": {
+          "text": "підручник",
+          "plural": "підручники",
+          "example": "Новий підручник добре пояснює граматику."
+        },
+        "en": {
+          "text": "textbook",
+          "plural": "textbooks",
+          "example": "The new textbook explains grammar well."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Theorem / Lehrsatz",
+          "article": "das",
+          "plural": "Theoreme",
+          "example": "Der Satz des Pythagoras ist ein bekanntes Theorem."
+        },
+        "uk": {
+          "text": "теорема",
+          "plural": "теореми",
+          "example": "Студенти довели нову теорему на семінарі."
+        },
+        "en": {
+          "text": "theorem",
+          "plural": "theorems",
+          "example": "The theorem was proved in three steps."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Theorie",
+          "article": "die",
+          "plural": "Theorien",
+          "example": "In der Theorie klingt der Plan sehr einfach."
+        },
+        "uk": {
+          "text": "теорія",
+          "plural": "теорії",
+          "example": "У теорії цей план звучить дуже просто."
+        },
+        "en": {
+          "text": "theory",
+          "plural": "theories",
+          "example": "In theory, the plan sounds very simple."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Themenwiederholung",
+          "example": "Vor dem Test machen wir eine kurze Themenwiederholung.",
+          "article": "die",
+          "plural": "Themenwiederholungen"
+        },
+        "uk": {
+          "text": "повторення теми",
+          "example": "Перед тестом ми робимо коротке повторення теми."
+        },
+        "en": {
+          "text": "topic review",
+          "example": "Before the test we do a quick topic review.",
+          "plural": "topic reviews"
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Drehmoment",
+          "article": "das",
+          "plural": "Drehmomente",
+          "example": "Der Elektromotor liefert schon beim Start ein hohes Drehmoment."
+        },
+        "uk": {
+          "text": "обертальний момент",
+          "plural": "обертальні моменти",
+          "example": "Електродвигун забезпечує високий обертальний момент уже на старті."
+        },
+        "en": {
+          "text": "torque",
+          "plural": "torques",
+          "example": "The electric motor delivers high torque right from the start."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Schulung",
+          "article": "die",
+          "plural": "die Schulungen",
+          "example": "Alle neuen Mitarbeiter erhalten eine Schulung zur Sicherheit."
+        },
+        "uk": {
+          "text": "навчання, тренінг",
+          "plural": "навчання, тренінги",
+          "example": "Усі нові працівники проходять тренінг з безпеки."
+        },
+        "en": {
+          "text": "training, course",
+          "plural": "trainings",
+          "example": "All new employees receive safety training."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Training",
+          "example": "Das tägliche Training verbessert die Ausdauer.",
+          "article": "das",
+          "plural": "Trainings",
+          "notes": "Also 'die Schulung'."
+        },
+        "uk": {
+          "text": "тренування, навчання",
+          "example": "Сьогоднішнє тренування тривало півтори години.",
+          "plural": "тренування"
+        },
+        "en": {
+          "text": "training",
+          "example": "All new employees complete safety training.",
+          "plural": "trainings"
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Trainingseinheit",
+          "example": "Die morgige Trainingseinheit dauert 90 Minuten.",
+          "article": "die",
+          "plural": "Trainingseinheiten"
+        },
+        "uk": {
+          "text": "тренувальна сесія",
+          "example": "Завтрашня тренувальна сесія триває 90 хвилин.",
+          "plural": "тренувальні сесії"
+        },
+        "en": {
+          "text": "training session",
+          "example": "Tomorrow's training session lasts 90 minutes.",
+          "plural": "training sessions"
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Trainingsplan",
+          "example": "Der Trainingsplan strukturiert den Ablauf des Workshops.",
+          "article": "der",
+          "plural": "Trainingspläne"
+        },
+        "uk": {
+          "text": "план тренінгу",
+          "example": "План тренінгу структурує хід воркшопу.",
+          "plural": "плани тренінгів"
+        },
+        "en": {
+          "text": "training session plan",
+          "example": "The training session plan structures the workshop flow.",
+          "plural": "training session plans"
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Nachhilfelehrer",
+          "article": "der",
+          "plural": "Nachhilfelehrer",
+          "example": "Mein Nachhilfelehrer hilft mir vor der Prüfung."
+        },
+        "uk": {
+          "text": "репетитор",
+          "plural": "репетитори",
+          "example": "Мій репетитор допомагає мені перед іспитом."
+        },
+        "en": {
+          "text": "tutor",
+          "plural": "tutors",
+          "example": "My tutor helps me before the exam."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Universität",
+          "article": "die",
+          "plural": "Universitäten",
+          "example": "Sie studiert Informatik an der Universität."
+        },
+        "uk": {
+          "text": "університет",
+          "plural": "університети",
+          "example": "Вона вивчає інформатику в університеті."
+        },
+        "en": {
+          "text": "university",
+          "plural": "universities",
+          "example": "She studies computer science at the university."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Vektor",
+          "article": "der",
+          "plural": "Vektoren",
+          "example": "Ein Vektor hat eine Richtung und eine Länge."
+        },
+        "uk": {
+          "text": "вектор",
+          "plural": "вектори",
+          "example": "SVG використовує векторну графіку."
+        },
+        "en": {
+          "text": "vector",
+          "plural": "vectors",
+          "example": "Each icon is exported as a vector graphic."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Wortschatz",
+          "article": "der",
+          "plural": "Wortschätze",
+          "example": "Lesen erweitert den Wortschatz."
+        },
+        "uk": {
+          "text": "словниковий запас",
+          "example": "Читання розширює словниковий запас."
+        },
+        "en": {
+          "text": "vocabulary",
+          "plural": "vocabularies",
+          "example": "Reading expands your vocabulary."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Ausbildungszeugnis",
+          "article": "das",
+          "plural": "die Ausbildungszeugnisse",
+          "example": "Nach dem Abschluss erhielt sie ihr Ausbildungszeugnis."
+        },
+        "uk": {
+          "text": "свідоцтво про професійну освіту",
+          "plural": "свідоцтва про освіту",
+          "example": "Після завершення навчання вона отримала свідоцтво."
+        },
+        "en": {
+          "text": "vocational training certificate",
+          "plural": "vocational training certificates",
+          "example": "After finishing, she received her vocational training certificate."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Spannungsteiler",
+          "article": "der",
+          "plural": "Spannungsteiler",
+          "example": "Ein Spannungsteiler reduziert die Eingangsspannung mit zwei Widerständen."
+        },
+        "uk": {
+          "text": "подільник напруги",
+          "plural": "подільники напруги",
+          "example": "Подільник напруги зменшує вхідну напругу за допомогою двох резисторів."
+        },
+        "en": {
+          "text": "voltage divider",
+          "plural": "voltage dividers",
+          "example": "A voltage divider reduces the input voltage using two resistors."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Webinar",
+          "article": "das",
+          "plural": "Webinare",
+          "example": "Am Donnerstag nehme ich an einem Webinar teil."
+        },
+        "uk": {
+          "text": "вебінар",
+          "plural": "вебінари",
+          "example": "У четвер я беру участь у вебінарі."
+        },
+        "en": {
+          "text": "webinar",
+          "plural": "webinars",
+          "example": "On Thursday I am attending a webinar."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Workshop",
+          "article": "der",
+          "plural": "Workshops",
+          "example": "Am Freitag findet ein TypeScript-Workshop statt."
+        },
+        "uk": {
+          "text": "семінар / майстер-клас",
+          "plural": "майстер-класи",
+          "example": "Ми провели практичний майстер-клас для новачків."
+        },
+        "en": {
+          "text": "workshop",
+          "plural": "workshops",
+          "example": "Everyone learned a lot at the design workshop."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Workshop-Einheit",
+          "example": "Die erste Workshop-Einheit beginnt um neun Uhr.",
+          "article": "die",
+          "plural": "Workshop-Einheiten"
+        },
+        "uk": {
+          "text": "сесія воркшопу",
+          "example": "Перша сесія воркшопу починається о дев’ятій ранку.",
+          "plural": "сесії воркшопу"
+        },
+        "en": {
+          "text": "workshop session",
+          "example": "The first workshop session starts at nine o'clock.",
+          "plural": "workshop sessions"
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "fortgeschritten",
+          "example": "Dieser Kurs richtet sich an fortgeschrittene Lerner."
+        },
+        "uk": {
+          "text": "просунутий",
+          "example": "Цей курс розрахований на просунутих учнів."
+        },
+        "en": {
+          "text": "advanced",
+          "example": "This course is aimed at advanced learners."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "coachen",
+          "example": "Sie coacht junge Führungskräfte im Projekt.",
+          "notes": "From input 'coach / coaches'."
+        },
+        "uk": {
+          "text": "наставляти",
+          "example": "Вона наставляє молодих керівників у проєкті."
+        },
+        "en": {
+          "text": "coach",
+          "example": "She coaches young leaders on the project."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "bilden, erziehen",
+          "example": "Schulen sollen junge Menschen gut bilden."
+        },
+        "uk": {
+          "text": "навчати",
+          "example": "Школи повинні добре навчати молодь."
+        },
+        "en": {
+          "text": "educate",
+          "example": "Schools should educate young people well."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "sich einschreiben",
+          "example": "Er schreibt sich für den Online-Kurs ein.",
+          "notes": "From input 'enroll / enrolls'; reflexive verb in German."
+        },
+        "uk": {
+          "text": "записуватися",
+          "example": "Він записується на онлайн-курс."
+        },
+        "en": {
+          "text": "enroll",
+          "example": "He enrolls in the online course."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "untersuchen / prüfen",
+          "example": "Der Arzt untersucht den Patienten.",
+          "notes": "From input 'examine (examine / examines)'."
+        },
+        "uk": {
+          "text": "досліджувати / оглядати",
+          "example": "Лікар оглядає пацієнта."
+        },
+        "en": {
+          "text": "examine",
+          "example": "The doctor examines the patient."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "multiplizieren",
+          "example": "In dieser Aufgabe müssen wir drei mit fünf multiplizieren."
+        },
+        "uk": {
+          "text": "множити",
+          "example": "У цьому завданні нам треба помножити три на п’ять."
+        },
+        "en": {
+          "text": "multiply",
+          "example": "In this task we have to multiply three by five."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "üben",
+          "example": "Wir üben jeden Tag neue Vokabeln.",
+          "notes": "From input 'practice / practices' (infinitive / 3rd person singular)."
+        },
+        "uk": {
+          "text": "практикувати",
+          "example": "Ми практикуємо нові слова щодня."
+        },
+        "en": {
+          "text": "practice",
+          "example": "We practice new vocabulary every day."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "forschen",
+          "example": "Das Team forscht zu neuen Lernmethoden.",
+          "notes": "From input 'research / researches'."
+        },
+        "uk": {
+          "text": "досліджувати",
+          "example": "Команда досліджує нові методи навчання."
+        },
+        "en": {
+          "text": "research",
+          "example": "The team researches new learning methods."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "wiederholen / nachholen",
+          "example": "Wer die Prüfung nicht besteht, muss sie wiederholen."
+        },
+        "uk": {
+          "text": "перездавати",
+          "example": "Хто не складе іспит, мусить його перездавати."
+        },
+        "en": {
+          "text": "retake",
+          "example": "Anyone who fails the exam has to retake it."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "subtrahieren",
+          "example": "Wenn man zwei von zehn subtrahiert, erhält man acht."
+        },
+        "uk": {
+          "text": "віднімати",
+          "example": "Якщо відняти два від десяти, отримаємо вісім."
+        },
+        "en": {
+          "text": "subtract",
+          "example": "If you subtract two from ten, you get eight."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "unterrichten / lehren",
+          "example": "Sie unterrichtet Englisch an einer Schule.",
+          "notes": "From input 'teach (teach / teaches)'. | Also: unterrichten / beibringen"
+        },
+        "uk": {
+          "text": "навчати / викладати",
+          "example": "Вона викладає англійську в школі."
+        },
+        "en": {
+          "text": "teach",
+          "example": "She teaches English at a school."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "schulen",
+          "example": "Wir schulen alle neuen Mitarbeiter im Umgang mit der Software.",
+          "notes": "Also ausbilden (to train) or der Zug (noun: train)."
+        },
+        "uk": {
+          "text": "навчати",
+          "example": "Ми навчаємо нових працівників користуватися системою."
+        },
+        "en": {
+          "text": "train",
+          "example": "We train all new employees on the software."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "unbewiesen",
+          "example": "Diese Theorie bleibt bisher unbewiesen."
+        },
+        "uk": {
+          "text": "недоведений",
+          "example": "Ця теорія досі залишається недоведеною."
+        },
+        "en": {
+          "text": "unproven",
+          "example": "This theory remains unproven so far."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "akademisch",
+          "example": "Sie verfolgt eine akademische Laufbahn an der Universität."
+        },
+        "uk": {
+          "text": "академічний",
+          "example": "Вона будує академічну кар’єру в університеті."
+        },
+        "en": {
+          "text": "academic",
+          "example": "She is pursuing an academic career at the university."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "angewandt",
+          "example": "Sie forscht im Bereich der angewandten Mathematik."
+        },
+        "uk": {
+          "text": "застосований",
+          "example": "Вона досліджує сферу прикладної математики."
+        },
+        "en": {
+          "text": "applied",
+          "example": "She conducts research in applied mathematics."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "ballistisch",
+          "example": "Die ballistische Flugbahn wurde berechnet."
+        },
+        "uk": {
+          "text": "балістичний",
+          "example": "Було розраховано балістичну траєкторію."
+        },
+        "en": {
+          "text": "ballistic",
+          "example": "The ballistic trajectory was calculated."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "chemisch",
+          "example": "Wasser entsteht durch eine chemische Reaktion.",
+          "notes": "EN: chemically"
+        },
+        "uk": {
+          "text": "хімічний",
+          "example": "Вода утворюється внаслідок хімічної реакції."
+        },
+        "en": {
+          "text": "chemical",
+          "example": "Water is formed by a chemical reaction."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "dezimal",
+          "example": "Das metrische System ist dezimal aufgebaut."
+        },
+        "uk": {
+          "text": "десятковий",
+          "example": "Метрична система побудована за десятковим принципом."
+        },
+        "en": {
+          "text": "decimal",
+          "example": "The metric system is structured on a decimal basis."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "gebildet",
+          "example": "Sie ist eine sehr gebildete und belesene Frau."
+        },
+        "uk": {
+          "text": "освічений",
+          "example": "Вона дуже освічена й начитана жінка."
+        },
+        "en": {
+          "text": "educated",
+          "example": "She is a very educated and well-read woman."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "pädagogisch, Bildungs-",
+          "example": "Das ist ein sehr nützliches Bildungsprogramm."
+        },
+        "uk": {
+          "text": "освітній",
+          "example": "Це дуже корисна освітня програма."
+        },
+        "en": {
+          "text": "educational",
+          "example": "This is a very useful educational program."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "elementar / Grund-",
+          "example": "Das sind elementare Regeln der Grammatik."
+        },
+        "uk": {
+          "text": "елементарний",
+          "example": "Це елементарні правила граматики."
+        },
+        "en": {
+          "text": "elementary",
+          "example": "These are elementary rules of grammar."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "ist gleich",
+          "example": "Zwei mal drei ist gleich sechs."
+        },
+        "uk": {
+          "text": "дорівнює",
+          "example": "Два помножити на три дорівнює шість."
+        },
+        "en": {
+          "text": "equals",
+          "example": "Two times five equals ten."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "flüssig",
+          "example": "Wasser ist bei Zimmertemperatur flüssig.",
+          "notes": "Also noun 'die Flüssigkeit' (fluid)."
+        },
+        "uk": {
+          "text": "текучий",
+          "example": "Вода є текучою за кімнатної температури."
+        },
+        "en": {
+          "text": "fluid",
+          "example": "Water is fluid at room temperature."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "genetisch",
+          "example": "Manche Merkmale sind genetisch bedingt."
+        },
+        "uk": {
+          "text": "генетично",
+          "example": "Деякі риси зумовлені генетично."
+        },
+        "en": {
+          "text": "genetically",
+          "example": "Some traits are genetically determined."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "GoIT",
+          "example": "Er lernt Programmieren bei GoIT.",
+          "notes": "Proper noun (IT education platform)."
+        },
+        "uk": {
+          "text": "GoIT",
+          "example": "Він проходить курс у GoIT."
+        },
+        "en": {
+          "text": "GoIT",
+          "example": "She completed a bootcamp at GoIT."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "grammatikalisch",
+          "example": "Dieser Satz ist grammatikalisch völlig korrekt."
+        },
+        "uk": {
+          "text": "граматично",
+          "example": "Це речення граматично цілком правильне."
+        },
+        "en": {
+          "text": "grammatically",
+          "example": "This sentence is grammatically completely correct."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "praxisorientiert",
+          "example": "Der Workshop bietet praxisorientiertes Training."
+        },
+        "uk": {
+          "text": "практичний",
+          "example": "Воркшоп пропонує практичне навчання."
+        },
+        "en": {
+          "text": "hands-on",
+          "example": "The workshop offers hands-on training."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "sachkundig, kenntnisreich",
+          "example": "Unser Lehrer ist auf diesem Gebiet sehr sachkundig."
+        },
+        "uk": {
+          "text": "обізнаний",
+          "example": "Наш викладач дуже обізнаний у цій галузі."
+        },
+        "en": {
+          "text": "knowledgeable",
+          "example": "Our teacher is very knowledgeable in this field."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "linear",
+          "example": "Die Kosten zeigen ein lineares Wachstum."
+        },
+        "uk": {
+          "text": "лінійний",
+          "example": "Витрати демонструють лінійне зростання."
+        },
+        "en": {
+          "text": "linear",
+          "example": "Costs show linear growth."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "lesekundig / gebildet",
+          "example": "Fast alle Erwachsenen dort sind lesekundig."
+        },
+        "uk": {
+          "text": "грамотний",
+          "example": "Майже всі дорослі там грамотні."
+        },
+        "en": {
+          "text": "literate",
+          "example": "Almost all adults there are literate."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "mikrobiell",
+          "example": "Mikrobielle Kulturen werden im Labor untersucht."
+        },
+        "uk": {
+          "text": "мікробний",
+          "example": "Мікробні культури досліджують у лабораторії."
+        },
+        "en": {
+          "text": "microbial",
+          "example": "Microbial cultures are studied in the lab."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "minus",
+          "example": "Zehn minus vier ist sechs."
+        },
+        "uk": {
+          "text": "мінус",
+          "example": "Десять мінус два дорівнює вісім."
+        },
+        "en": {
+          "text": "minus",
+          "example": "Ten minus three is seven."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "mehrdimensional",
+          "example": "Die Analyse verwendet ein mehrdimensionales Datenmodell."
+        },
+        "uk": {
+          "text": "багатовимірний",
+          "example": "Аналіз використовує багатовимірну модель даних."
+        },
+        "en": {
+          "text": "multidimensional",
+          "example": "The analysis uses a multidimensional data model."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "nichtdeterministisch",
+          "example": "Ein nichtdeterministisches Verhalten erschwert das Debugging."
+        },
+        "uk": {
+          "text": "недетермінований",
+          "example": "Недетермінована поведінка ускладнює пошук помилок."
+        },
+        "en": {
+          "text": "non-deterministic",
+          "example": "Non-deterministic behavior makes debugging harder."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "nuklear",
+          "example": "Nukleare Energie ist politisch sehr umstritten."
+        },
+        "uk": {
+          "text": "ядерний",
+          "example": "Ядерна енергія викликає багато політичних суперечок."
+        },
+        "en": {
+          "text": "nuclear",
+          "example": "Nuclear energy is politically very controversial."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "ungerade / seltsam",
+          "example": "Drei und fünf sind ungerade Zahlen."
+        },
+        "uk": {
+          "text": "непарний",
+          "example": "Сім — це непарне число."
+        },
+        "en": {
+          "text": "odd",
+          "example": "Filter out all odd numbers from the list."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "philosophisch",
+          "example": "Wir führten ein langes philosophisches Gespräch."
+        },
+        "uk": {
+          "text": "філософський",
+          "example": "Ми вели довгу філософську розмову."
+        },
+        "en": {
+          "text": "philosophical",
+          "example": "We had a long philosophical discussion."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "plus",
+          "example": "Zwei plus drei ist fünf."
+        },
+        "uk": {
+          "text": "плюс",
+          "example": "П'ять плюс три дорівнює вісім."
+        },
+        "en": {
+          "text": "plus",
+          "example": "Three plus four equals seven."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "wissenschaftlich",
+          "example": "Das ist eine wissenschaftliche Methode."
+        },
+        "uk": {
+          "text": "науковий",
+          "example": "Це науковий метод."
+        },
+        "en": {
+          "text": "scientific",
+          "example": "This is a scientific method."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "im eigenen Tempo",
+          "example": "Der Kurs ist flexibel und im eigenen Tempo absolvierbar."
+        },
+        "uk": {
+          "text": "у власному темпі",
+          "example": "Курс гнучкий і його можна проходити у власному темпі."
+        },
+        "en": {
+          "text": "self-paced",
+          "example": "The course is flexible and self-paced."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "statistisch",
+          "example": "Das ist nur eine statistische Abweichung."
+        },
+        "uk": {
+          "text": "статистичний",
+          "example": "Це лише статистичне відхилення."
+        },
+        "en": {
+          "text": "statistical",
+          "example": "That is only a statistical deviation."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "theoretisch",
+          "example": "Das ist eine rein theoretische Frage."
+        },
+        "uk": {
+          "text": "теоретичний",
+          "example": "Це суто теоретичне питання."
+        },
+        "en": {
+          "text": "theoretical",
+          "example": "That is a purely theoretical question."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "ungebildet",
+          "example": "Niemand sollte wegen fehlender Chancen ungebildet bleiben.",
+          "notes": "Adjective; antonym of 'gebildet'."
+        },
+        "uk": {
+          "text": "неосвічений",
+          "example": "Ніхто не повинен залишатися неосвіченим через брак можливостей."
+        },
+        "en": {
+          "text": "uneducated",
+          "example": "No one should remain uneducated due to lack of opportunities."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "angewandtes Wissen",
+          "example": "Angewandtes Wissen ist in der Praxis besonders wertvoll."
+        },
+        "uk": {
+          "text": "практичні знання",
+          "example": "Практичні знання особливо цінні в роботі."
+        },
+        "en": {
+          "text": "applied knowledge",
+          "example": "Applied knowledge is especially valuable in practice."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Wissen bewerten",
+          "example": "Kurze Tests helfen, Wissen fair zu bewerten."
+        },
+        "uk": {
+          "text": "оцінювати знання",
+          "example": "Короткі тести допомагають справедливо оцінювати знання."
+        },
+        "en": {
+          "text": "assess knowledge",
+          "example": "Short tests help assess knowledge fairly."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "berechnen",
+          "example": "Das Programm kann die Kosten automatisch berechnen.",
+          "notes": "EN: calculate | EN: charge | From input 'charge / charges'. | EN: compute"
+        },
+        "uk": {
+          "text": "обчислювати, розраховувати",
+          "example": "Програма може автоматично розраховувати витрати."
+        },
+        "en": {
+          "text": "to calculate, to compute",
+          "example": "The program can calculate the costs automatically."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "weiterrechnen",
+          "example": "Mit diesem Zwischenergebnis können wir weiterrechnen."
+        },
+        "uk": {
+          "text": "продовжувати обчислення",
+          "example": "З цим проміжним результатом ми можемо продовжувати обчислення."
+        },
+        "en": {
+          "text": "to continue calculating",
+          "example": "We can continue calculating with this intermediate result."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "fortlesen",
+          "example": "Nach einer kurzen Pause konnte sie das Kapitel fortlesen.",
+          "notes": "Separable irregular verb (liest fort, las fort, hat fortgelesen)."
+        },
+        "uk": {
+          "text": "читати далі",
+          "example": "Після короткої паузи вона змогла читати розділ далі."
+        },
+        "en": {
+          "text": "to continue reading",
+          "example": "After a short break, she was able to continue reading the chapter."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "weiterführend",
+          "example": "Sie besucht eine weiterführende Schule."
+        },
+        "uk": {
+          "text": "подальший, наступний",
+          "example": "Вона відвідує школу наступного ступеня."
+        },
+        "en": {
+          "text": "continuing, secondary (education)",
+          "example": "She attends a secondary school."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "kontinuierliches Lernen",
+          "example": "In der IT ist kontinuierliches Lernen unverzichtbar."
+        },
+        "uk": {
+          "text": "безперервне навчання",
+          "example": "В ІТ безперервне навчання є незамінним."
+        },
+        "en": {
+          "text": "continuous learning",
+          "example": "In IT, continuous learning is indispensable."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "zutreffende Antworten",
+          "example": "Bitte kreuzen Sie alle zutreffenden Antworten an."
+        },
+        "uk": {
+          "text": "правильні відповіді",
+          "example": "Будь ласка, позначте всі правильні відповіді."
+        },
+        "en": {
+          "text": "correct answers, applicable answers",
+          "example": "Please check all applicable answers."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "digitales Abzeichen",
+          "example": "Nach Abschluss erhältst du ein digitales Abzeichen."
+        },
+        "uk": {
+          "text": "цифровий бейдж",
+          "example": "Після завершення ти отримаєш цифровий бейдж.",
+          "plural": "цифрові бейджі"
+        },
+        "en": {
+          "text": "digital badge",
+          "example": "Upon completion you receive a digital badge.",
+          "plural": "digital badges"
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "ein Diplom erwerben",
+          "example": "Nach drei Jahren erwirbt sie ihr Diplom.",
+          "notes": "From input 'earn a diploma / earns a diploma'."
+        },
+        "uk": {
+          "text": "отримати диплом",
+          "example": "Після трьох років навчання вона отримує диплом."
+        },
+        "en": {
+          "text": "earn a diploma",
+          "example": "After three years, she earns a diploma."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Bildungsziele",
+          "example": "Klare Bildungsziele motivieren die Lernenden.",
+          "notes": "Plural noun phrase."
+        },
+        "uk": {
+          "text": "освітні цілі",
+          "example": "Чіткі освітні цілі мотивують учнів."
+        },
+        "en": {
+          "text": "educational goals",
+          "example": "Clear educational goals motivate learners."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "eine Prüfung nicht bestehen",
+          "example": "Wer nicht lernt, besteht die Prüfung oft nicht.",
+          "notes": "From input 'fail an exam / fails an exam'; colloquial German: durchfallen."
+        },
+        "uk": {
+          "text": "провалити іспит",
+          "example": "Хто не готується, часто провалює іспит."
+        },
+        "en": {
+          "text": "fail an exam",
+          "example": "Those who do not study often fail the exam."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "angeleitetes Lernen",
+          "example": "Angeleitetes Lernen hilft besonders Einsteigern."
+        },
+        "uk": {
+          "text": "кероване навчання",
+          "example": "Кероване навчання особливо допомагає початківцям."
+        },
+        "en": {
+          "text": "guided learning",
+          "example": "Guided learning especially helps beginners."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "eigenständiges Lernen",
+          "example": "Eigenständiges Lernen fördert die Selbstständigkeit."
+        },
+        "uk": {
+          "text": "самостійне навчання",
+          "example": "Самостійне навчання розвиває самостійність."
+        },
+        "en": {
+          "text": "independent study",
+          "example": "Independent study fosters autonomy."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "interpolieren",
+          "example": "Für die fehlenden Messwerte kann man die Daten interpolieren."
+        },
+        "uk": {
+          "text": "інтерполювати",
+          "example": "Для відсутніх виміряних значень дані можна інтерполювати."
+        },
+        "en": {
+          "text": "to interpolate",
+          "example": "For the missing measurement values, one can interpolate the data."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Vorlesungsnotizen",
+          "example": "Ich teile meine Vorlesungsnotizen mit der Gruppe.",
+          "notes": "Usually used in plural."
+        },
+        "uk": {
+          "text": "конспект лекції",
+          "example": "Я ділюся своїм конспектом лекції з групою."
+        },
+        "en": {
+          "text": "lecture notes",
+          "example": "I share my lecture notes with the group."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "gewonnene Erkenntnisse",
+          "example": "Am Projektende dokumentieren wir alle gewonnenen Erkenntnisse."
+        },
+        "uk": {
+          "text": "отримані уроки",
+          "example": "Наприкінці проєкту ми документуємо всі отримані уроки."
+        },
+        "en": {
+          "text": "lessons learned",
+          "example": "At the end of the project, we document all lessons learned."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "lebenslanges Lernen",
+          "example": "Lebenslanges Lernen hält den Geist flexibel."
+        },
+        "uk": {
+          "text": "навчання протягом життя",
+          "example": "Навчання протягом життя підтримує гнучкість мислення."
+        },
+        "en": {
+          "text": "lifelong learning",
+          "example": "Lifelong learning keeps the mind flexible."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "beherrschen",
+          "example": "Er beherrscht drei Fremdsprachen fließend in Wort und Schrift."
+        },
+        "uk": {
+          "text": "володіти (знанням, навичкою)",
+          "example": "Він вільно володіє трьома іноземними мовами усно та письмово."
+        },
+        "en": {
+          "text": "to master, to have command of",
+          "example": "He is fluent in three foreign languages, both spoken and written."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "schulpflichtig",
+          "example": "In Deutschland sind Kinder ab sechs Jahren schulpflichtig."
+        },
+        "uk": {
+          "text": "зобов'язаний відвідувати школу",
+          "example": "У Німеччині діти з шести років зобов'язані відвідувати школу."
+        },
+        "en": {
+          "text": "of school age, required to attend school",
+          "example": "In Germany, children are required to attend school from age six."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "eine Prüfung bestehen",
+          "example": "Er hat die Abschlussprüfung im ersten Versuch bestanden.",
+          "notes": "From input 'pass an exam / passes an exam'."
+        },
+        "uk": {
+          "text": "скласти іспит",
+          "example": "Він склав фінальний іспит з першої спроби."
+        },
+        "en": {
+          "text": "pass an exam",
+          "example": "He passed the final exam on the first try."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Primärdaten",
+          "example": "Für die Studie haben wir eigene Primärdaten erhoben.",
+          "notes": "Plural-only noun (die Primärdaten)."
+        },
+        "uk": {
+          "text": "первинні дані",
+          "example": "Для дослідження ми зібрали власні первинні дані."
+        },
+        "en": {
+          "text": "primary data",
+          "example": "For the study we collected our own primary data."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "schnelles Lernen",
+          "example": "Schnelles Lernen hilft beim Einstieg in neue Technologien."
+        },
+        "uk": {
+          "text": "швидке навчання",
+          "example": "Швидке навчання допомагає освоювати нові технології."
+        },
+        "en": {
+          "text": "rapid learning",
+          "example": "Rapid learning helps when getting started with new technologies."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "durchlesen",
+          "example": "Bitte lesen Sie den Vertrag vor der Unterschrift durch.",
+          "notes": "Separable irregular verb (liest durch, las durch, hat durchgelesen)."
+        },
+        "uk": {
+          "text": "перечитати, прочитати повністю",
+          "example": "Будь ласка, перечитайте договір перед підписанням."
+        },
+        "en": {
+          "text": "to read through",
+          "example": "Please read through the contract before signing."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "die Zuverlässigkeit der Quelle",
+          "example": "Journalisten prüfen immer die Zuverlässigkeit der Quelle."
+        },
+        "uk": {
+          "text": "надійність джерела",
+          "example": "Журналісти завжди перевіряють надійність джерела."
+        },
+        "en": {
+          "text": "the reliability of the source",
+          "example": "Journalists always check the reliability of the source."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "überfliegen",
+          "example": "Ich habe den Artikel nur kurz überflogen.",
+          "notes": "Inseparable verb (ich überfliege)."
+        },
+        "uk": {
+          "text": "швидко переглядати",
+          "example": "Я лише побіжно переглянув статтю."
+        },
+        "en": {
+          "text": "to skim, to glance over",
+          "example": "I only briefly skimmed the article."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "spezielles Gebiet",
+          "example": "Künstliche Intelligenz ist ein sehr spezielles Gebiet.",
+          "notes": "Noun phrase (neuter: das spezielle Gebiet)."
+        },
+        "uk": {
+          "text": "спеціальна галузь, окрема сфера",
+          "example": "Штучний інтелект — це дуже спеціальна галузь."
+        },
+        "en": {
+          "text": "specific field, specialized area",
+          "example": "Artificial intelligence is a very specialized field."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Rechenweg angeben",
+          "example": "Bitte bei jeder Aufgabe den Rechenweg angeben.",
+          "notes": "Corrected from 'Rechenwerk angeben-' based on Ukrainian translation 'вказати хід обчислень'."
+        },
+        "uk": {
+          "text": "вказати хід обчислень",
+          "example": "Будь ласка, вкажіть хід обчислень у кожному завданні."
+        },
+        "en": {
+          "text": "to state the calculation steps",
+          "example": "Please state the calculation steps for each task."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "nachsitzen",
+          "example": "Der Schüler musste wegen seiner Verspätung nachsitzen.",
+          "notes": "Separable irregular verb (sitzt nach, saß nach, hat nachgesessen); school detention."
+        },
+        "uk": {
+          "text": "залишатися після занять (як покарання)",
+          "example": "Учень мусив залишитися після уроків через запізнення."
+        },
+        "en": {
+          "text": "to stay in detention",
+          "example": "The student had to stay in detention because of being late."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "lernen",
+          "example": "Sie möchte Deutsch intensiv lernen.",
+          "notes": "Source entry was English 'study'; mapped to German 'lernen' (or 'studieren'). | EN: learn | From input 'learn (learn / learns)'. | EN: learn"
+        },
+        "uk": {
+          "text": "вивчати, вчити",
+          "example": "Вона хоче інтенсивно вивчати німецьку."
+        },
+        "en": {
+          "text": "to study, to learn",
+          "example": "She wants to study German intensively."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Lernmaterialien",
+          "example": "Alle Lernmaterialien stehen online zur Verfügung.",
+          "notes": "Plural noun phrase."
+        },
+        "uk": {
+          "text": "навчальні матеріали",
+          "example": "Усі навчальні матеріали доступні онлайн."
+        },
+        "en": {
+          "text": "study materials",
+          "example": "All study materials are available online."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "einen Kurs belegen",
+          "example": "Ich belege diesen Monat einen Sprachkurs.",
+          "notes": "From input 'take a course / takes a course'."
+        },
+        "uk": {
+          "text": "проходити курс",
+          "example": "Цього місяця я проходжу мовний курс."
+        },
+        "en": {
+          "text": "take a course",
+          "example": "I am taking a language course this month."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Notizen machen",
+          "example": "Während des Meetings sollte man immer Notizen machen."
+        },
+        "uk": {
+          "text": "робити нотатки",
+          "example": "Під час зустрічі варто завжди робити нотатки."
+        },
+        "en": {
+          "text": "take notes",
+          "example": "During the meeting one should always take notes."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "beibringen",
+          "example": "Mein Vater hat mir das Schwimmen beigebracht."
+        },
+        "uk": {
+          "text": "навчати, прищеплювати",
+          "example": "Мій батько навчив мене плавати."
+        },
+        "en": {
+          "text": "to teach, to impart",
+          "example": "My father taught me how to swim."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "ausgebildet",
+          "example": "Sie ist eine gut ausgebildete Fachkraft.",
+          "notes": "Participle adjective from 'ausbilden'."
+        },
+        "uk": {
+          "text": "підготовлений, навчений",
+          "example": "Вона є добре підготовленим фахівцем."
+        },
+        "en": {
+          "text": "trained, educated",
+          "example": "She is a well-trained specialist."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Aus- und Weiterbildung",
+          "example": "Die Firma investiert viel in Aus- und Weiterbildung."
+        },
+        "uk": {
+          "text": "підготовка та підвищення кваліфікації",
+          "example": "Компанія багато інвестує у підготовку та підвищення кваліфікації."
+        },
+        "en": {
+          "text": "training and further education",
+          "example": "The company invests heavily in training and further education."
+        }
+      }
+    }
+  ]
+}

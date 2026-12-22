@@ -1,0 +1,1031 @@
+{
+  "schemaVersion": 1,
+  "id": "email-correspondence",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Korrespondenz",
+          "article": "die",
+          "example": "Die gesamte Korrespondenz wird digital archiviert."
+        },
+        "uk": {
+          "text": "листування",
+          "example": "Усе листування архівується в цифровому вигляді."
+        },
+        "en": {
+          "text": "correspondence",
+          "example": "All correspondence is archived digitally."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "E-Mail",
+          "article": "die",
+          "plural": "E-Mails",
+          "example": "Ich habe dir eine E-Mail geschickt."
+        },
+        "uk": {
+          "text": "електронна пошта / лист",
+          "plural": "електронні листи",
+          "example": "Я надіслав тобі електронного листа."
+        },
+        "en": {
+          "text": "email",
+          "plural": "emails",
+          "example": "I sent you an email."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Brief",
+          "example": "Ich habe heute einen wichtigen Brief per Post erhalten.",
+          "article": "der",
+          "plural": "Briefe",
+          "notes": "Also 'der Buchstabe' (alphabet letter)."
+        },
+        "uk": {
+          "text": "лист",
+          "example": "Він написав довгого листа своїм батькам.",
+          "plural": "листи"
+        },
+        "en": {
+          "text": "letter",
+          "example": "Please send the signed letter by Friday.",
+          "plural": "letters"
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Empfänger",
+          "article": "der",
+          "plural": "Empfänger",
+          "example": "Bitte prüfen Sie die E-Mail-Adresse des Empfängers.",
+          "notes": "EN: receiver"
+        },
+        "uk": {
+          "text": "одержувач",
+          "plural": "одержувачі",
+          "example": "Будь ласка, перевірте електронну адресу одержувача."
+        },
+        "en": {
+          "text": "recipient",
+          "plural": "recipients",
+          "example": "Please check the recipient's email address."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Derzeit arbeiten wir an ...",
+          "example": "Derzeit arbeiten wir an einer Lösung für diesen Fehler."
+        },
+        "uk": {
+          "text": "Наразі ми працюємо над ...",
+          "example": "Наразі ми працюємо над виправленням помилки."
+        },
+        "en": {
+          "text": "At the moment, we are working on ...",
+          "example": "At the moment, we are working on a new release."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Um dieses Problem in Zukunft zu vermeiden, sollten wir ...",
+          "example": "Um dieses Problem in Zukunft zu vermeiden, sollten wir Tests automatisieren."
+        },
+        "uk": {
+          "text": "Щоб уникнути цієї проблеми в майбутньому, нам слід ...",
+          "example": "Щоб уникнути цієї проблеми в майбутньому, нам слід робити резервні копії."
+        },
+        "en": {
+          "text": "To avoid this problem in the future, we should ...",
+          "example": "To avoid this problem in the future, we should monitor logs."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Könnten Sie dieses Problem bitte überprüfen?",
+          "example": "Könnten Sie dieses Problem bitte überprüfen?"
+        },
+        "uk": {
+          "text": "Чи могли б ви перевірити цю проблему?",
+          "example": "Чи могли б ви перевірити цю проблему найближчим часом?"
+        },
+        "en": {
+          "text": "Could you please check this issue?",
+          "example": "Could you please check this issue?"
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Könnten Sie mir bitte bei ... helfen?",
+          "example": "Könnten Sie mir bitte bei der Einrichtung helfen?"
+        },
+        "uk": {
+          "text": "Чи могли б ви допомогти мені з ...?",
+          "example": "Чи могли б ви допомогти мені з налаштуванням?"
+        },
+        "en": {
+          "text": "Could you please help me with ...?",
+          "example": "Could you please help me with this task?"
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Könnten Sie bitte weitere Informationen zu ... bereitstellen?",
+          "example": "Könnten Sie bitte weitere Informationen zu diesem Thema bereitstellen?"
+        },
+        "uk": {
+          "text": "Чи могли б ви надати більше інформації про ...?",
+          "example": "Чи могли б ви надати більше інформації про цей товар?"
+        },
+        "en": {
+          "text": "Could you please provide more information about ...?",
+          "example": "Could you please provide more information about the error?"
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Könnten Sie bitte weitere Informationen bereitstellen?",
+          "example": "Könnten Sie bitte weitere Informationen bereitstellen?"
+        },
+        "uk": {
+          "text": "Чи могли б ви надати більше інформації?",
+          "example": "Чи могли б ви надати більше інформації?"
+        },
+        "en": {
+          "text": "Could you please provide more information?",
+          "example": "Could you please provide more information?"
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Hallo Alex",
+          "example": "Hallo Alex, kannst du mir bitte kurz helfen?",
+          "notes": "Informal/friendly salutation; also 'Lieber Alex'. Typically paired with 'Best regards'."
+        },
+        "uk": {
+          "text": "Привіт, Алексе",
+          "example": "Привіт, Алексе, надсилаю тобі фінальний файл."
+        },
+        "en": {
+          "text": "Dear Alex",
+          "example": "Dear Alex, thanks for sending over the report."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Liebe alle",
+          "example": "Liebe alle, ich wünsche euch ein schönes Wochenende.",
+          "notes": "Typically paired with 'Kind regards'."
+        },
+        "uk": {
+          "text": "Шановні всі, привіт усім",
+          "example": "Шановні всі, прошу звернути увагу на оновлення."
+        },
+        "en": {
+          "text": "Dear all",
+          "example": "Dear all, the office will be closed on Monday."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Liebe Kolleginnen und Kollegen",
+          "example": "Liebe Kolleginnen und Kollegen, morgen findet ein Meeting statt.",
+          "notes": "Typically paired with 'Kind regards'."
+        },
+        "uk": {
+          "text": "Шановні колеги",
+          "example": "Шановні колеги, нагадую про завтрашню зустріч."
+        },
+        "en": {
+          "text": "Dear colleagues",
+          "example": "Dear colleagues, please review the attached file."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Sehr geehrte(r) Herr/Frau Smith",
+          "example": "Sehr geehrte Frau Smith, vielen Dank für Ihre Nachricht.",
+          "notes": "Formal salutation when name is known; typically paired with 'Yours sincerely'."
+        },
+        "uk": {
+          "text": "Шановний пане / Шановна пані Сміт",
+          "example": "Шановна пані Сміт, дякую за ваш лист."
+        },
+        "en": {
+          "text": "Dear Mr/Ms Smith",
+          "example": "Dear Mr/Ms Smith, thank you for your prompt reply."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Sehr geehrte Damen und Herren",
+          "example": "Sehr geehrte Damen und Herren, ich schreibe Ihnen bezüglich...",
+          "notes": "Formal salutation when recipient name is unknown; typically paired with 'Yours faithfully'."
+        },
+        "uk": {
+          "text": "Шановні пані та панове",
+          "example": "Шановні пані та панове, звертаюся до вас із запитанням."
+        },
+        "en": {
+          "text": "Dear Sir or Madam",
+          "example": "Dear Sir or Madam, I am writing to inquire about your services."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "E-Mail weiterleiten",
+          "example": "Ich leite dir die E-Mail mit den Unterlagen gleich weiter."
+        },
+        "uk": {
+          "text": "пересилати електронний лист",
+          "example": "Я зараз перешлю тобі електронний лист із документами."
+        },
+        "en": {
+          "text": "forward email",
+          "example": "I will forward the email with the documents to you."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Nachricht weiterleiten",
+          "example": "Ich werde Ihre Nachricht an das Support-Team weiterleiten."
+        },
+        "uk": {
+          "text": "пересилати повідомлення",
+          "example": "Я перешлю ваше повідомлення команді підтримки."
+        },
+        "en": {
+          "text": "forward message",
+          "example": "I will forward your message to the support team."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Ich kontaktiere Sie, weil ...",
+          "example": "Ich kontaktiere Sie, weil wir ein technisches Problem haben."
+        },
+        "uk": {
+          "text": "Я звертаюся до вас, тому що ...",
+          "example": "Я звертаюся до вас, тому що не отримав підтвердження."
+        },
+        "en": {
+          "text": "I am contacting you because ...",
+          "example": "I am contacting you because my account is locked."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Ich schreibe Ihnen bezüglich ...",
+          "example": "Ich schreibe Ihnen bezüglich unserer letzten Besprechung."
+        },
+        "uk": {
+          "text": "Я пишу стосовно ...",
+          "example": "Я пишу стосовно вашого запиту від учора."
+        },
+        "en": {
+          "text": "I am writing regarding ...",
+          "example": "I am writing regarding the open position."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Ich schreibe Ihnen, um nach ... zu fragen",
+          "example": "Ich schreibe Ihnen, um nach den Lieferbedingungen zu fragen."
+        },
+        "uk": {
+          "text": "Я пишу, щоб запитати про ...",
+          "example": "Я пишу, щоб запитати про вартість послуг."
+        },
+        "en": {
+          "text": "I am writing to ask about ...",
+          "example": "I am writing to ask about the invoice details."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Ich schreibe Ihnen, um Sie über ... zu informieren",
+          "example": "Ich schreibe Ihnen, um Sie über den aktuellen Status zu informieren."
+        },
+        "uk": {
+          "text": "Я пишу, щоб повідомити вас про ...",
+          "example": "Я пишу, щоб повідомити вас про зміни в розкладі."
+        },
+        "en": {
+          "text": "I am writing to inform you about ...",
+          "example": "I am writing to inform you about the upcoming update."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Ich freue mich auf Ihre Antwort.",
+          "example": "Ich freue mich auf Ihre Antwort."
+        },
+        "uk": {
+          "text": "Чекаю на вашу відповідь.",
+          "example": "Чекаю на вашу відповідь найближчим часом."
+        },
+        "en": {
+          "text": "I look forward to your reply.",
+          "example": "I look forward to your reply."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Ich schlage vor, dass wir ...",
+          "example": "Ich schlage vor, dass wir morgen früh telefonieren."
+        },
+        "uk": {
+          "text": "Я пропоную, щоб ми ...",
+          "example": "Я пропоную, щоб ми обговорили це на зустрічі."
+        },
+        "en": {
+          "text": "I suggest that we ...",
+          "example": "I suggest that we review the plan together."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Ich melde mich so schnell wie möglich bei Ihnen.",
+          "example": "Ich melde mich so schnell wie möglich bei Ihnen."
+        },
+        "uk": {
+          "text": "Я відповім вам якомога швидше.",
+          "example": "Я відповім вам якомога швидше після перевірки."
+        },
+        "en": {
+          "text": "I will get back to you as soon as possible.",
+          "example": "I will get back to you as soon as possible."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Ich halte Sie auf dem Laufenden.",
+          "example": "Ich halte Sie über den Fortschritt auf dem Laufenden."
+        },
+        "uk": {
+          "text": "Я триматиму вас у курсі.",
+          "example": "Я триматиму вас у курсі всіх змін."
+        },
+        "en": {
+          "text": "I will keep you updated.",
+          "example": "I will keep you updated."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Ich wäre für Ihre Hilfe bei ... dankbar",
+          "example": "Ich wäre für Ihre Hilfe bei der Prüfung sehr dankbar."
+        },
+        "uk": {
+          "text": "Я був би вдячний за вашу допомогу з ...",
+          "example": "Я був би вдячний за вашу допомогу з перекладом."
+        },
+        "en": {
+          "text": "I would appreciate your help with ...",
+          "example": "I would appreciate your help with the report."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Ich wäre für Ihre Hilfe dankbar.",
+          "example": "Ich wäre für Ihre Hilfe sehr dankbar."
+        },
+        "uk": {
+          "text": "Я був би вдячний за вашу допомогу.",
+          "example": "Я був би вдячний за вашу допомогу."
+        },
+        "en": {
+          "text": "I would appreciate your help.",
+          "example": "I would appreciate your help."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Ich möchte Sie nach ... fragen",
+          "example": "Ich möchte Sie nach dem genauen Termin fragen."
+        },
+        "uk": {
+          "text": "Я хотів би запитати вас про ...",
+          "example": "Я хотів би запитати вас про деталі проєкту."
+        },
+        "en": {
+          "text": "I would like to ask you about ...",
+          "example": "I would like to ask you about your availability."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Ich möchte Ihnen mitteilen, dass ...",
+          "example": "Ich möchte Ihnen mitteilen, dass der Bericht fertig ist."
+        },
+        "uk": {
+          "text": "Я хотів би повідомити вас, що ...",
+          "example": "Я хотів би повідомити вас, що замовлення вже відправлено."
+        },
+        "en": {
+          "text": "I would like to inform you that ...",
+          "example": "I would like to inform you that the meeting has moved."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Ich würde gerne wissen, ob ...",
+          "example": "Ich würde gerne wissen, ob die Bestellung schon versandt wurde."
+        },
+        "uk": {
+          "text": "Я хотів би дізнатися, чи ...",
+          "example": "Я хотів би дізнатися, чи доступний цей курс."
+        },
+        "en": {
+          "text": "I would like to know whether ...",
+          "example": "I would like to know whether the feature is ready."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Ich möchte Ihnen weitere Informationen über ... geben",
+          "example": "Ich möchte Ihnen weitere Informationen über unser Angebot geben."
+        },
+        "uk": {
+          "text": "Я хотів би надати більше інформації про ...",
+          "example": "Я хотів би надати більше інформації про умови співпраці."
+        },
+        "en": {
+          "text": "I would like to provide more information about ...",
+          "example": "I would like to provide more information about the timeline."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Ich würde ... empfehlen",
+          "example": "Ich würde eine schrittweise Einführung empfehlen."
+        },
+        "uk": {
+          "text": "Я б рекомендував ...",
+          "example": "Я б рекомендував обрати простіший варіант."
+        },
+        "en": {
+          "text": "I would recommend ...",
+          "example": "I would recommend restarting the service."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Wenn Sie weitere Informationen benötigen, lassen Sie es mich bitte wissen.",
+          "example": "Wenn Sie weitere Informationen benötigen, lassen Sie es mich bitte wissen."
+        },
+        "uk": {
+          "text": "Якщо вам потрібна додаткова інформація, будь ласка, повідомте мені.",
+          "example": "Якщо вам потрібна додаткова інформація, будь ласка, повідомте мені."
+        },
+        "en": {
+          "text": "If you need any further information, please let me know.",
+          "example": "If you need any further information, please let me know."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Anhänge beifügen",
+          "example": "Bitte vergessen Sie nicht, alle Anhänge beizufügen.",
+          "notes": "Normalized from input 'include attachments / includes attachments'."
+        },
+        "uk": {
+          "text": "включати вкладення",
+          "example": "Будь ласка, не забудьте додати всі вкладення."
+        },
+        "en": {
+          "text": "include attachments",
+          "example": "Please do not forget to include all attachments."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Es wäre hilfreich, ...",
+          "example": "Es wäre hilfreich, ein kurzes Protokoll zu führen."
+        },
+        "uk": {
+          "text": "Було б корисно ...",
+          "example": "Було б корисно додати приклади до документації."
+        },
+        "en": {
+          "text": "It would be helpful to ...",
+          "example": "It would be helpful to have a clear deadline."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Der Hauptgrund dafür ist ...",
+          "example": "Der Hauptgrund dafür ist ein unerwarteter Serverausfall."
+        },
+        "uk": {
+          "text": "Основна причина цього полягає в ...",
+          "example": "Основна причина цього полягає в затримці доставки."
+        },
+        "en": {
+          "text": "The main reason for this is ...",
+          "example": "The main reason for this is high demand."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Eine mögliche Lösung wäre, ...",
+          "example": "Eine mögliche Lösung wäre, den Cache zu leeren."
+        },
+        "uk": {
+          "text": "Одним із можливих рішень було б ...",
+          "example": "Одним із можливих рішень було б оновити систему."
+        },
+        "en": {
+          "text": "One possible solution would be to ...",
+          "example": "One possible solution would be to split the task."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Bitte zögern Sie nicht, mich bei Fragen zu kontaktieren.",
+          "example": "Bitte zögern Sie nicht, mich bei Fragen zu kontaktieren."
+        },
+        "uk": {
+          "text": "Не соромтеся звертатися до мене, якщо у вас виникнуть запитання.",
+          "example": "Не соромтеся звертатися до мене, якщо у вас виникнуть запитання."
+        },
+        "en": {
+          "text": "Please do not hesitate to contact me if you have any questions.",
+          "example": "Please do not hesitate to contact me if you have any questions."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Bitte lassen Sie mich wissen, ob ...",
+          "example": "Bitte lassen Sie mich wissen, ob der Termin passt."
+        },
+        "uk": {
+          "text": "Будь ласка, повідомте мені, якщо ...",
+          "example": "Будь ласка, повідомте мені, якщо у вас зміняться плани."
+        },
+        "en": {
+          "text": "Please let me know if ...",
+          "example": "Please let me know if you need anything else."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Bitte lassen Sie mich wissen, wenn Sie Fragen haben.",
+          "example": "Bitte lassen Sie mich wissen, wenn Sie Fragen haben."
+        },
+        "uk": {
+          "text": "Будь ласка, повідомте мені, якщо у вас є запитання.",
+          "example": "Будь ласка, повідомте мені, якщо у вас є запитання."
+        },
+        "en": {
+          "text": "Please let me know if you have any questions.",
+          "example": "Please let me know if you have any questions."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Bitte lassen Sie mich wissen, wann Sie Zeit haben.",
+          "example": "Bitte lassen Sie mich wissen, wann Sie Zeit für ein Gespräch haben."
+        },
+        "uk": {
+          "text": "Будь ласка, повідомте мені, коли ви будете вільні.",
+          "example": "Будь ласка, повідомте мені, коли ви будете вільні для дзвінка."
+        },
+        "en": {
+          "text": "Please let me know when you are available.",
+          "example": "Please let me know when you are available."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Bitte beachten Sie, dass ...",
+          "example": "Bitte beachten Sie, dass das Büro morgen geschlossen ist."
+        },
+        "uk": {
+          "text": "Зверніть увагу, що ...",
+          "example": "Зверніть увагу, що термін подачі спливає завтра."
+        },
+        "en": {
+          "text": "Please note that ...",
+          "example": "Please note that prices may vary."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "höfliche Erinnerung",
+          "example": "Dies ist nur eine höfliche Erinnerung an die morgige Frist."
+        },
+        "uk": {
+          "text": "ввічливе нагадування",
+          "example": "Це лише ввічливе нагадування про завтрашній термін."
+        },
+        "en": {
+          "text": "polite reminder",
+          "example": "This is just a polite reminder about tomorrow's deadline."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "schnelle Antwort",
+          "example": "Danke für Ihre schnelle Antwort."
+        },
+        "uk": {
+          "text": "швидка відповідь",
+          "example": "Дякую за вашу швидку відповідь."
+        },
+        "en": {
+          "text": "prompt reply",
+          "example": "Thank you for your prompt reply."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihre E-Mail.",
+          "example": "Vielen Dank für Ihre E-Mail und die schnelle Rückmeldung."
+        },
+        "uk": {
+          "text": "Дякую за ваш лист.",
+          "example": "Дякую за ваш лист та надану інформацію."
+        },
+        "en": {
+          "text": "Thank you for your email.",
+          "example": "Thank you for your email."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihre Geduld.",
+          "example": "Vielen Dank für Ihre Geduld während der Wartungsarbeiten."
+        },
+        "uk": {
+          "text": "Дякую за ваше терпіння.",
+          "example": "Дякую за ваше терпіння, поки ми виправляємо збій."
+        },
+        "en": {
+          "text": "Thank you for your patience.",
+          "example": "Thank you for your patience."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihre schnelle Antwort.",
+          "example": "Vielen Dank für Ihre schnelle Antwort!"
+        },
+        "uk": {
+          "text": "Дякую за швидку відповідь.",
+          "example": "Дякую за швидку відповідь та допомогу."
+        },
+        "en": {
+          "text": "Thank you for your quick response.",
+          "example": "Thank you for your quick response."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihre Zeit und Unterstützung.",
+          "example": "Vielen Dank für Ihre Zeit und Unterstützung."
+        },
+        "uk": {
+          "text": "Дякую за ваш час і підтримку.",
+          "example": "Дякую за ваш час і підтримку на цьому етапі."
+        },
+        "en": {
+          "text": "Thank you for your time and support.",
+          "example": "Thank you for your time and support."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihre Zeit und Ihr Verständnis.",
+          "example": "Vielen Dank für Ihre Zeit und Ihr Verständnis."
+        },
+        "uk": {
+          "text": "Дякую за ваш час і розуміння.",
+          "example": "Дякую за ваш час і розуміння."
+        },
+        "en": {
+          "text": "Thank you for your time and understanding.",
+          "example": "Thank you for your time and understanding."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihre Zeit. Wir freuen uns auf Ihre Antwort.",
+          "example": "Vielen Dank für Ihre Zeit. Wir freuen uns auf Ihre Antwort."
+        },
+        "uk": {
+          "text": "Дякуємо за ваш час. З нетерпінням чекаємо на вашу відповідь.",
+          "example": "Дякуємо за ваш час. З нетерпінням чекаємо на вашу відповідь."
+        },
+        "en": {
+          "text": "Thank you for your time. We look forward to your reply.",
+          "example": "Thank you for your time. We look forward to your reply."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Vielen Dank für Ihr Verständnis.",
+          "example": "Vielen Dank für Ihr Verständnis."
+        },
+        "uk": {
+          "text": "Дякую за ваше розуміння.",
+          "example": "Дякую за ваше розуміння ситуації."
+        },
+        "en": {
+          "text": "Thank you for your understanding.",
+          "example": "Thank you for your understanding."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Leider gibt es ein Problem mit ...",
+          "example": "Leider gibt es ein Problem mit der aktuellen Version."
+        },
+        "uk": {
+          "text": "На жаль, виникла проблема з ...",
+          "example": "На жаль, виникла проблема з оплатою."
+        },
+        "en": {
+          "text": "Unfortunately, there is a problem with ...",
+          "example": "Unfortunately, there is a problem with the server."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Dringend: Ausfall der IT-Infrastruktur",
+          "example": "Betreff: Dringend: Ausfall der IT-Infrastruktur.",
+          "notes": "Email subject line. Input had placeholder '[Your Company Name]' in rawUk."
+        },
+        "uk": {
+          "text": "Терміново: збій ІТ-інфраструктури",
+          "example": "Тема листа: Терміново: збій ІТ-інфраструктури."
+        },
+        "en": {
+          "text": "Urgent: IT Infrastructure Downtime",
+          "example": "Subject: Urgent: IT Infrastructure Downtime."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Wir untersuchen derzeit die Situation.",
+          "example": "Wir untersuchen derzeit die Situation und melden uns bald."
+        },
+        "uk": {
+          "text": "Наразі ми з'ясовуємо ситуацію.",
+          "example": "Наразі ми з'ясовуємо ситуацію та повідомимо про результати."
+        },
+        "en": {
+          "text": "We are currently investigating the situation.",
+          "example": "We are currently investigating the situation."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Wir arbeiten derzeit an ...",
+          "example": "Wir arbeiten derzeit an dem neuen Modul."
+        },
+        "uk": {
+          "text": "Наразі ми працюємо над ...",
+          "example": "Наразі ми працюємо над покращенням продуктивності."
+        },
+        "en": {
+          "text": "We are currently working on ...",
+          "example": "We are currently working on the fix."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Wir freuen uns darauf, von Ihnen zu hören.",
+          "example": "Wir freuen uns darauf, von Ihnen zu hören."
+        },
+        "uk": {
+          "text": "Ми з нетерпінням чекаємо на вашу відповідь.",
+          "example": "Ми з нетерпінням чекаємо на вашу відповідь."
+        },
+        "en": {
+          "text": "We look forward to hearing from you.",
+          "example": "We look forward to hearing from you."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Wir sollten ... in Betracht ziehen",
+          "example": "Wir sollten einen Wechsel des Anbieters in Betracht ziehen."
+        },
+        "uk": {
+          "text": "Нам варто розглянути ...",
+          "example": "Нам варто розглянути альтернативні варіанти."
+        },
+        "en": {
+          "text": "We should consider ...",
+          "example": "We should consider adding more tests."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Wir werden dieses Problem so schnell wie möglich lösen.",
+          "example": "Wir werden dieses Problem so schnell wie möglich lösen."
+        },
+        "uk": {
+          "text": "Ми вирішимо цю проблему якомога швидше.",
+          "example": "Ми вирішимо цю проблему якомога швидше."
+        },
+        "en": {
+          "text": "We will resolve this issue as soon as possible.",
+          "example": "We will resolve this issue as soon as possible."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Wir werden versuchen, dieses Problem so schnell wie möglich zu lösen.",
+          "example": "Wir werden versuchen, dieses Problem so schnell wie möglich zu lösen."
+        },
+        "uk": {
+          "text": "Ми спробуємо вирішити цю проблему якомога швидше.",
+          "example": "Ми спробуємо вирішити цю проблему якомога швидше."
+        },
+        "en": {
+          "text": "We will try to resolve this issue as soon as possible.",
+          "example": "We will try to resolve this issue as soon as possible."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2417 @@
+{
+  "schemaVersion": 1,
+  "id": "quantity-degree-measure-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "gigantisch, riesig",
+          "example": "Das Stadion ist wirklich gigantisch."
+        },
+        "uk": {
+          "text": "гігантський",
+          "example": "Цей стадіон справді гігантський."
+        },
+        "en": {
+          "text": "gigantic",
+          "example": "The stadium is truly gigantic."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "größer",
+          "example": "Diese Zahl ist größer als null."
+        },
+        "uk": {
+          "text": "більший / більше",
+          "example": "Значення має бути більше за нуль."
+        },
+        "en": {
+          "text": "greater",
+          "example": "Check if the total is greater than the limit."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "sehr / erheblich",
+          "example": "Deine Hilfe hat uns erheblich weitergeholfen."
+        },
+        "uk": {
+          "text": "значно / дуже",
+          "example": "Твоя допомога нам значно допомогла."
+        },
+        "en": {
+          "text": "greatly",
+          "example": "Your help greatly assisted us."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "stark, heftig",
+          "example": "Gestern Abend hat es heftig geregnet."
+        },
+        "uk": {
+          "text": "сильно, важко",
+          "example": "Учора ввечері йшов сильний дощ."
+        },
+        "en": {
+          "text": "heavily",
+          "example": "It rained heavily last night."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "hoch, sehr",
+          "example": "Dieses Restaurant ist sehr zu empfehlen."
+        },
+        "uk": {
+          "text": "високо, дуже",
+          "example": "Цей ресторан дуже рекомендують."
+        },
+        "en": {
+          "text": "highly",
+          "example": "This restaurant is highly recommended."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "riesig",
+          "example": "Vor dem Museum steht eine riesige Statue.",
+          "notes": "EN: vast"
+        },
+        "uk": {
+          "text": "величезний",
+          "example": "Перед музеєм стоїть величезна статуя."
+        },
+        "en": {
+          "text": "huge",
+          "example": "A huge statue stands in front of the museum."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "enorm",
+          "example": "Der neue Film war enorm erfolgreich.",
+          "notes": "EN: enormously"
+        },
+        "uk": {
+          "text": "дуже",
+          "example": "Новий фільм виявився дуже успішним."
+        },
+        "en": {
+          "text": "hugely",
+          "example": "The new movie was hugely successful."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "hundert",
+          "example": "Über hundert Teilnehmer haben sich angemeldet."
+        },
+        "uk": {
+          "text": "сто",
+          "example": "У словнику понад сто нових слів."
+        },
+        "en": {
+          "text": "hundred",
+          "plural": "hundreds",
+          "example": "We tested the app with a hundred cards."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "immens",
+          "example": "Das Projekt erfordert einen immensen Aufwand."
+        },
+        "uk": {
+          "text": "величезний",
+          "example": "Проєкт вимагає величезних зусиль."
+        },
+        "en": {
+          "text": "immense",
+          "example": "The project requires an immense effort."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "ungemein",
+          "example": "Ich habe mich ungemein über deinen Brief gefreut."
+        },
+        "uk": {
+          "text": "надзвичайно",
+          "example": "Я надзвичайно зрадів твоєму листу."
+        },
+        "en": {
+          "text": "immensely",
+          "example": "I enjoyed your letter immensely."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "zunehmend / immer mehr",
+          "example": "Das Thema wird zunehmend wichtiger."
+        },
+        "uk": {
+          "text": "дедалі більше",
+          "example": "Це питання стає дедалі важливішим."
+        },
+        "en": {
+          "text": "increasingly",
+          "example": "This issue is becoming increasingly important."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "weniger / kleiner",
+          "example": "Das dauert weniger als eine Sekunde."
+        },
+        "uk": {
+          "text": "менше",
+          "example": "Операція триває менше секунди."
+        },
+        "en": {
+          "text": "less",
+          "example": "Use less memory by streaming the file."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "geringer / kleiner",
+          "example": "Das war eindeutig das kleinere Übel."
+        },
+        "uk": {
+          "text": "менший",
+          "example": "З двох варіантів це було менше зло."
+        },
+        "en": {
+          "text": "lesser",
+          "example": "Between the two options, it was the lesser evil."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "limitiert",
+          "example": "Diese Sonderedition ist auf tausend Stück limitiert."
+        },
+        "uk": {
+          "text": "обмежений",
+          "example": "Це спеціальне видання обмежене тисячею екземплярів."
+        },
+        "en": {
+          "text": "limited",
+          "example": "This special edition is limited to a thousand pieces."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "klein / wenig",
+          "example": "Ich habe nur wenig Zeit."
+        },
+        "uk": {
+          "text": "маленький / мало",
+          "example": "У мене зовсім мало часу."
+        },
+        "en": {
+          "text": "little",
+          "example": "I have very little time."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "lang",
+          "example": "Der Weg bis zum Bahnhof ist nicht lang."
+        },
+        "uk": {
+          "text": "довгий",
+          "example": "Попереду нас чекає довгий робочий день."
+        },
+        "en": {
+          "text": "long",
+          "example": "It was a long journey across the mountains."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "länger",
+          "example": "Die Tage werden jetzt länger.",
+          "notes": "Comparative form of 'long'; from input 'longer (long)'."
+        },
+        "uk": {
+          "text": "довше",
+          "example": "Дні зараз стають довшими."
+        },
+        "en": {
+          "text": "longer",
+          "example": "The days are getting longer now."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "viel / eine Menge",
+          "example": "Wir haben heute eine Menge zu tun."
+        },
+        "uk": {
+          "text": "багато",
+          "example": "Сьогодні у нас багато справ."
+        },
+        "en": {
+          "text": "lots",
+          "example": "We have lots to do today."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "niedrig",
+          "example": "Die Temperaturen sind heute sehr niedrig."
+        },
+        "uk": {
+          "text": "низький",
+          "example": "Температура сьогодні дуже низька."
+        },
+        "en": {
+          "text": "low",
+          "example": "Temperatures are very low today."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "hauptsächlich, überwiegend",
+          "example": "Wir arbeiten hauptsächlich mit kleinen Unternehmen."
+        },
+        "uk": {
+          "text": "головним чином, переважно",
+          "example": "Ми працюємо переважно з малими підприємствами."
+        },
+        "en": {
+          "text": "mainly",
+          "example": "We mainly work with small businesses."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "viele",
+          "example": "Viele Menschen lernen Fremdsprachen."
+        },
+        "uk": {
+          "text": "багато",
+          "example": "Багато людей вивчають іноземні мови."
+        },
+        "en": {
+          "text": "many",
+          "example": "Many people learn foreign languages."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "marginal, geringfügig",
+          "example": "Der Unterschied war nur marginal."
+        },
+        "uk": {
+          "text": "маргінальний, незначний",
+          "example": "Різниця була лише незначною."
+        },
+        "en": {
+          "text": "marginal",
+          "example": "The difference was only marginal."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "maximal",
+          "example": "Wir wollen unsere Chancen maximal nutzen."
+        },
+        "uk": {
+          "text": "максимально",
+          "example": "Ми хочемо максимально використати наші шанси."
+        },
+        "en": {
+          "text": "maximally",
+          "example": "We want to use our chances maximally."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "messbar",
+          "example": "Jedes Ziel sollte klar und messbar sein."
+        },
+        "uk": {
+          "text": "вимірюваний",
+          "example": "Кожна мета має бути чіткою та вимірюваною."
+        },
+        "en": {
+          "text": "measurable",
+          "example": "Every goal should be clear and measurable."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "mikro",
+          "example": "Viele Teams nutzen heute Mikroservices.",
+          "notes": "Prefix 'micro-' (klein / Mikro-)."
+        },
+        "uk": {
+          "text": "мікро-",
+          "example": "Компанія перейшла на мікросервісну архітектуру."
+        },
+        "en": {
+          "text": "micro",
+          "example": "The team moved to a micro-service architecture."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "mehr",
+          "example": "Wir brauchen mehr Informationen über diesen Fall."
+        },
+        "uk": {
+          "text": "більше",
+          "example": "Нам потрібно більше часу на тестування."
+        },
+        "en": {
+          "text": "more",
+          "example": "Could you tell me more about your experience?"
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "meistens / größtenteils",
+          "example": "Am Wochenende bin ich meistens zu Hause."
+        },
+        "uk": {
+          "text": "здебільшого",
+          "example": "На вихідних я здебільшого вдома."
+        },
+        "en": {
+          "text": "mostly",
+          "example": "On weekends I am mostly at home."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "viel",
+          "example": "Wir haben heute nicht viel Zeit.",
+          "notes": "Used with uncountable nouns."
+        },
+        "uk": {
+          "text": "багато",
+          "example": "У нас залишилося не так багато часу."
+        },
+        "en": {
+          "text": "much",
+          "example": "Thank you very much for your help."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "multi- / mehr-",
+          "example": "Die App unterstützt Multi-Sprachigkeit.",
+          "notes": "Prefix meaning 'many / multiple'."
+        },
+        "uk": {
+          "text": "багато- / мульти-",
+          "example": "Платформа підтримує мультимовний інтерфейс."
+        },
+        "en": {
+          "text": "multi-",
+          "example": "We built a multi-language flashcard app."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "mehrere / vielfältig",
+          "example": "Es gibt mehrere Möglichkeiten, das zu lösen."
+        },
+        "uk": {
+          "text": "численні / множинні",
+          "example": "Задача має кілька можливих рішень."
+        },
+        "en": {
+          "text": "multiple",
+          "example": "You can select multiple languages in settings."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "beinahe / fast",
+          "example": "Der Zug wäre beinahe abgefahren."
+        },
+        "uk": {
+          "text": "майже",
+          "example": "Потяг майже відправився."
+        },
+        "en": {
+          "text": "nearly",
+          "example": "The train nearly left."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "neun",
+          "example": "Das Büro öffnet um neun Uhr."
+        },
+        "uk": {
+          "text": "дев’ять",
+          "example": "Офіс відкривається о дев’ятій годині."
+        },
+        "en": {
+          "text": "nine",
+          "example": "The office opens at nine o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "keiner, niemand",
+          "example": "Keiner von uns hat das erwartet."
+        },
+        "uk": {
+          "text": "жоден",
+          "example": "Жоден із нас цього не очікував."
+        },
+        "en": {
+          "text": "none",
+          "example": "None of us expected that."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "zahlreich",
+          "example": "Es gibt zahlreiche Gründe für diese Entscheidung.",
+          "notes": "EN: numerously"
+        },
+        "uk": {
+          "text": "численний, у великій кількості",
+          "example": "Є численні причини для цього рішення."
+        },
+        "en": {
+          "text": "numerous",
+          "example": "There are numerous reasons for this decision."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "eins",
+          "example": "Ich brauche nur eins davon.",
+          "notes": "EN: 1"
+        },
+        "uk": {
+          "text": "один",
+          "example": "Мені потрібен лише один із них."
+        },
+        "en": {
+          "text": "one",
+          "example": "I only need one of those."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "insgesamt",
+          "example": "Insgesamt bin ich mit dem Ergebnis zufrieden."
+        },
+        "uk": {
+          "text": "загалом",
+          "example": "Загалом я задоволений результатом."
+        },
+        "en": {
+          "text": "overall",
+          "example": "Overall, I am satisfied with the result."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "phänomenal",
+          "example": "Die Mannschaft hat phänomenal gespielt.",
+          "notes": "EN: phenomenal"
+        },
+        "uk": {
+          "text": "феноменально",
+          "example": "Команда зіграла феноменально."
+        },
+        "en": {
+          "text": "phenomenally",
+          "example": "The team played phenomenally."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "reichlich, viel",
+          "example": "Wir haben noch reichlich Zeit bis zur Abfahrt."
+        },
+        "uk": {
+          "text": "багато, достатньо",
+          "example": "У нас ще багато часу до відправлення."
+        },
+        "en": {
+          "text": "plenty",
+          "example": "We still have plenty of time before departure."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "poly-, viel-",
+          "example": "Polyglot bedeutet mehrsprachig.",
+          "notes": "Prefix of Greek origin meaning 'many' or 'multi-'."
+        },
+        "uk": {
+          "text": "полі-, багато",
+          "example": "Поліглот означає людину, яка знає багато мов."
+        },
+        "en": {
+          "text": "poly-",
+          "example": "The prefix poly- means many."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "vor allem, in erster Linie",
+          "example": "Dieses Buch richtet sich in erster Linie an Anfänger."
+        },
+        "uk": {
+          "text": "передусім, переважно",
+          "example": "Ця книжка розрахована передусім на початківців."
+        },
+        "en": {
+          "text": "primarily",
+          "example": "This book is aimed primarily at beginners."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "rein",
+          "example": "Das war ein rein zufälliges Treffen.",
+          "notes": "EN: pure"
+        },
+        "uk": {
+          "text": "чисто / суто",
+          "example": "Це була суто випадкова зустріч."
+        },
+        "en": {
+          "text": "purely",
+          "example": "That was a purely accidental meeting."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "quantitativ",
+          "example": "Wir brauchen auch quantitative Daten für den Bericht."
+        },
+        "uk": {
+          "text": "кількісний",
+          "example": "Нам також потрібні кількісні дані для звіту."
+        },
+        "en": {
+          "text": "quantitative",
+          "example": "We also need quantitative data for the report."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "ziemlich",
+          "example": "Der Film war ziemlich lang."
+        },
+        "uk": {
+          "text": "досить",
+          "example": "Фільм був досить довгим."
+        },
+        "en": {
+          "text": "quite",
+          "example": "The movie was quite long."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "schnell, rasch",
+          "example": "Die Stadt erlebt ein rasches Wachstum."
+        },
+        "uk": {
+          "text": "швидкий",
+          "example": "Місто переживає швидке зростання."
+        },
+        "en": {
+          "text": "rapid",
+          "example": "The city is experiencing rapid growth."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "wirklich",
+          "example": "Das ist wirklich gut!",
+          "notes": "EN: truly"
+        },
+        "uk": {
+          "text": "справді / дійсно",
+          "example": "Це справді добре!"
+        },
+        "en": {
+          "text": "really",
+          "example": "That is really good!"
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "restlich",
+          "example": "Die restliche Zeit nutzen wir für offene Fragen."
+        },
+        "uk": {
+          "text": "решта, залишковий",
+          "example": "Решту часу ми використаємо для відкритих запитань."
+        },
+        "en": {
+          "text": "remaining",
+          "example": "We will use the remaining time for open questions."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "verbleibend",
+          "example": "In der verbleibenden Zeit klären wir noch offene Fragen.",
+          "notes": "Participle adjective from 'verbleiben'."
+        },
+        "uk": {
+          "text": "той, що залишився",
+          "example": "У час, що залишився, ми з’ясуємо ще відкриті питання."
+        },
+        "en": {
+          "text": "remaining",
+          "example": "In the remaining time, we will clarify open questions."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "kaum",
+          "example": "Ich konnte ihn in dem Lärm kaum verstehen.",
+          "notes": "EN: hardly"
+        },
+        "uk": {
+          "text": "ледь, майже не",
+          "example": "Після довгої дороги я ледь тримався на ногах."
+        },
+        "en": {
+          "text": "scarcely",
+          "example": "There was scarcely enough room for everyone."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "zweite",
+          "example": "Der zweite Teil des Berichts ist noch in Arbeit.",
+          "notes": "Also noun 'die Sekunde' ('секунда')."
+        },
+        "uk": {
+          "text": "другий, секунда",
+          "example": "Другий варіант виглядає значно надійнішим."
+        },
+        "en": {
+          "text": "second",
+          "example": "Wait a second, let me check the file."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "siebzig",
+          "example": "Mein Großvater ist siebzig Jahre alt."
+        },
+        "uk": {
+          "text": "сімдесят",
+          "example": "Моєму дідусеві сімдесят років."
+        },
+        "en": {
+          "text": "seventy",
+          "example": "My grandfather is seventy years old."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "mehrere",
+          "example": "Wir haben mehrere Optionen geprüft."
+        },
+        "uk": {
+          "text": "кілька",
+          "example": "Ми перевірили кілька варіантів."
+        },
+        "en": {
+          "text": "several",
+          "example": "We checked several options."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "kurz",
+          "example": "Wir machen eine kurze Pause.",
+          "notes": "EN: briefly"
+        },
+        "uk": {
+          "text": "короткий",
+          "example": "Ми робимо коротку перерву."
+        },
+        "en": {
+          "text": "short",
+          "example": "We are taking a short break."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "bedeutend, erheblich",
+          "example": "Es gibt einen erheblichen Unterschied zwischen beiden Modellen."
+        },
+        "uk": {
+          "text": "значний, суттєвий",
+          "example": "Між обома моделями є суттєва різниця."
+        },
+        "en": {
+          "text": "significant",
+          "example": "There is a significant difference between the two models."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "sechs",
+          "example": "Der Kurs dauert sechs Wochen."
+        },
+        "uk": {
+          "text": "шість",
+          "example": "Курс триває шість тижнів."
+        },
+        "en": {
+          "text": "six",
+          "example": "The course lasts six weeks."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "leicht, geringfügig",
+          "example": "Es gab nur eine leichte Verzögerung."
+        },
+        "uk": {
+          "text": "незначний, легкий",
+          "example": "Була лише незначна затримка."
+        },
+        "en": {
+          "text": "slight",
+          "example": "There was only a slight delay."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "leicht, ein wenig",
+          "example": "Die Preise sind leicht gestiegen."
+        },
+        "uk": {
+          "text": "трохи",
+          "example": "Ціни трохи зросли."
+        },
+        "en": {
+          "text": "slightly",
+          "example": "Prices have increased slightly."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "klein",
+          "example": "Wir wohnen in einer kleinen Wohnung."
+        },
+        "uk": {
+          "text": "маленький",
+          "example": "Ми живемо в маленькій квартирі."
+        },
+        "en": {
+          "text": "small",
+          "example": "We live in a small apartment."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "manche",
+          "example": "Manche Menschen stehen gerne früh auf.",
+          "notes": "Also: einige / etwas"
+        },
+        "uk": {
+          "text": "деякі, певні",
+          "example": "Деякі люди люблять вставати рано."
+        },
+        "en": {
+          "text": "some",
+          "example": "Some people like to get up early."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "frei / Ersatz-",
+          "example": "Hast du einen Ersatzschlüssel dabei?"
+        },
+        "uk": {
+          "text": "вільний / запасний",
+          "example": "У тебе є запасний ключ?"
+        },
+        "en": {
+          "text": "spare",
+          "example": "Do you have a spare key?"
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "beträchtlich, wesentlich",
+          "example": "Das Unternehmen machte einen beträchtlichen Gewinn."
+        },
+        "uk": {
+          "text": "суттєвий",
+          "example": "Компанія отримала суттєвий прибуток."
+        },
+        "en": {
+          "text": "substantial",
+          "example": "The company made a substantial profit."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "wesentlich / erheblich",
+          "example": "Die Kosten sind erheblich gesunken."
+        },
+        "uk": {
+          "text": "значно",
+          "example": "Витрати значно зменшилися."
+        },
+        "en": {
+          "text": "substantially",
+          "example": "Costs have decreased substantially."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "ergänzend / zusätzlich",
+          "example": "Die Lehrerin gab uns ergänzende Materialien."
+        },
+        "uk": {
+          "text": "додатковий",
+          "example": "Вчителька дала нам додаткові матеріали."
+        },
+        "en": {
+          "text": "supplementary",
+          "example": "The teacher gave us supplementary materials."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "groß / hoch",
+          "example": "Mein Bruder ist sehr groß."
+        },
+        "uk": {
+          "text": "високий",
+          "example": "Мій брат дуже високий."
+        },
+        "en": {
+          "text": "tall",
+          "example": "My brother is very tall."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "zehn",
+          "example": "Wir treffen uns um zehn Uhr."
+        },
+        "uk": {
+          "text": "десять",
+          "example": "Ми зустрічаємося о десятій."
+        },
+        "en": {
+          "text": "ten",
+          "example": "We meet at ten o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "dick",
+          "example": "Dieses Buch ist ziemlich dick."
+        },
+        "uk": {
+          "text": "товстий",
+          "example": "Ця книжка досить товста."
+        },
+        "en": {
+          "text": "thick",
+          "example": "This book is quite thick."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "dritte",
+          "example": "Unser Büro befindet sich im dritten Stock."
+        },
+        "uk": {
+          "text": "третій",
+          "example": "Це вже третій раз, коли ми перевіряємо звіт."
+        },
+        "en": {
+          "text": "third",
+          "example": "Turn left at the third traffic light."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "dreißig",
+          "example": "Der Kurs dauert dreißig Minuten."
+        },
+        "uk": {
+          "text": "тридцять",
+          "example": "Курс триває тридцять хвилин."
+        },
+        "en": {
+          "text": "thirty",
+          "example": "The course lasts thirty minutes."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "tausend",
+          "example": "In der Stadt wohnen tausend Menschen."
+        },
+        "uk": {
+          "text": "тисяча",
+          "plural": "тисячі",
+          "example": "У місті живе тисяча людей."
+        },
+        "en": {
+          "text": "thousand",
+          "plural": "thousands",
+          "example": "A thousand people live in the town."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "drei",
+          "example": "Ich habe drei Bücher gekauft."
+        },
+        "uk": {
+          "text": "три",
+          "example": "Я купив три книги."
+        },
+        "en": {
+          "text": "three",
+          "example": "I bought three books."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "gesamt, völlig",
+          "example": "Die gesamte Summe beträgt hundert Euro."
+        },
+        "uk": {
+          "text": "повний, загальний",
+          "example": "Загальна сума становить сто євро."
+        },
+        "en": {
+          "text": "total",
+          "example": "The total amount is one hundred euros."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "total / völlig",
+          "example": "Ich bin heute völlig erschöpft."
+        },
+        "uk": {
+          "text": "повністю",
+          "example": "Я сьогодні повністю виснажений."
+        },
+        "en": {
+          "text": "totally",
+          "example": "I am totally exhausted today."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "zwei",
+          "example": "Ich hätte gern zwei Tassen Kaffee.",
+          "notes": "EN: 2"
+        },
+        "uk": {
+          "text": "два",
+          "example": "Я хотів би дві чашки кави."
+        },
+        "en": {
+          "text": "two",
+          "example": "I would like two cups of coffee."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "extrem, ultra",
+          "example": "Dieser Laptop ist ultraleicht und dünn."
+        },
+        "uk": {
+          "text": "ультра, надзвичайно",
+          "example": "Цей ноутбук ультралегкий і тонкий."
+        },
+        "en": {
+          "text": "ultra",
+          "example": "This laptop is ultra light and thin."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "unbegrenzt",
+          "example": "Dieser Tarif bietet unbegrenztes Datenvolumen."
+        },
+        "uk": {
+          "text": "необмежений",
+          "example": "Цей тариф пропонує необмежений обсяг даних."
+        },
+        "en": {
+          "text": "unlimited",
+          "example": "This plan offers unlimited data."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "äußerst",
+          "example": "Bei diesem Thema ist äußerste Vorsicht geboten."
+        },
+        "uk": {
+          "text": "найвищий / крайній",
+          "example": "Ця справа вимагає крайньої обережності."
+        },
+        "en": {
+          "text": "utmost",
+          "example": "This matter requires the utmost care."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "völlig",
+          "example": "Nach dem langen Arbeitstag war er völlig erschöpft."
+        },
+        "uk": {
+          "text": "повністю",
+          "example": "Після довгого робочого дня він був повністю виснажений."
+        },
+        "en": {
+          "text": "utterly",
+          "example": "After the long workday, he was utterly exhausted."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "sehr",
+          "example": "Das Buch ist sehr interessant."
+        },
+        "uk": {
+          "text": "дуже",
+          "example": "Ця книга дуже цікава."
+        },
+        "en": {
+          "text": "very",
+          "example": "The book is very interesting."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "ganz",
+          "example": "Das ganze Team hat an dem Projekt mitgearbeitet."
+        },
+        "uk": {
+          "text": "цілий",
+          "example": "Цілий день ми працювали над оптимізацією."
+        },
+        "en": {
+          "text": "whole",
+          "example": "The whole team worked on the release."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "zusätzlich",
+          "example": "Für den Versand fallen zusätzlich fünf Euro an.",
+          "notes": "Used as both adjective and adverb. | EN: additional | EN: additionally"
+        },
+        "uk": {
+          "text": "додатково, додатковий",
+          "example": "За доставку додатково нараховується п’ять євро."
+        },
+        "en": {
+          "text": "additional, additionally",
+          "example": "An additional five euros apply for shipping."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "knapp die Hälfte",
+          "example": "Knapp die Hälfte der Befragten stimmte zu."
+        },
+        "uk": {
+          "text": "майже половина",
+          "example": "Майже половина опитаних погодилася."
+        },
+        "en": {
+          "text": "almost half",
+          "example": "Almost half of the respondents agreed."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "betragen",
+          "example": "Die Kosten für die Reparatur betragen 200 Euro.",
+          "notes": "Merged duplicates: to amount to (становити, дорівнювати)"
+        },
+        "uk": {
+          "text": "становити",
+          "example": "Витрати на ремонт становлять 200 євро."
+        },
+        "en": {
+          "text": "to amount to",
+          "example": "The repair costs amount to 200 euros."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "annähernd",
+          "example": "Die Zahlen sind nur annähernd genau.",
+          "notes": "Normalized inflected 'annähernde' to base form 'annähernd'."
+        },
+        "uk": {
+          "text": "приблизний, майже",
+          "example": "Ці цифри лише приблизно точні."
+        },
+        "en": {
+          "text": "approximate, nearly",
+          "example": "The figures are only approximately accurate."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "ungefähr",
+          "example": "Die Fahrt dauert ungefähr dreißig Minuten.",
+          "notes": "EN: roughly | EN: approximate"
+        },
+        "uk": {
+          "text": "приблизно",
+          "example": "Поїздка триває приблизно тридцять хвилин."
+        },
+        "en": {
+          "text": "approximately, roughly",
+          "example": "The trip takes approximately thirty minutes."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "vorhanden",
+          "example": "Alle notwendigen Ersatzteile sind im Lager vorhanden."
+        },
+        "uk": {
+          "text": "наявний",
+          "example": "Усі необхідні запчастини наявні на складі."
+        },
+        "en": {
+          "text": "available, present",
+          "example": "All necessary spare parts are available in stock."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "groß",
+          "example": "Das neue Büro ist hell und sehr groß.",
+          "notes": "EN: large | EN: big"
+        },
+        "uk": {
+          "text": "великий",
+          "example": "Новий офіс світлий і дуже великий."
+        },
+        "en": {
+          "text": "big, large, tall",
+          "example": "The new office is bright and very large."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "ein wenig",
+          "example": "Wir brauchen noch ein wenig Geduld."
+        },
+        "uk": {
+          "text": "трохи",
+          "example": "Нам потрібно ще трохи терпіння."
+        },
+        "en": {
+          "text": "a bit of",
+          "example": "We still need a bit of patience."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "grenzenlos",
+          "example": "Ihr Vertrauen in das Team war grenzenlos."
+        },
+        "uk": {
+          "text": "безмежний",
+          "example": "Її довіра до команди була безмежною."
+        },
+        "en": {
+          "text": "boundless, limitless",
+          "example": "Her trust in the team was boundless."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "vollständig",
+          "example": "Die Datensicherung ist jetzt vollständig."
+        },
+        "uk": {
+          "text": "повний, повністю",
+          "example": "Резервне копіювання тепер повне."
+        },
+        "en": {
+          "text": "complete, completely",
+          "example": "The data backup is now complete."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "allumfassend",
+          "example": "Das Handbuch bietet eine allumfassende Übersicht."
+        },
+        "uk": {
+          "text": "всеохопний, усебічний",
+          "example": "Посібник пропонує всеохопний огляд."
+        },
+        "en": {
+          "text": "comprehensive, all-encompassing",
+          "example": "The manual offers a comprehensive overview."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "ansehnlich",
+          "example": "Sie hat sich über die Jahre ein ansehnliches Vermögen aufgebaut."
+        },
+        "uk": {
+          "text": "значний, чималий",
+          "example": "За роки вона накопичила чималий статок."
+        },
+        "en": {
+          "text": "considerable, handsome",
+          "example": "She has built up a considerable fortune over the years."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "beträchtlich",
+          "example": "Die Sanierung des alten Gebäudes kostet eine beträchtliche Summe.",
+          "notes": "EN: considerable"
+        },
+        "uk": {
+          "text": "суттєвий, значний",
+          "example": "Реконструкція старої будівлі коштує значну суму."
+        },
+        "en": {
+          "text": "considerable, substantial",
+          "example": "The renovation of the old building costs a considerable sum."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "erheblich",
+          "example": "Der Aufwand war erheblich größer als ursprünglich gedacht.",
+          "notes": "EN: considerably"
+        },
+        "uk": {
+          "text": "значний, суттєвий",
+          "example": "Витрати зусиль були значно більшими, ніж планувалося спочатку."
+        },
+        "en": {
+          "text": "considerable, significant",
+          "example": "The effort was considerably greater than originally thought."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "sich verringern",
+          "example": "Die Kosten haben sich deutlich verringert."
+        },
+        "uk": {
+          "text": "зменшуватися",
+          "example": "Витрати суттєво зменшилися."
+        },
+        "en": {
+          "text": "to decrease, to diminish",
+          "example": "The costs have decreased significantly."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Gesamtzahl bestimmen",
+          "example": "Zuerst müssen wir die Gesamtzahl der Teilnehmer bestimmen.",
+          "notes": "Verb phrase."
+        },
+        "uk": {
+          "text": "визначити загальну кількість",
+          "example": "Спочатку ми повинні визначити загальну кількість учасників."
+        },
+        "en": {
+          "text": "to determine the total number",
+          "example": "First, we must determine the total number of participants."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "verdoppeln",
+          "example": "Wir konnten unseren Umsatz in einem Jahr verdoppeln."
+        },
+        "uk": {
+          "text": "подвоювати",
+          "example": "Ми змогли подвоїти наш оборот за один рік."
+        },
+        "en": {
+          "text": "to double",
+          "example": "We were able to double our revenue in one year."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "gesamt",
+          "example": "Der gesamte Betrag wird nächste Woche überwiesen.",
+          "notes": "Merged duplicates: entire, total (весь, загальний)"
+        },
+        "uk": {
+          "text": "загальний, увесь",
+          "example": "Уся сума буде переказана наступного тижня."
+        },
+        "en": {
+          "text": "entire, total",
+          "example": "The entire amount will be transferred next week."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "überschreiten",
+          "example": "Bitte überschreiten Sie nicht das Tempolimit."
+        },
+        "uk": {
+          "text": "перевищувати, переходити",
+          "example": "Будь ласка, не перевищуйте обмеження швидкості."
+        },
+        "en": {
+          "text": "to exceed, to cross",
+          "example": "Please do not exceed the speed limit."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "ausgeschöpft",
+          "example": "Das monatliche Budget ist bereits vollständig ausgeschöpft.",
+          "notes": "Past participle / adjective of 'ausschöpfen'."
+        },
+        "uk": {
+          "text": "вичерпаний",
+          "example": "Місячний бюджет уже повністю вичерпаний."
+        },
+        "en": {
+          "text": "exhausted, depleted",
+          "example": "The monthly budget is already completely exhausted."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "erschöpft",
+          "example": "Unser Budget für dieses Quartal ist erschöpft.",
+          "notes": "EN: exhausted"
+        },
+        "uk": {
+          "text": "вичерпаний, виснажений",
+          "example": "Наш бюджет на цей квартал вичерпано."
+        },
+        "en": {
+          "text": "exhausted, depleted",
+          "example": "Our budget for this quarter is exhausted."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "hochrechnen",
+          "example": "Aus den ersten Daten lässt sich das Jahresergebnis hochrechnen."
+        },
+        "uk": {
+          "text": "розраховувати, екстраполювати",
+          "example": "За першими даними можна розрахувати річний результат."
+        },
+        "en": {
+          "text": "to extrapolate, to project",
+          "example": "From the initial data, the annual result can be projected."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "sehr viel Mühe",
+          "example": "Das Projekt hat sehr viel Mühe gekostet."
+        },
+        "uk": {
+          "text": "багато зусиль",
+          "example": "Цей проєкт коштував багато зусиль."
+        },
+        "en": {
+          "text": "a great deal of effort",
+          "example": "The project took a great deal of effort."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "hoch",
+          "example": "Die Qualität dieser Software ist sehr hoch.",
+          "notes": "When declined before a noun, the 'c' is dropped: 'ein hohes Haus'. | EN: high | From input 'higher (high)' (comparative form). | EN: high"
+        },
+        "uk": {
+          "text": "високий",
+          "example": "Якість цього програмного забезпечення дуже висока."
+        },
+        "en": {
+          "text": "high, tall",
+          "example": "The quality of this software is very high."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "haufenweise",
+          "example": "Auf dem Schreibtisch liegen haufenweise alte Papiere."
+        },
+        "uk": {
+          "text": "у великій кількості, купами",
+          "example": "На письмовому столі лежать купи старих паперів."
+        },
+        "en": {
+          "text": "in heaps, in large quantities",
+          "example": "There are heaps of old papers lying on the desk."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "erhöhen",
+          "example": "Wir müssen die Sicherheit unserer Systeme deutlich erhöhen.",
+          "notes": "EN: raise | From input 'raise (raises)'. Also 'heben' (to lift). | EN: increase | Normalized from input 'increase / increases'."
+        },
+        "uk": {
+          "text": "підвищувати, збільшувати",
+          "example": "Ми повинні суттєво підвищити безпеку наших систем."
+        },
+        "en": {
+          "text": "to increase, to raise",
+          "example": "We need to significantly increase the security of our systems."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "steigern",
+          "example": "Wir möchten die Produktivität im Team weiter steigern."
+        },
+        "uk": {
+          "text": "підвищувати, збільшувати",
+          "example": "Ми хочемо й надалі підвищувати продуктивність у команді."
+        },
+        "en": {
+          "text": "to increase, to boost",
+          "example": "We want to further increase productivity in the team."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "zunehmen",
+          "example": "Die Zahl der Bestellungen wird weiter zunehmen."
+        },
+        "uk": {
+          "text": "збільшуватися, зростати",
+          "example": "Кількість замовлень продовжить зростати."
+        },
+        "en": {
+          "text": "to increase, to grow",
+          "example": "The number of orders will continue to increase."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "einzeln",
+          "example": "Jedes Teil wird vor dem Versand einzeln kontrolliert.",
+          "notes": "EN: individually | Also individuell. Variants also list 'окремо'."
+        },
+        "uk": {
+          "text": "окремо, поодинокий",
+          "example": "Кожна деталь перед відправленням перевіряється окремо."
+        },
+        "en": {
+          "text": "individually, single",
+          "example": "Each part is checked individually before shipping."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "unendlich",
+          "example": "Der Weltraum scheint unendlich groß zu sein.",
+          "notes": "EN: infinite"
+        },
+        "uk": {
+          "text": "нескінченний, безмежний",
+          "example": "Космос здається нескінченно великим."
+        },
+        "en": {
+          "text": "infinite, endless",
+          "example": "Space seems infinitely large."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "unerheblich",
+          "example": "Der kleine Kratzer ist für die Funktion völlig unerheblich."
+        },
+        "uk": {
+          "text": "несуттєвий, незначний",
+          "example": "Невелика подряпина є абсолютно несуттєвою для роботи."
+        },
+        "en": {
+          "text": "insignificant, negligible",
+          "example": "The small scratch is completely insignificant for the function."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "knapp über",
+          "example": "Die Temperatur liegt knapp über zwanzig Grad."
+        },
+        "uk": {
+          "text": "трохи більше ніж",
+          "example": "Температура становить трохи більше двадцяти градусів."
+        },
+        "en": {
+          "text": "just over, slightly above",
+          "example": "The temperature is just over twenty degrees."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "viel, eine Menge",
+          "example": "Er hat heute eine Menge Arbeit zu erledigen.",
+          "notes": "Normalized from capitalized phrase 'A lot of'."
+        },
+        "uk": {
+          "text": "багато",
+          "example": "У нього сьогодні багато роботи."
+        },
+        "en": {
+          "text": "a lot of",
+          "example": "He has a lot of work to do today."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "gering",
+          "example": "Das Risiko ist bei dieser Methode sehr gering."
+        },
+        "uk": {
+          "text": "малий, незначний",
+          "example": "Ризик при цьому методі дуже незначний."
+        },
+        "en": {
+          "text": "low, slight, minor",
+          "example": "The risk is very low with this method."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "hauptsächlich",
+          "example": "Unser Team arbeitet hauptsächlich an Softwareprojekten.",
+          "notes": "EN: chiefly | EN: main | Often used as prefix 'Haupt-' in compounds (e.g. Hauptsache)."
+        },
+        "uk": {
+          "text": "переважно, головним чином",
+          "example": "Наша команда працює переважно над програмними проєктами."
+        },
+        "en": {
+          "text": "mainly, primarily",
+          "example": "Our team works mainly on software projects."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "messen",
+          "example": "Wir messen die Temperatur im Serverraum.",
+          "notes": "Irregular verb (misst, maß, gemessen). | EN: measure | EN: measure | From input 'measure / measures'"
+        },
+        "uk": {
+          "text": "вимірювати",
+          "example": "Ми вимірюємо температуру в серверній кімнаті."
+        },
+        "en": {
+          "text": "to measure",
+          "example": "We measure the temperature in the server room."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "minimieren",
+          "example": "Durch gute Planung lassen sich Risiken minimieren."
+        },
+        "uk": {
+          "text": "мінімізувати",
+          "example": "Завдяки хорошому плануванню можна мінімізувати ризики."
+        },
+        "en": {
+          "text": "to minimize",
+          "example": "Through good planning, risks can be minimized."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "geringfügig",
+          "example": "Die Preise haben sich im Vergleich zum Vorjahr nur geringfügig geändert.",
+          "notes": "EN: minor | Variants also include 'unimportant' ('nebensächlich') and noun 'minor' (underage person -> 'Minderjähriger')."
+        },
+        "uk": {
+          "text": "незначний",
+          "example": "Ціни порівняно з минулим роком змінилися лише незначно."
+        },
+        "en": {
+          "text": "minor, slight",
+          "example": "Prices changed only slightly compared to the previous year."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "vermehren",
+          "example": "Bakterien können sich bei Wärme schnell vermehren."
+        },
+        "uk": {
+          "text": "збільшувати, розмножувати",
+          "example": "Бактерії можуть швидко розмножуватися в теплі."
+        },
+        "en": {
+          "text": "to multiply, to increase",
+          "example": "Bacteria can multiply rapidly in warm conditions."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "nahezu",
+          "example": "Die Arbeit ist nahezu abgeschlossen."
+        },
+        "uk": {
+          "text": "майже",
+          "example": "Робота майже завершена."
+        },
+        "en": {
+          "text": "nearly, almost",
+          "example": "The work is nearly finished."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "auf mehreren",
+          "example": "Der Dienst läuft auf mehreren Servern gleichzeitig."
+        },
+        "uk": {
+          "text": "на кількох",
+          "example": "Помилка відтворюється на кількох пристроях."
+        },
+        "en": {
+          "text": "on several",
+          "example": "The issue was reported on several devices."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "einzig",
+          "example": "Das ist die einzig richtige Lösung."
+        },
+        "uk": {
+          "text": "єдиний",
+          "example": "Це єдино правильне рішення."
+        },
+        "en": {
+          "text": "only, sole",
+          "example": "That is the only right solution."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "teilweise",
+          "example": "Die Angaben im Bericht stimmen nur teilweise.",
+          "notes": "Adverb/adjective. | EN: partly | EN: partial | EN: partially"
+        },
+        "uk": {
+          "text": "частково",
+          "example": "Дані у звіті є точними лише частково."
+        },
+        "en": {
+          "text": "partially, partly",
+          "example": "The figures in the report are only partially correct."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "prozentuell",
+          "example": "Der Anteil wird prozentuell berechnet."
+        },
+        "uk": {
+          "text": "у відсотках, відсотковий",
+          "example": "Частка обчислюється у відсотках."
+        },
+        "en": {
+          "text": "percentage-wise, in percent",
+          "example": "The share is calculated as a percentage."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "verhältnismäßig",
+          "example": "Die Reparatur war verhältnismäßig günstig und schnell erledigt."
+        },
+        "uk": {
+          "text": "пропорційний, відносно",
+          "example": "Ремонт був відносно недорогим і виконаним швидко."
+        },
+        "en": {
+          "text": "proportionate, relatively",
+          "example": "The repair was relatively inexpensive and done quickly."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "gesamt erfassen",
+          "example": "Wir müssen alle Kosten des Projekts gesamt erfassen.",
+          "notes": "Verb phrase."
+        },
+        "uk": {
+          "text": "загалом зафіксувати",
+          "example": "Ми повинні загалом зафіксувати всі витрати проєкту."
+        },
+        "en": {
+          "text": "to record in total",
+          "example": "We need to record all project costs in total."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "verringern",
+          "example": "Durch neue Maßnahmen können wir die Kosten verringern.",
+          "notes": "EN: decrease"
+        },
+        "uk": {
+          "text": "зменшувати, скорочувати",
+          "example": "Завдяки новим заходам ми можемо зменшити витрати."
+        },
+        "en": {
+          "text": "to reduce, to decrease",
+          "example": "Through new measures we can reduce costs."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "eingeschränkt",
+          "example": "Der Zugang ist heute nur eingeschränkt möglich."
+        },
+        "uk": {
+          "text": "обмежений, обмежено",
+          "example": "Сьогодні доступ можливий лише обмежено."
+        },
+        "en": {
+          "text": "restricted, limited",
+          "example": "Access is only available on a limited basis today."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "steigen",
+          "example": "Die Preise für Energie sind leider wieder gestiegen."
+        },
+        "uk": {
+          "text": "зростати, підвищуватися",
+          "example": "Ціни на енергію, на жаль, знову зросли."
+        },
+        "en": {
+          "text": "to rise, to increase",
+          "example": "Energy prices have unfortunately risen again."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "abrunden",
+          "example": "Wir können den Betrag auf zehn Euro abrunden.",
+          "notes": "Stripped conjugation hint '(ich runde ab)' to notes."
+        },
+        "uk": {
+          "text": "округляти, завершувати",
+          "example": "Ми можемо округлити суму до десяти євро."
+        },
+        "en": {
+          "text": "to round down, to round off",
+          "example": "We can round the amount off to ten euros."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "knapp",
+          "example": "Unsere Zeit wird langsam knapp."
+        },
+        "uk": {
+          "text": "обмежений, ледве достатній",
+          "example": "Наш час потроху закінчується."
+        },
+        "en": {
+          "text": "scarce, tight, narrow",
+          "example": "Our time is slowly running short."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "schrumpfen",
+          "example": "Der Pullover ist beim heißen Waschen geschrumpft."
+        },
+        "uk": {
+          "text": "скорочуватися, зменшуватися",
+          "example": "Светр збігся під час гарячого прання."
+        },
+        "en": {
+          "text": "to shrink",
+          "example": "The sweater shrank during hot washing."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "bedeutend",
+          "example": "Diese Entdeckung stellt einen bedeutenden Fortschritt dar."
+        },
+        "uk": {
+          "text": "значний, видатний",
+          "example": "Це відкриття є значним прогресом."
+        },
+        "en": {
+          "text": "significant, important",
+          "example": "This discovery represents significant progress."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "sinken",
+          "example": "Im Winter sinken die Temperaturen oft unter null Grad."
+        },
+        "uk": {
+          "text": "знижуватися, падати",
+          "example": "Узимку температури часто падають нижче нуля градусів."
+        },
+        "en": {
+          "text": "to sink, to drop",
+          "example": "In winter temperatures often drop below zero degrees."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "alleinig",
+          "example": "Sie trägt die alleinige Verantwortung für das gesamte Budget."
+        },
+        "uk": {
+          "text": "єдиний, одноосібний",
+          "example": "Вона несе одноосібну відповідальність за весь бюджет."
+        },
+        "en": {
+          "text": "sole, exclusive",
+          "example": "She bears sole responsibility for the entire budget."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "viel zu stärken",
+          "example": "Es ist falsch, eine Seite viel zu stärken."
+        },
+        "uk": {
+          "text": "надто посилювати",
+          "example": "Помилково надто посилювати лише одну сторону."
+        },
+        "en": {
+          "text": "to strengthen far too much",
+          "example": "It is wrong to strengthen one side far too much."
+        }
+      }
+    },
+    {
+      "id": "word-135",
+      "translations": {
+        "de": {
+          "text": "ausreichend",
+          "example": "Wir haben ausreichend Zeit für die Vorbereitung.",
+          "notes": "EN: sufficient"
+        },
+        "uk": {
+          "text": "достатній",
+          "example": "У нас є достатньо часу для підготовки."
+        },
+        "en": {
+          "text": "sufficient, adequate",
+          "example": "We have sufficient time for preparation."
+        }
+      }
+    },
+    {
+      "id": "word-136",
+      "translations": {
+        "de": {
+          "text": "zweifach",
+          "example": "Das Dokument muss in zweifacher Ausfertigung vorliegen."
+        },
+        "uk": {
+          "text": "подвійний, дворазовий",
+          "example": "Документ має бути у двох примірниках."
+        },
+        "en": {
+          "text": "twofold, double",
+          "example": "The document must be submitted in duplicate."
+        }
+      }
+    },
+    {
+      "id": "word-137",
+      "translations": {
+        "de": {
+          "text": "einmalig",
+          "example": "Diese Chance ist wirklich einmalig.",
+          "notes": "Can mean unique or one-time."
+        },
+        "uk": {
+          "text": "унікальний, одноразовий",
+          "example": "Цей шанс справді унікальний."
+        },
+        "en": {
+          "text": "unique, one-time",
+          "example": "This opportunity is truly unique."
+        }
+      }
+    },
+    {
+      "id": "word-138",
+      "translations": {
+        "de": {
+          "text": "aufbrauchen",
+          "example": "Wir haben das gesamte Budget schon im Oktober aufgebraucht.",
+          "notes": "Separable verb (braucht auf, brauchte auf, hat aufgebraucht)."
+        },
+        "uk": {
+          "text": "вичерпати, витратити до кінця",
+          "example": "Ми витратили весь бюджет уже в жовтні."
+        },
+        "en": {
+          "text": "to use up, to exhaust",
+          "example": "We already used up the entire budget in October."
+        }
+      }
+    },
+    {
+      "id": "word-139",
+      "translations": {
+        "de": {
+          "text": "breit",
+          "example": "Die Straße ist hier besonders breit.",
+          "notes": "EN: wide | EN: broad"
+        },
+        "uk": {
+          "text": "широкий",
+          "example": "Вулиця тут особливо широка."
+        },
+        "en": {
+          "text": "wide, broad",
+          "example": "The street is particularly wide here."
+        }
+      }
+    }
+  ]
+}

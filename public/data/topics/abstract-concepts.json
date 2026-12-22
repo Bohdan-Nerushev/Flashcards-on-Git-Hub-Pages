@@ -6,20 +6,17 @@
       "id": "word-1",
       "translations": {
         "de": {
-          "text": "Sinngebung",
+          "text": "Absolution",
           "article": "die",
-          "plural": "Sinngebungen",
-          "example": "Die Sinngebung der eigenen Arbeit motiviert viele Menschen."
+          "example": "Der Priester erteilte ihm die Absolution."
         },
         "uk": {
-          "text": "надання сенсу",
-          "plural": "надання сенсу",
-          "example": "Надання сенсу власній роботі мотивує багатьох людей."
+          "text": "відпущення гріхів",
+          "example": "Священник дав йому відпущення гріхів."
         },
         "en": {
-          "text": "sense-making, giving meaning",
-          "plural": "meanings",
-          "example": "Giving meaning to one's own work motivates many people."
+          "text": "absolution",
+          "example": "The priest granted him absolution."
         }
       }
     },
@@ -27,462 +24,25 @@
       "id": "word-2",
       "translations": {
         "de": {
-          "text": "Sinn",
-          "article": "der",
-          "plural": "Sinne",
-          "example": "Dieser Vorschlag ergibt für alle Beteiligten Sinn."
+          "text": "Angelegenheit, Affäre",
+          "article": "die",
+          "plural": "Angelegenheiten",
+          "example": "Das ist eine rein private Angelegenheit."
         },
         "uk": {
-          "text": "сенс, значення",
-          "plural": "сенси",
-          "example": "Ця пропозиція має сенс для всіх учасників."
+          "text": "справа",
+          "plural": "справи",
+          "example": "Це суто приватна справа."
         },
         "en": {
-          "text": "sense, meaning",
-          "plural": "senses",
-          "example": "This proposal makes sense for everyone involved."
+          "text": "affair",
+          "plural": "affairs",
+          "example": "That is a purely private affair."
         }
       }
     },
     {
       "id": "word-3",
-      "translations": {
-        "de": {
-          "text": "Bedeutung",
-          "article": "die",
-          "plural": "Bedeutungen",
-          "example": "Dieses Gesetz hat eine große Bedeutung für den Datenschutz.",
-          "notes": "Merged duplicates: meaning, significance (значення, важливість)"
-        },
-        "uk": {
-          "text": "значення, важливість",
-          "plural": "значення",
-          "example": "Цей закон має велике значення для захисту даних."
-        },
-        "en": {
-          "text": "meaning, importance",
-          "plural": "meanings",
-          "example": "This law has great importance for data protection."
-        }
-      }
-    },
-    {
-      "id": "word-4",
-      "translations": {
-        "de": {
-          "text": "Wichtigkeit",
-          "article": "die",
-          "example": "Allen ist die Wichtigkeit dieses Treffens bewusst."
-        },
-        "uk": {
-          "text": "важливість, значущість",
-          "example": "Усі усвідомлюють важливість цієї зустрічі."
-        },
-        "en": {
-          "text": "importance",
-          "example": "Everyone is aware of the importance of this meeting."
-        }
-      }
-    },
-    {
-      "id": "word-5",
-      "translations": {
-        "de": {
-          "text": "Wechselseitigkeit",
-          "article": "die",
-          "example": "Vertrauen beruht auf Wechselseitigkeit.",
-          "notes": "Uncountable abstract noun."
-        },
-        "uk": {
-          "text": "взаємність",
-          "example": "Довіра ґрунтується на взаємності."
-        },
-        "en": {
-          "text": "reciprocity; mutuality",
-          "example": "Trust is based on reciprocity."
-        }
-      }
-    },
-    {
-      "id": "word-6",
-      "translations": {
-        "de": {
-          "text": "Abhängigkeit",
-          "article": "die",
-          "plural": "Abhängigkeiten",
-          "example": "Zwischen beiden Aufgaben besteht eine direkte Abhängigkeit."
-        },
-        "uk": {
-          "text": "залежність",
-          "plural": "залежності",
-          "example": "Між обома завданнями існує пряма залежність."
-        },
-        "en": {
-          "text": "dependency",
-          "plural": "dependencies",
-          "example": "There is a direct dependency between the two tasks."
-        }
-      }
-    },
-    {
-      "id": "word-7",
-      "translations": {
-        "de": {
-          "text": "Zweistufigkeit",
-          "article": "die",
-          "example": "Die Zweistufigkeit des Verfahrens erhöht die Sicherheit."
-        },
-        "uk": {
-          "text": "двоступеневість",
-          "example": "Двоступеневість процедури підвищує безпеку."
-        },
-        "en": {
-          "text": "two-stage nature",
-          "example": "The two-stage nature of the process increases security."
-        }
-      }
-    },
-    {
-      "id": "word-8",
-      "translations": {
-        "de": {
-          "text": "Wesen",
-          "article": "das",
-          "plural": "Wesen",
-          "example": "Das Wesen dieser Vereinbarung liegt in gegenseitigem Vertrauen."
-        },
-        "uk": {
-          "text": "сутність, єство",
-          "plural": "сутності, істоти",
-          "example": "Сутність цієї угоди полягає у взаємній довірі."
-        },
-        "en": {
-          "text": "essence, nature",
-          "plural": "essences, beings",
-          "example": "The essence of this agreement lies in mutual trust."
-        }
-      }
-    },
-    {
-      "id": "word-9",
-      "translations": {
-        "de": {
-          "text": "Anlass",
-          "article": "der",
-          "plural": "Anlässe",
-          "example": "Was war der Anlass für das Gespräch?",
-          "notes": "Merged duplicates: occasion, reason (привід, причина, нагода)"
-        },
-        "uk": {
-          "text": "нагода, привід",
-          "plural": "приводи",
-          "example": "Що стало приводом для розмови?"
-        },
-        "en": {
-          "text": "occasion, reason",
-          "plural": "occasions",
-          "example": "What was the occasion for the conversation?"
-        }
-      }
-    },
-    {
-      "id": "word-10",
-      "translations": {
-        "de": {
-          "text": "Gelegenheit",
-          "article": "die",
-          "plural": "Gelegenheiten",
-          "example": "Bei nächster Gelegenheit sprechen wir darüber."
-        },
-        "uk": {
-          "text": "нагода, можливість",
-          "plural": "нагоди",
-          "example": "За першої нагоди ми поговоримо про це."
-        },
-        "en": {
-          "text": "opportunity, occasion",
-          "plural": "opportunities",
-          "example": "At the next opportunity, we will talk about it."
-        }
-      }
-    },
-    {
-      "id": "word-11",
-      "translations": {
-        "de": {
-          "text": "Eigenheit",
-          "article": "die",
-          "plural": "Eigenheiten",
-          "example": "Jede Sprache hat ihre eigenen Eigenheiten.",
-          "notes": "Merged duplicates: peculiarity, characteristic (особливість, своєрідність)"
-        },
-        "uk": {
-          "text": "особливість",
-          "plural": "особливості",
-          "example": "Кожна мова має свої особливості."
-        },
-        "en": {
-          "text": "peculiarity, characteristic",
-          "plural": "peculiarities",
-          "example": "Every language has its own peculiarities."
-        }
-      }
-    },
-    {
-      "id": "word-12",
-      "translations": {
-        "de": {
-          "text": "Eigenschaft",
-          "article": "die",
-          "plural": "Eigenschaften",
-          "example": "Geduld ist eine sehr nützliche Eigenschaft.",
-          "notes": "Merged duplicates: characteristic, trait (властивість, риса)"
-        },
-        "uk": {
-          "text": "характеристика, властивість, риса",
-          "plural": "характеристики",
-          "example": "Терпіння — це дуже корисна риса."
-        },
-        "en": {
-          "text": "property, characteristic",
-          "plural": "characteristics",
-          "example": "Patience is a very useful quality."
-        }
-      }
-    },
-    {
-      "id": "word-13",
-      "translations": {
-        "de": {
-          "text": "Ausprägung",
-          "article": "die",
-          "plural": "Ausprägungen",
-          "example": "Dieses Merkmal tritt in verschiedenen Ausprägungen auf."
-        },
-        "uk": {
-          "text": "форма прояву, вираження",
-          "plural": "форми прояву",
-          "example": "Ця ознака трапляється в різних формах прояву."
-        },
-        "en": {
-          "text": "manifestation, characteristic form",
-          "plural": "manifestations",
-          "example": "This feature occurs in various manifestations."
-        }
-      }
-    },
-    {
-      "id": "word-14",
-      "translations": {
-        "de": {
-          "text": "Gestalt",
-          "article": "die",
-          "plural": "Gestalten",
-          "example": "Die Idee nimmt langsam konkrete Gestalt an.",
-          "notes": "Means 'shape/form' or 'figure/character'."
-        },
-        "uk": {
-          "text": "форма, постать",
-          "plural": "форми, постаті",
-          "example": "Ідея поступово набуває конкретної форми."
-        },
-        "en": {
-          "text": "shape, form, figure",
-          "plural": "shapes, forms, figures",
-          "example": "The idea is slowly taking concrete shape."
-        }
-      }
-    },
-    {
-      "id": "word-15",
-      "translations": {
-        "de": {
-          "text": "Bestandteil",
-          "article": "der",
-          "plural": "Bestandteile",
-          "example": "Tests sind ein fester Bestandteil unserer Entwicklung.",
-          "notes": "Masculine noun."
-        },
-        "uk": {
-          "text": "складова частина, компонент",
-          "plural": "складові частини",
-          "example": "Тести є невід’ємною складовою нашої розробки."
-        },
-        "en": {
-          "text": "component, integral part",
-          "plural": "components, integral parts",
-          "example": "Tests are an integral part of our development."
-        }
-      }
-    },
-    {
-      "id": "word-16",
-      "translations": {
-        "de": {
-          "text": "Gegenstand",
-          "article": "der",
-          "plural": "Gegenstände",
-          "example": "Der genaue Gegenstand des Vertrags wird im ersten Absatz definiert."
-        },
-        "uk": {
-          "text": "предмет, об'єкт",
-          "plural": "предмети",
-          "example": "Точний предмет договору визначається в першому абзаці."
-        },
-        "en": {
-          "text": "object, subject",
-          "plural": "objects, subjects",
-          "example": "The exact subject of the contract is defined in the first paragraph."
-        }
-      }
-    },
-    {
-      "id": "word-17",
-      "translations": {
-        "de": {
-          "text": "Gegenteil",
-          "article": "das",
-          "plural": "Gegenteile",
-          "example": "Das Gegenteil von laut ist leise."
-        },
-        "uk": {
-          "text": "протилежність",
-          "plural": "протилежності",
-          "example": "Протилежність до «голосно» — «тихо»."
-        },
-        "en": {
-          "text": "opposite",
-          "plural": "opposites",
-          "example": "The opposite of loud is quiet."
-        }
-      }
-    },
-    {
-      "id": "word-18",
-      "translations": {
-        "de": {
-          "text": "zugrundeliegend",
-          "example": "Das zugrundeliegende Problem wurde schnell erkannt."
-        },
-        "uk": {
-          "text": "той, що лежить в основі",
-          "example": "Проблему, що лежить в основі, швидко виявили."
-        },
-        "en": {
-          "text": "underlying",
-          "example": "The underlying problem was quickly identified."
-        }
-      }
-    },
-    {
-      "id": "word-19",
-      "translations": {
-        "de": {
-          "text": "Grund",
-          "article": "der",
-          "plural": "Gründe",
-          "example": "Dafür gibt es mehrere gute Gründe.",
-          "notes": "Input was plural 'Gründe'; normalized to singular. | Merged duplicates: reason, ground (причина, підстава)"
-        },
-        "uk": {
-          "text": "причина",
-          "plural": "причини",
-          "example": "Для цього є кілька вагомих причин."
-        },
-        "en": {
-          "text": "reason, ground",
-          "plural": "reasons",
-          "example": "There are several good reasons for this."
-        }
-      }
-    },
-    {
-      "id": "word-20",
-      "translations": {
-        "de": {
-          "text": "Grundlage",
-          "article": "die",
-          "plural": "Grundlagen",
-          "example": "Vertrauen ist die Grundlage jeder Zusammenarbeit.",
-          "notes": "Merged duplicates: foundation, basis (основа) | basis, foundation (основа, фундамент)"
-        },
-        "uk": {
-          "text": "основа",
-          "plural": "основи",
-          "example": "Довіра є основою будь-якої співпраці."
-        },
-        "en": {
-          "text": "basis, foundation",
-          "plural": "foundations",
-          "example": "Trust is the foundation of any cooperation."
-        }
-      }
-    },
-    {
-      "id": "word-21",
-      "translations": {
-        "de": {
-          "text": "Grundsatz",
-          "article": "der",
-          "plural": "die Grundsätze",
-          "example": "Ehrlichkeit ist mein wichtigster Grundsatz."
-        },
-        "uk": {
-          "text": "принцип, основне правило",
-          "plural": "принципи",
-          "example": "Чесність — мій найголовніший принцип."
-        },
-        "en": {
-          "text": "principle",
-          "plural": "principles",
-          "example": "Honesty is my most important principle."
-        }
-      }
-    },
-    {
-      "id": "word-22",
-      "translations": {
-        "de": {
-          "text": "Prinzip",
-          "article": "das",
-          "plural": "Prinzipien",
-          "example": "Das Prinzip ist einfach zu verstehen."
-        },
-        "uk": {
-          "text": "принцип",
-          "plural": "принципи",
-          "example": "Цей принцип легко зрозуміти."
-        },
-        "en": {
-          "text": "principle",
-          "plural": "principles",
-          "example": "The principle is easy to understand."
-        }
-      }
-    },
-    {
-      "id": "word-23",
-      "translations": {
-        "de": {
-          "text": "Art",
-          "article": "die",
-          "plural": "Arten",
-          "example": "Welche Art von Musik hörst du am liebsten?"
-        },
-        "uk": {
-          "text": "вид, тип",
-          "plural": "види",
-          "example": "Який вид музики ти слухаєш найохочіше?"
-        },
-        "en": {
-          "text": "kind, type",
-          "plural": "kinds",
-          "example": "What kind of music do you like to listen to most?"
-        }
-      }
-    },
-    {
-      "id": "word-24",
       "translations": {
         "de": {
           "text": "Aspekt",
@@ -504,219 +64,113 @@
       }
     },
     {
-      "id": "word-25",
+      "id": "word-4",
       "translations": {
         "de": {
-          "text": "Ausnahme",
+          "text": "Basis",
           "article": "die",
-          "plural": "Ausnahmen",
-          "example": "Für diesen Fall machen wir eine einmalige Ausnahme.",
-          "notes": "Commonly in 'mit Ausnahme von' (with the exception of)."
+          "plural": "Basen",
+          "example": "Vertrauen ist die Basis jeder guten Zusammenarbeit.",
+          "notes": "EN: base | Also used as an adjective 'base/basic' or verb 'to base'."
         },
         "uk": {
-          "text": "виняток",
-          "plural": "винятки",
-          "example": "Для цього випадку ми зробимо разовий виняток."
+          "text": "основа, підстава",
+          "plural": "основи",
+          "example": "Довіра — це основа будь-якої доброї співпраці."
         },
         "en": {
-          "text": "exception",
-          "plural": "exceptions",
-          "example": "For this case we will make a one-time exception."
+          "text": "basis",
+          "plural": "bases",
+          "example": "Trust is the basis of any good cooperation."
         }
       }
     },
     {
-      "id": "word-26",
+      "id": "word-5",
       "translations": {
         "de": {
-          "text": "Ausschluss",
+          "text": "Grundlage",
+          "article": "die",
+          "plural": "Grundlagen",
+          "example": "Vertrauen ist die Grundlage jeder Zusammenarbeit.",
+          "notes": "Merged duplicates: foundation, basis (основа) | basis, foundation (основа, фундамент)"
+        },
+        "uk": {
+          "text": "основа",
+          "plural": "основи",
+          "example": "Довіра є основою будь-якої співпраці."
+        },
+        "en": {
+          "text": "basis, foundation",
+          "plural": "foundations",
+          "example": "Trust is the foundation of any cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Segen",
           "article": "der",
-          "plural": "Ausschlüsse",
-          "example": "Der Ausschluss von der Prüfung war die Folge des Betrugs."
+          "plural": "Segen",
+          "example": "Gute Gesundheit ist ein großer Segen."
         },
         "uk": {
-          "text": "виключення",
-          "plural": "виключення",
-          "example": "Виключення з іспиту стало наслідком шахрайства."
+          "text": "благословення",
+          "example": "Добре здоров’я — це велике благословення."
         },
         "en": {
-          "text": "exclusion",
-          "plural": "exclusions",
-          "example": "Exclusion from the exam was the consequence of cheating."
+          "text": "blessing",
+          "plural": "blessings",
+          "example": "Good health is a great blessing."
         }
       }
     },
     {
-      "id": "word-27",
+      "id": "word-7",
       "translations": {
         "de": {
-          "text": "Aussicht",
+          "text": "Kategorie",
           "article": "die",
-          "plural": "Aussichten",
-          "example": "Die Aussichten auf Erfolg sind sehr gut."
+          "plural": "Kategorien",
+          "example": "Wählen Sie zuerst die passende Kategorie im Menü aus."
         },
         "uk": {
-          "text": "перспектива, краєвид",
-          "plural": "перспективи",
-          "example": "Перспективи на успіх дуже хороші."
+          "text": "категорія",
+          "plural": "категорії",
+          "example": "Спочатку оберіть відповідну категорію в меню."
         },
         "en": {
-          "text": "prospect, view",
-          "plural": "prospects",
-          "example": "The prospects for success are very good."
+          "text": "category",
+          "plural": "categories",
+          "example": "First select the appropriate category in the menu."
         }
       }
     },
     {
-      "id": "word-28",
+      "id": "word-8",
       "translations": {
         "de": {
-          "text": "Voraussetzung",
+          "text": "Ursache",
           "article": "die",
-          "plural": "Voraussetzungen",
-          "example": "Gute Deutschkenntnisse sind eine wichtige Voraussetzung.",
-          "notes": "Often used in plural 'Voraussetzungen' (requirements/prerequisites). | Merged duplicates: prerequisite, condition (передумова, умова)"
+          "plural": "Ursachen",
+          "example": "Wir müssen die Ursache des Fehlers finden."
         },
         "uk": {
-          "text": "передумова, умова",
-          "plural": "передумови, умови",
-          "example": "Добре знання німецької мови є важливою передумовою."
+          "text": "причина",
+          "plural": "причини",
+          "example": "Ми повинні знайти причину помилки."
         },
         "en": {
-          "text": "prerequisite, requirement",
-          "plural": "prerequisites, requirements",
-          "example": "Good German skills are an important prerequisite."
+          "text": "cause",
+          "plural": "causes",
+          "example": "We need to find the cause of the error."
         }
       }
     },
     {
-      "id": "word-29",
-      "translations": {
-        "de": {
-          "text": "Bedürfnisniveau",
-          "article": "das",
-          "plural": "Bedürfnisniveaus",
-          "example": "Mit steigendem Einkommen verändert sich das Bedürfnisniveau."
-        },
-        "uk": {
-          "text": "рівень потреб",
-          "plural": "рівні потреб",
-          "example": "Зі зростанням доходу змінюється рівень потреб."
-        },
-        "en": {
-          "text": "level of needs",
-          "plural": "levels of needs",
-          "example": "As income rises, the level of needs changes."
-        }
-      }
-    },
-    {
-      "id": "word-30",
-      "translations": {
-        "de": {
-          "text": "Ebene",
-          "article": "die",
-          "plural": "Ebenen",
-          "example": "Wir besprechen das Problem auf einer sachlichen Ebene."
-        },
-        "uk": {
-          "text": "рівень, площина",
-          "plural": "рівні",
-          "example": "Ми обговорюємо проблему на діловому рівні."
-        },
-        "en": {
-          "text": "level, plane",
-          "plural": "levels",
-          "example": "We are discussing the problem on a factual level."
-        }
-      }
-    },
-    {
-      "id": "word-31",
-      "translations": {
-        "de": {
-          "text": "Nebeneffekt",
-          "article": "der",
-          "plural": "Nebeneffekte",
-          "example": "Das ist ein positiver Nebeneffekt der Maßnahme."
-        },
-        "uk": {
-          "text": "побічний ефект",
-          "plural": "побічні ефекти",
-          "example": "Це позитивний побічний ефект цього заходу."
-        },
-        "en": {
-          "text": "side effect",
-          "plural": "side effects",
-          "example": "That is a positive side effect of the measure."
-        }
-      }
-    },
-    {
-      "id": "word-32",
-      "translations": {
-        "de": {
-          "text": "Wirkung",
-          "article": "die",
-          "plural": "Wirkungen",
-          "example": "Die Maßnahme zeigt bereits eine positive Wirkung."
-        },
-        "uk": {
-          "text": "дія, ефект",
-          "plural": "дії, ефекти",
-          "example": "Цей захід уже дає позитивний ефект."
-        },
-        "en": {
-          "text": "effect, impact",
-          "plural": "effects",
-          "example": "The measure is already showing a positive effect."
-        }
-      }
-    },
-    {
-      "id": "word-33",
-      "translations": {
-        "de": {
-          "text": "Einwirkung",
-          "article": "die",
-          "plural": "Einwirkungen",
-          "example": "Äußere Einwirkungen können das Material beschädigen."
-        },
-        "uk": {
-          "text": "вплив, дія",
-          "plural": "впливи",
-          "example": "Зовнішні впливи можуть пошкодити матеріал."
-        },
-        "en": {
-          "text": "impact, influence",
-          "plural": "impacts, influences",
-          "example": "External influences can damage the material."
-        }
-      }
-    },
-    {
-      "id": "word-34",
-      "translations": {
-        "de": {
-          "text": "Einfluss",
-          "article": "der",
-          "plural": "Einflüsse",
-          "example": "Das Wetter hat einen großen Einfluss auf meine Stimmung."
-        },
-        "uk": {
-          "text": "вплив",
-          "plural": "впливи",
-          "example": "Погода має великий вплив на мій настрій."
-        },
-        "en": {
-          "text": "influence",
-          "plural": "influences",
-          "example": "The weather has a big influence on my mood."
-        }
-      }
-    },
-    {
-      "id": "word-35",
+      "id": "word-9",
       "translations": {
         "de": {
           "text": "Bestimmtheit",
@@ -734,255 +188,390 @@
       }
     },
     {
-      "id": "word-36",
+      "id": "word-10",
       "translations": {
         "de": {
-          "text": "Selbstbestimmung",
-          "article": "die",
-          "example": "Digitale Selbstbestimmung bedeutet Kontrolle über die eigenen Daten."
-        },
-        "uk": {
-          "text": "самовизначення",
-          "example": "Цифрове самовизначення означає контроль над власними даними."
-        },
-        "en": {
-          "text": "self-determination",
-          "example": "Digital self-determination means control over one's own data."
-        }
-      }
-    },
-    {
-      "id": "word-37",
-      "translations": {
-        "de": {
-          "text": "Bestrebung",
-          "article": "die",
-          "plural": "die Bestrebungen",
-          "example": "Alle Bestrebungen nach Frieden verdienen unsere Unterstützung."
-        },
-        "uk": {
-          "text": "прагнення, намір",
-          "plural": "прагнення",
-          "example": "Усі прагнення до миру заслуговують на нашу підтримку."
-        },
-        "en": {
-          "text": "endeavor, aspiration",
-          "plural": "endeavors",
-          "example": "All endeavors for peace deserve our support."
-        }
-      }
-    },
-    {
-      "id": "word-38",
-      "translations": {
-        "de": {
-          "text": "Bezug",
+          "text": "Umstand",
           "article": "der",
-          "plural": "Bezüge",
-          "example": "In diesem Text fehlt der klare Bezug zum Hauptthema."
+          "plural": "Umstände",
+          "example": "Unter diesen Umständen müssen wir den Termin verschieben."
         },
         "uk": {
-          "text": "зв'язок, посилання",
-          "plural": "зв'язки",
-          "example": "У цьому тексті бракує чіткого зв'язку з головною темою."
+          "text": "обставина",
+          "plural": "обставини",
+          "example": "За таких обставин ми змушені перенести зустріч."
         },
         "en": {
-          "text": "reference, relation",
-          "plural": "references, relations",
-          "example": "This text lacks a clear reference to the main topic."
+          "text": "circumstance",
+          "plural": "circumstances",
+          "example": "Under these circumstances we have to postpone the appointment."
         }
       }
     },
     {
-      "id": "word-39",
+      "id": "word-11",
       "translations": {
         "de": {
-          "text": "Ding",
+          "text": "Zufall",
+          "article": "der",
+          "plural": "Zufälle",
+          "example": "Dass wir uns hier treffen, ist ein reiner Zufall."
+        },
+        "uk": {
+          "text": "збіг обставин",
+          "plural": "збіги обставин",
+          "example": "Те, що ми зустрілися тут, — чистий збіг обставин."
+        },
+        "en": {
+          "text": "coincidence",
+          "plural": "coincidences",
+          "example": "That we met here is a pure coincidence."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Sammlung",
+          "article": "die",
+          "plural": "Sammlungen",
+          "example": "Das Museum zeigt eine neue Sammlung moderner Gemälde.",
+          "notes": "EN: miscellany"
+        },
+        "uk": {
+          "text": "колекція",
+          "plural": "колекції",
+          "example": "Музей демонструє нову колекцію сучасних картин."
+        },
+        "en": {
+          "text": "collection",
+          "plural": "collections",
+          "example": "The museum is showing a new collection of modern paintings."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Farbe",
+          "article": "die",
+          "plural": "Farben",
+          "example": "Welche Farbe hat dein neues Auto?"
+        },
+        "uk": {
+          "text": "колір",
+          "plural": "кольори",
+          "example": "Якого кольору твоя нова машина?"
+        },
+        "en": {
+          "text": "color",
+          "plural": "colors",
+          "example": "What color is your new car?"
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Kombination",
+          "article": "die",
+          "plural": "Kombinationen",
+          "example": "Die Kombination aus Kaffee und Schokolade schmeckt toll."
+        },
+        "uk": {
+          "text": "комбінація",
+          "plural": "комбінації",
+          "example": "Комбінація кави та шоколаду має чудовий смак."
+        },
+        "en": {
+          "text": "combination",
+          "plural": "combinations",
+          "example": "The combination of coffee and chocolate tastes great."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Gedenken",
           "article": "das",
-          "plural": "die Dinge",
-          "example": "Manchmal ändern sich die Dinge sehr schnell."
+          "example": "Die Veranstaltung findet zum Gedenken an den Gründer statt."
         },
         "uk": {
-          "text": "річ",
-          "plural": "речі",
-          "example": "Іноді речі змінюються дуже швидко."
+          "text": "пам'ять, вшанування",
+          "example": "Захід відбувається на знак пам'яті про засновника."
         },
         "en": {
-          "text": "thing",
-          "plural": "things",
-          "example": "Sometimes things change very quickly."
+          "text": "commemoration, memory",
+          "example": "The event takes place in commemoration of the founder."
         }
       }
     },
     {
-      "id": "word-40",
+      "id": "word-16",
       "translations": {
         "de": {
-          "text": "Sache",
-          "article": "die",
-          "plural": "Sachen",
-          "example": "Das ist eine wichtige Sache."
+          "text": "Komplement",
+          "article": "das",
+          "plural": "Komplemente",
+          "example": "Diese beiden Produkte bilden ein perfektes Komplement."
         },
         "uk": {
-          "text": "річ, справа",
-          "plural": "речі, справи",
-          "example": "Це важлива справа."
+          "text": "доповнення",
+          "plural": "доповнення",
+          "example": "Ці два продукти утворюють ідеальне доповнення."
         },
         "en": {
-          "text": "thing, matter",
-          "plural": "things, matters",
-          "example": "That is an important matter."
+          "text": "complement",
+          "plural": "complements",
+          "example": "These two products form a perfect complement."
         }
       }
     },
     {
-      "id": "word-41",
+      "id": "word-17",
       "translations": {
         "de": {
-          "text": "Tatsache",
-          "article": "die",
-          "plural": "die Tatsachen",
-          "example": "Es ist eine Tatsache, dass wir handeln müssen."
-        },
-        "uk": {
-          "text": "факт",
-          "plural": "факти",
-          "example": "Це факт, що ми повинні діяти."
-        },
-        "en": {
-          "text": "fact",
-          "plural": "facts",
-          "example": "It is a fact that we must act."
-        }
-      }
-    },
-    {
-      "id": "word-42",
-      "translations": {
-        "de": {
-          "text": "Einzelfall",
+          "text": "Bestandteil",
           "article": "der",
-          "plural": "die Einzelfälle",
-          "example": "Jeder Antrag wird im Einzelfall geprüft."
+          "plural": "Bestandteile",
+          "example": "Tests sind ein fester Bestandteil unserer Entwicklung.",
+          "notes": "Masculine noun."
         },
         "uk": {
-          "text": "окремий випадок",
-          "plural": "окремі випадки",
-          "example": "Кожна заява розглядається в кожному окремому випадку."
+          "text": "складова частина, компонент",
+          "plural": "складові частини",
+          "example": "Тести є невід’ємною складовою нашої розробки."
         },
         "en": {
-          "text": "individual case",
-          "plural": "individual cases",
-          "example": "Each application is reviewed on a case-by-case basis."
+          "text": "component, integral part",
+          "plural": "components, integral parts",
+          "example": "Tests are an integral part of our development."
         }
       }
     },
     {
-      "id": "word-43",
+      "id": "word-18",
       "translations": {
         "de": {
-          "text": "Einzelheit",
+          "text": "Bedingung / Zustand",
           "article": "die",
-          "plural": "Einzelheiten",
-          "example": "Alle Einzelheiten besprechen wir morgen im Meeting.",
-          "notes": "Removed leading article 'die' from 'die Einzelheit'."
+          "plural": "Bedingungen",
+          "example": "Das Auto ist in einem guten Zustand.",
+          "notes": "'die Bedingung' (condition/requirement) or 'der Zustand' (state/condition)."
         },
         "uk": {
-          "text": "деталь, подробиця",
-          "plural": "деталі",
-          "example": "Усі деталі ми обговоримо завтра на зустрічі."
+          "text": "умова / стан",
+          "plural": "умови",
+          "example": "Автомобіль у хорошому стані."
         },
         "en": {
-          "text": "detail",
-          "plural": "details",
-          "example": "We will discuss all details in the meeting tomorrow."
+          "text": "condition",
+          "plural": "conditions",
+          "example": "The car is in good condition."
         }
       }
     },
     {
-      "id": "word-44",
+      "id": "word-19",
       "translations": {
         "de": {
-          "text": "Wahrheit",
-          "article": "die",
-          "plural": "Wahrheiten",
-          "example": "Es ist immer besser, die volle Wahrheit zu sagen.",
-          "notes": "Feminine noun."
+          "text": "Zustand",
+          "article": "der",
+          "plural": "Zustände",
+          "example": "Das Auto ist in einem sehr guten Zustand."
         },
         "uk": {
-          "text": "правда, істина",
-          "plural": "істини",
-          "example": "Завжди краще казати всю правду."
+          "text": "стан",
+          "plural": "стани",
+          "example": "Автомобіль перебуває в дуже доброму стані."
         },
         "en": {
-          "text": "truth",
-          "plural": "truths",
-          "example": "It is always better to tell the full truth."
+          "text": "condition, state",
+          "plural": "conditions",
+          "example": "The car is in a very good condition."
         }
       }
     },
     {
-      "id": "word-45",
+      "id": "word-20",
       "translations": {
         "de": {
-          "text": "Entfaltung",
-          "article": "die",
-          "example": "Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit."
+          "text": "Zusammenhang",
+          "article": "der",
+          "plural": "die Zusammenhänge",
+          "example": "Ich sehe da keinen direkten Zusammenhang."
         },
         "uk": {
-          "text": "розвиток, розкриття можливостей",
-          "example": "Кожен має право на вільний розвиток своєї особистості."
+          "text": "зв'язок, контекст",
+          "plural": "зв'язки",
+          "example": "Я не бачу тут прямого зв'язку."
         },
         "en": {
-          "text": "development, unfolding",
-          "example": "Everyone has the right to the free development of their personality."
+          "text": "connection, context",
+          "plural": "connections",
+          "example": "I see no direct connection there."
         }
       }
     },
     {
-      "id": "word-46",
+      "id": "word-21",
       "translations": {
         "de": {
-          "text": "Verflechtung",
+          "text": "Konsequenz",
           "article": "die",
-          "plural": "Verflechtungen",
-          "example": "Die wirtschaftliche Verflechtung zwischen den Ländern ist sehr eng."
+          "plural": "Konsequenzen",
+          "example": "Jede Entscheidung hat bestimmte Konsequenzen für die Zukunft.",
+          "notes": "Also: Konsequenz, Folge"
         },
         "uk": {
-          "text": "взаємозв’язок / взаємозалежність",
-          "plural": "взаємозв’язки",
-          "example": "Економічний взаємозв’язок між країнами є дуже тісним."
+          "text": "наслідок",
+          "plural": "наслідки",
+          "example": "Кожне рішення має певні наслідки для майбутнього."
         },
         "en": {
-          "text": "interdependence / interconnectedness",
-          "plural": "interconnections",
-          "example": "The economic interconnectedness between the countries is very close."
+          "text": "consequence",
+          "plural": "consequences",
+          "example": "Every decision has certain consequences for the future."
         }
       }
     },
     {
-      "id": "word-47",
+      "id": "word-22",
       "translations": {
         "de": {
-          "text": "Interdependenz",
-          "article": "die",
-          "plural": "Interdependenzen",
-          "example": "Zwischen den Abteilungen besteht eine starke Interdependenz."
+          "text": "Inhalt",
+          "article": "der",
+          "plural": "Inhalte",
+          "example": "Der Inhalt des Berichts wurde kurz zusammengefasst.",
+          "notes": "As an adjective, 'content' means 'zufrieden' (задоволений)."
         },
         "uk": {
-          "text": "взаємозалежність",
-          "plural": "взаємозалежності",
-          "example": "Між відділами існує сильна взаємозалежність."
+          "text": "зміст, вміст",
+          "plural": "змісти",
+          "example": "Зміст звіту було коротко підсумовано."
         },
         "en": {
-          "text": "interdependence",
-          "plural": "interdependencies",
-          "example": "There is a strong interdependence between the departments."
+          "text": "content",
+          "plural": "contents",
+          "example": "The content of the report was briefly summarized."
         }
       }
     },
     {
-      "id": "word-48",
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Kern",
+          "article": "der",
+          "plural": "Kerne",
+          "example": "Wir konzentrieren uns auf den Kern des Problems.",
+          "notes": "Also adjective 'zentral' / 'Kern-' (основний)."
+        },
+        "uk": {
+          "text": "ядро",
+          "plural": "ядра",
+          "example": "Ми зосереджуємося на ядрі проблеми."
+        },
+        "en": {
+          "text": "core",
+          "plural": "cores",
+          "example": "We are focusing on the core of the problem."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Kreuz",
+          "article": "das",
+          "plural": "Kreuze",
+          "example": "Auf dem Gipfel des Berges steht ein Kreuz.",
+          "notes": "Also used as a verb: 'to cross' (überqueren)."
+        },
+        "uk": {
+          "text": "хрест",
+          "plural": "хрести",
+          "example": "На вершині гори стоїть хрест."
+        },
+        "en": {
+          "text": "cross",
+          "plural": "crosses",
+          "example": "There is a cross on the top of the mountain."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Gottheit",
+          "article": "die",
+          "plural": "Gottheiten",
+          "example": "In der Antike verehrte man viele Gottheiten."
+        },
+        "uk": {
+          "text": "божество",
+          "plural": "божества",
+          "example": "У давнину люди поклонялися багатьом божествам."
+        },
+        "en": {
+          "text": "deity",
+          "plural": "deities",
+          "example": "In antiquity people worshipped many deities."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Abhängigkeit",
+          "article": "die",
+          "plural": "Abhängigkeiten",
+          "example": "Zwischen beiden Aufgaben besteht eine direkte Abhängigkeit."
+        },
+        "uk": {
+          "text": "залежність",
+          "plural": "залежності",
+          "example": "Між обома завданнями існує пряма залежність."
+        },
+        "en": {
+          "text": "dependency",
+          "plural": "dependencies",
+          "example": "There is a direct dependency between the two tasks."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Schicksal",
+          "article": "das",
+          "plural": "Schicksale",
+          "example": "Jeder Mensch bestimmt sein eigenes Schicksal.",
+          "notes": "EN: fate"
+        },
+        "uk": {
+          "text": "доля",
+          "plural": "долі",
+          "example": "Кожна людина визначає власну долю."
+        },
+        "en": {
+          "text": "destiny",
+          "plural": "destinies",
+          "example": "Every person shapes their own destiny."
+        }
+      }
+    },
+    {
+      "id": "word-28",
       "translations": {
         "de": {
           "text": "Untergang",
@@ -1004,14 +593,54 @@
       }
     },
     {
-      "id": "word-49",
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Einzelheit",
+          "article": "die",
+          "plural": "Einzelheiten",
+          "example": "Alle Einzelheiten besprechen wir morgen im Meeting.",
+          "notes": "Removed leading article 'die' from 'die Einzelheit'. | Also: Detail"
+        },
+        "uk": {
+          "text": "деталь, подробиця",
+          "plural": "деталі",
+          "example": "Усі деталі ми обговоримо завтра на зустрічі."
+        },
+        "en": {
+          "text": "detail",
+          "plural": "details",
+          "example": "We will discuss all details in the meeting tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Entfaltung",
+          "article": "die",
+          "example": "Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit."
+        },
+        "uk": {
+          "text": "розвиток, розкриття можливостей",
+          "example": "Кожен має право на вільний розвиток своєї особистості."
+        },
+        "en": {
+          "text": "development, unfolding",
+          "example": "Everyone has the right to the free development of their personality."
+        }
+      }
+    },
+    {
+      "id": "word-31",
       "translations": {
         "de": {
           "text": "Unterschied",
           "article": "der",
           "plural": "Unterschiede",
           "example": "Es gibt einen großen Unterschied zwischen den beiden Modellen.",
-          "notes": "Masculine noun. | Merged duplicates: difference (різниця, відмінність)"
+          "notes": "Masculine noun. | Merged duplicates: difference (різниця, відмінність) | EN: distinction"
         },
         "uk": {
           "text": "відмінність, різниця",
@@ -1026,13 +655,140 @@
       }
     },
     {
-      "id": "word-50",
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Zwerg",
+          "article": "der",
+          "plural": "Zwerge",
+          "example": "Im Märchen helfen sieben Zwerge."
+        },
+        "uk": {
+          "text": "карлик / гном",
+          "plural": "карлики",
+          "example": "У казці допомагають семеро гномів."
+        },
+        "en": {
+          "text": "dwarf",
+          "plural": "dwarfs",
+          "example": "In the fairy tale, seven dwarfs help out."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Effekt / Wirkung",
+          "article": "der",
+          "plural": "Effekte",
+          "example": "Das Medikament hat eine schnelle Wirkung."
+        },
+        "uk": {
+          "text": "ефект",
+          "plural": "ефекти",
+          "example": "Ці ліки мають швидкий ефект."
+        },
+        "en": {
+          "text": "effect",
+          "plural": "effects",
+          "example": "The medicine has a quick effect."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Wirkung",
+          "article": "die",
+          "plural": "Wirkungen",
+          "example": "Die Maßnahme zeigt bereits eine positive Wirkung."
+        },
+        "uk": {
+          "text": "дія, ефект",
+          "plural": "дії, ефекти",
+          "example": "Цей захід уже дає позитивний ефект."
+        },
+        "en": {
+          "text": "effect, impact",
+          "plural": "effects",
+          "example": "The measure is already showing a positive effect."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Bestrebung",
+          "article": "die",
+          "plural": "die Bestrebungen",
+          "example": "Alle Bestrebungen nach Frieden verdienen unsere Unterstützung.",
+          "notes": "EN: aspiration"
+        },
+        "uk": {
+          "text": "прагнення, намір",
+          "plural": "прагнення",
+          "example": "Усі прагнення до миру заслуговують на нашу підтримку."
+        },
+        "en": {
+          "text": "endeavor, aspiration",
+          "plural": "endeavors",
+          "example": "All endeavors for peace deserve our support."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Wesen",
+          "article": "das",
+          "plural": "Wesen",
+          "example": "Das Wesen dieser Vereinbarung liegt in gegenseitigem Vertrauen."
+        },
+        "uk": {
+          "text": "сутність, єство",
+          "plural": "сутності, істоти",
+          "example": "Сутність цієї угоди полягає у взаємній довірі."
+        },
+        "en": {
+          "text": "essence, nature",
+          "plural": "essences, beings",
+          "example": "The essence of this agreement lies in mutual trust."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Wesen / Kern",
+          "article": "das",
+          "plural": "Wesen",
+          "example": "Das ist der Kern des Problems."
+        },
+        "uk": {
+          "text": "сутність",
+          "example": "У цьому полягає сутність проблеми."
+        },
+        "en": {
+          "text": "essence",
+          "plural": "essences",
+          "example": "That is the essence of the problem."
+        }
+      }
+    },
+    {
+      "id": "word-38",
       "translations": {
         "de": {
           "text": "Ereignis",
           "article": "das",
           "plural": "Ereignisse",
-          "example": "Ein Klick auf den Button löst ein Ereignis aus."
+          "example": "Ein Klick auf den Button löst ein Ereignis aus.",
+          "notes": "Also: Ereignis / Veranstaltung"
         },
         "uk": {
           "text": "подія",
@@ -1047,367 +803,214 @@
       }
     },
     {
-      "id": "word-51",
+      "id": "word-39",
       "translations": {
         "de": {
-          "text": "anderer Bereich",
-          "example": "Diese Aufgabe gehört in einen anderen Bereich.",
-          "notes": "Noun phrase without article."
-        },
-        "uk": {
-          "text": "інша сфера",
-          "example": "Це завдання належить до іншої сфери."
-        },
-        "en": {
-          "text": "another area",
-          "example": "This task belongs to another area."
-        }
-      }
-    },
-    {
-      "id": "word-52",
-      "translations": {
-        "de": {
-          "text": "Oberbegriff",
-          "article": "der",
-          "plural": "Oberbegriffe",
-          "example": "Obst ist der Oberbegriff für Äpfel und Birnen."
-        },
-        "uk": {
-          "text": "загальний термін, родове поняття",
-          "plural": "загальні терміни",
-          "example": "Фрукти — це загальне поняття для яблук і груш."
-        },
-        "en": {
-          "text": "umbrella term, generic term",
-          "plural": "umbrella terms",
-          "example": "Fruit is the umbrella term for apples and pears."
-        }
-      }
-    },
-    {
-      "id": "word-53",
-      "translations": {
-        "de": {
-          "text": "Ergebnis",
+          "text": "Böse",
           "article": "das",
-          "plural": "Ergebnisse",
-          "example": "Wir warten noch auf das Ergebnis des Tests."
+          "example": "In Märchen kämpft das Gute gegen das Böse.",
+          "notes": "Also used as adjective 'böse' (evil)."
         },
         "uk": {
-          "text": "результат",
-          "plural": "результати",
-          "example": "Ми ще чекаємо на результат тесту."
+          "text": "зло",
+          "example": "У казках добро бореться зі злом."
         },
         "en": {
-          "text": "result, outcome",
-          "plural": "results",
-          "example": "We are still waiting for the test result."
+          "text": "evil",
+          "example": "In fairy tales, good fights against evil."
         }
       }
     },
     {
-      "id": "word-54",
+      "id": "word-40",
       "translations": {
         "de": {
-          "text": "sich ergeben",
-          "example": "Aus dem Gespräch haben sich neue Möglichkeiten ergeben.",
-          "notes": "Reflexive inseparable irregular verb (ergibt sich, ergab sich, hat sich ergeben)."
+          "text": "Ausnahme",
+          "article": "die",
+          "plural": "Ausnahmen",
+          "example": "Für diesen Fall machen wir eine einmalige Ausnahme.",
+          "notes": "Commonly in 'mit Ausnahme von' (with the exception of)."
         },
         "uk": {
-          "text": "випливати, виникати",
-          "example": "Із розмови виникли нові можливості."
+          "text": "виняток",
+          "plural": "винятки",
+          "example": "Для цього випадку ми зробимо разовий виняток."
         },
         "en": {
-          "text": "to result, to arise",
-          "example": "New possibilities arose from the conversation."
+          "text": "exception",
+          "plural": "exceptions",
+          "example": "For this case we will make a one-time exception."
         }
       }
     },
     {
-      "id": "word-55",
+      "id": "word-41",
       "translations": {
         "de": {
-          "text": "übermenschliche Existenz",
-          "example": "Viele Mythen erzählen von einer übermenschlichen Existenz.",
-          "notes": "Noun phrase without article."
-        },
-        "uk": {
-          "text": "надлюдське існування",
-          "example": "Багато міфів розповідають про надлюдське існування."
-        },
-        "en": {
-          "text": "superhuman existence",
-          "example": "Many myths tell of a superhuman existence."
-        }
-      }
-    },
-    {
-      "id": "word-56",
-      "translations": {
-        "de": {
-          "text": "existierend",
-          "example": "Wir nutzen bereits existierende Strukturen für das Projekt."
-        },
-        "uk": {
-          "text": "існуючий, наявний",
-          "example": "Ми використовуємо вже існуючі структури для цього проєкту."
-        },
-        "en": {
-          "text": "existing",
-          "example": "We are using already existing structures for the project."
-        }
-      }
-    },
-    {
-      "id": "word-57",
-      "translations": {
-        "de": {
-          "text": "allmächtig",
-          "example": "Niemand ist allmächtig, auch nicht in einer Führungsposition."
-        },
-        "uk": {
-          "text": "всемогутній",
-          "example": "Ніхто не всемогутній, навіть на керівній посаді."
-        },
-        "en": {
-          "text": "almighty, omnipotent",
-          "example": "Nobody is almighty, not even in a leadership position."
-        }
-      }
-    },
-    {
-      "id": "word-58",
-      "translations": {
-        "de": {
-          "text": "bedingt",
-          "example": "Dieser Plan ist nur bedingt geeignet."
-        },
-        "uk": {
-          "text": "умовний, обмежений",
-          "example": "Цей план підходить лише умовно."
-        },
-        "en": {
-          "text": "conditional, limited",
-          "example": "This plan is only conditionally suitable."
-        }
-      }
-    },
-    {
-      "id": "word-59",
-      "translations": {
-        "de": {
-          "text": "übergreifend",
-          "example": "Für dieses Projekt brauchen wir eine abteilungsübergreifende Planung."
-        },
-        "uk": {
-          "text": "наскрізний, міжгалузевий",
-          "example": "Для цього проєкту нам потрібне міжвідділове планування."
-        },
-        "en": {
-          "text": "cross-cutting, overarching",
-          "example": "For this project we need cross-departmental planning."
-        }
-      }
-    },
-    {
-      "id": "word-60",
-      "translations": {
-        "de": {
-          "text": "attraktive Rückbildung",
-          "example": "Die attraktive Rückbildung dieser Form ist sprachlich selten.",
-          "notes": "Noun phrase; 'Rückbildung' is also used in medical/postnatal contexts."
-        },
-        "uk": {
-          "text": "привабливе зворотне утворення",
-          "example": "Привабливе зворотне утворення цієї форми в мові трапляється рідко."
-        },
-        "en": {
-          "text": "attractive back-formation",
-          "example": "The attractive back-formation of this word is linguistically rare."
-        }
-      }
-    },
-    {
-      "id": "word-61",
-      "translations": {
-        "de": {
-          "text": "enthalten sein",
-          "example": "Die Mehrwertsteuer ist im Preis bereits enthalten.",
-          "notes": "Selected 'enthalten sein' (to be contained) to match the Ukrainian 'міститися'; 'sich enthalten' means to abstain."
-        },
-        "uk": {
-          "text": "міститися",
-          "example": "ПДВ уже міститься в ціні."
-        },
-        "en": {
-          "text": "to be contained, to be included",
-          "example": "VAT is already included in the price."
-        }
-      }
-    },
-    {
-      "id": "word-62",
-      "translations": {
-        "de": {
-          "text": "enthalten",
-          "example": "Der Preis enthält bereits die gesetzliche Mehrwertsteuer.",
-          "notes": "Inseparable irregular verb (enthält, enthielt, hat enthalten); also reflexive 'sich enthalten' (to abstain)."
-        },
-        "uk": {
-          "text": "містити",
-          "example": "Ціна вже містить передбачений законом податок на додану вартість."
-        },
-        "en": {
-          "text": "to contain, to include",
-          "example": "The price already includes statutory VAT."
-        }
-      }
-    },
-    {
-      "id": "word-63",
-      "translations": {
-        "de": {
-          "text": "Erhalt",
+          "text": "Ausschluss",
           "article": "der",
-          "example": "Der Verein kämpft für den Erhalt des alten Parks.",
-          "notes": "Usually uncountable."
+          "plural": "Ausschlüsse",
+          "example": "Der Ausschluss von der Prüfung war die Folge des Betrugs."
         },
         "uk": {
-          "text": "збереження, отримання",
-          "example": "Товариство бореться за збереження старого парку."
+          "text": "виключення",
+          "plural": "виключення",
+          "example": "Виключення з іспиту стало наслідком шахрайства."
         },
         "en": {
-          "text": "preservation, receipt",
-          "example": "The association is fighting for the preservation of the old park."
+          "text": "exclusion",
+          "plural": "exclusions",
+          "example": "Exclusion from the exam was the consequence of cheating."
         }
       }
     },
     {
-      "id": "word-64",
+      "id": "word-42",
       "translations": {
         "de": {
-          "text": "Inhalt",
+          "text": "Aussetzung",
+          "example": "Lange Aussetzung gegenüber Lärm schadet dem Gehör.",
+          "article": "die",
+          "plural": "Aussetzungen",
+          "notes": "Also 'der Einfluss' / 'die Exposition'."
+        },
+        "uk": {
+          "text": "вплив, експозиція",
+          "example": "Тривалий вплив сонця може бути шкідливим."
+        },
+        "en": {
+          "text": "exposure",
+          "example": "Limit your exposure to loud noise."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Tatsache",
+          "article": "die",
+          "plural": "die Tatsachen",
+          "example": "Es ist eine Tatsache, dass wir handeln müssen.",
+          "notes": "Also: Tatsache / Fakt"
+        },
+        "uk": {
+          "text": "факт",
+          "plural": "факти",
+          "example": "Це факт, що ми повинні діяти."
+        },
+        "en": {
+          "text": "fact",
+          "plural": "facts",
+          "example": "It is a fact that we must act."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Faktor",
           "article": "der",
-          "plural": "Inhalte",
-          "example": "Der Inhalt des Berichts wurde kurz zusammengefasst."
+          "plural": "Faktoren",
+          "example": "Zeit ist ein wichtiger Faktor."
         },
         "uk": {
-          "text": "зміст, вміст",
-          "plural": "змісти",
-          "example": "Зміст звіту було коротко підсумовано."
+          "text": "фактор",
+          "plural": "фактори",
+          "example": "Час — важливий фактор."
         },
         "en": {
-          "text": "content",
-          "plural": "contents",
-          "example": "The content of the report was briefly summarized."
+          "text": "factor",
+          "plural": "factors",
+          "example": "Time is an important factor."
         }
       }
     },
     {
-      "id": "word-65",
+      "id": "word-45",
       "translations": {
         "de": {
-          "text": "Farbe",
+          "text": "Blitz",
+          "article": "der",
+          "plural": "Blitze",
+          "example": "Ein heller Blitz erleuchtete den Nachthimmel.",
+          "notes": "EN: lightning"
+        },
+        "uk": {
+          "text": "спалах",
+          "plural": "спалахи",
+          "example": "Яскравий спалах осяяв нічне небо."
+        },
+        "en": {
+          "text": "flash",
+          "plural": "flashes",
+          "example": "A bright flash lit up the night sky."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Kraft",
           "article": "die",
-          "plural": "Farben",
-          "example": "Welche Farbe hat dein neues Auto?"
+          "plural": "Kräfte",
+          "example": "Der Wind drückte mit großer Kraft gegen das Fenster.",
+          "notes": "Can also be used as a verb ('zwingen' / 'примушувати')"
         },
         "uk": {
-          "text": "колір",
-          "plural": "кольори",
-          "example": "Якого кольору твоя нова машина?"
+          "text": "сила, примушувати",
+          "plural": "сили",
+          "example": "Вітер з великою силою тиснув на вікно."
         },
         "en": {
-          "text": "color",
-          "plural": "colors",
-          "example": "What color is your new car?"
+          "text": "force",
+          "plural": "forces",
+          "example": "The wind pushed against the window with great force."
         }
       }
     },
     {
-      "id": "word-66",
+      "id": "word-47",
       "translations": {
         "de": {
-          "text": "Gedenken",
-          "article": "das",
-          "example": "Die Veranstaltung findet zum Gedenken an den Gründer statt."
-        },
-        "uk": {
-          "text": "пам'ять, вшанування",
-          "example": "Захід відбувається на знак пам'яті про засновника."
-        },
-        "en": {
-          "text": "commemoration, memory",
-          "example": "The event takes place in commemoration of the founder."
-        }
-      }
-    },
-    {
-      "id": "word-67",
-      "translations": {
-        "de": {
-          "text": "Identität",
+          "text": "Zukunftsperspektive",
           "article": "die",
-          "plural": "die Identitäten",
-          "example": "Die Polizei überprüfte die Identität des Fahrers."
+          "plural": "Zukunftsperspektiven",
+          "example": "Diese Ausbildung bietet eine sehr gute Zukunftsperspektive."
         },
         "uk": {
-          "text": "особа, ідентичність",
-          "plural": "ідентичності",
-          "example": "Поліція перевірила особу водія."
+          "text": "бачення майбутнього",
+          "example": "Ця освіта дає дуже гарне бачення майбутнього."
         },
         "en": {
-          "text": "identity",
-          "plural": "identities",
-          "example": "The police checked the driver's identity."
+          "text": "future perspective",
+          "plural": "future perspectives",
+          "example": "This training offers a very good future perspective."
         }
       }
     },
     {
-      "id": "word-68",
+      "id": "word-48",
       "translations": {
         "de": {
-          "text": "Komplement",
-          "article": "das",
-          "plural": "Komplemente",
-          "example": "Diese beiden Produkte bilden ein perfektes Komplement."
-        },
-        "uk": {
-          "text": "доповнення",
-          "plural": "доповнення",
-          "example": "Ці два продукти утворюють ідеальне доповнення."
-        },
-        "en": {
-          "text": "complement",
-          "plural": "complements",
-          "example": "These two products form a perfect complement."
-        }
-      }
-    },
-    {
-      "id": "word-69",
-      "translations": {
-        "de": {
-          "text": "Konsequenz",
+          "text": "Heiligkeit",
           "article": "die",
-          "plural": "Konsequenzen",
-          "example": "Jede Entscheidung hat bestimmte Konsequenzen für die Zukunft."
+          "example": "Man spürt die Heiligkeit dieses Ortes."
         },
         "uk": {
-          "text": "наслідок",
-          "plural": "наслідки",
-          "example": "Кожне рішення має певні наслідки для майбутнього."
+          "text": "священність",
+          "example": "Відчувається священність цього місця."
         },
         "en": {
-          "text": "consequence",
-          "plural": "consequences",
-          "example": "Every decision has certain consequences for the future."
+          "text": "hallowedness",
+          "example": "You can feel the hallowedness of this place."
         }
       }
     },
     {
-      "id": "word-70",
+      "id": "word-49",
       "translations": {
         "de": {
           "text": "Lebensvorstellung",
@@ -1428,13 +1031,240 @@
       }
     },
     {
-      "id": "word-71",
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Identität",
+          "article": "die",
+          "plural": "die Identitäten",
+          "example": "Die Polizei überprüfte die Identität des Fahrers."
+        },
+        "uk": {
+          "text": "особа, ідентичність",
+          "plural": "ідентичності",
+          "example": "Поліція перевірила особу водія."
+        },
+        "en": {
+          "text": "identity",
+          "plural": "identities",
+          "example": "The police checked the driver's identity."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Einwirkung",
+          "article": "die",
+          "plural": "Einwirkungen",
+          "example": "Äußere Einwirkungen können das Material beschädigen."
+        },
+        "uk": {
+          "text": "вплив, дія",
+          "plural": "впливи",
+          "example": "Зовнішні впливи можуть пошкодити матеріал."
+        },
+        "en": {
+          "text": "impact, influence",
+          "plural": "impacts, influences",
+          "example": "External influences can damage the material."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Wichtigkeit",
+          "article": "die",
+          "example": "Allen ist die Wichtigkeit dieses Treffens bewusst.",
+          "notes": "Also: Wichtigkeit, Bedeutung"
+        },
+        "uk": {
+          "text": "важливість, значущість",
+          "example": "Усі усвідомлюють важливість цієї зустрічі."
+        },
+        "en": {
+          "text": "importance",
+          "example": "Everyone is aware of the importance of this meeting."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Einzelfall",
+          "article": "der",
+          "plural": "die Einzelfälle",
+          "example": "Jeder Antrag wird im Einzelfall geprüft."
+        },
+        "uk": {
+          "text": "окремий випадок",
+          "plural": "окремі випадки",
+          "example": "Кожна заява розглядається в кожному окремому випадку."
+        },
+        "en": {
+          "text": "individual case",
+          "plural": "individual cases",
+          "example": "Each application is reviewed on a case-by-case basis."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Einfluss",
+          "article": "der",
+          "plural": "Einflüsse",
+          "example": "Das Wetter hat einen großen Einfluss auf meine Stimmung."
+        },
+        "uk": {
+          "text": "вплив",
+          "plural": "впливи",
+          "example": "Погода має великий вплив на мій настрій."
+        },
+        "en": {
+          "text": "influence",
+          "plural": "influences",
+          "example": "The weather has a big influence on my mood."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Interdependenz",
+          "article": "die",
+          "plural": "Interdependenzen",
+          "example": "Zwischen den Abteilungen besteht eine starke Interdependenz."
+        },
+        "uk": {
+          "text": "взаємозалежність",
+          "plural": "взаємозалежності",
+          "example": "Між відділами існує сильна взаємозалежність."
+        },
+        "en": {
+          "text": "interdependence",
+          "plural": "interdependencies",
+          "example": "There is a strong interdependence between the departments."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Verflechtung",
+          "article": "die",
+          "plural": "Verflechtungen",
+          "example": "Die wirtschaftliche Verflechtung zwischen den Ländern ist sehr eng."
+        },
+        "uk": {
+          "text": "взаємозв’язок / взаємозалежність",
+          "plural": "взаємозв’язки",
+          "example": "Економічний взаємозв’язок між країнами є дуже тісним."
+        },
+        "en": {
+          "text": "interdependence / interconnectedness",
+          "plural": "interconnections",
+          "example": "The economic interconnectedness between the countries is very close."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Karma",
+          "article": "das",
+          "example": "Viele Menschen glauben an gutes Karma."
+        },
+        "uk": {
+          "text": "карма",
+          "example": "Багато людей вірять у добру карму."
+        },
+        "en": {
+          "text": "karma",
+          "example": "Many people believe in good karma."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Art",
+          "article": "die",
+          "plural": "Arten",
+          "example": "Welche Art von Musik hörst du am liebsten?"
+        },
+        "uk": {
+          "text": "вид, тип",
+          "plural": "види",
+          "example": "Який вид музики ти слухаєш найохочіше?"
+        },
+        "en": {
+          "text": "kind, type",
+          "plural": "kinds",
+          "example": "What kind of music do you like to listen to most?"
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Ebene",
+          "article": "die",
+          "plural": "Ebenen",
+          "example": "Wir besprechen das Problem auf einer sachlichen Ebene."
+        },
+        "uk": {
+          "text": "рівень, площина",
+          "plural": "рівні",
+          "example": "Ми обговорюємо проблему на діловому рівні."
+        },
+        "en": {
+          "text": "level, plane",
+          "plural": "levels",
+          "example": "We are discussing the problem on a factual level."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Bedürfnisniveau",
+          "article": "das",
+          "plural": "Bedürfnisniveaus",
+          "example": "Mit steigendem Einkommen verändert sich das Bedürfnisniveau."
+        },
+        "uk": {
+          "text": "рівень потреб",
+          "plural": "рівні потреб",
+          "example": "Зі зростанням доходу змінюється рівень потреб."
+        },
+        "en": {
+          "text": "level of needs",
+          "plural": "levels of needs",
+          "example": "As income rises, the level of needs changes."
+        }
+      }
+    },
+    {
+      "id": "word-61",
       "translations": {
         "de": {
           "text": "Limitation",
           "article": "die",
           "plural": "Limitationen",
-          "example": "Diese Methode hat eine technische Limitation."
+          "example": "Diese Methode hat eine technische Limitation.",
+          "notes": "Also: Einschränkung / Begrenzung"
         },
         "uk": {
           "text": "обмеження",
@@ -1449,7 +1279,135 @@
       }
     },
     {
-      "id": "word-72",
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Linie",
+          "article": "die",
+          "plural": "Linien",
+          "example": "Ziehen Sie eine gerade Linie.",
+          "notes": "Normalized from input 'linea'. | Also: Linie, Zeile"
+        },
+        "uk": {
+          "text": "лінія",
+          "plural": "лінії",
+          "example": "Проведіть пряму лінію."
+        },
+        "en": {
+          "text": "line",
+          "plural": "lines",
+          "example": "Draw a straight line."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Glück",
+          "example": "Ich wünsche Ihnen viel Glück bei der Prüfung!",
+          "article": "das",
+          "notes": "EN: happiness"
+        },
+        "uk": {
+          "text": "удача, щастя",
+          "example": "Бажаю тобі удачі на співбесіді!"
+        },
+        "en": {
+          "text": "luck",
+          "example": "Good luck with your new job!"
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Ausprägung",
+          "article": "die",
+          "plural": "Ausprägungen",
+          "example": "Dieses Merkmal tritt in verschiedenen Ausprägungen auf."
+        },
+        "uk": {
+          "text": "форма прояву, вираження",
+          "plural": "форми прояву",
+          "example": "Ця ознака трапляється в різних формах прояву."
+        },
+        "en": {
+          "text": "manifestation, characteristic form",
+          "plural": "manifestations",
+          "example": "This feature occurs in various manifestations."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Art, Weise",
+          "article": "die",
+          "plural": "Arten",
+          "example": "Er erklärte das Problem auf ruhige Weise.",
+          "notes": "Variants include 'манера' and 'спосіб'."
+        },
+        "uk": {
+          "text": "манера, спосіб",
+          "plural": "манери",
+          "example": "Він пояснив проблему у спокійній манері."
+        },
+        "en": {
+          "text": "manner",
+          "plural": "manners",
+          "example": "He explained the problem in a calm manner."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Angelegenheit / Materie",
+          "article": "die",
+          "plural": "Angelegenheiten",
+          "example": "Das ist eine wichtige Angelegenheit.",
+          "notes": "Also verb 'wichtig sein / eine Rolle spielen' (to matter)."
+        },
+        "uk": {
+          "text": "справа / матерія",
+          "plural": "справи",
+          "example": "Це важлива справа."
+        },
+        "en": {
+          "text": "matter",
+          "plural": "matters",
+          "example": "This is an important matter."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Bedeutung",
+          "article": "die",
+          "plural": "Bedeutungen",
+          "example": "Dieses Gesetz hat eine große Bedeutung für den Datenschutz.",
+          "notes": "Merged duplicates: meaning, significance (значення, важливість) | EN: meaning"
+        },
+        "uk": {
+          "text": "значення, важливість",
+          "plural": "значення",
+          "example": "Цей закон має велике значення для захисту даних."
+        },
+        "en": {
+          "text": "meaning, importance",
+          "plural": "meanings",
+          "example": "This law has great importance for data protection."
+        }
+      }
+    },
+    {
+      "id": "word-68",
       "translations": {
         "de": {
           "text": "Mittel",
@@ -1470,46 +1428,49 @@
       }
     },
     {
-      "id": "word-73",
+      "id": "word-69",
       "translations": {
         "de": {
-          "text": "Objekt",
-          "article": "das",
-          "plural": "Objekte",
-          "example": "Das ausgewählte Objekt wird auf dem Bildschirm markiert."
-        },
-        "uk": {
-          "text": "об'єкт",
-          "plural": "об'єкти",
-          "example": "Вибраний об'єкт позначається на екрані."
-        },
-        "en": {
-          "text": "object",
-          "plural": "objects",
-          "example": "The selected object is highlighted on the screen."
-        }
-      }
-    },
-    {
-      "id": "word-74",
-      "translations": {
-        "de": {
-          "text": "Relevanz",
+          "text": "Mischung",
           "article": "die",
-          "example": "Dieses Thema hat für unsere Prüfung hohe Relevanz."
+          "plural": "Mischungen",
+          "example": "Diese Mischung aus Gewürzen riecht wunderbar."
         },
         "uk": {
-          "text": "значущість, релевантність",
-          "example": "Ця тема має високу значущість для нашого іспиту."
+          "text": "суміш",
+          "plural": "суміші",
+          "example": "Ця суміш спецій чудово пахне."
         },
         "en": {
-          "text": "relevance",
-          "example": "This topic has high relevance for our exam."
+          "text": "mixture",
+          "plural": "mixtures",
+          "example": "This mixture of spices smells wonderful."
         }
       }
     },
     {
-      "id": "word-75",
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Modell",
+          "article": "das",
+          "plural": "Modelle",
+          "example": "Wir testen ein neues Modell."
+        },
+        "uk": {
+          "text": "модель",
+          "plural": "моделі",
+          "example": "Ми тестуємо нову модель."
+        },
+        "en": {
+          "text": "model",
+          "plural": "models",
+          "example": "We are testing a new model."
+        }
+      }
+    },
+    {
+      "id": "word-71",
       "translations": {
         "de": {
           "text": "Schwung",
@@ -1530,21 +1491,108 @@
       }
     },
     {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Notwendigkeit",
+          "article": "die",
+          "plural": "Notwendigkeiten",
+          "example": "Besteht wirklich eine Notwendigkeit für diese Änderung?"
+        },
+        "uk": {
+          "text": "необхідність",
+          "example": "Чи справді є необхідність у цій зміні?"
+        },
+        "en": {
+          "text": "necessity",
+          "plural": "necessities",
+          "example": "Is there really a necessity for this change?"
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Gegenstand",
+          "article": "der",
+          "plural": "Gegenstände",
+          "example": "Der genaue Gegenstand des Vertrags wird im ersten Absatz definiert."
+        },
+        "uk": {
+          "text": "предмет, об'єкт",
+          "plural": "предмети",
+          "example": "Точний предмет договору визначається в першому абзаці."
+        },
+        "en": {
+          "text": "object, subject",
+          "plural": "objects, subjects",
+          "example": "The exact subject of the contract is defined in the first paragraph."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Objekt",
+          "article": "das",
+          "plural": "Objekte",
+          "example": "Das ausgewählte Objekt wird auf dem Bildschirm markiert."
+        },
+        "uk": {
+          "text": "об'єкт",
+          "plural": "об'єкти",
+          "example": "Вибраний об'єкт позначається на екрані."
+        },
+        "en": {
+          "text": "object",
+          "plural": "objects",
+          "example": "The selected object is highlighted on the screen."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Anlass",
+          "article": "der",
+          "plural": "Anlässe",
+          "example": "Was war der Anlass für das Gespräch?",
+          "notes": "Merged duplicates: occasion, reason (привід, причина, нагода)"
+        },
+        "uk": {
+          "text": "нагода, привід",
+          "plural": "приводи",
+          "example": "Що стало приводом для розмови?"
+        },
+        "en": {
+          "text": "occasion, reason",
+          "plural": "occasions",
+          "example": "What was the occasion for the conversation?"
+        }
+      }
+    },
+    {
       "id": "word-76",
       "translations": {
         "de": {
-          "text": "Spezifik",
+          "text": "Gelegenheit",
           "article": "die",
-          "plural": "Spezifika",
-          "example": "Jede Branche hat ihre eigene rechtliche Spezifik."
+          "plural": "Gelegenheiten",
+          "example": "Bei nächster Gelegenheit sprechen wir darüber.",
+          "notes": "EN: opportunity | Also 'die Möglichkeit' / 'die Chance'."
         },
         "uk": {
-          "text": "специфіка",
-          "example": "Кожна галузь має власну правову специфіку."
+          "text": "нагода, можливість",
+          "plural": "нагоди",
+          "example": "За першої нагоди ми поговоримо про це."
         },
         "en": {
-          "text": "specificity, specifics",
-          "example": "Every industry has its own legal specifics."
+          "text": "opportunity, occasion",
+          "plural": "opportunities",
+          "example": "At the next opportunity, we will talk about it."
         }
       }
     },
@@ -1552,21 +1600,20 @@
       "id": "word-77",
       "translations": {
         "de": {
-          "text": "Spur",
-          "article": "die",
-          "plural": "die Spuren",
-          "example": "Im Schnee war eine deutliche Spur zu sehen.",
-          "notes": "Merged duplicates: trace, trail (слід)"
+          "text": "Gegenteil",
+          "article": "das",
+          "plural": "Gegenteile",
+          "example": "Das Gegenteil von laut ist leise."
         },
         "uk": {
-          "text": "слід, відбиток",
-          "plural": "сліди",
-          "example": "На снігу було видно чіткий слід."
+          "text": "протилежність",
+          "plural": "протилежності",
+          "example": "Протилежність до «голосно» — «тихо»."
         },
         "en": {
-          "text": "trace, track",
-          "plural": "traces",
-          "example": "A clear track could be seen in the snow."
+          "text": "opposite",
+          "plural": "opposites",
+          "example": "The opposite of loud is quiet."
         }
       }
     },
@@ -1574,18 +1621,21 @@
       "id": "word-78",
       "translations": {
         "de": {
-          "text": "Sättigung",
+          "text": "Eigenheit",
           "article": "die",
-          "plural": "Sättigungen",
-          "example": "Der Smartphone-Markt zeigt erste Anzeichen einer Sättigung."
+          "plural": "Eigenheiten",
+          "example": "Jede Sprache hat ihre eigenen Eigenheiten.",
+          "notes": "Merged duplicates: peculiarity, characteristic (особливість, своєрідність)"
         },
         "uk": {
-          "text": "насичення",
-          "example": "Ринок смартфонів демонструє перші ознаки насичення."
+          "text": "особливість",
+          "plural": "особливості",
+          "example": "Кожна мова має свої особливості."
         },
         "en": {
-          "text": "saturation",
-          "example": "The smartphone market is showing first signs of saturation."
+          "text": "peculiarity, characteristic",
+          "plural": "peculiarities",
+          "example": "Every language has its own peculiarities."
         }
       }
     },
@@ -1596,7 +1646,8 @@
           "text": "Säule",
           "article": "die",
           "plural": "die Säulen",
-          "example": "Bildung ist eine wichtige Säule unserer Gesellschaft."
+          "example": "Bildung ist eine wichtige Säule unserer Gesellschaft.",
+          "notes": "EN: pillar"
         },
         "uk": {
           "text": "стовп, опора",
@@ -1614,20 +1665,20 @@
       "id": "word-80",
       "translations": {
         "de": {
-          "text": "Trennung",
-          "article": "die",
-          "plural": "Trennungen",
-          "example": "Vor der Wartung ist eine sichere Trennung vom Netz nötig."
+          "text": "Punkt",
+          "article": "der",
+          "plural": "Punkte",
+          "example": "Das ist ein wichtiger Punkt in unserer Diskussion."
         },
         "uk": {
-          "text": "розділення / від’єднання",
-          "plural": "розділення",
-          "example": "Перед обслуговуванням необхідне безпечне від’єднання від мережі."
+          "text": "точка / пункт",
+          "plural": "точки",
+          "example": "Це важливий пункт у нашій дискусії."
         },
         "en": {
-          "text": "separation / disconnection",
-          "plural": "separations",
-          "example": "Before maintenance, a safe disconnection from the grid is necessary."
+          "text": "point",
+          "plural": "points",
+          "example": "That is an important point in our discussion."
         }
       }
     },
@@ -1635,20 +1686,20 @@
       "id": "word-81",
       "translations": {
         "de": {
-          "text": "Umstand",
-          "article": "der",
-          "plural": "Umstände",
-          "example": "Unter diesen Umständen müssen wir den Termin verschieben."
+          "text": "Möglichkeit",
+          "article": "die",
+          "plural": "Möglichkeiten",
+          "example": "Es gibt noch eine andere Möglichkeit."
         },
         "uk": {
-          "text": "обставина",
-          "plural": "обставини",
-          "example": "За таких обставин ми змушені перенести зустріч."
+          "text": "можливість",
+          "plural": "можливості",
+          "example": "Існує ще одна можливість."
         },
         "en": {
-          "text": "circumstance",
-          "plural": "circumstances",
-          "example": "Under these circumstances we have to postpone the appointment."
+          "text": "possibility",
+          "plural": "possibilities",
+          "example": "There is another possibility."
         }
       }
     },
@@ -1656,20 +1707,21 @@
       "id": "word-82",
       "translations": {
         "de": {
-          "text": "Zustand",
-          "article": "der",
-          "plural": "Zustände",
-          "example": "Das Auto ist in einem sehr guten Zustand."
+          "text": "Voraussetzung",
+          "article": "die",
+          "plural": "Voraussetzungen",
+          "example": "Gute Deutschkenntnisse sind eine wichtige Voraussetzung.",
+          "notes": "Often used in plural 'Voraussetzungen' (requirements/prerequisites). | Merged duplicates: prerequisite, condition (передумова, умова) | EN: prerequisite"
         },
         "uk": {
-          "text": "стан",
-          "plural": "стани",
-          "example": "Автомобіль перебуває в дуже доброму стані."
+          "text": "передумова, умова",
+          "plural": "передумови, умови",
+          "example": "Добре знання німецької мови є важливою передумовою."
         },
         "en": {
-          "text": "condition, state",
-          "plural": "conditions",
-          "example": "The car is in a very good condition."
+          "text": "prerequisite, requirement",
+          "plural": "prerequisites, requirements",
+          "example": "Good German skills are an important prerequisite."
         }
       }
     },
@@ -1677,10 +1729,258 @@
       "id": "word-83",
       "translations": {
         "de": {
+          "text": "Erhalt",
+          "article": "der",
+          "example": "Der Verein kämpft für den Erhalt des alten Parks.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "збереження, отримання",
+          "example": "Товариство бореться за збереження старого парку."
+        },
+        "en": {
+          "text": "preservation, receipt",
+          "example": "The association is fighting for the preservation of the old park."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Grundsatz",
+          "article": "der",
+          "plural": "die Grundsätze",
+          "example": "Ehrlichkeit ist mein wichtigster Grundsatz."
+        },
+        "uk": {
+          "text": "принцип, основне правило",
+          "plural": "принципи",
+          "example": "Чесність — мій найголовніший принцип."
+        },
+        "en": {
+          "text": "principle",
+          "plural": "principles",
+          "example": "Honesty is my most important principle."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Prinzip",
+          "article": "das",
+          "plural": "Prinzipien",
+          "example": "Das Prinzip ist einfach zu verstehen."
+        },
+        "uk": {
+          "text": "принцип",
+          "plural": "принципи",
+          "example": "Цей принцип легко зрозуміти."
+        },
+        "en": {
+          "text": "principle",
+          "plural": "principles",
+          "example": "The principle is easy to understand."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Eigenschaft",
+          "article": "die",
+          "plural": "Eigenschaften",
+          "example": "Geduld ist eine sehr nützliche Eigenschaft.",
+          "notes": "Merged duplicates: characteristic, trait (властивість, риса)"
+        },
+        "uk": {
+          "text": "характеристика, властивість, риса",
+          "plural": "характеристики",
+          "example": "Терпіння — це дуже корисна риса."
+        },
+        "en": {
+          "text": "property, characteristic",
+          "plural": "characteristics",
+          "example": "Patience is a very useful quality."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Aussicht",
+          "article": "die",
+          "plural": "Aussichten",
+          "example": "Die Aussichten auf Erfolg sind sehr gut.",
+          "notes": "EN: prospect | EN: outlook"
+        },
+        "uk": {
+          "text": "перспектива, краєвид",
+          "plural": "перспективи",
+          "example": "Перспективи на успіх дуже хороші."
+        },
+        "en": {
+          "text": "prospect, view",
+          "plural": "prospects",
+          "example": "The prospects for success are very good."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Zweck",
+          "article": "der",
+          "plural": "Zwecke",
+          "example": "Welchen Zweck verfolgt dieses Dokument?",
+          "notes": "Merged duplicates: purpose (мета) | Also: Zweck / Ziel"
+        },
+        "uk": {
+          "text": "мета, призначення",
+          "plural": "цілі",
+          "example": "Яку мету має цей документ?"
+        },
+        "en": {
+          "text": "purpose",
+          "plural": "purposes",
+          "example": "What purpose does this document serve?"
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Wirklichkeit",
+          "article": "die",
+          "plural": "die Wirklichkeiten",
+          "example": "In Wirklichkeit sieht die Sache ganz anders aus.",
+          "notes": "Also: Realität / Wirklichkeit"
+        },
+        "uk": {
+          "text": "дійсність, реальність",
+          "plural": "реальності",
+          "example": "Насправді справа виглядає зовсім інакше."
+        },
+        "en": {
+          "text": "reality",
+          "plural": "realities",
+          "example": "In reality, things look quite different."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Echtheit / Realität",
+          "article": "die",
+          "example": "Man spürt die Echtheit des Films."
+        },
+        "uk": {
+          "text": "справжність / реальність",
+          "example": "Відчувається справжність цього фільму."
+        },
+        "en": {
+          "text": "realness",
+          "example": "You can feel the realness of the film."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Grund",
+          "article": "der",
+          "plural": "Gründe",
+          "example": "Dafür gibt es mehrere gute Gründe.",
+          "notes": "Input was plural 'Gründe'; normalized to singular. | Merged duplicates: reason, ground (причина, підстава)"
+        },
+        "uk": {
+          "text": "причина",
+          "plural": "причини",
+          "example": "Для цього є кілька вагомих причин."
+        },
+        "en": {
+          "text": "reason, ground",
+          "plural": "reasons",
+          "example": "There are several good reasons for this."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Wechselseitigkeit",
+          "article": "die",
+          "example": "Vertrauen beruht auf Wechselseitigkeit.",
+          "notes": "Uncountable abstract noun."
+        },
+        "uk": {
+          "text": "взаємність",
+          "example": "Довіра ґрунтується на взаємності."
+        },
+        "en": {
+          "text": "reciprocity; mutuality",
+          "example": "Trust is based on reciprocity."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Anerkennung, Erkennung",
+          "article": "die",
+          "example": "Sie erhielt viel Anerkennung für ihre Arbeit."
+        },
+        "uk": {
+          "text": "визнання, розпізнавання",
+          "example": "Вона отримала велике визнання за свою роботу."
+        },
+        "en": {
+          "text": "recognition",
+          "example": "She received a lot of recognition for her work."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Bezug",
+          "article": "der",
+          "plural": "Bezüge",
+          "example": "In diesem Text fehlt der klare Bezug zum Hauptthema."
+        },
+        "uk": {
+          "text": "зв'язок, посилання",
+          "plural": "зв'язки",
+          "example": "У цьому тексті бракує чіткого зв'язку з головною темою."
+        },
+        "en": {
+          "text": "reference, relation",
+          "plural": "references, relations",
+          "example": "This text lacks a clear reference to the main topic."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
           "text": "Verhältnis",
           "article": "das",
           "plural": "die Verhältnisse",
-          "example": "Das Verhältnis zwischen den Kollegen ist sehr freundlich."
+          "example": "Das Verhältnis zwischen den Kollegen ist sehr freundlich.",
+          "notes": "EN: ratio"
         },
         "uk": {
           "text": "співвідношення, відносини",
@@ -1695,29 +1995,43 @@
       }
     },
     {
-      "id": "word-84",
+      "id": "word-96",
       "translations": {
         "de": {
-          "text": "Weise",
+          "text": "Relevanz",
           "article": "die",
-          "plural": "Weisen",
-          "example": "Auf diese Weise können wir viele Fehler vermeiden.",
-          "notes": "Stripped leading article 'die' from raw input. Often used in 'auf diese Weise'."
+          "example": "Dieses Thema hat für unsere Prüfung hohe Relevanz."
         },
         "uk": {
-          "text": "спосіб, манера",
-          "plural": "способи",
-          "example": "У такий спосіб ми можемо уникнути багатьох помилок."
+          "text": "значущість, релевантність",
+          "example": "Ця тема має високу значущість для нашого іспиту."
         },
         "en": {
-          "text": "way, manner",
-          "plural": "ways, manners",
-          "example": "In this way we can avoid many mistakes."
+          "text": "relevance",
+          "example": "This topic has high relevance for our exam."
         }
       }
     },
     {
-      "id": "word-85",
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Restlichkeit",
+          "article": "die",
+          "example": "Die Restlichkeit der Spuren erschwerte die Reinigung."
+        },
+        "uk": {
+          "text": "залишковість",
+          "example": "Залишковість слідів ускладнила очищення."
+        },
+        "en": {
+          "text": "residualness",
+          "example": "The residualness of the traces made cleaning harder."
+        }
+      }
+    },
+    {
+      "id": "word-98",
       "translations": {
         "de": {
           "text": "Wiederklang",
@@ -1739,34 +2053,219 @@
       }
     },
     {
-      "id": "word-86",
+      "id": "word-99",
       "translations": {
         "de": {
-          "text": "Wirklichkeit",
-          "article": "die",
-          "plural": "die Wirklichkeiten",
-          "example": "In Wirklichkeit sieht die Sache ganz anders aus."
+          "text": "Ergebnis",
+          "article": "das",
+          "plural": "Ergebnisse",
+          "example": "Wir warten noch auf das Ergebnis des Tests.",
+          "notes": "EN: result | EN: outcome | EN: output | Also der Output / die Ausgabemenge."
         },
         "uk": {
-          "text": "дійсність, реальність",
-          "plural": "реальності",
-          "example": "Насправді справа виглядає зовсім інакше."
+          "text": "результат",
+          "plural": "результати",
+          "example": "Ми ще чекаємо на результат тесту."
         },
         "en": {
-          "text": "reality",
-          "plural": "realities",
-          "example": "In reality, things look quite different."
+          "text": "result, outcome",
+          "plural": "results",
+          "example": "We are still waiting for the test result."
         }
       }
     },
     {
-      "id": "word-87",
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Sättigung",
+          "article": "die",
+          "plural": "Sättigungen",
+          "example": "Der Smartphone-Markt zeigt erste Anzeichen einer Sättigung."
+        },
+        "uk": {
+          "text": "насичення",
+          "example": "Ринок смартфонів демонструє перші ознаки насичення."
+        },
+        "en": {
+          "text": "saturation",
+          "example": "The smartphone market is showing first signs of saturation."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Geheimnis",
+          "example": "Kannst du ein Geheimnis für dich behalten?",
+          "article": "das",
+          "plural": "Geheimnisse"
+        },
+        "uk": {
+          "text": "секрет",
+          "example": "У кожного майстра є свій професійний секрет.",
+          "plural": "секрети"
+        },
+        "en": {
+          "text": "secret",
+          "example": "They kept the launch date a secret.",
+          "plural": "secrets"
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Selbstbestimmung",
+          "article": "die",
+          "example": "Digitale Selbstbestimmung bedeutet Kontrolle über die eigenen Daten."
+        },
+        "uk": {
+          "text": "самовизначення",
+          "example": "Цифрове самовизначення означає контроль над власними даними."
+        },
+        "en": {
+          "text": "self-determination",
+          "example": "Digital self-determination means control over one's own data."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Sinn",
+          "article": "der",
+          "plural": "Sinne",
+          "example": "Dieser Vorschlag ergibt für alle Beteiligten Sinn."
+        },
+        "uk": {
+          "text": "сенс, значення",
+          "plural": "сенси",
+          "example": "Ця пропозиція має сенс для всіх учасників."
+        },
+        "en": {
+          "text": "sense, meaning",
+          "plural": "senses",
+          "example": "This proposal makes sense for everyone involved."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Sinngebung",
+          "article": "die",
+          "plural": "Sinngebungen",
+          "example": "Die Sinngebung der eigenen Arbeit motiviert viele Menschen."
+        },
+        "uk": {
+          "text": "надання сенсу",
+          "plural": "надання сенсу",
+          "example": "Надання сенсу власній роботі мотивує багатьох людей."
+        },
+        "en": {
+          "text": "sense-making, giving meaning",
+          "plural": "meanings",
+          "example": "Giving meaning to one's own work motivates many people."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Trennung",
+          "article": "die",
+          "plural": "Trennungen",
+          "example": "Vor der Wartung ist eine sichere Trennung vom Netz nötig."
+        },
+        "uk": {
+          "text": "розділення / від’єднання",
+          "plural": "розділення",
+          "example": "Перед обслуговуванням необхідне безпечне від’єднання від мережі."
+        },
+        "en": {
+          "text": "separation / disconnection",
+          "plural": "separations",
+          "example": "Before maintenance, a safe disconnection from the grid is necessary."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Gestalt",
+          "article": "die",
+          "plural": "Gestalten",
+          "example": "Die Idee nimmt langsam konkrete Gestalt an.",
+          "notes": "Means 'shape/form' or 'figure/character'."
+        },
+        "uk": {
+          "text": "форма, постать",
+          "plural": "форми, постаті",
+          "example": "Ідея поступово набуває конкретної форми."
+        },
+        "en": {
+          "text": "shape, form, figure",
+          "plural": "shapes, forms, figures",
+          "example": "The idea is slowly taking concrete shape."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Nebeneffekt",
+          "article": "der",
+          "plural": "Nebeneffekte",
+          "example": "Das ist ein positiver Nebeneffekt der Maßnahme.",
+          "notes": "Normalized from plural input 'side effects'."
+        },
+        "uk": {
+          "text": "побічний ефект",
+          "plural": "побічні ефекти",
+          "example": "Це позитивний побічний ефект цього заходу."
+        },
+        "en": {
+          "text": "side effect",
+          "plural": "side effects",
+          "example": "That is a positive side effect of the measure."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Stille",
+          "article": "die",
+          "example": "Nach dem Konzert herrschte plötzlich tiefe Stille."
+        },
+        "uk": {
+          "text": "тиша",
+          "example": "Після концерту раптом запанувала глибока тиша."
+        },
+        "en": {
+          "text": "silence",
+          "example": "After the concert, there was suddenly deep silence."
+        }
+      }
+    },
+    {
+      "id": "word-109",
       "translations": {
         "de": {
           "text": "Ähnlichkeit",
           "article": "die",
           "plural": "Ähnlichkeiten",
-          "example": "Zwischen beiden Entwürfen besteht eine große Ähnlichkeit."
+          "example": "Zwischen beiden Entwürfen besteht eine große Ähnlichkeit.",
+          "notes": "Variant in source: 'схожість'."
         },
         "uk": {
           "text": "подібність, схожість",
@@ -1781,46 +2280,919 @@
       }
     },
     {
-      "id": "word-88",
+      "id": "word-110",
       "translations": {
         "de": {
-          "text": "Zusammenhang",
+          "text": "Sünder",
           "article": "der",
-          "plural": "die Zusammenhänge",
-          "example": "Ich sehe da keinen direkten Zusammenhang."
+          "plural": "Sünder",
+          "example": "Niemand ist vollkommen, jeder ist ein Sünder."
         },
         "uk": {
-          "text": "зв'язок, контекст",
-          "plural": "зв'язки",
-          "example": "Я не бачу тут прямого зв'язку."
+          "text": "грішник",
+          "plural": "грішники",
+          "example": "Ніхто не бездоганний, кожен є грішником."
         },
         "en": {
-          "text": "connection, context",
-          "plural": "connections",
-          "example": "I see no direct connection there."
+          "text": "sinner",
+          "plural": "sinners",
+          "example": "Nobody is perfect, everyone is a sinner."
         }
       }
     },
     {
-      "id": "word-89",
+      "id": "word-111",
       "translations": {
         "de": {
-          "text": "stammen",
-          "example": "Dieses Zitat stammt aus einem bekannten Roman.",
-          "notes": "Regular verb (stammt, stammte, hat gestammt); takes 'aus' or 'von'."
+          "text": "Situation",
+          "article": "die",
+          "plural": "Situationen",
+          "example": "Die Situation hat sich schnell verbessert."
         },
         "uk": {
-          "text": "походити",
-          "example": "Ця цитата походить із відомого роману."
+          "text": "ситуація",
+          "plural": "ситуації",
+          "example": "Ситуація швидко покращилася."
         },
         "en": {
-          "text": "to originate from, to stem from",
-          "example": "This quote originates from a well-known novel."
+          "text": "situation",
+          "plural": "situations",
+          "example": "The situation improved quickly."
         }
       }
     },
     {
-      "id": "word-90",
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Klang",
+          "example": "Der Klang dieser Gitarre ist sehr warm.",
+          "article": "der",
+          "plural": "Klänge",
+          "notes": "Also 'der Ton' or verb 'klingen' ('звучати')."
+        },
+        "uk": {
+          "text": "звук, звучати",
+          "example": "Звук сповіщення пролунав дуже голосно.",
+          "plural": "звуки"
+        },
+        "en": {
+          "text": "sound",
+          "example": "Turn up the sound so we can hear.",
+          "plural": "sounds"
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Spezifik",
+          "article": "die",
+          "plural": "Spezifika",
+          "example": "Jede Branche hat ihre eigene rechtliche Spezifik."
+        },
+        "uk": {
+          "text": "специфіка",
+          "example": "Кожна галузь має власну правову специфіку."
+        },
+        "en": {
+          "text": "specificity, specifics",
+          "example": "Every industry has its own legal specifics."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Gespenst, Schreckgespenst",
+          "article": "das",
+          "plural": "Gespenster",
+          "example": "Im alten Schloss soll ein Gespenst spuken."
+        },
+        "uk": {
+          "text": "привид",
+          "plural": "привиди",
+          "example": "Кажуть, у старому замку живе привид."
+        },
+        "en": {
+          "text": "specter",
+          "plural": "specters",
+          "example": "A specter is said to haunt the old castle."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Sphäre",
+          "article": "die",
+          "plural": "Sphären",
+          "example": "Das liegt außerhalb seiner beruflichen Sphäre."
+        },
+        "uk": {
+          "text": "сфера",
+          "plural": "сфери",
+          "example": "Це виходить за межі його професійної сфери."
+        },
+        "en": {
+          "text": "sphere",
+          "plural": "spheres",
+          "example": "That lies outside his professional sphere."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Stabilität",
+          "article": "die",
+          "example": "Wirtschaftliche Stabilität ist entscheidend."
+        },
+        "uk": {
+          "text": "стабільність",
+          "example": "Економічна стабільність має вирішальне значення."
+        },
+        "en": {
+          "text": "stability",
+          "example": "Economic stability is crucial."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "Stärke",
+          "article": "die",
+          "plural": "Stärken",
+          "example": "Geduld ist eine seiner größten Stärken.",
+          "notes": "Can mean physical force ('Kraft') or personal strong point ('сильна сторона')"
+        },
+        "uk": {
+          "text": "сила, сильна сторона",
+          "plural": "сили",
+          "example": "Терпіння — одна з його найбільших сильних сторін."
+        },
+        "en": {
+          "text": "strength",
+          "plural": "strengths",
+          "example": "Patience is one of his greatest strengths."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Struktur",
+          "example": "Eine klare Struktur erleichtert das Lesen.",
+          "article": "die",
+          "plural": "Strukturen"
+        },
+        "uk": {
+          "text": "структура",
+          "example": "Чітка структура полегшує читання.",
+          "plural": "структури"
+        },
+        "en": {
+          "text": "structure",
+          "example": "A clear structure makes reading easier.",
+          "plural": "structures"
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Tendenz",
+          "article": "die",
+          "plural": "Tendenzen",
+          "example": "Es gibt eine Tendenz zu höheren Preisen."
+        },
+        "uk": {
+          "text": "тенденція",
+          "plural": "тенденції",
+          "example": "Існує тенденція до підвищення цін."
+        },
+        "en": {
+          "text": "tendency",
+          "plural": "tendencies",
+          "example": "There is a tendency toward higher prices."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Ding",
+          "article": "das",
+          "plural": "die Dinge",
+          "example": "Manchmal ändern sich die Dinge sehr schnell.",
+          "notes": "Also: Ding / Sache | 'Ding' is neuter (das), 'Sache' is feminine (die)."
+        },
+        "uk": {
+          "text": "річ",
+          "plural": "речі",
+          "example": "Іноді речі змінюються дуже швидко."
+        },
+        "en": {
+          "text": "thing",
+          "plural": "things",
+          "example": "Sometimes things change very quickly."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Sache",
+          "article": "die",
+          "plural": "Sachen",
+          "example": "Das ist eine wichtige Sache."
+        },
+        "uk": {
+          "text": "річ, справа",
+          "plural": "речі, справи",
+          "example": "Це важлива справа."
+        },
+        "en": {
+          "text": "thing, matter",
+          "plural": "things, matters",
+          "example": "That is an important matter."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "Spur",
+          "article": "die",
+          "plural": "die Spuren",
+          "example": "Im Schnee war eine deutliche Spur zu sehen.",
+          "notes": "Merged duplicates: trace, trail (слід) | EN: track | Variant translations: 'колія', 'відстежувати / доріжка' (also verb 'verfolgen'). | EN: trace | Also verb 'nachverfolgen' (відстежувати шлях виконання)."
+        },
+        "uk": {
+          "text": "слід, відбиток",
+          "plural": "сліди",
+          "example": "На снігу було видно чіткий слід."
+        },
+        "en": {
+          "text": "trace, track",
+          "plural": "traces",
+          "example": "A clear track could be seen in the snow."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Trick",
+          "article": "der",
+          "plural": "Tricks",
+          "example": "Das ist ein alter Trick."
+        },
+        "uk": {
+          "text": "трюк",
+          "plural": "трюки",
+          "example": "Це старий трюк."
+        },
+        "en": {
+          "text": "trick",
+          "plural": "tricks",
+          "example": "That is an old trick."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "Wahrhaftigkeit / Richtigkeit",
+          "article": "die",
+          "example": "Wir prüfen die Richtigkeit der Aussage."
+        },
+        "uk": {
+          "text": "правдивість",
+          "example": "Ми перевіряємо правдивість твердження."
+        },
+        "en": {
+          "text": "trueness",
+          "example": "We are checking the trueness of the statement."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "Wahrheit",
+          "article": "die",
+          "plural": "Wahrheiten",
+          "example": "Es ist immer besser, die volle Wahrheit zu sagen.",
+          "notes": "Feminine noun."
+        },
+        "uk": {
+          "text": "правда, істина",
+          "plural": "істини",
+          "example": "Завжди краще казати всю правду."
+        },
+        "en": {
+          "text": "truth",
+          "plural": "truths",
+          "example": "It is always better to tell the full truth."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Zweistufigkeit",
+          "article": "die",
+          "example": "Die Zweistufigkeit des Verfahrens erhöht die Sicherheit."
+        },
+        "uk": {
+          "text": "двоступеневість",
+          "example": "Двоступеневість процедури підвищує безпеку."
+        },
+        "en": {
+          "text": "two-stage nature",
+          "example": "The two-stage nature of the process increases security."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "Oberbegriff",
+          "article": "der",
+          "plural": "Oberbegriffe",
+          "example": "Obst ist der Oberbegriff für Äpfel und Birnen."
+        },
+        "uk": {
+          "text": "загальний термін, родове поняття",
+          "plural": "загальні терміни",
+          "example": "Фрукти — це загальне поняття для яблук і груш."
+        },
+        "en": {
+          "text": "umbrella term, generic term",
+          "plural": "umbrella terms",
+          "example": "Fruit is the umbrella term for apples and pears."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "Variante",
+          "article": "die",
+          "plural": "Varianten",
+          "example": "Welche Variante dieses Designs gefällt dir am besten?"
+        },
+        "uk": {
+          "text": "варіант",
+          "plural": "варіанти",
+          "example": "Який варіант цього дизайну тобі подобається найбільше?"
+        },
+        "en": {
+          "text": "variant",
+          "plural": "variants",
+          "example": "Which variant of this design do you like best?"
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "Ansicht / Aussicht",
+          "article": "die",
+          "plural": "Ansichten",
+          "example": "Vom Balkon hat man eine tolle Aussicht.",
+          "notes": "Also means 'opinion' (думка)."
+        },
+        "uk": {
+          "text": "вид / погляд",
+          "plural": "види",
+          "example": "З балкона відкривається чудовий вид."
+        },
+        "en": {
+          "text": "view",
+          "plural": "views",
+          "example": "You have a great view from the balcony."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "Weise",
+          "article": "die",
+          "plural": "Weisen",
+          "example": "Auf diese Weise können wir viele Fehler vermeiden.",
+          "notes": "Stripped leading article 'die' from raw input. Often used in 'auf diese Weise'."
+        },
+        "uk": {
+          "text": "спосіб, манера",
+          "plural": "способи",
+          "example": "У такий спосіб ми можемо уникнути багатьох помилок."
+        },
+        "en": {
+          "text": "way, manner",
+          "plural": "ways, manners",
+          "example": "In this way we can avoid many mistakes."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "Wille",
+          "example": "Mit starkem Willen kann man viel erreichen.",
+          "article": "der",
+          "plural": "Willen",
+          "notes": "Also future auxiliary 'werden' ('буде'). | EN: sake | Usually in 'um ... willen' (for the sake of)."
+        },
+        "uk": {
+          "text": "воля, буде",
+          "example": "У нього сильна воля до перемоги."
+        },
+        "en": {
+          "text": "will",
+          "example": "Where there is a will, there is a way.",
+          "plural": "wills"
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "segnen",
+          "example": "Möge das Glück eure Familie immer segnen."
+        },
+        "uk": {
+          "text": "благословляти",
+          "example": "Нехай щастя завжди благословляє вашу родину."
+        },
+        "en": {
+          "text": "bless",
+          "example": "May happiness always bless your family."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "abhängen",
+          "example": "Das hängt vom Wetter ab.",
+          "notes": "Used with 'von' (depend on)."
+        },
+        "uk": {
+          "text": "залежати",
+          "example": "Це залежить від погоди."
+        },
+        "en": {
+          "text": "depend",
+          "example": "It depends on the weather."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "existieren",
+          "example": "Dieses Problem existiert schon lange."
+        },
+        "uk": {
+          "text": "існувати",
+          "example": "Ця проблема існує вже давно."
+        },
+        "en": {
+          "text": "exist",
+          "example": "This problem has existed for a long time."
+        }
+      }
+    },
+    {
+      "id": "word-135",
+      "translations": {
+        "de": {
+          "text": "brauchen / benötigen",
+          "example": "Ich brauche mehr Zeit für diese Aufgabe.",
+          "notes": "Also a noun meaning 'need' (потреба / der Bedarf)."
+        },
+        "uk": {
+          "text": "потребувати / потреба",
+          "example": "Мені потрібно більше часу для цього завдання."
+        },
+        "en": {
+          "text": "need",
+          "example": "I need more time for this task."
+        }
+      }
+    },
+    {
+      "id": "word-136",
+      "translations": {
+        "de": {
+          "text": "eigen",
+          "example": "Jeder Entwickler hat seinen eigenen Arbeitsbereich."
+        },
+        "uk": {
+          "text": "власний",
+          "example": "Кожен розробник має власний робочий простір."
+        },
+        "en": {
+          "text": "own",
+          "example": "Every developer has their own workspace."
+        }
+      }
+    },
+    {
+      "id": "word-137",
+      "translations": {
+        "de": {
+          "text": "überwiegen",
+          "example": "Am Ende wird die Vernunft überwiegen.",
+          "notes": "From input 'prevail / prevails'. Also 'sich durchsetzen'."
+        },
+        "uk": {
+          "text": "переважати",
+          "example": "Зрештою здоровий глузд має переважати."
+        },
+        "en": {
+          "text": "prevail",
+          "example": "In the end, common sense will prevail."
+        }
+      }
+    },
+    {
+      "id": "word-138",
+      "translations": {
+        "de": {
+          "text": "verwandt, verbunden",
+          "example": "Diese beiden Themen sind eng miteinander verbunden."
+        },
+        "uk": {
+          "text": "пов’язаний",
+          "example": "Ці дві теми тісно пов’язані між собою."
+        },
+        "en": {
+          "text": "related",
+          "example": "These two topics are closely related."
+        }
+      }
+    },
+    {
+      "id": "word-139",
+      "translations": {
+        "de": {
+          "text": "ähneln",
+          "example": "Die beiden Gebäude ähneln sich sehr stark."
+        },
+        "uk": {
+          "text": "нагадувати",
+          "example": "Обидві будівлі дуже нагадують одна одну."
+        },
+        "en": {
+          "text": "resemble",
+          "example": "The two buildings resemble each other very closely."
+        }
+      }
+    },
+    {
+      "id": "word-140",
+      "translations": {
+        "de": {
+          "text": "gebunden, verbunden",
+          "example": "Der Bonus ist an die Leistung gebunden.",
+          "notes": "Past participle / adjective from 'tie'."
+        },
+        "uk": {
+          "text": "пов’язаний",
+          "example": "Бонус пов’язаний із результатами роботи."
+        },
+        "en": {
+          "text": "tied",
+          "example": "The bonus is tied to performance."
+        }
+      }
+    },
+    {
+      "id": "word-141",
+      "translations": {
+        "de": {
+          "text": "basierend",
+          "example": "Der Film basiert auf einer wahren Geschichte."
+        },
+        "uk": {
+          "text": "заснований",
+          "example": "Фільм заснований на реальних подіях."
+        },
+        "en": {
+          "text": "based",
+          "example": "The movie is based on a true story."
+        }
+      }
+    },
+    {
+      "id": "word-142",
+      "translations": {
+        "de": {
+          "text": "existierend",
+          "example": "Wir nutzen bereits existierende Strukturen für das Projekt."
+        },
+        "uk": {
+          "text": "існуючий, наявний",
+          "example": "Ми використовуємо вже існуючі структури для цього проєкту."
+        },
+        "en": {
+          "text": "existing",
+          "example": "We are using already existing structures for the project."
+        }
+      }
+    },
+    {
+      "id": "word-143",
+      "translations": {
+        "de": {
+          "text": "einzeln, individuell",
+          "example": "Jeder Kunde erhält eine individuelle Beratung.",
+          "notes": "Variants include 'окремий' and 'індивідуальний'."
+        },
+        "uk": {
+          "text": "окремий, індивідуальний",
+          "example": "Кожен клієнт отримує індивідуальну консультацію."
+        },
+        "en": {
+          "text": "individual",
+          "example": "Each customer receives individual advice."
+        }
+      }
+    },
+    {
+      "id": "word-144",
+      "translations": {
+        "de": {
+          "text": "unvermeidlich",
+          "example": "Veränderungen sind im Leben unvermeidlich.",
+          "notes": "EN: unavoidable | EN: inevitably"
+        },
+        "uk": {
+          "text": "неминучий",
+          "example": "Зміни в житті неминучі."
+        },
+        "en": {
+          "text": "inevitable",
+          "example": "Changes are inevitable in life."
+        }
+      }
+    },
+    {
+      "id": "word-145",
+      "translations": {
+        "de": {
+          "text": "verschieden, gemischt",
+          "example": "In der Schublade liegen verschiedene Kleinteile."
+        },
+        "uk": {
+          "text": "різний, різноманітний",
+          "example": "У шухляді лежать різні дрібні речі."
+        },
+        "en": {
+          "text": "miscellaneous",
+          "example": "There are miscellaneous small items in the drawer."
+        }
+      }
+    },
+    {
+      "id": "word-146",
+      "translations": {
+        "de": {
+          "text": "geheimnisvoll, mysteriös",
+          "example": "Der Brief verschwand auf mysteriöse Weise.",
+          "notes": "EN: mysterious"
+        },
+        "uk": {
+          "text": "загадково",
+          "example": "Лист загадково зник."
+        },
+        "en": {
+          "text": "mysteriously",
+          "example": "The letter mysteriously disappeared."
+        }
+      }
+    },
+    {
+      "id": "word-147",
+      "translations": {
+        "de": {
+          "text": "durchdringend / allgegenwärtig",
+          "example": "Eine ruhige Stimmung durchdringt den Raum."
+        },
+        "uk": {
+          "text": "всеохоплюючий",
+          "example": "Спокійний настрій є всеохоплюючим у кімнаті."
+        },
+        "en": {
+          "text": "pervading",
+          "example": "A calm mood is pervading the room."
+        }
+      }
+    },
+    {
+      "id": "word-148",
+      "translations": {
+        "de": {
+          "text": "möglich",
+          "example": "Alles ist möglich, wenn man übt."
+        },
+        "uk": {
+          "text": "можливий",
+          "example": "Усе можливо, якщо практикуватися."
+        },
+        "en": {
+          "text": "possible",
+          "example": "Everything is possible if you practice."
+        }
+      }
+    },
+    {
+      "id": "word-149",
+      "translations": {
+        "de": {
+          "text": "opferbereit, Opfer-",
+          "example": "Im Museum sieht man ein altes Opfergefäß."
+        },
+        "uk": {
+          "text": "жертовний",
+          "example": "У музеї можна побачити давню жертовну посудину."
+        },
+        "en": {
+          "text": "sacrificial",
+          "example": "An ancient sacrificial vessel can be seen in the museum."
+        }
+      }
+    },
+    {
+      "id": "word-150",
+      "translations": {
+        "de": {
+          "text": "gleich / derselbe",
+          "example": "Wir haben die gleiche Idee."
+        },
+        "uk": {
+          "text": "той самий",
+          "example": "У нас та сама ідея."
+        },
+        "en": {
+          "text": "same",
+          "example": "We have the same idea."
+        }
+      }
+    },
+    {
+      "id": "word-151",
+      "translations": {
+        "de": {
+          "text": "etwas",
+          "example": "Ich möchte dir etwas zeigen.",
+          "notes": "EN: somewhat"
+        },
+        "uk": {
+          "text": "щось",
+          "example": "Я хочу тобі дещо показати."
+        },
+        "en": {
+          "text": "something",
+          "example": "I want to show you something."
+        }
+      }
+    },
+    {
+      "id": "word-152",
+      "translations": {
+        "de": {
+          "text": "spirituell, geistig",
+          "example": "Meditation hilft vielen Menschen auf ihrem spirituellen Weg."
+        },
+        "uk": {
+          "text": "духовний",
+          "example": "Медитація допомагає багатьом людям на їхньому духовному шляху."
+        },
+        "en": {
+          "text": "spiritual",
+          "example": "Meditation helps many people on their spiritual path."
+        }
+      }
+    },
+    {
+      "id": "word-153",
+      "translations": {
+        "de": {
+          "text": "zugrundeliegend",
+          "example": "Das zugrundeliegende Problem wurde schnell erkannt.",
+          "notes": "Also: zugrunde liegend"
+        },
+        "uk": {
+          "text": "той, що лежить в основі",
+          "example": "Проблему, що лежить в основі, швидко виявили."
+        },
+        "en": {
+          "text": "underlying",
+          "example": "The underlying problem was quickly identified."
+        }
+      }
+    },
+    {
+      "id": "word-154",
+      "translations": {
+        "de": {
+          "text": "allmächtig",
+          "example": "Niemand ist allmächtig, auch nicht in einer Führungsposition."
+        },
+        "uk": {
+          "text": "всемогутній",
+          "example": "Ніхто не всемогутній, навіть на керівній посаді."
+        },
+        "en": {
+          "text": "almighty, omnipotent",
+          "example": "Nobody is almighty, not even in a leadership position."
+        }
+      }
+    },
+    {
+      "id": "word-155",
+      "translations": {
+        "de": {
+          "text": "anderer Bereich",
+          "example": "Diese Aufgabe gehört in einen anderen Bereich.",
+          "notes": "Noun phrase without article."
+        },
+        "uk": {
+          "text": "інша сфера",
+          "example": "Це завдання належить до іншої сфери."
+        },
+        "en": {
+          "text": "another area",
+          "example": "This task belongs to another area."
+        }
+      }
+    },
+    {
+      "id": "word-156",
+      "translations": {
+        "de": {
+          "text": "attraktive Rückbildung",
+          "example": "Die attraktive Rückbildung dieser Form ist sprachlich selten.",
+          "notes": "Noun phrase; 'Rückbildung' is also used in medical/postnatal contexts."
+        },
+        "uk": {
+          "text": "привабливе зворотне утворення",
+          "example": "Привабливе зворотне утворення цієї форми в мові трапляється рідко."
+        },
+        "en": {
+          "text": "attractive back-formation",
+          "example": "The attractive back-formation of this word is linguistically rare."
+        }
+      }
+    },
+    {
+      "id": "word-157",
+      "translations": {
+        "de": {
+          "text": "enthalten sein",
+          "example": "Die Mehrwertsteuer ist im Preis bereits enthalten.",
+          "notes": "Selected 'enthalten sein' (to be contained) to match the Ukrainian 'міститися'; 'sich enthalten' means to abstain."
+        },
+        "uk": {
+          "text": "міститися",
+          "example": "ПДВ уже міститься в ціні."
+        },
+        "en": {
+          "text": "to be contained, to be included",
+          "example": "VAT is already included in the price."
+        }
+      }
+    },
+    {
+      "id": "word-158",
       "translations": {
         "de": {
           "text": "betreffen",
@@ -1837,25 +3209,42 @@
       }
     },
     {
-      "id": "word-91",
+      "id": "word-159",
       "translations": {
         "de": {
-          "text": "beziehen",
-          "example": "Worauf beziehen Sie sich in Ihrer E-Mail?",
-          "notes": "Also means 'to receive/obtain' (e.g., Gehalt beziehen) or 'to move into'."
+          "text": "bedingt",
+          "example": "Dieser Plan ist nur bedingt geeignet."
         },
         "uk": {
-          "text": "стосуватися, отримувати",
-          "example": "На що ви посилаєтеся у своєму електронному листі?"
+          "text": "умовний, обмежений",
+          "example": "Цей план підходить лише умовно."
         },
         "en": {
-          "text": "to refer to, to obtain",
-          "example": "What are you referring to in your email?"
+          "text": "conditional, limited",
+          "example": "This plan is only conditionally suitable."
         }
       }
     },
     {
-      "id": "word-92",
+      "id": "word-160",
+      "translations": {
+        "de": {
+          "text": "enthalten",
+          "example": "Der Preis enthält bereits die gesetzliche Mehrwertsteuer.",
+          "notes": "Inseparable irregular verb (enthält, enthielt, hat enthalten); also reflexive 'sich enthalten' (to abstain). | EN: contain | EN: contained | Past participle / adjective from 'contain'."
+        },
+        "uk": {
+          "text": "містити",
+          "example": "Ціна вже містить передбачений законом податок на додану вартість."
+        },
+        "en": {
+          "text": "to contain, to include",
+          "example": "The price already includes statutory VAT."
+        }
+      }
+    },
+    {
+      "id": "word-161",
       "translations": {
         "de": {
           "text": "entsprechen",
@@ -1873,24 +3262,91 @@
       }
     },
     {
-      "id": "word-93",
+      "id": "word-162",
       "translations": {
         "de": {
-          "text": "Zweck",
-          "article": "der",
-          "plural": "Zwecke",
-          "example": "Welchen Zweck verfolgt dieses Dokument?",
-          "notes": "Merged duplicates: purpose (мета)"
+          "text": "übergreifend",
+          "example": "Für dieses Projekt brauchen wir eine abteilungsübergreifende Planung."
         },
         "uk": {
-          "text": "мета, призначення",
-          "plural": "цілі",
-          "example": "Яку мету має цей документ?"
+          "text": "наскрізний, міжгалузевий",
+          "example": "Для цього проєкту нам потрібне міжвідділове планування."
         },
         "en": {
-          "text": "purpose",
-          "plural": "purposes",
-          "example": "What purpose does this document serve?"
+          "text": "cross-cutting, overarching",
+          "example": "For this project we need cross-departmental planning."
+        }
+      }
+    },
+    {
+      "id": "word-163",
+      "translations": {
+        "de": {
+          "text": "stammen",
+          "example": "Dieses Zitat stammt aus einem bekannten Roman.",
+          "notes": "Regular verb (stammt, stammte, hat gestammt); takes 'aus' or 'von'."
+        },
+        "uk": {
+          "text": "походити",
+          "example": "Ця цитата походить із відомого роману."
+        },
+        "en": {
+          "text": "to originate from, to stem from",
+          "example": "This quote originates from a well-known novel."
+        }
+      }
+    },
+    {
+      "id": "word-164",
+      "translations": {
+        "de": {
+          "text": "beziehen",
+          "example": "Worauf beziehen Sie sich in Ihrer E-Mail?",
+          "notes": "Also means 'to receive/obtain' (e.g., Gehalt beziehen) or 'to move into'."
+        },
+        "uk": {
+          "text": "стосуватися, отримувати",
+          "example": "На що ви посилаєтеся у своєму електронному листі?"
+        },
+        "en": {
+          "text": "to refer to, to obtain",
+          "example": "What are you referring to in your email?"
+        }
+      }
+    },
+    {
+      "id": "word-165",
+      "translations": {
+        "de": {
+          "text": "sich ergeben",
+          "example": "Aus dem Gespräch haben sich neue Möglichkeiten ergeben.",
+          "notes": "Reflexive inseparable irregular verb (ergibt sich, ergab sich, hat sich ergeben)."
+        },
+        "uk": {
+          "text": "випливати, виникати",
+          "example": "Із розмови виникли нові можливості."
+        },
+        "en": {
+          "text": "to result, to arise",
+          "example": "New possibilities arose from the conversation."
+        }
+      }
+    },
+    {
+      "id": "word-166",
+      "translations": {
+        "de": {
+          "text": "übermenschliche Existenz",
+          "example": "Viele Mythen erzählen von einer übermenschlichen Existenz.",
+          "notes": "Noun phrase without article."
+        },
+        "uk": {
+          "text": "надлюдське існування",
+          "example": "Багато міфів розповідають про надлюдське існування."
+        },
+        "en": {
+          "text": "superhuman existence",
+          "example": "Many myths tell of a superhuman existence."
         }
       }
     }

@@ -1,0 +1,2237 @@
+{
+  "schemaVersion": 1,
+  "id": "office-administration-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Detailnummer",
+          "article": "die",
+          "plural": "Detailnummern",
+          "example": "Bitte geben Sie bei der Bestellung die genaue Detailnummer an."
+        },
+        "uk": {
+          "text": "номер деталі",
+          "plural": "номери деталей",
+          "example": "Будь ласка, вкажіть під час замовлення точний номер деталі."
+        },
+        "en": {
+          "text": "part number, detail number",
+          "plural": "part numbers",
+          "example": "Please specify the exact part number when ordering."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Bleistift",
+          "article": "der",
+          "plural": "Bleistifte",
+          "example": "Ich schreibe die Notizen mit einem Bleistift."
+        },
+        "uk": {
+          "text": "олівець",
+          "plural": "олівці",
+          "example": "Я пишу нотатки олівцем."
+        },
+        "en": {
+          "text": "pencil",
+          "plural": "pencils",
+          "example": "I write the notes with a pencil."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Anlaufstelle",
+          "article": "die",
+          "plural": "Anlaufstellen",
+          "example": "Das Bürgerbüro ist die erste Anlaufstelle für neue Einwohner."
+        },
+        "uk": {
+          "text": "контактна точка, пункт звернення",
+          "plural": "контактні точки",
+          "example": "Міське бюро — це перша контактна точка для нових мешканців."
+        },
+        "en": {
+          "text": "point of contact",
+          "plural": "points of contact",
+          "example": "The citizens' office is the first point of contact for new residents."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Briefkasten",
+          "article": "der",
+          "plural": "Briefkästen",
+          "example": "Ich werfe den Brief gleich in den gelben Briefkasten."
+        },
+        "uk": {
+          "text": "поштова скринька",
+          "plural": "поштові скриньки",
+          "example": "Я зараз кину листа в жовту поштову скриньку."
+        },
+        "en": {
+          "text": "postbox",
+          "plural": "postboxes",
+          "example": "I will drop the letter into the yellow postbox right away."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Briefträger",
+          "article": "der",
+          "plural": "Briefträger",
+          "example": "Der Briefträger bringt die Post jeden Vormittag."
+        },
+        "uk": {
+          "text": "листоноша",
+          "plural": "листоноші",
+          "example": "Листоноша приносить пошту щоранку."
+        },
+        "en": {
+          "text": "postman",
+          "plural": "postmen",
+          "example": "The postman brings the mail every morning."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Räumlichkeiten",
+          "article": "die",
+          "example": "Rauchen ist auf den gesamten Räumlichkeiten verboten.",
+          "notes": "Pluralia tantum in both German and English."
+        },
+        "uk": {
+          "text": "приміщення",
+          "example": "Паління заборонено в усіх приміщеннях."
+        },
+        "en": {
+          "text": "premises",
+          "example": "Smoking is prohibited on the entire premises."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Verfahren",
+          "article": "das",
+          "plural": "Verfahren",
+          "example": "Dieses neue Verfahren spart viel Zeit und Energie.",
+          "notes": "Merged duplicates: procedure, process (процедура) | EN: procedure | Also 'Prozedur' (die) for a formal or medical procedure."
+        },
+        "uk": {
+          "text": "процедура, метод",
+          "plural": "процедури, методи",
+          "example": "Цей новий метод економить багато часу та енергії."
+        },
+        "en": {
+          "text": "procedure, process",
+          "plural": "procedures, processes",
+          "example": "This new procedure saves a lot of time and energy."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Abwicklung",
+          "article": "die",
+          "plural": "Abwicklungen",
+          "example": "Die Abwicklung des Auftrags verlief reibungslos."
+        },
+        "uk": {
+          "text": "обробка, проведення (угоди)",
+          "plural": "обробки",
+          "example": "Оформлення замовлення пройшло без проблем."
+        },
+        "en": {
+          "text": "processing, handling, settlement",
+          "plural": "processings",
+          "example": "The processing of the order went smoothly."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Bearbeitung",
+          "article": "die",
+          "plural": "Bearbeitungen",
+          "example": "Ihr Antrag befindet sich derzeit in Bearbeitung.",
+          "notes": "EN: processing"
+        },
+        "uk": {
+          "text": "опрацювання, обробка",
+          "plural": "опрацювання",
+          "example": "Ваша заявка зараз перебуває в обробці."
+        },
+        "en": {
+          "text": "processing, handling",
+          "example": "Your application is currently being processed."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Fortschrittsbericht",
+          "article": "der",
+          "plural": "Fortschrittsberichte",
+          "example": "Jeden Freitag senden wir einen Fortschrittsbericht."
+        },
+        "uk": {
+          "text": "звіт про прогрес",
+          "plural": "звіти про прогрес",
+          "example": "Щоп’ятниці ми надсилаємо звіт про прогрес."
+        },
+        "en": {
+          "text": "progress report",
+          "plural": "progress reports",
+          "example": "Every Friday we send a progress report."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Projektor",
+          "article": "der",
+          "plural": "Projektoren",
+          "example": "Bitte schalte den Projektor für die Präsentation ein."
+        },
+        "uk": {
+          "text": "проєктор",
+          "plural": "проєктори",
+          "example": "Будь ласка, увімкни проєктор для презентації."
+        },
+        "en": {
+          "text": "projector",
+          "plural": "projectors",
+          "example": "Please turn on the projector for the presentation."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Fragebogen",
+          "article": "der",
+          "plural": "Fragebögen",
+          "example": "Bitte füllen Sie diesen kurzen Fragebogen aus."
+        },
+        "uk": {
+          "text": "анкета / опитувальник",
+          "plural": "анкети",
+          "example": "Будь ласка, заповніть цю коротку анкету."
+        },
+        "en": {
+          "text": "questionnaire",
+          "plural": "questionnaires",
+          "example": "Please fill out this short questionnaire."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Empfang",
+          "article": "der",
+          "plural": "Empfänge",
+          "example": "Bitte melden Sie sich am Empfang.",
+          "notes": "Means both 'reception' (desk/event) and 'receipt' (receiving). | EN: reception | Variant translation: 'прийом'. Also 'Rezeption' (hotel reception)."
+        },
+        "uk": {
+          "text": "отримання, приймальня",
+          "plural": "прийоми",
+          "example": "Будь ласка, зверніться на рецепцію."
+        },
+        "en": {
+          "text": "receipt, reception",
+          "plural": "receptions",
+          "example": "Please check in at the reception."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Anerkennungsstelle",
+          "article": "die",
+          "plural": "die Anerkennungsstellen",
+          "example": "Die Anerkennungsstelle prüft ausländische Berufsabschlüsse.",
+          "notes": "Variant notes possible OCR typo 'Erkennungsstelle'."
+        },
+        "uk": {
+          "text": "установа з визнання кваліфікацій",
+          "plural": "установи з визнання",
+          "example": "Установа з визнання перевіряє іноземні дипломи."
+        },
+        "en": {
+          "text": "recognition office (for qualifications)",
+          "plural": "recognition offices",
+          "example": "The recognition office reviews foreign professional qualifications."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Abgleich",
+          "article": "der",
+          "plural": "Abgleiche",
+          "example": "Der Abgleich der Kontodaten erfolgt automatisch."
+        },
+        "uk": {
+          "text": "звірка; узгодження",
+          "plural": "звірки",
+          "example": "Звірка банківських даних відбувається автоматично."
+        },
+        "en": {
+          "text": "reconciliation; alignment; comparison",
+          "plural": "reconciliations",
+          "example": "The reconciliation of account data happens automatically."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Aufzeichnung / Rekord",
+          "article": "der",
+          "plural": "Rekorde",
+          "example": "Er hat einen neuen Rekord aufgestellt.",
+          "notes": "'der Rekord' (record achievement) or 'die Aufzeichnung' (recording); verb: 'aufnehmen'."
+        },
+        "uk": {
+          "text": "запис / рекорд",
+          "plural": "записи / рекорди",
+          "example": "Він встановив новий рекорд."
+        },
+        "en": {
+          "text": "record",
+          "plural": "records",
+          "example": "He set a new record."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Bezugnahme",
+          "article": "die",
+          "plural": "Bezugnahmen",
+          "example": "Unter Bezugnahme auf Ihr Schreiben senden wir die Daten."
+        },
+        "uk": {
+          "text": "посилання на щось",
+          "plural": "посилання",
+          "example": "Посилаючись на ваш лист, ми надсилаємо дані."
+        },
+        "en": {
+          "text": "reference",
+          "plural": "references",
+          "example": "With reference to your letter, we are sending the data."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Referenz",
+          "article": "die",
+          "plural": "Referenzen",
+          "example": "Bitte geben Sie eine Referenz im Text an.",
+          "notes": "Also: Verweis | EN: ref | Short for 'reference' (e.g., in Git or React)."
+        },
+        "uk": {
+          "text": "посилання, референс",
+          "plural": "посилання",
+          "example": "Будь ласка, вкажіть посилання в тексті."
+        },
+        "en": {
+          "text": "reference",
+          "plural": "references",
+          "example": "Please include a reference in the text."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Register",
+          "article": "das",
+          "example": "Die Änderung wurde im offiziellen Register eingetragen.",
+          "plural": "Register"
+        },
+        "uk": {
+          "text": "реєстр",
+          "example": "Зміну було внесено до офіційного реєстру.",
+          "plural": "реєстри"
+        },
+        "en": {
+          "text": "registry",
+          "example": "The change was entered into the official registry.",
+          "plural": "registries"
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Erinnerung",
+          "article": "die",
+          "plural": "Erinnerungen",
+          "example": "Ich habe mir eine Erinnerung für morgen gestellt."
+        },
+        "uk": {
+          "text": "нагадування",
+          "plural": "нагадування",
+          "example": "Я поставив собі нагадування на завтра."
+        },
+        "en": {
+          "text": "reminder",
+          "plural": "reminders",
+          "example": "I set a reminder for myself for tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Erinnerungsalarm",
+          "article": "der",
+          "plural": "Erinnerungsalarme",
+          "example": "Der Erinnerungsalarm klingelt fünf Minuten vor dem Termin."
+        },
+        "uk": {
+          "text": "сигнал-нагадування",
+          "plural": "сигнали-нагадування",
+          "example": "Сигнал-нагадування дзвонить за п’ять хвилин до зустрічі."
+        },
+        "en": {
+          "text": "reminder alarm",
+          "plural": "reminder alarms",
+          "example": "The reminder alarm rings five minutes before the appointment."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Wiedereröffnung",
+          "article": "die",
+          "plural": "Wiedereröffnungen",
+          "example": "Die Wiedereröffnung des Tickets erfolgte nach Kundenrückmeldung."
+        },
+        "uk": {
+          "text": "повторне відкриття",
+          "plural": "повторні відкриття",
+          "example": "Повторне відкриття заявки відбулося після відповіді клієнта."
+        },
+        "en": {
+          "text": "reopening",
+          "plural": "reopenings",
+          "example": "The reopening of the ticket happened after customer feedback."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Bericht",
+          "article": "der",
+          "plural": "Berichte",
+          "example": "Ich muss den Bericht bis Freitag abgeben.",
+          "notes": "Also used as a verb: 'to report' (berichten)."
+        },
+        "uk": {
+          "text": "звіт",
+          "plural": "звіти",
+          "example": "Я маю здати звіт до п’ятниці."
+        },
+        "en": {
+          "text": "report",
+          "plural": "reports",
+          "example": "I have to submit the report by Friday."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Berichtswesen",
+          "article": "das",
+          "example": "Das monatliche Berichtswesen liefert wichtige Zahlen für die Leitung.",
+          "notes": "First raw variant had a copy-paste error ('функціональне навантаження'). | Also: Berichterstattung"
+        },
+        "uk": {
+          "text": "звітність",
+          "example": "Щомісячна звітність надає важливі показники для керівництва."
+        },
+        "en": {
+          "text": "reporting",
+          "example": "Monthly reporting provides important figures for management."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Einwohnermeldeamt",
+          "article": "das",
+          "plural": "die Einwohnermeldeämter",
+          "example": "Beim Einwohnermeldeamt melden Sie Ihre neue Adresse an."
+        },
+        "uk": {
+          "text": "відділ реєстрації мешканців",
+          "plural": "відділи реєстрації мешканців",
+          "example": "У відділі реєстрації мешканців ви реєструєте свою нову адресу."
+        },
+        "en": {
+          "text": "residents' registration office",
+          "plural": "residents' registration offices",
+          "example": "At the residents' registration office you register your new address."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Reviewbericht",
+          "article": "der",
+          "plural": "Reviewberichte",
+          "example": "Der Reviewbericht fasst alle gefundenen Fehler zusammen."
+        },
+        "uk": {
+          "text": "звіт за результатами перевірки",
+          "plural": "звіти за результатами перевірки",
+          "example": "Звіт за результатами перевірки підсумовує всі знайдені помилки."
+        },
+        "en": {
+          "text": "review report",
+          "plural": "review reports",
+          "example": "The review report summarizes all errors found."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Sekretär",
+          "article": "der",
+          "plural": "Sekretäre",
+          "example": "Der Sekretär organisiert alle Termine.",
+          "notes": "Feminine: 'die Sekretärin'."
+        },
+        "uk": {
+          "text": "секретар",
+          "plural": "секретарі",
+          "example": "Секретар організовує всі зустрічі."
+        },
+        "en": {
+          "text": "secretary",
+          "plural": "secretaries",
+          "example": "The secretary organizes all appointments."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Abschnitt / Sektion",
+          "article": "der",
+          "plural": "Abschnitte",
+          "example": "Lesen Sie bitte den nächsten Abschnitt des Berichts.",
+          "notes": "Variant in source: 'розділ'."
+        },
+        "uk": {
+          "text": "секція / розділ",
+          "plural": "секції / розділи",
+          "example": "Прочитайте, будь ласка, наступний розділ звіту."
+        },
+        "en": {
+          "text": "section",
+          "plural": "sections",
+          "example": "Please read the next section of the report."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Versandabteilung",
+          "article": "die",
+          "plural": "Versandabteilungen",
+          "example": "Die Versandabteilung verschickt die Pakete noch heute."
+        },
+        "uk": {
+          "text": "відділ відправки",
+          "plural": "відділи відправки",
+          "example": "Відділ відправки надішле посилки ще сьогодні."
+        },
+        "en": {
+          "text": "shipping department",
+          "plural": "shipping departments",
+          "example": "The shipping department will send the packages today."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Freigabe",
+          "example": "Wir warten noch auf die formelle Freigabe durch den Kunden.",
+          "article": "die",
+          "plural": "Freigaben",
+          "notes": "Variants also include 'підписання'."
+        },
+        "uk": {
+          "text": "затвердження, підписання",
+          "example": "Ми ще чекаємо на офіційне затвердження від клієнта."
+        },
+        "en": {
+          "text": "sign-off",
+          "example": "We are still waiting for formal sign-off from the client.",
+          "plural": "sign-offs"
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Folie",
+          "example": "Bitte zeigen Sie die nächste Folie der Präsentation.",
+          "article": "die",
+          "plural": "Folien",
+          "notes": "Also verb 'rutschen'/'gleiten' ('ковзати')."
+        },
+        "uk": {
+          "text": "слайд, ковзати",
+          "example": "На цьому слайді показано основні графіки.",
+          "plural": "слайди"
+        },
+        "en": {
+          "text": "slide",
+          "example": "Move to the next slide, please.",
+          "plural": "slides"
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Vorgabeblatt",
+          "article": "das",
+          "plural": "Vorgabeblätter",
+          "example": "Alle Maße stehen auf dem Vorgabeblatt."
+        },
+        "uk": {
+          "text": "аркуш із вимогами, специфікація",
+          "plural": "аркуші з вимогами",
+          "example": "Усі розміри зазначені в аркуші з вимогами."
+        },
+        "en": {
+          "text": "specification sheet",
+          "plural": "specification sheets",
+          "example": "All dimensions are listed on the specification sheet."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Tabellenkalkulation",
+          "article": "die",
+          "plural": "Tabellenkalkulationen",
+          "example": "Alle Zahlen stehen in einer übersichtlichen Tabellenkalkulation.",
+          "notes": "Also Tabelle."
+        },
+        "uk": {
+          "text": "електронна таблиця",
+          "plural": "електронні таблиці",
+          "example": "Усі розрахунки збережені в електронній таблиці."
+        },
+        "en": {
+          "text": "spreadsheet",
+          "plural": "spreadsheets",
+          "example": "All the figures are stored in a spreadsheet."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Stakeholder-Register",
+          "example": "Das Stakeholder-Register listet alle Ansprechpartner auf.",
+          "article": "das",
+          "plural": "Stakeholder-Register"
+        },
+        "uk": {
+          "text": "реєстр зацікавлених сторін",
+          "example": "Реєстр зацікавлених сторін містить перелік усіх контактних осіб.",
+          "plural": "реєстри зацікавлених сторін"
+        },
+        "en": {
+          "text": "stakeholder register",
+          "example": "The stakeholder register lists all points of contact.",
+          "plural": "stakeholder registers"
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Briefmarke, Stempel",
+          "article": "die",
+          "plural": "Briefmarken",
+          "example": "Vergiss nicht, eine Briefmarke auf den Umschlag zu kleben.",
+          "notes": "'die Briefmarke' (postage stamp) vs 'der Stempel' (rubber stamp)."
+        },
+        "uk": {
+          "text": "марка, штамп",
+          "plural": "марки",
+          "example": "Не забудь наклеїти поштову марку на конверт."
+        },
+        "en": {
+          "text": "stamp",
+          "plural": "stamps",
+          "example": "Don't forget to put a stamp on the envelope."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Standardarbeitsplatz",
+          "article": "der",
+          "plural": "Standardarbeitsplätze",
+          "example": "Jeder neue Mitarbeiter erhält einen Standardarbeitsplatz."
+        },
+        "uk": {
+          "text": "стандартне робоче місце",
+          "plural": "стандартні робочі місця",
+          "example": "Кожен новий працівник отримує стандартне робоче місце."
+        },
+        "en": {
+          "text": "standard workstation",
+          "plural": "standard workstations",
+          "example": "Every new employee receives a standard workstation."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Zielsetzungserklärung",
+          "article": "die",
+          "plural": "Zielsetzungserklärungen",
+          "example": "Jedes Projekt beginnt mit einer klaren Zielsetzungserklärung."
+        },
+        "uk": {
+          "text": "формулювання мети",
+          "example": "Кожен проєкт починається з чіткого формулювання мети."
+        },
+        "en": {
+          "text": "statement of purpose",
+          "plural": "statements of purpose",
+          "example": "Every project starts with a clear statement of purpose."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Büromaterial",
+          "article": "das",
+          "plural": "Büromaterialien",
+          "example": "Wir müssen neues Büromaterial wie Stifte bestellen."
+        },
+        "uk": {
+          "text": "канцелярія",
+          "example": "Нам потрібно замовити нову канцелярію для офісу."
+        },
+        "en": {
+          "text": "stationery",
+          "example": "We need to order new office stationery."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Aufkleber",
+          "article": "der",
+          "plural": "Aufkleber",
+          "example": "Auf dem Paket klebt ein großer roter Aufkleber."
+        },
+        "uk": {
+          "text": "наклейка",
+          "plural": "наклейки",
+          "example": "На посилці приклеєна велика червона наклейка."
+        },
+        "en": {
+          "text": "sticker",
+          "plural": "stickers",
+          "example": "There is a big red sticker on the package."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Aufbewahrung",
+          "article": "die",
+          "example": "Die sichere Aufbewahrung wichtiger Verträge ist gesetzlich vorgeschrieben."
+        },
+        "uk": {
+          "text": "зберігання",
+          "example": "Надійне зберігання важливих договорів передбачене законом."
+        },
+        "en": {
+          "text": "storage, safekeeping",
+          "example": "The secure safekeeping of important contracts is required by law."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Unterüberschrift",
+          "article": "die",
+          "plural": "Unterüberschriften",
+          "example": "Eine Unterüberschrift strukturiert längere Texte besser."
+        },
+        "uk": {
+          "text": "підзаголовок",
+          "plural": "підзаголовки",
+          "example": "Підзаголовок допомагає краще структурувати довгі тексти."
+        },
+        "en": {
+          "text": "subheading",
+          "plural": "subheadings",
+          "example": "A subheading helps structure longer texts better."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Einreichung",
+          "article": "die",
+          "plural": "Einreichungen",
+          "example": "Die Frist für die Einreichung der Unterlagen endet am Freitag.",
+          "notes": "EN: submission | Polysemous: submitting a document ('подання' / Einreichung) or yielding ('підкорення' / Unterwerfung)"
+        },
+        "uk": {
+          "text": "подання / внесення",
+          "plural": "подання",
+          "example": "Термін подання документів закінчується у п’ятницю."
+        },
+        "en": {
+          "text": "submission / filing",
+          "plural": "submissions",
+          "example": "The deadline for submitting the documents ends on Friday."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Unterstützung",
+          "article": "die",
+          "plural": "Unterstützungen",
+          "example": "Vielen Dank für Ihre tatkräftige Unterstützung.",
+          "notes": "EN: support | Also verb 'unterstützen' (підтримувати)."
+        },
+        "uk": {
+          "text": "підтримка",
+          "plural": "підтримки",
+          "example": "Щиро дякую за вашу дієву підтримку."
+        },
+        "en": {
+          "text": "support, assistance",
+          "plural": "supports",
+          "example": "Thank you very much for your active support."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Tabelle",
+          "article": "die",
+          "plural": "Tabellen",
+          "example": "Alle Werte sind übersichtlich in einer Tabelle dargestellt.",
+          "notes": "Feminine noun."
+        },
+        "uk": {
+          "text": "таблиця",
+          "plural": "таблиці",
+          "example": "Усі значення наочно подані в таблиці."
+        },
+        "en": {
+          "text": "table, spreadsheet",
+          "plural": "tables, spreadsheets",
+          "example": "All values are clearly presented in a table."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Inhaltsverzeichnis",
+          "article": "das",
+          "plural": "Inhaltsverzeichnisse",
+          "example": "Das Inhaltsverzeichnis steht am Anfang des Dokuments."
+        },
+        "uk": {
+          "text": "зміст",
+          "plural": "змісти",
+          "example": "Зміст розміщений на початку документа."
+        },
+        "en": {
+          "text": "table of contents",
+          "plural": "tables of contents",
+          "example": "The table of contents is at the beginning of the document."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Klebeband / Band",
+          "article": "das",
+          "plural": "Bänder",
+          "example": "Hast du etwas Klebeband für das Paket?"
+        },
+        "uk": {
+          "text": "стрічка",
+          "plural": "стрічки",
+          "example": "У тебе є клейка стрічка для коробки?"
+        },
+        "en": {
+          "text": "tape",
+          "plural": "tapes",
+          "example": "Do you have some tape for the box?"
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Aufgabe",
+          "article": "die",
+          "plural": "Aufgaben",
+          "example": "Diese Aufgabe ist bis Freitag zu erledigen.",
+          "notes": "EN: task | EN: assignment | In programming: 'Zuweisung' (присвоєння)."
+        },
+        "uk": {
+          "text": "завдання",
+          "plural": "завдання",
+          "example": "Це завдання потрібно виконати до п'ятниці."
+        },
+        "en": {
+          "text": "task, assignment",
+          "plural": "tasks",
+          "example": "This task must be completed by Friday."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Aufgabenerinnerung",
+          "article": "die",
+          "example": "Mein Kalender sendet mir eine Aufgabenerinnerung.",
+          "plural": "Aufgabenerinnerungen"
+        },
+        "uk": {
+          "text": "нагадування про завдання",
+          "example": "Мій календар надсилає мені нагадування про завдання.",
+          "plural": "нагадування про завдання"
+        },
+        "en": {
+          "text": "task reminder",
+          "example": "My calendar sends me a task reminder.",
+          "plural": "task reminders"
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Vorlageblatt",
+          "article": "das",
+          "plural": "Vorlageblätter",
+          "example": "Bitte nutzen Sie das Vorlageblatt für Ihren Bericht."
+        },
+        "uk": {
+          "text": "шаблон аркуша",
+          "plural": "шаблони аркушів",
+          "example": "Будь ласка, використайте шаблон аркуша для вашого звіту."
+        },
+        "en": {
+          "text": "template sheet",
+          "plural": "template sheets",
+          "example": "Please use the template sheet for your report."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Zeiterfassung",
+          "article": "die",
+          "plural": "Zeiterfassungen",
+          "example": "Die digitale Zeiterfassung erleichtert die Abrechnung."
+        },
+        "uk": {
+          "text": "облік робочого часу",
+          "plural": "обліки робочого часу",
+          "example": "Цифровий облік робочого часу полегшує розрахунки."
+        },
+        "en": {
+          "text": "time tracking",
+          "plural": "time trackings",
+          "example": "Digital time tracking makes billing easier."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "To-do-Liste",
+          "article": "die",
+          "example": "Ich streiche erledigte Punkte auf meiner To-do-Liste ab.",
+          "plural": "To-do-Listen"
+        },
+        "uk": {
+          "text": "список справ",
+          "example": "Я викреслюю виконані пункти зі свого списку справ.",
+          "plural": "списки справ"
+        },
+        "en": {
+          "text": "to-do list",
+          "example": "I cross off completed items on my to-do list.",
+          "plural": "to-do lists"
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Gewerbeamt",
+          "article": "das",
+          "plural": "die Gewerbeämter",
+          "example": "Wer ein Unternehmen gründet, muss zum Gewerbeamt gehen."
+        },
+        "uk": {
+          "text": "відомство у справах підприємництва",
+          "plural": "торгові відомства",
+          "example": "Хто засновує підприємство, має звернутися до відомства у справах підприємництва."
+        },
+        "en": {
+          "text": "trade office",
+          "plural": "trade offices",
+          "example": "Anyone starting a business must go to the trade office."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Whiteboard",
+          "article": "das",
+          "plural": "Whiteboards",
+          "example": "Wir zeichnen das Diagramm auf das Whiteboard."
+        },
+        "uk": {
+          "text": "біла дошка",
+          "plural": "білі дошки",
+          "example": "Ми малюємо діаграму на білій дошці."
+        },
+        "en": {
+          "text": "whiteboard",
+          "plural": "whiteboards",
+          "example": "We draw the diagram on the whiteboard."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Arbeitsplatz",
+          "article": "der",
+          "plural": "Arbeitsplätze",
+          "example": "Mein Arbeitsplatz befindet sich direkt am Fenster.",
+          "notes": "EN: workplace | EN: workstation"
+        },
+        "uk": {
+          "text": "робоче місце",
+          "plural": "робочі місця",
+          "example": "Моє робоче місце розташоване просто біля вікна."
+        },
+        "en": {
+          "text": "workplace, workstation",
+          "plural": "workplaces",
+          "example": "My workplace is right by the window."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Arbeitsblatt",
+          "article": "das",
+          "plural": "Arbeitsblätter",
+          "example": "Bitte füllen Sie das Arbeitsblatt bis morgen aus."
+        },
+        "uk": {
+          "text": "робочий аркуш",
+          "plural": "робочі аркуші",
+          "example": "Будь ласка, заповніть робочий аркуш до завтра."
+        },
+        "en": {
+          "text": "worksheet",
+          "plural": "worksheets",
+          "example": "Please fill out the worksheet by tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "verwalten, administrieren",
+          "example": "Er verwaltet die Server des Unternehmens."
+        },
+        "uk": {
+          "text": "адмініструвати, керувати",
+          "example": "Він адмініструє сервери компанії."
+        },
+        "en": {
+          "text": "administer",
+          "example": "He administers the company's servers."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "anhängen",
+          "example": "Bitte hängen Sie den Lebenslauf an die E-Mail an.",
+          "notes": "From input 'attach / attaches'."
+        },
+        "uk": {
+          "text": "прикріплювати",
+          "example": "Будь ласка, прикріпіть резюме до електронного листа."
+        },
+        "en": {
+          "text": "attach",
+          "example": "Please attach your resume to the email."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "in Umlauf bringen",
+          "example": "Bitte bringen Sie das Protokoll in der Abteilung in Umlauf.",
+          "notes": "From input 'circulate / circulates'. Also verbreiten."
+        },
+        "uk": {
+          "text": "поширювати",
+          "example": "Просимо поширити протокол серед усіх відділів."
+        },
+        "en": {
+          "text": "circulate",
+          "example": "Please circulate the memo among all departments."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "registrieren",
+          "example": "Bitte registrieren Sie sich auf unserer Webseite."
+        },
+        "uk": {
+          "text": "реєструвати",
+          "example": "Будь ласка, зареєструйтеся на нашому сайті."
+        },
+        "en": {
+          "text": "register",
+          "example": "Please register on our website."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "berichten",
+          "example": "Er berichtet wöchentlich über den Projektstand.",
+          "notes": "From input 'report / reports'."
+        },
+        "uk": {
+          "text": "звітувати",
+          "example": "Він щотижня звітує про стан проєкту."
+        },
+        "en": {
+          "text": "report",
+          "example": "He reports on the project status every week."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "einreichen, absenden",
+          "example": "Bitte reichen Sie den Antrag bis Freitag ein."
+        },
+        "uk": {
+          "text": "подавати, надсилати",
+          "example": "Будь ласка, подайте заявку до п’ятниці."
+        },
+        "en": {
+          "text": "submit",
+          "example": "Please submit the application by Friday."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "abwesend",
+          "example": "Herr Müller ist heute leider abwesend."
+        },
+        "uk": {
+          "text": "відсутній",
+          "example": "Керівник сьогодні відсутній через відрядження."
+        },
+        "en": {
+          "text": "absent",
+          "example": "Two students were absent from class today."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "bürokratisch",
+          "example": "Das Verfahren ist leider sehr bürokratisch."
+        },
+        "uk": {
+          "text": "бюрократичний",
+          "example": "Ця процедура, на жаль, дуже бюрократична."
+        },
+        "en": {
+          "text": "bureaucratic",
+          "example": "Unfortunately, the procedure is very bureaucratic."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "ablenkungsfrei",
+          "example": "Ich brauche eine ablenkungsfreie Umgebung zum Arbeiten."
+        },
+        "uk": {
+          "text": "без відволікань",
+          "example": "Мені потрібне середовище без відволікань для роботи."
+        },
+        "en": {
+          "text": "distraction-free",
+          "example": "I need a distraction-free environment to work."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "offiziell",
+          "example": "Wir warten noch auf die offizielle Bestätigung.",
+          "notes": "EN: officially"
+        },
+        "uk": {
+          "text": "офіційний",
+          "example": "Ми ще чекаємо на офіційне підтвердження."
+        },
+        "en": {
+          "text": "official",
+          "example": "We are still waiting for the official confirmation."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "organisiert",
+          "example": "Die Veranstaltung war perfekt organisiert."
+        },
+        "uk": {
+          "text": "організований",
+          "example": "Захід був ідеально організований."
+        },
+        "en": {
+          "text": "organized",
+          "example": "The event was perfectly organized."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "postalisch",
+          "example": "Wir senden Ihnen den Vertrag auch postalisch zu."
+        },
+        "uk": {
+          "text": "поштовий",
+          "example": "Ми також надішлемо вам договір поштовим шляхом."
+        },
+        "en": {
+          "text": "postal",
+          "example": "Please check your local postal service for delivery times."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "tabellarisch",
+          "example": "Bitte erstellen Sie einen tabellarischen Lebenslauf.",
+          "notes": "Adjective/adverb derived from 'Tabelle'."
+        },
+        "uk": {
+          "text": "табличний",
+          "example": "Будь ласка, складіть резюме в табличному форматі."
+        },
+        "en": {
+          "text": "tabular",
+          "example": "Please create a tabular résumé."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "inoffiziell",
+          "example": "Das ist nur eine inoffizielle Information."
+        },
+        "uk": {
+          "text": "неофіційний",
+          "example": "Це лише неофіційна інформація."
+        },
+        "en": {
+          "text": "unofficial",
+          "example": "This is only unofficial information."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "gut organisiert",
+          "example": "Unser Team arbeitet immer gut organisiert."
+        },
+        "uk": {
+          "text": "добре організований",
+          "example": "Наша команда завжди працює добре організовано."
+        },
+        "en": {
+          "text": "well-organized",
+          "example": "Our team is always well-organized."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "eingehen",
+          "example": "Ihre Zahlung ist heute auf unserem Konto eingegangen.",
+          "notes": "Separable irregular verb (geht ein, ging ein, ist eingegangen); also 'auf etwas eingehen' (to address/agree to)."
+        },
+        "uk": {
+          "text": "надходити, погоджуватися на",
+          "example": "Ваш платіж сьогодні надійшов на наш рахунок."
+        },
+        "en": {
+          "text": "to arrive, to be received, to go into",
+          "example": "Your payment was received in our account today."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "vergeben",
+          "example": "Das System vergibt für jeden neuen Auftrag eine eindeutige Nummer.",
+          "notes": "Inseparable verb; also means 'to forgive'."
+        },
+        "uk": {
+          "text": "призначати, надавати",
+          "example": "Система присвоює кожному новому замовленню унікальний номер."
+        },
+        "en": {
+          "text": "to assign, to award",
+          "example": "The system assigns a unique number to each new order."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "zuordnen",
+          "example": "Wir müssen jede Rechnung einer Kostenstelle zuordnen.",
+          "notes": "Separable verb (ordnet zu, ordnete zu, hat zugeordnet)."
+        },
+        "uk": {
+          "text": "відносити до категорії, призначати",
+          "example": "Ми повинні віднести кожен рахунок до центру витрат."
+        },
+        "en": {
+          "text": "to assign, to classify",
+          "example": "We have to assign each invoice to a cost center."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "zuweisen",
+          "example": "Dem neuen Mitarbeiter wurde ein eigener Schreibtisch zugewiesen.",
+          "notes": "Separable irregular verb (weist zu, wies zu, hat zugewiesen). | EN: assign | Variants also include 'призначати' and 'присвоювати'. | EN: assign | Normalized from input 'assign / assigns'."
+        },
+        "uk": {
+          "text": "призначати, виділяти",
+          "example": "Новому працівнику виділили власний робочий стіл."
+        },
+        "en": {
+          "text": "to assign, to allocate",
+          "example": "The new employee was assigned his own desk."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "beifügen",
+          "example": "Bitte fügen Sie dem Schreiben Ihren Lebenslauf bei."
+        },
+        "uk": {
+          "text": "додавати (до документа)",
+          "example": "Будь ласка, додайте до листа ваше резюме."
+        },
+        "en": {
+          "text": "to attach, to enclose",
+          "example": "Please enclose your resume with the letter."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "anhängend",
+          "example": "Anhängend finden Sie den aktuellen Bericht."
+        },
+        "uk": {
+          "text": "у додатку, прикріплений",
+          "example": "У додатку ви знайдете актуальний звіт."
+        },
+        "en": {
+          "text": "attached, appended",
+          "example": "Attached you will find the current report."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "vorliegen",
+          "example": "Alle unterschriebenen Formulare liegen uns bereits vor.",
+          "notes": "Separable irregular verb (liegt vor, lag vor, hat vorgelegen)."
+        },
+        "uk": {
+          "text": "бути наявним",
+          "example": "Усі підписані формуляри вже є в нас у наявності."
+        },
+        "en": {
+          "text": "to be available, to be on hand",
+          "example": "All signed forms are already on hand."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "bescheinigen",
+          "example": "Der Arzt kann Ihnen die Arbeitsunfähigkeit bescheinigen."
+        },
+        "uk": {
+          "text": "засвідчувати, підтверджувати",
+          "example": "Лікар може засвідчити вашу непрацездатність."
+        },
+        "en": {
+          "text": "to certify, to attest",
+          "example": "The doctor can certify your incapacity to work."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "abhaken",
+          "example": "Ich hake jeden erledigten Punkt auf meiner Liste ab.",
+          "notes": "From input 'check off / checks off'."
+        },
+        "uk": {
+          "text": "позначати / ставити галочку",
+          "example": "Я позначаю кожен виконаний пункт у своєму списку."
+        },
+        "en": {
+          "text": "check off",
+          "example": "I check off every completed item on my list."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "angekreuzt",
+          "example": "Haben Sie das richtige Feld angekreuzt?",
+          "notes": "Participle/adjective from ankreuzen (ich kreuze an - to check off)."
+        },
+        "uk": {
+          "text": "позначений хрестиком",
+          "example": "Чи ви позначили хрестиком правильне поле?"
+        },
+        "en": {
+          "text": "checked off, ticked",
+          "example": "Did you check off the right box?"
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "erheben",
+          "example": "Wir erheben nur die Daten, die wirklich nötig sind.",
+          "notes": "Merged duplicates: to raise, to file (charges) (висувати, подавати)"
+        },
+        "uk": {
+          "text": "збирати, стягувати",
+          "example": "Ми збираємо лише ті дані, які справді необхідні."
+        },
+        "en": {
+          "text": "to collect, to raise",
+          "example": "We only collect the data that is really necessary."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Termin bestätigen",
+          "example": "Bitte bestätigen Sie den Termin bis heute Nachmittag."
+        },
+        "uk": {
+          "text": "підтвердити зустріч",
+          "example": "Будь ласка, підтвердьте зустріч до сьогоднішнього обіду."
+        },
+        "en": {
+          "text": "confirm meeting",
+          "example": "Please confirm the meeting by this afternoon."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Angaben bezüglich",
+          "example": "Machen Sie bitte genaue Angaben bezüglich des Termins."
+        },
+        "uk": {
+          "text": "відомості щодо",
+          "example": "Будь ласка, надайте точні відомості щодо терміну."
+        },
+        "en": {
+          "text": "details regarding",
+          "example": "Please provide exact details regarding the date."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "eintragen",
+          "example": "Bitte tragen Sie Ihren Namen in die Teilnehmerliste ein.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "вносити, реєструвати",
+          "example": "Будь ласка, внесіть своє ім'я до списку учасників."
+        },
+        "en": {
+          "text": "to enter, to register",
+          "example": "Please enter your name on the participant list."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "bestehende Anweisungen",
+          "example": "Bestehende Anweisungen bleiben weiterhin gültig."
+        },
+        "uk": {
+          "text": "чинні вказівки",
+          "example": "Чинні вказівки залишаються дійсними."
+        },
+        "en": {
+          "text": "existing instructions",
+          "example": "Existing instructions remain valid."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "ausfüllen",
+          "example": "Bitte füllen Sie das Formular vollständig aus.",
+          "notes": "Separable verb: ich fülle aus."
+        },
+        "uk": {
+          "text": "заповнювати",
+          "example": "Будь ласка, заповніть форму повністю."
+        },
+        "en": {
+          "text": "to fill out",
+          "example": "Please fill out the form completely."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Richtlinien befolgen",
+          "example": "Alle Entwickler müssen die Sicherheitsrichtlinien befolgen."
+        },
+        "uk": {
+          "text": "дотримуватися рекомендацій",
+          "example": "Усі розробники мають дотримуватися рекомендацій з безпеки."
+        },
+        "en": {
+          "text": "follow guidelines",
+          "example": "All developers must follow the security guidelines."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Verfahren einhalten",
+          "example": "Bei Sicherheitsvorfällen muss man das Verfahren genau einhalten."
+        },
+        "uk": {
+          "text": "дотримуватися процедури",
+          "example": "У разі інцидентів безпеки потрібно точно дотримуватися процедури."
+        },
+        "en": {
+          "text": "follow procedure",
+          "example": "In security incidents, you must follow procedure strictly."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "nachbereiten",
+          "example": "Wir müssen das Meeting noch gemeinsam nachbereiten.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "опрацьовувати після, підбивати підсумки",
+          "example": "Нам ще потрібно разом підбити підсумки зустрічі."
+        },
+        "en": {
+          "text": "to follow up on, to debrief",
+          "example": "We still need to debrief the meeting together."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Aufgaben erledigen",
+          "example": "Sie kann komplexe Aufgaben sehr schnell erledigen."
+        },
+        "uk": {
+          "text": "виконувати завдання",
+          "example": "Вона може дуже швидко виконувати складні завдання."
+        },
+        "en": {
+          "text": "handle tasks",
+          "example": "She can handle complex tasks very quickly."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Vorbereitung umsetzen",
+          "example": "Jetzt müssen wir die Vorbereitung zügig umsetzen."
+        },
+        "uk": {
+          "text": "виконати підготовку",
+          "example": "Тепер нам потрібно швидко виконати підготовку."
+        },
+        "en": {
+          "text": "to implement the preparation",
+          "example": "Now we need to implement the preparation quickly."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "erteilen",
+          "example": "Die Behörde wird die Genehmigung nächste Woche erteilen.",
+          "notes": "Often used with 'Auftrag', 'Genehmigung', 'Auskunft'."
+        },
+        "uk": {
+          "text": "видавати, надавати",
+          "example": "Відомство видасть дозвіл наступного тижня."
+        },
+        "en": {
+          "text": "to issue, to grant",
+          "example": "The authority will issue the permit next week."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "auflisten",
+          "example": "Könnten Sie alle Ausgaben übersichtlich in einer Tabelle auflisten?",
+          "notes": "Separable verb. | Merged duplicates: to list (перелічувати, наводити списком)"
+        },
+        "uk": {
+          "text": "перелічувати",
+          "example": "Чи не могли б ви наочно перелічити всі витрати в таблиці?"
+        },
+        "en": {
+          "text": "to list",
+          "example": "Could you list all expenses clearly in a table?"
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Tagesordnung verwalten",
+          "example": "Die Teamleitung verwaltet die Tagesordnung für das Treffen."
+        },
+        "uk": {
+          "text": "керувати порядком денним",
+          "example": "Керівниця команди керує порядком денним зустрічі."
+        },
+        "en": {
+          "text": "manage agenda",
+          "example": "The team lead manages the agenda for the meeting."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "vermerken",
+          "example": "Wir haben Ihren Wunsch in der Akte vermerkt.",
+          "notes": "Inseparable verb (vermerkt, vermerkte, hat vermerkt)."
+        },
+        "uk": {
+          "text": "зазначати, фіксувати",
+          "example": "Ми зафіксували ваше побажання в справі."
+        },
+        "en": {
+          "text": "to note down, to record",
+          "example": "We have noted your request in the file."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "vorbereitete Anweisungen",
+          "example": "Die vorbereiteten Anweisungen liegen auf dem Schreibtisch."
+        },
+        "uk": {
+          "text": "підготовлені інструкції",
+          "example": "Підготовлені інструкції лежать на письмовому столі."
+        },
+        "en": {
+          "text": "prepared instructions",
+          "example": "The prepared instructions are on the desk."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "vorliegend",
+          "example": "Im vorliegenden Fall gelten besondere Regeln."
+        },
+        "uk": {
+          "text": "наявний, цей",
+          "example": "У цьому випадку діють особливі правила."
+        },
+        "en": {
+          "text": "present, at hand",
+          "example": "In the present case, special rules apply."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "vorweisen",
+          "example": "Er kann fünf Jahre Berufserfahrung vorweisen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "пред’являти, демонструвати",
+          "example": "Він може пред’явити п’ять років професійного досвіду."
+        },
+        "en": {
+          "text": "to present, to demonstrate",
+          "example": "He can demonstrate five years of work experience."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "vorherige Ankündigung",
+          "example": "Änderungen sind ohne vorherige Ankündigung möglich."
+        },
+        "uk": {
+          "text": "попереднє повідомлення",
+          "example": "Зміни можливі без попереднього повідомлення."
+        },
+        "en": {
+          "text": "prior notice",
+          "example": "Changes are possible without prior notice."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Angaben machen",
+          "example": "Sie müssen dazu keine weiteren Angaben machen."
+        },
+        "uk": {
+          "text": "надати відомості",
+          "example": "Вам не потрібно надавати жодних додаткових відомостей."
+        },
+        "en": {
+          "text": "to provide details / information",
+          "example": "You do not need to provide any further details."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "öffentliche Verwaltung",
+          "example": "Die öffentliche Verwaltung bearbeitet Anträge der Bürger.",
+          "notes": "Fixed phrase (adjective + noun); article omitted per rule."
+        },
+        "uk": {
+          "text": "державне управління, публічна адміністрація",
+          "example": "Публічна адміністрація опрацьовує заяви громадян."
+        },
+        "en": {
+          "text": "public administration",
+          "example": "Public administration processes citizens' applications."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "ummelden",
+          "example": "Nach dem Umzug muss man seinen Wohnsitz ummelden.",
+          "notes": "Separable verb: ich melde um."
+        },
+        "uk": {
+          "text": "перереєстровуватися",
+          "example": "Після переїзду потрібно перереєструвати місце проживання."
+        },
+        "en": {
+          "text": "to re-register",
+          "example": "After moving, you have to re-register your residence."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "aufzeichnen",
+          "example": "Wir zeichnen das Webinar für später auf.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "записувати, фіксувати",
+          "example": "Ми записуємо вебінар на потім."
+        },
+        "en": {
+          "text": "to record, to log",
+          "example": "We are recording the webinar for later."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "erfassen",
+          "example": "Alle Arbeitsstunden werden digital erfasst.",
+          "notes": "EN: capture | Cleaned stray '+++' from raw input. | EN: capture | From input 'capture / captures'."
+        },
+        "uk": {
+          "text": "фіксувати, реєструвати",
+          "example": "Усі робочі години фіксуються в цифровому вигляді."
+        },
+        "en": {
+          "text": "to record, to capture",
+          "example": "All working hours are recorded digitally."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "anmelden",
+          "example": "Bitte melden Sie sich rechtzeitig für den Kurs an.",
+          "notes": "Separable verb. | Merged duplicates: to register, to sign up (реєструвати, записувати)"
+        },
+        "uk": {
+          "text": "реєструвати, записуватися",
+          "example": "Будь ласка, вчасно зареєструйтеся на курс."
+        },
+        "en": {
+          "text": "to register, to log in",
+          "example": "Please register for the course in time."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "reservieren",
+          "example": "Ich möchte den Konferenzraum für zehn Uhr reservieren.",
+          "notes": "EN: reserve | Can also be used as a noun: 'die Reserve' (stock/reserve)."
+        },
+        "uk": {
+          "text": "резервувати, бронювати",
+          "example": "Я хочу забронювати конференц-зал на десяту годину."
+        },
+        "en": {
+          "text": "to reserve, to book",
+          "example": "I would like to reserve the conference room for ten o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Erinnerung einstellen",
+          "example": "Ich stelle mir eine Erinnerung für 15 Uhr ein.",
+          "notes": "Normalized from input 'set reminder / sets reminder'."
+        },
+        "uk": {
+          "text": "встановлювати нагадування",
+          "example": "Я встановлюю собі нагадування на 15:00."
+        },
+        "en": {
+          "text": "set reminder",
+          "example": "I will set a reminder for 3 PM."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Erinnerungen einstellen",
+          "example": "Ich stelle mir immer Erinnerungen für wichtige Termine ein."
+        },
+        "uk": {
+          "text": "встановлювати нагадування",
+          "example": "Я завжди встановлюю нагадування для важливих зустрічей."
+        },
+        "en": {
+          "text": "set reminders",
+          "example": "I always set reminders for important appointments."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "quittieren",
+          "example": "Bitte quittieren Sie den Empfang des Pakets mit Ihrer Unterschrift."
+        },
+        "uk": {
+          "text": "розписуватися в отриманні",
+          "example": "Будь ласка, підтвердіть отримання посилки своїм підписом."
+        },
+        "en": {
+          "text": "to sign for, to acknowledge receipt",
+          "example": "Please sign to acknowledge receipt of the package."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "angegeben",
+          "example": "Bitte nutzen Sie die angegebene Telefonnummer.",
+          "notes": "Normalized from inflected form 'angegebene'. | Merged duplicates: stated, specified (вказаний, зазначений) | EN: specified"
+        },
+        "uk": {
+          "text": "вказаний, зазначений",
+          "example": "Будь ласка, скористайтеся вказаним номером телефону."
+        },
+        "en": {
+          "text": "specified, stated",
+          "example": "Please use the specified phone number."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "aufbewahren",
+          "example": "Wichtige Belege sollte man zehn Jahre lang aufbewahren.",
+          "notes": "Separable verb (bewahrt auf, bewahrte auf, hat aufbewahrt)."
+        },
+        "uk": {
+          "text": "зберігати",
+          "example": "Важливі квитанції варто зберігати протягом десяти років."
+        },
+        "en": {
+          "text": "to store, to keep",
+          "example": "Important receipts should be kept for ten years."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "strukturieren",
+          "example": "Wir müssen die Präsentation klarer strukturieren."
+        },
+        "uk": {
+          "text": "структурувати",
+          "example": "Нам потрібно чіткіше структурувати презентацію."
+        },
+        "en": {
+          "text": "to structure",
+          "example": "We need to structure the presentation more clearly."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "einreichen",
+          "example": "Bitte reichen Sie Ihre Unterlagen bis Freitag ein.",
+          "notes": "EN: submit | From input 'submit / submits'."
+        },
+        "uk": {
+          "text": "подавати (документи)",
+          "example": "Будь ласка, подайте свої документи до п’ятниці."
+        },
+        "en": {
+          "text": "to submit, to hand in",
+          "example": "Please submit your documents by Friday."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "vorlegen",
+          "example": "Sie müssen beim Amt Ihren Reisepass vorlegen.",
+          "notes": "Separable verb (legt vor, legte vor, hat vorgelegt)."
+        },
+        "uk": {
+          "text": "подавати, пред’являти",
+          "example": "Ви повинні пред’явити в установі ваш закордонний паспорт."
+        },
+        "en": {
+          "text": "to submit, to present",
+          "example": "You must present your passport at the office."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "abgegeben",
+          "example": "Der Antrag wurde rechtzeitig abgegeben.",
+          "notes": "Participle II of abgeben."
+        },
+        "uk": {
+          "text": "поданий, зданий, переданий",
+          "example": "Заяву було подано вчасно."
+        },
+        "en": {
+          "text": "submitted, handed in",
+          "example": "The application was submitted on time."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Bericht ansehen",
+          "example": "Sie können den aktuellen Bericht im Dashboard ansehen.",
+          "notes": "Normalized from input 'view report / views report'."
+        },
+        "uk": {
+          "text": "переглядати звіт",
+          "example": "Ви можете переглянути поточний звіт на панелі."
+        },
+        "en": {
+          "text": "view report",
+          "example": "You can view the current report in the dashboard."
+        }
+      }
+    }
+  ]
+}

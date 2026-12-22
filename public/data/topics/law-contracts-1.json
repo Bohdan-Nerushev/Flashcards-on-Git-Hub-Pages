@@ -6,21 +6,20 @@
       "id": "word-1",
       "translations": {
         "de": {
-          "text": "Rechtsgang",
-          "article": "der",
-          "plural": "Rechtsgänge",
-          "example": "Der Rechtsgang kann mehrere Monate dauern.",
-          "notes": "Input was plural 'Rechtsgänge'; normalized to singular."
+          "text": "Abnahmeerklärung",
+          "article": "die",
+          "plural": "Abnahmeerklärungen",
+          "example": "Der Kunde unterschreibt die Abnahmeerklärung."
         },
         "uk": {
-          "text": "правова процедура, судовий процес",
-          "plural": "правові процедури",
-          "example": "Правова процедура може тривати кілька місяців."
+          "text": "акт приймання",
+          "plural": "акти приймання",
+          "example": "Клієнт підписує акт приймання."
         },
         "en": {
-          "text": "legal procedure, course of law",
-          "plural": "legal procedures",
-          "example": "The legal procedure can take several months."
+          "text": "acceptance certificate",
+          "plural": "acceptance certificates",
+          "example": "The customer signs the acceptance certificate."
         }
       }
     },
@@ -28,20 +27,18 @@
       "id": "word-2",
       "translations": {
         "de": {
-          "text": "Rechtsgrundlage",
+          "text": "Übereinstimmung / Abkommen",
           "article": "die",
-          "plural": "Rechtsgrundlagen",
-          "example": "Für jede Datenerhebung braucht man eine klare Rechtsgrundlage."
+          "example": "Sie handelten in völliger Übereinstimmung."
         },
         "uk": {
-          "text": "правова основа",
-          "plural": "правові основи",
-          "example": "Для кожного збору даних потрібна чітка правова основа."
+          "text": "відповідність / згода",
+          "example": "Рішення ухвалили за спільною згодою."
         },
         "en": {
-          "text": "legal basis",
-          "plural": "legal bases",
-          "example": "A clear legal basis is needed for any data collection."
+          "text": "accord",
+          "plural": "accords",
+          "example": "Both sides reached an accord."
         }
       }
     },
@@ -49,20 +46,17 @@
       "id": "word-3",
       "translations": {
         "de": {
-          "text": "Rechtslage",
+          "text": "Übereinstimmung",
           "article": "die",
-          "plural": "Rechtslagen",
-          "example": "Wir müssen zunächst die aktuelle Rechtslage klären."
+          "example": "Wir handeln in Übereinstimmung mit dem Gesetz."
         },
         "uk": {
-          "text": "правова ситуація",
-          "plural": "правові ситуації",
-          "example": "Спочатку ми маємо з’ясувати поточну правову ситуацію."
+          "text": "відповідність",
+          "example": "Ми діємо у повній відповідності до закону."
         },
         "en": {
-          "text": "legal situation",
-          "plural": "legal situations",
-          "example": "We first need to clarify the current legal situation."
+          "text": "accordance",
+          "example": "We act in accordance with the law."
         }
       }
     },
@@ -70,601 +64,25 @@
       "id": "word-4",
       "translations": {
         "de": {
-          "text": "Rechtsberatung",
+          "text": "Anschuldigung",
           "article": "die",
-          "plural": "Rechtsberatungen",
-          "example": "Vor dem Vertrag holen wir eine Rechtsberatung ein."
+          "plural": "Anschuldigungen",
+          "example": "Er wies jede Anschuldigung entschieden zurück."
         },
         "uk": {
-          "text": "юридична консультація",
-          "plural": "юридичні консультації",
-          "example": "Перед підписанням договору ми беремо юридичну консультацію."
+          "text": "звинувачення",
+          "plural": "звинувачення",
+          "example": "Він рішуче відкинув усі звинувачення."
         },
         "en": {
-          "text": "legal advice",
-          "plural": "legal consultations",
-          "example": "Before signing the contract, we seek legal advice."
+          "text": "accusation",
+          "plural": "accusations",
+          "example": "He firmly rejected every accusation."
         }
       }
     },
     {
       "id": "word-5",
-      "translations": {
-        "de": {
-          "text": "Erziehungsberechtigter",
-          "article": "der",
-          "plural": "die Erziehungsberechtigten",
-          "example": "Die Erziehungsberechtigten wurden zum Elternabend eingeladen.",
-          "notes": "Nominalized adjective; feminine form is 'die Erziehungsberechtigte'."
-        },
-        "uk": {
-          "text": "законний представник дитини",
-          "plural": "законні представники дитини",
-          "example": "Законних представників дитини запросили на батьківські збори."
-        },
-        "en": {
-          "text": "legal guardian",
-          "plural": "legal guardians",
-          "example": "The legal guardians were invited to the parents' evening."
-        }
-      }
-    },
-    {
-      "id": "word-6",
-      "translations": {
-        "de": {
-          "text": "Erziehungsberechtigung",
-          "article": "die",
-          "example": "Für den Schulausflug ist die Unterschrift der Erziehungsberechtigung nötig."
-        },
-        "uk": {
-          "text": "право на виховання дитини",
-          "example": "Для шкільної екскурсії потрібен підпис особи з правом на виховання."
-        },
-        "en": {
-          "text": "parental authority, legal guardianship",
-          "example": "The signature of the legal guardian is needed for the school trip."
-        }
-      }
-    },
-    {
-      "id": "word-7",
-      "translations": {
-        "de": {
-          "text": "Teilnahmeberechtigung",
-          "article": "die",
-          "plural": "Teilnahmeberechtigungen",
-          "example": "Ohne gültige Teilnahmeberechtigung ist der Zutritt nicht möglich.",
-          "notes": "Compound noun: Teilnahme + Berechtigung."
-        },
-        "uk": {
-          "text": "право на участь",
-          "plural": "права на участь",
-          "example": "Без дійсного права на участь доступ неможливий."
-        },
-        "en": {
-          "text": "eligibility to participate",
-          "plural": "eligibilities to participate",
-          "example": "Without valid eligibility to participate, access is not possible."
-        }
-      }
-    },
-    {
-      "id": "word-8",
-      "translations": {
-        "de": {
-          "text": "Recht auf Berichtigung",
-          "example": "Jeder Nutzer hat das Recht auf Berichtigung falscher Daten.",
-          "notes": "Fixed legal phrase (GDPR Art. 16)."
-        },
-        "uk": {
-          "text": "право на виправлення",
-          "example": "Кожен користувач має право на виправлення неточних даних."
-        },
-        "en": {
-          "text": "right to rectification",
-          "example": "Every user has the right to rectification of inaccurate data."
-        }
-      }
-    },
-    {
-      "id": "word-9",
-      "translations": {
-        "de": {
-          "text": "Recht auf Auskunft",
-          "example": "Nach der DSGVO haben Nutzer ein Recht auf Auskunft.",
-          "notes": "Fixed legal phrase (GDPR Art. 15)."
-        },
-        "uk": {
-          "text": "право на отримання інформації",
-          "example": "Згідно з GDPR користувачі мають право на отримання інформації."
-        },
-        "en": {
-          "text": "right of access; right to information",
-          "example": "Under the GDPR, users have a right to information."
-        }
-      }
-    },
-    {
-      "id": "word-10",
-      "translations": {
-        "de": {
-          "text": "Recht auf Löschung",
-          "example": "Kunden können ihr Recht auf Löschung geltend machen.",
-          "notes": "Fixed legal phrase (GDPR Art. 17)."
-        },
-        "uk": {
-          "text": "право на видалення",
-          "example": "Клієнти можуть скористатися своїм правом на видалення."
-        },
-        "en": {
-          "text": "right to erasure; right to be forgotten",
-          "example": "Customers can exercise their right to erasure."
-        }
-      }
-    },
-    {
-      "id": "word-11",
-      "translations": {
-        "de": {
-          "text": "Recht auf Widerspruch",
-          "example": "Sie haben jederzeit das Recht auf Widerspruch gegen Werbung.",
-          "notes": "Fixed legal phrase (GDPR Art. 21)."
-        },
-        "uk": {
-          "text": "право на заперечення",
-          "example": "Ви в будь-який час маєте право на заперечення проти реклами."
-        },
-        "en": {
-          "text": "right to object",
-          "example": "You have the right to object to advertising at any time."
-        }
-      }
-    },
-    {
-      "id": "word-12",
-      "translations": {
-        "de": {
-          "text": "Widerspruch",
-          "article": "der",
-          "plural": "Widersprüche",
-          "example": "Gegen diesen Bescheid können Sie Widerspruch einlegen."
-        },
-        "uk": {
-          "text": "заперечення, оскарження",
-          "plural": "заперечення",
-          "example": "Проти цього рішення ви можете подати заперечення."
-        },
-        "en": {
-          "text": "objection, contradiction",
-          "plural": "objections",
-          "example": "You can file an objection against this decision."
-        }
-      }
-    },
-    {
-      "id": "word-13",
-      "translations": {
-        "de": {
-          "text": "Einspruch",
-          "article": "der",
-          "plural": "die Einsprüche",
-          "example": "Gegen diesen Bescheid können Sie innerhalb eines Monats Einspruch einlegen."
-        },
-        "uk": {
-          "text": "заперечення, оскарження",
-          "plural": "заперечення",
-          "example": "Проти цього рішення ви можете подати заперечення протягом місяця."
-        },
-        "en": {
-          "text": "objection, appeal",
-          "plural": "objections",
-          "example": "You can file an objection against this decision within one month."
-        }
-      }
-    },
-    {
-      "id": "word-14",
-      "translations": {
-        "de": {
-          "text": "Einspruch einlegen",
-          "example": "Gegen den Bußgeldbescheid kann man innerhalb von zwei Wochen Einspruch einlegen."
-        },
-        "uk": {
-          "text": "подати заперечення, оскарження",
-          "example": "Проти постанови про штраф можна подати заперечення протягом двох тижнів."
-        },
-        "en": {
-          "text": "to file an objection, to appeal",
-          "example": "One can file an objection against the fine notice within two weeks."
-        }
-      }
-    },
-    {
-      "id": "word-15",
-      "translations": {
-        "de": {
-          "text": "Anspruch",
-          "article": "der",
-          "plural": "Ansprüche",
-          "example": "Jeder Arbeitnehmer hat Anspruch auf bezahlten Urlaub.",
-          "notes": "Means 'claim/entitlement' or 'demand/standard'. | Merged duplicates: claim, entitlement (право, вимога)"
-        },
-        "uk": {
-          "text": "вимога, право, претензія",
-          "plural": "вимоги, права, претензії",
-          "example": "Кожен працівник має право на оплачувану відпустку."
-        },
-        "en": {
-          "text": "claim, entitlement",
-          "plural": "claims, entitlements",
-          "example": "Every employee is entitled to paid vacation."
-        }
-      }
-    },
-    {
-      "id": "word-16",
-      "translations": {
-        "de": {
-          "text": "Gewährleistungsanspruch",
-          "article": "der",
-          "plural": "Gewährleistungsansprüche",
-          "example": "Bei einem Defekt haben Sie einen gesetzlichen Gewährleistungsanspruch.",
-          "notes": "Compound noun: Gewährleistung + Anspruch."
-        },
-        "uk": {
-          "text": "гарантійна вимога",
-          "plural": "гарантійні вимоги",
-          "example": "У разі дефекту ви маєте законну гарантійну вимогу."
-        },
-        "en": {
-          "text": "warranty claim",
-          "plural": "warranty claims",
-          "example": "In case of a defect, you have a statutory warranty claim."
-        }
-      }
-    },
-    {
-      "id": "word-17",
-      "translations": {
-        "de": {
-          "text": "Gewährleistung",
-          "article": "die",
-          "plural": "Gewährleistungen",
-          "example": "Für neue Elektronik gilt eine zweijährige Gewährleistung.",
-          "notes": "Statutory warranty (distinct from voluntary 'Garantie')."
-        },
-        "uk": {
-          "text": "гарантія, забезпечення",
-          "plural": "гарантії",
-          "example": "На нову електроніку діє дворічна гарантія."
-        },
-        "en": {
-          "text": "statutory warranty, guarantee",
-          "plural": "warranties, guarantees",
-          "example": "A two-year statutory warranty applies to new electronics."
-        }
-      }
-    },
-    {
-      "id": "word-18",
-      "translations": {
-        "de": {
-          "text": "zusätzliche Gewährleistung",
-          "example": "Der Händler bietet eine zusätzliche Gewährleistung von zwei Jahren."
-        },
-        "uk": {
-          "text": "додаткова гарантія",
-          "example": "Продавець пропонує додаткову гарантію на два роки."
-        },
-        "en": {
-          "text": "additional warranty",
-          "example": "The dealer offers an additional two-year warranty."
-        }
-      }
-    },
-    {
-      "id": "word-19",
-      "translations": {
-        "de": {
-          "text": "Gewähr",
-          "article": "die",
-          "example": "Alle Angaben sind ohne Gewähr."
-        },
-        "uk": {
-          "text": "гарантія",
-          "example": "Усі дані надано без гарантії."
-        },
-        "en": {
-          "text": "guarantee, warranty",
-          "example": "All information is provided without guarantee."
-        }
-      }
-    },
-    {
-      "id": "word-20",
-      "translations": {
-        "de": {
-          "text": "Bürgschaft",
-          "article": "die",
-          "plural": "Bürgschaften",
-          "example": "Für den Mietvertrag verlangt der Vermieter eine Bürgschaft."
-        },
-        "uk": {
-          "text": "порука",
-          "plural": "поруки",
-          "example": "Для договору оренди орендодавець вимагає поруку."
-        },
-        "en": {
-          "text": "suretyship, guarantee",
-          "plural": "guarantees",
-          "example": "For the lease agreement, the landlord requires a guarantee."
-        }
-      }
-    },
-    {
-      "id": "word-21",
-      "translations": {
-        "de": {
-          "text": "Gemeinschaftsgesetz",
-          "article": "das",
-          "plural": "Gemeinschaftsgesetze",
-          "example": "Das Gemeinschaftsgesetz regelt die Rechte aller Mitglieder."
-        },
-        "uk": {
-          "text": "спільний закон",
-          "plural": "спільні закони",
-          "example": "Спільний закон регулює права всіх учасників."
-        },
-        "en": {
-          "text": "community law, joint law",
-          "plural": "community laws",
-          "example": "Community law regulates the rights of all members."
-        }
-      }
-    },
-    {
-      "id": "word-22",
-      "translations": {
-        "de": {
-          "text": "Gesellschaftsform",
-          "article": "die",
-          "plural": "Gesellschaftsformen",
-          "example": "Welche Gesellschaftsform eignet sich für ein Startup?"
-        },
-        "uk": {
-          "text": "організаційно-правова форма",
-          "plural": "організаційно-правові форми",
-          "example": "Яка організаційно-правова форма підходить для стартапу?"
-        },
-        "en": {
-          "text": "legal form of company",
-          "plural": "legal forms",
-          "example": "Which legal form is suitable for a startup?"
-        }
-      }
-    },
-    {
-      "id": "word-23",
-      "translations": {
-        "de": {
-          "text": "Gesellschaftsvertrag",
-          "article": "der",
-          "plural": "Gesellschaftsverträge",
-          "example": "Die Gründer unterzeichnen den Gesellschaftsvertrag beim Notar."
-        },
-        "uk": {
-          "text": "установчий договір",
-          "plural": "установчі договори",
-          "example": "Засновники підписують установчий договір у нотаріуса."
-        },
-        "en": {
-          "text": "articles of association, partnership agreement",
-          "plural": "partnership agreements",
-          "example": "The founders sign the partnership agreement at the notary."
-        }
-      }
-    },
-    {
-      "id": "word-24",
-      "translations": {
-        "de": {
-          "text": "Darlehensvertrag",
-          "article": "der",
-          "plural": "Darlehensverträge",
-          "example": "Die Bank prüft den Darlehensvertrag vor der Auszahlung."
-        },
-        "uk": {
-          "text": "кредитний договір, договір позики",
-          "plural": "кредитні договори",
-          "example": "Банк перевіряє кредитний договір перед виплатою."
-        },
-        "en": {
-          "text": "loan agreement",
-          "plural": "loan agreements",
-          "example": "The bank reviews the loan agreement before payout."
-        }
-      }
-    },
-    {
-      "id": "word-25",
-      "translations": {
-        "de": {
-          "text": "Leihvertrag",
-          "article": "der",
-          "plural": "Leihverträge",
-          "example": "Bei einem Leihvertrag wird die Sache kostenlos überlassen."
-        },
-        "uk": {
-          "text": "договір позики (безоплатного користування)",
-          "plural": "договори позики",
-          "example": "За договором позики річ передається безкоштовно."
-        },
-        "en": {
-          "text": "loan agreement (gratuitous)",
-          "plural": "loan agreements",
-          "example": "Under a gratuitous loan agreement, the item is lent free of charge."
-        }
-      }
-    },
-    {
-      "id": "word-26",
-      "translations": {
-        "de": {
-          "text": "Lizenzvertrag",
-          "article": "der",
-          "plural": "Lizenzverträge",
-          "example": "Der Lizenzvertrag erlaubt die Nutzung der Software."
-        },
-        "uk": {
-          "text": "ліцензійний договір",
-          "plural": "ліцензійні договори",
-          "example": "Ліцензійний договір дозволяє використання програмного забезпечення."
-        },
-        "en": {
-          "text": "license agreement",
-          "plural": "license agreements",
-          "example": "The license agreement permits the use of the software."
-        }
-      }
-    },
-    {
-      "id": "word-27",
-      "translations": {
-        "de": {
-          "text": "Mietvertrag",
-          "article": "der",
-          "plural": "Mietverträge",
-          "example": "Wir haben gestern den Mietvertrag unterschrieben."
-        },
-        "uk": {
-          "text": "договір оренди",
-          "plural": "договори оренди",
-          "example": "Ми вчора підписали договір оренди."
-        },
-        "en": {
-          "text": "rental agreement, lease",
-          "plural": "rental agreements",
-          "example": "We signed the rental agreement yesterday."
-        }
-      }
-    },
-    {
-      "id": "word-28",
-      "translations": {
-        "de": {
-          "text": "Pachtvertrag",
-          "article": "der",
-          "plural": "Pachtverträge",
-          "example": "Der Landwirt schließt einen Pachtvertrag für das Feld ab."
-        },
-        "uk": {
-          "text": "договір оренди (з правом отримання доходів)",
-          "plural": "договори оренди",
-          "example": "Фермер укладає договір оренди на поле."
-        },
-        "en": {
-          "text": "usufructuary lease",
-          "plural": "usufructuary leases",
-          "example": "The farmer signs a lease for the field."
-        }
-      }
-    },
-    {
-      "id": "word-29",
-      "translations": {
-        "de": {
-          "text": "Dienstvertrag",
-          "article": "der",
-          "plural": "Dienstverträge",
-          "example": "Ein Arbeitsvertrag ist eine spezielle Form des Dienstvertrags."
-        },
-        "uk": {
-          "text": "договір про надання послуг",
-          "plural": "договори про надання послуг",
-          "example": "Трудовий договір є особливою формою договору про надання послуг."
-        },
-        "en": {
-          "text": "service contract",
-          "plural": "service contracts",
-          "example": "An employment contract is a special form of service contract."
-        }
-      }
-    },
-    {
-      "id": "word-30",
-      "translations": {
-        "de": {
-          "text": "Kaufvertrag",
-          "article": "der",
-          "plural": "Kaufverträge",
-          "example": "Beide Parteien haben den Kaufvertrag unterschrieben."
-        },
-        "uk": {
-          "text": "договір купівлі-продажу",
-          "plural": "договори купівлі-продажу",
-          "example": "Обидві сторони підписали договір купівлі-продажу."
-        },
-        "en": {
-          "text": "purchase contract, sales contract",
-          "plural": "purchase contracts",
-          "example": "Both parties signed the purchase contract."
-        }
-      }
-    },
-    {
-      "id": "word-31",
-      "translations": {
-        "de": {
-          "text": "der rechtlich verbindliche Kaufvertrag",
-          "example": "Beide Parteien unterschreiben den rechtlich verbindlichen Kaufvertrag."
-        },
-        "uk": {
-          "text": "юридично обов'язковий договір купівлі-продажу",
-          "example": "Обидві сторони підписують юридично обов'язковий договір купівлі-продажу."
-        },
-        "en": {
-          "text": "the legally binding purchase contract",
-          "example": "Both parties sign the legally binding purchase contract."
-        }
-      }
-    },
-    {
-      "id": "word-32",
-      "translations": {
-        "de": {
-          "text": "rechtlich verbindlich zustande kommen",
-          "example": "Ein Vertrag kann auch mündlich rechtlich verbindlich zustande kommen."
-        },
-        "uk": {
-          "text": "юридично обов'язково укладатися",
-          "example": "Договір може юридично обов'язково укладатися навіть усно."
-        },
-        "en": {
-          "text": "to come into legally binding effect",
-          "example": "A contract can also come into legally binding effect orally."
-        }
-      }
-    },
-    {
-      "id": "word-33",
-      "translations": {
-        "de": {
-          "text": "zustande kommen",
-          "example": "Der Vertrag ist gestern endlich zustande gekommen."
-        },
-        "uk": {
-          "text": "відбутися, бути укладеним",
-          "example": "Договір нарешті був укладений учора."
-        },
-        "en": {
-          "text": "to come about, to be concluded",
-          "example": "The contract was finally concluded yesterday."
-        }
-      }
-    },
-    {
-      "id": "word-34",
       "translations": {
         "de": {
           "text": "Abkommen",
@@ -686,277 +104,461 @@
       }
     },
     {
-      "id": "word-35",
+      "id": "word-6",
       "translations": {
         "de": {
-          "text": "nachkommen",
-          "example": "Er muss seinen Pflichten pünktlich nachkommen.",
-          "notes": "Separable verb taking the dative case."
-        },
-        "uk": {
-          "text": "виконувати, дотримуватися",
-          "example": "Він має вчасно виконувати свої обов’язки."
-        },
-        "en": {
-          "text": "to comply with, to fulfill",
-          "example": "He must fulfill his duties on time."
-        }
-      }
-    },
-    {
-      "id": "word-36",
-      "translations": {
-        "de": {
-          "text": "einhalten",
-          "example": "Alle Mitarbeiter müssen die Sicherheitsregeln einhalten.",
-          "notes": "Separable verb; also used for deadlines ('Frist einhalten'). | Merged duplicates: to adhere to, to keep (дотримуватися, виконувати)"
-        },
-        "uk": {
-          "text": "дотримуватися",
-          "example": "Усі працівники повинні дотримуватися правил безпеки."
-        },
-        "en": {
-          "text": "to comply with, to adhere to",
-          "example": "All employees must comply with the safety rules."
-        }
-      }
-    },
-    {
-      "id": "word-37",
-      "translations": {
-        "de": {
-          "text": "Einhaltung",
+          "text": "Einigung",
           "article": "die",
-          "example": "Die Einhaltung aller Fristen ist für das Projekt entscheidend.",
-          "notes": "Merged duplicates: compliance, adherence (дотримання)"
+          "plural": "Einigungen",
+          "example": "Nach langen Gesprächen kam es zu einer Einigung."
         },
         "uk": {
-          "text": "дотримання, виконання",
-          "example": "Дотримання всіх термінів є вирішальним для проєкту."
+          "text": "узгодження, домовленість",
+          "plural": "домовленості, угоди",
+          "example": "Після тривалих переговорів було досягнуто домовленості."
         },
         "en": {
-          "text": "compliance, adherence",
-          "example": "Compliance with all deadlines is crucial for the project."
+          "text": "agreement, settlement",
+          "plural": "agreements, settlements",
+          "example": "After long talks, an agreement was reached."
         }
       }
     },
     {
-      "id": "word-38",
+      "id": "word-7",
       "translations": {
         "de": {
-          "text": "Geheimhaltung",
+          "text": "Vereinbarung",
           "article": "die",
-          "example": "Alle Mitarbeitenden sind zur Geheimhaltung verpflichtet."
+          "plural": "Vereinbarungen",
+          "example": "Wir haben eine schriftliche Vereinbarung getroffen.",
+          "notes": "Feminine noun derived from 'vereinbaren'."
         },
         "uk": {
-          "text": "конфіденційність, нерозголошення",
-          "example": "Усі працівники зобов’язані дотримуватися конфіденційності."
+          "text": "угода, домовленість",
+          "plural": "угоди, домовленості",
+          "example": "Ми уклали письмову угоду."
         },
         "en": {
-          "text": "confidentiality, secrecy",
-          "example": "All employees are bound to confidentiality."
+          "text": "agreement, arrangement",
+          "plural": "agreements, arrangements",
+          "example": "We reached a written agreement."
         }
       }
     },
     {
-      "id": "word-39",
+      "id": "word-8",
       "translations": {
         "de": {
-          "text": "Briefgeheimnis",
+          "text": "Vereinbarung, Abkommen",
+          "article": "die",
+          "plural": "Vereinbarungen",
+          "example": "Beide Parteien haben die Vereinbarung unterzeichnet."
+        },
+        "uk": {
+          "text": "угода, домовленість",
+          "plural": "угоди",
+          "example": "Обидві сторони підписали угоду."
+        },
+        "en": {
+          "text": "agreement",
+          "plural": "agreements",
+          "example": "Both parties signed the agreement."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Übereinkunft",
+          "article": "die",
+          "plural": "Übereinkünfte",
+          "example": "Die Parteien trafen eine schriftliche Übereinkunft."
+        },
+        "uk": {
+          "text": "домовленість; угода",
+          "plural": "домовленості",
+          "example": "Сторони уклали письмову домовленість."
+        },
+        "en": {
+          "text": "agreement; accord",
+          "plural": "agreements",
+          "example": "The parties reached a written agreement."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Schiedsgericht",
           "article": "das",
-          "example": "Das Briefgeheimnis verbietet das Öffnen fremder Post.",
-          "notes": "Usually uncountable."
+          "plural": "Schiedsgerichte",
+          "example": "Bei Streitigkeiten entscheidet ein unabhängiges Schiedsgericht."
         },
         "uk": {
-          "text": "таємниця листування",
-          "example": "Таємниця листування забороняє відкривати чужу пошту."
+          "text": "арбітражний суд",
+          "plural": "арбітражні суди",
+          "example": "У разі спорів рішення приймає незалежний арбітражний суд."
         },
         "en": {
-          "text": "secrecy of correspondence",
-          "example": "Secrecy of correspondence prohibits opening other people's mail."
+          "text": "arbitration tribunal",
+          "plural": "arbitration tribunals",
+          "example": "In case of disputes, an independent arbitration tribunal decides."
         }
       }
     },
     {
-      "id": "word-40",
+      "id": "word-11",
       "translations": {
         "de": {
-          "text": "begehen",
-          "example": "Wer einen Verstoß begeht, muss mit Konsequenzen rechnen.",
-          "notes": "Merged duplicates: to commit (скоювати, вчиняти) | to celebrate; to commit (відзначати; вчиняти)"
+          "text": "Archivrecht",
+          "article": "das",
+          "example": "Das Archivrecht regelt den Umgang mit historischen Dokumenten.",
+          "notes": "Legal field; usually singular."
         },
         "uk": {
-          "text": "вчиняти (правопорушення, помилку)",
-          "example": "Хто вчиняє порушення, має розраховувати на наслідки."
+          "text": "архівне право",
+          "example": "Архівне право регулює поводження з історичними документами."
         },
         "en": {
-          "text": "to commit (an offense, mistake)",
-          "example": "Anyone who commits a violation must expect consequences."
+          "text": "archival law",
+          "example": "Archival law regulates the handling of historical documents."
         }
       }
     },
     {
-      "id": "word-41",
+      "id": "word-12",
       "translations": {
         "de": {
-          "text": "verpflichten",
-          "example": "Der Vertrag verpflichtet beide Seiten zur Verschwiegenheit."
-        },
-        "uk": {
-          "text": "зобов'язувати",
-          "example": "Договір зобов'язує обидві сторони до конфіденційності."
-        },
-        "en": {
-          "text": "to oblige, to commit",
-          "example": "The contract obliges both parties to confidentiality."
-        }
-      }
-    },
-    {
-      "id": "word-42",
-      "translations": {
-        "de": {
-          "text": "verpflichtend",
-          "example": "Die Sicherheitsunterweisung ist für alle verpflichtend."
-        },
-        "uk": {
-          "text": "обов’язковий",
-          "example": "Інструктаж з безпеки є обов’язковим для всіх."
-        },
-        "en": {
-          "text": "mandatory, obligatory",
-          "example": "The safety briefing is mandatory for everyone."
-        }
-      }
-    },
-    {
-      "id": "word-43",
-      "translations": {
-        "de": {
-          "text": "Verpflichtung",
+          "text": "Verhaftung, Festnahme",
           "article": "die",
-          "plural": "Verpflichtungen",
-          "example": "Die Firma erfüllt jede gesetzliche Verpflichtung pünktlich."
+          "plural": "Verhaftungen",
+          "example": "Die Verhaftung des Verdächtigen erfolgte am Morgen."
         },
         "uk": {
-          "text": "зобов'язання",
-          "plural": "зобов'язання",
-          "example": "Фірма вчасно виконує кожне законне зобов'язання."
+          "text": "арешт",
+          "plural": "арешти",
+          "example": "Арешт підозрюваного відбувся вранці."
         },
         "en": {
-          "text": "obligation, commitment",
-          "plural": "obligations",
-          "example": "The company fulfills every legal obligation on time."
+          "text": "arrest",
+          "plural": "arrests",
+          "example": "The arrest of the suspect took place in the morning."
         }
       }
     },
     {
-      "id": "word-44",
+      "id": "word-13",
       "translations": {
         "de": {
-          "text": "Aufbewahrungspflicht",
-          "article": "die",
-          "plural": "Aufbewahrungspflichten",
-          "example": "Für Rechnungen gilt eine zehnjährige Aufbewahrungspflicht."
+          "text": "Gesellschaftsvertrag",
+          "article": "der",
+          "plural": "Gesellschaftsverträge",
+          "example": "Die Gründer unterzeichnen den Gesellschaftsvertrag beim Notar."
         },
         "uk": {
-          "text": "обов’язок зберігання",
-          "plural": "обов’язки зберігання",
-          "example": "Для рахунків діє десятирічний обов’язок зберігання."
+          "text": "установчий договір",
+          "plural": "установчі договори",
+          "example": "Засновники підписують установчий договір у нотаріуса."
         },
         "en": {
-          "text": "retention obligation",
-          "plural": "retention obligations",
-          "example": "A ten-year retention obligation applies to invoices."
+          "text": "articles of association, partnership agreement",
+          "plural": "partnership agreements",
+          "example": "The founders sign the partnership agreement at the notary."
         }
       }
     },
     {
-      "id": "word-45",
+      "id": "word-14",
       "translations": {
         "de": {
-          "text": "Rückzahlungspflicht",
+          "text": "Unternehmenssatzung",
           "article": "die",
-          "plural": "Rückzahlungspflichten",
-          "example": "Bei einem Darlehen besteht immer eine Rückzahlungspflicht."
+          "plural": "Unternehmenssatzungen",
+          "example": "Alle Regeln zur Führung stehen in der Unternehmenssatzung."
         },
         "uk": {
-          "text": "обов’язок повернення",
-          "plural": "обов’язки повернення",
-          "example": "За позикою завжди існує обов’язок повернення коштів."
+          "text": "статут компанії",
+          "plural": "статути компаній",
+          "example": "Усі правила управління закріплені в статуті компанії."
         },
         "en": {
-          "text": "repayment obligation",
-          "plural": "repayment obligations",
-          "example": "With a loan, there is always a repayment obligation."
+          "text": "articles of association",
+          "example": "All governance rules are set out in the articles of association."
         }
       }
     },
     {
-      "id": "word-46",
+      "id": "word-15",
       "translations": {
         "de": {
-          "text": "Zustimmungspflicht",
-          "article": "die",
-          "plural": "Zustimmungspflichten",
-          "example": "Für diese Änderung besteht eine gesetzliche Zustimmungspflicht."
+          "text": "Rechtsanwalt / Anwalt",
+          "article": "der",
+          "plural": "Rechtsanwälte",
+          "example": "Mein Anwalt prüft gerade den Vertrag."
         },
         "uk": {
-          "text": "обов’язок отримання згоди",
-          "plural": "обов’язки згоди",
-          "example": "Для цієї зміни існує законодавчий обов’язок отримання згоди."
+          "text": "адвокат",
+          "plural": "адвокати",
+          "example": "Мій адвокат зараз перевіряє договір."
         },
         "en": {
-          "text": "requirement for consent",
-          "plural": "consent requirements",
-          "example": "This change is subject to a statutory requirement for consent."
+          "text": "attorney",
+          "plural": "attorneys",
+          "example": "My attorney is currently reviewing the contract."
         }
       }
     },
     {
-      "id": "word-47",
+      "id": "word-16",
       "translations": {
         "de": {
-          "text": "Zustimmungserklärung",
+          "text": "Befugnis",
           "article": "die",
-          "plural": "Zustimmungserklärungen",
-          "example": "Bitte senden Sie uns die unterschriebene Zustimmungserklärung zurück."
+          "plural": "Befugnisse",
+          "example": "Der Abteilungsleiter hat die Befugnis, Verträge zu unterschreiben."
         },
         "uk": {
-          "text": "декларація згоди",
-          "plural": "декларації згоди",
-          "example": "Будь ласка, надішліть нам назад підписану декларацію згоди."
+          "text": "повноваження",
+          "plural": "повноваження",
+          "example": "Керівник відділу має повноваження підписувати договори."
         },
         "en": {
-          "text": "declaration of consent",
-          "plural": "declarations of consent",
-          "example": "Please send back the signed declaration of consent."
+          "text": "authority, competence",
+          "plural": "authorities, competences",
+          "example": "The department head has the authority to sign contracts."
         }
       }
     },
     {
-      "id": "word-48",
+      "id": "word-17",
       "translations": {
         "de": {
-          "text": "Abnahmeerklärung",
+          "text": "Befugte",
           "article": "die",
-          "plural": "Abnahmeerklärungen",
-          "example": "Der Kunde unterschreibt die Abnahmeerklärung."
+          "plural": "Befugten",
+          "example": "Nur Befugte dürfen diesen Raum betreten.",
+          "notes": "Nominalized adjective; singular is 'der/die Befugte'."
         },
         "uk": {
-          "text": "акт приймання",
-          "plural": "акти приймання",
-          "example": "Клієнт підписує акт приймання."
+          "text": "уповноважені особи",
+          "example": "Лише уповноважені особи можуть заходити до цього приміщення."
         },
         "en": {
-          "text": "acceptance certificate",
-          "plural": "acceptance certificates",
-          "example": "The customer signs the acceptance certificate."
+          "text": "authorized persons",
+          "example": "Only authorized persons may enter this room."
         }
       }
     },
     {
-      "id": "word-49",
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Grundpflicht",
+          "article": "die",
+          "plural": "Grundpflichten",
+          "example": "Sicherheit am Arbeitsplatz ist eine Grundpflicht des Arbeitgebers."
+        },
+        "uk": {
+          "text": "основний обов’язок",
+          "plural": "основні обов’язки",
+          "example": "Безпека на робочому місці є основним обов’язком роботодавця."
+        },
+        "en": {
+          "text": "basic duty, fundamental obligation",
+          "plural": "basic duties",
+          "example": "Workplace safety is a fundamental duty of the employer."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "GG",
+          "article": "das",
+          "example": "Das GG ist die Verfassung der Bundesrepublik Deutschland.",
+          "notes": "Abbreviation for 'das Grundgesetz'."
+        },
+        "uk": {
+          "text": "Основний закон Німеччини",
+          "example": "Основний закон є конституцією Федеративної Республіки Німеччина."
+        },
+        "en": {
+          "text": "Basic Law (Grundgesetz)",
+          "example": "The Basic Law is the constitution of the Federal Republic of Germany."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Bigamie",
+          "article": "die",
+          "example": "Bigamie ist in Deutschland gesetzlich verboten."
+        },
+        "uk": {
+          "text": "двошлюбність, бігамія",
+          "example": "Двошлюбність у Німеччині заборонена законом."
+        },
+        "en": {
+          "text": "bigamy",
+          "example": "Bigamy is prohibited by law in Germany."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Körperverletzung",
+          "article": "die",
+          "plural": "die Körperverletzungen",
+          "example": "Körperverletzung wird nach dem Strafgesetzbuch bestraft."
+        },
+        "uk": {
+          "text": "тілесне ушкодження",
+          "plural": "тілесні ушкодження",
+          "example": "Тілесне ушкодження карається за кримінальним кодексом."
+        },
+        "en": {
+          "text": "bodily injury, assault",
+          "plural": "bodily injuries",
+          "example": "Bodily injury is punished under the criminal code."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Pflichtverletzung",
+          "article": "die",
+          "plural": "Pflichtverletzungen",
+          "example": "Eine grobe Pflichtverletzung kann zur Kündigung führen."
+        },
+        "uk": {
+          "text": "порушення обов’язку",
+          "plural": "порушення обов’язків",
+          "example": "Грубе порушення обов’язку може призвести до звільнення."
+        },
+        "en": {
+          "text": "breach of duty",
+          "plural": "breaches of duty",
+          "example": "A gross breach of duty can lead to termination."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Bestechung",
+          "article": "die",
+          "plural": "die Bestechungen",
+          "example": "Bestechung von Beamten ist eine schwere Straftat."
+        },
+        "uk": {
+          "text": "хабарництво, підкуп",
+          "plural": "хабарі",
+          "example": "Підкуп посадових осіб є тяжким злочином."
+        },
+        "en": {
+          "text": "bribery",
+          "plural": "briberies",
+          "example": "Bribery of officials is a serious crime."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Vermittlungsvertrag",
+          "article": "der",
+          "plural": "Vermittlungsverträge",
+          "example": "Vor der Jobsuche unterschrieben wir einen Vermittlungsvertrag."
+        },
+        "uk": {
+          "text": "посередницький договір",
+          "plural": "посередницькі договори",
+          "example": "Перед пошуком роботи ми підписали посередницький договір."
+        },
+        "en": {
+          "text": "brokerage agreement, agency contract",
+          "plural": "brokerage agreements",
+          "example": "Before the job search, we signed an agency contract."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Einbrecher",
+          "article": "der",
+          "plural": "Einbrecher",
+          "example": "Die Polizei hat den Einbrecher schnell gefasst."
+        },
+        "uk": {
+          "text": "грабіжник",
+          "plural": "грабіжники",
+          "example": "Поліція швидко затримала грабіжника."
+        },
+        "en": {
+          "text": "burglar",
+          "plural": "burglars",
+          "example": "The police caught the burglar quickly."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Fall",
+          "article": "der",
+          "plural": "Fälle",
+          "example": "In diesem Fall müssen wir abwarten."
+        },
+        "uk": {
+          "text": "випадок, справа",
+          "plural": "випадки",
+          "example": "У цьому випадку нам потрібно зачекати."
+        },
+        "en": {
+          "text": "case",
+          "plural": "cases",
+          "example": "In this case, we have to wait."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Urkunde",
+          "article": "die",
+          "plural": "die Urkunden",
+          "example": "Er erhielt eine offizielle Urkunde für seine Leistung."
+        },
+        "uk": {
+          "text": "свідоцтво, документ",
+          "plural": "свідоцтва",
+          "example": "Він отримав офіційне свідоцтво за своє досягнення."
+        },
+        "en": {
+          "text": "certificate, official document",
+          "plural": "certificates",
+          "example": "He received an official certificate for his achievement."
+        }
+      }
+    },
+    {
+      "id": "word-28",
       "translations": {
         "de": {
           "text": "Ernennungsurkunde",
@@ -978,302 +580,7 @@
       }
     },
     {
-      "id": "word-50",
-      "translations": {
-        "de": {
-          "text": "Urkunde",
-          "article": "die",
-          "plural": "die Urkunden",
-          "example": "Er erhielt eine offizielle Urkunde für seine Leistung."
-        },
-        "uk": {
-          "text": "свідоцтво, документ",
-          "plural": "свідоцтва",
-          "example": "Він отримав офіційне свідоцтво за своє досягнення."
-        },
-        "en": {
-          "text": "certificate, official document",
-          "plural": "certificates",
-          "example": "He received an official certificate for his achievement."
-        }
-      }
-    },
-    {
-      "id": "word-51",
-      "translations": {
-        "de": {
-          "text": "Bundesverfassungsgericht",
-          "article": "das",
-          "plural": "die Bundesverfassungsgerichte",
-          "example": "Das Bundesverfassungsgericht prüft, ob Gesetze verfassungsmäßig sind."
-        },
-        "uk": {
-          "text": "Федеральний конституційний суд",
-          "plural": "Федеральні конституційні суди",
-          "example": "Федеральний конституційний суд перевіряє, чи відповідають закони конституції."
-        },
-        "en": {
-          "text": "Federal Constitutional Court",
-          "plural": "Federal Constitutional Courts",
-          "example": "The Federal Constitutional Court checks whether laws are constitutional."
-        }
-      }
-    },
-    {
-      "id": "word-52",
-      "translations": {
-        "de": {
-          "text": "Verfassungsklage",
-          "article": "die",
-          "plural": "die Verfassungsklagen",
-          "example": "Die Opposition hat eine Verfassungsklage eingereicht."
-        },
-        "uk": {
-          "text": "конституційна скарга",
-          "plural": "конституційні скарги",
-          "example": "Опозиція подала конституційну скаргу."
-        },
-        "en": {
-          "text": "constitutional complaint",
-          "plural": "constitutional complaints",
-          "example": "The opposition filed a constitutional complaint."
-        }
-      }
-    },
-    {
-      "id": "word-53",
-      "translations": {
-        "de": {
-          "text": "verfassungsmäßig",
-          "example": "Das neue Gesetz wurde für verfassungsmäßig erklärt."
-        },
-        "uk": {
-          "text": "конституційний",
-          "example": "Новий закон визнали конституційним."
-        },
-        "en": {
-          "text": "constitutional",
-          "example": "The new law was declared constitutional."
-        }
-      }
-    },
-    {
-      "id": "word-54",
-      "translations": {
-        "de": {
-          "text": "verfassungswidrig",
-          "example": "Das Gericht stufte die Maßnahme als verfassungswidrig ein."
-        },
-        "uk": {
-          "text": "неконституційний",
-          "example": "Суд визнав цей захід неконституційним."
-        },
-        "en": {
-          "text": "unconstitutional",
-          "example": "The court classified the measure as unconstitutional."
-        }
-      }
-    },
-    {
-      "id": "word-55",
-      "translations": {
-        "de": {
-          "text": "verfassunggebend",
-          "example": "Eine verfassunggebende Versammlung wurde einberufen."
-        },
-        "uk": {
-          "text": "установчий, конституційно-установчий",
-          "example": "Було скликано установчі збори."
-        },
-        "en": {
-          "text": "constituent, constitution-making",
-          "example": "A constituent assembly was convened."
-        }
-      }
-    },
-    {
-      "id": "word-56",
-      "translations": {
-        "de": {
-          "text": "Gerichtsverfahren",
-          "article": "das",
-          "plural": "die Gerichtsverfahren",
-          "example": "Das Gerichtsverfahren dauerte mehrere Monate."
-        },
-        "uk": {
-          "text": "судовий процес, судове провадження",
-          "plural": "судові процеси",
-          "example": "Судовий процес тривав кілька місяців."
-        },
-        "en": {
-          "text": "court proceedings",
-          "plural": "court proceedings",
-          "example": "The court proceedings lasted several months."
-        }
-      }
-    },
-    {
-      "id": "word-57",
-      "translations": {
-        "de": {
-          "text": "Strafverfahren",
-          "article": "das",
-          "plural": "die Strafverfahren",
-          "example": "Gegen den Verdächtigen wurde ein Strafverfahren eingeleitet."
-        },
-        "uk": {
-          "text": "кримінальне провадження",
-          "plural": "кримінальні провадження",
-          "example": "Проти підозрюваного було відкрито кримінальне провадження."
-        },
-        "en": {
-          "text": "criminal proceedings",
-          "plural": "criminal proceedings",
-          "example": "Criminal proceedings were initiated against the suspect."
-        }
-      }
-    },
-    {
-      "id": "word-58",
-      "translations": {
-        "de": {
-          "text": "Mahnverfahren",
-          "article": "das",
-          "plural": "die Mahnverfahren",
-          "example": "Bei unbezahlten Rechnungen kann man ein Mahnverfahren einleiten."
-        },
-        "uk": {
-          "text": "судова процедура стягнення боргу",
-          "plural": "судові процедури стягнення боргу",
-          "example": "У разі несплачених рахунків можна розпочати процедуру стягнення боргу."
-        },
-        "en": {
-          "text": "dunning procedure, order-for-payment procedure",
-          "plural": "dunning procedures",
-          "example": "For unpaid invoices, one can initiate a dunning procedure."
-        }
-      }
-    },
-    {
-      "id": "word-59",
-      "translations": {
-        "de": {
-          "text": "Ehrenmord",
-          "article": "der",
-          "plural": "die Ehrenmorde",
-          "example": "Ein sogenannter Ehrenmord wird als schweres Verbrechen bestraft."
-        },
-        "uk": {
-          "text": "вбивство «заради честі»",
-          "plural": "вбивства «заради честі»",
-          "example": "Так зване вбивство «заради честі» карається як тяжкий злочин."
-        },
-        "en": {
-          "text": "honor killing",
-          "plural": "honor killings",
-          "example": "A so-called honor killing is punished as a serious crime."
-        }
-      }
-    },
-    {
-      "id": "word-60",
-      "translations": {
-        "de": {
-          "text": "Aberkennung",
-          "article": "die",
-          "plural": "Aberkennungen",
-          "example": "Die Aberkennung des Titels erfolgte nach einer langen Prüfung."
-        },
-        "uk": {
-          "text": "позбавлення, анулювання визнання",
-          "plural": "позбавлення",
-          "example": "Позбавлення звання відбулося після тривалої перевірки."
-        },
-        "en": {
-          "text": "revocation, withdrawal of recognition",
-          "plural": "revocations",
-          "example": "The revocation of the title took place after a long review."
-        }
-      }
-    },
-    {
-      "id": "word-61",
-      "translations": {
-        "de": {
-          "text": "anerkennen",
-          "example": "Das Gericht muss das Dokument offiziell anerkennen.",
-          "notes": "Merged duplicates: to recognize, to acknowledge (визнавати (офіційно))"
-        },
-        "uk": {
-          "text": "визнавати",
-          "example": "Суд має офіційно визнати цей документ."
-        },
-        "en": {
-          "text": "to recognize, to acknowledge",
-          "example": "The court must officially recognize the document."
-        }
-      }
-    },
-    {
-      "id": "word-62",
-      "translations": {
-        "de": {
-          "text": "anerkannt",
-          "example": "Mein Universitätsabschluss ist hier staatlich anerkannt.",
-          "notes": "Participle/adjective from anerkennen (ich erkenne an - to recognize)."
-        },
-        "uk": {
-          "text": "визнаний (офіційно)",
-          "example": "Мій університетський диплом тут офіційно визнаний."
-        },
-        "en": {
-          "text": "recognized, accredited",
-          "example": "My university degree is officially recognized here."
-        }
-      }
-    },
-    {
-      "id": "word-63",
-      "translations": {
-        "de": {
-          "text": "angeklagt",
-          "example": "Er ist wegen Diebstahls angeklagt.",
-          "notes": "Past participle of 'anklagen' (ich klage an)."
-        },
-        "uk": {
-          "text": "обвинувачений, притягнутий до суду",
-          "example": "Його обвинувачують у крадіжці."
-        },
-        "en": {
-          "text": "accused, charged",
-          "example": "He is charged with theft."
-        }
-      }
-    },
-    {
-      "id": "word-64",
-      "translations": {
-        "de": {
-          "text": "Angeklagte",
-          "article": "der",
-          "plural": "die Angeklagten",
-          "example": "Der Angeklagte bestreitet alle Vorwürfe vor Gericht.",
-          "notes": "Nominalized adjective; feminine: die Angeklagte."
-        },
-        "uk": {
-          "text": "обвинувачений",
-          "plural": "обвинувачені",
-          "example": "Обвинувачений заперечує всі звинувачення в суді."
-        },
-        "en": {
-          "text": "defendant, accused",
-          "plural": "defendants",
-          "example": "The defendant denies all charges in court."
-        }
-      }
-    },
-    {
-      "id": "word-65",
+      "id": "word-29",
       "translations": {
         "de": {
           "text": "Anklage",
@@ -1294,559 +601,73 @@
       }
     },
     {
-      "id": "word-66",
+      "id": "word-30",
       "translations": {
         "de": {
-          "text": "Klage",
-          "article": "die",
-          "plural": "Klagen",
-          "example": "Der Kunde hat eine Klage gegen die Firma eingereicht.",
-          "notes": "Merged duplicates: lawsuit, complaint (позов, судова скарга)"
-        },
-        "uk": {
-          "text": "позов, скарга",
-          "plural": "позови",
-          "example": "Клієнт подав позов проти компанії."
-        },
-        "en": {
-          "text": "lawsuit, complaint",
-          "plural": "lawsuits",
-          "example": "The customer filed a lawsuit against the company."
-        }
-      }
-    },
-    {
-      "id": "word-67",
-      "translations": {
-        "de": {
-          "text": "entschlagen",
-          "example": "Er musste sich aller Ansprüche entschlagen.",
-          "notes": "Elevated/legal reflexives verb: 'sich (Gen.) entschlagen' (to renounce/relinquish)."
-        },
-        "uk": {
-          "text": "відмовлятися, позбавлятися",
-          "example": "Йому довелося відмовитися від усіх претензій."
-        },
-        "en": {
-          "text": "to renounce, to relinquish",
-          "example": "He had to renounce all claims."
-        }
-      }
-    },
-    {
-      "id": "word-68",
-      "translations": {
-        "de": {
-          "text": "abschließen",
-          "example": "Beide Parteien haben heute den Vertrag abgeschlossen.",
-          "notes": "Separable verb; also means 'to lock' (a door)."
-        },
-        "uk": {
-          "text": "завершувати, укладати",
-          "example": "Обидві сторони сьогодні уклали договір."
-        },
-        "en": {
-          "text": "to conclude, to complete",
-          "example": "Both parties concluded the contract today."
-        }
-      }
-    },
-    {
-      "id": "word-69",
-      "translations": {
-        "de": {
-          "text": "verabschieden",
-          "example": "Der Bundestag hat den Haushalt gestern verabschiedet.",
-          "notes": "With 'sich verabschieden' = to say goodbye."
-        },
-        "uk": {
-          "text": "ухвалювати, приймати",
-          "example": "Бундестаг учора ухвалив бюджет."
-        },
-        "en": {
-          "text": "to pass (a law), to say goodbye",
-          "example": "The Bundestag passed the budget yesterday."
-        }
-      }
-    },
-    {
-      "id": "word-70",
-      "translations": {
-        "de": {
-          "text": "Schiedsgericht",
-          "article": "das",
-          "plural": "Schiedsgerichte",
-          "example": "Bei Streitigkeiten entscheidet ein unabhängiges Schiedsgericht."
-        },
-        "uk": {
-          "text": "арбітражний суд",
-          "plural": "арбітражні суди",
-          "example": "У разі спорів рішення приймає незалежний арбітражний суд."
-        },
-        "en": {
-          "text": "arbitration tribunal",
-          "plural": "arbitration tribunals",
-          "example": "In case of disputes, an independent arbitration tribunal decides."
-        }
-      }
-    },
-    {
-      "id": "word-71",
-      "translations": {
-        "de": {
-          "text": "Gericht",
-          "article": "das",
-          "plural": "Gerichte",
-          "example": "Das Gericht hat heute das Urteil verkündet.",
-          "notes": "Homonym: means both 'court' (law) and 'dish/meal' (food). | Merged duplicates: court (суд)"
-        },
-        "uk": {
-          "text": "суд, страва",
-          "plural": "суди, страви",
-          "example": "Сьогодні суд оголосив вирок."
-        },
-        "en": {
-          "text": "court, dish",
-          "plural": "courts, dishes",
-          "example": "The court announced the verdict today."
-        }
-      }
-    },
-    {
-      "id": "word-72",
-      "translations": {
-        "de": {
-          "text": "Gerichtsprozess",
+          "text": "Anspruch",
           "article": "der",
-          "plural": "die Gerichtsprozesse",
-          "example": "Viele Journalisten verfolgten den langen Gerichtsprozess."
+          "plural": "Ansprüche",
+          "example": "Jeder Arbeitnehmer hat Anspruch auf bezahlten Urlaub.",
+          "notes": "Means 'claim/entitlement' or 'demand/standard'. | Merged duplicates: claim, entitlement (право, вимога)"
         },
         "uk": {
-          "text": "судовий процес",
-          "plural": "судові процеси",
-          "example": "Багато журналістів стежили за тривалим судовим процесом."
+          "text": "вимога, право, претензія",
+          "plural": "вимоги, права, претензії",
+          "example": "Кожен працівник має право на оплачувану відпустку."
         },
         "en": {
-          "text": "trial, court case",
-          "plural": "trials",
-          "example": "Many journalists followed the long trial."
+          "text": "claim, entitlement",
+          "plural": "claims, entitlements",
+          "example": "Every employee is entitled to paid vacation."
         }
       }
     },
     {
-      "id": "word-73",
+      "id": "word-31",
       "translations": {
         "de": {
-          "text": "Gerichtsurteil",
-          "article": "das",
-          "plural": "Gerichtsurteile",
-          "example": "Das Gerichtsurteil wurde heute verkündet."
-        },
-        "uk": {
-          "text": "судове рішення",
-          "plural": "судові рішення",
-          "example": "Судове рішення оголосили сьогодні."
-        },
-        "en": {
-          "text": "court ruling, verdict",
-          "plural": "court rulings",
-          "example": "The court ruling was announced today."
-        }
-      }
-    },
-    {
-      "id": "word-74",
-      "translations": {
-        "de": {
-          "text": "Gerichtsurteile anbieten",
-          "example": "Die Datenbank kann aktuelle Gerichtsurteile anbieten."
-        },
-        "uk": {
-          "text": "надавати судові рішення",
-          "example": "База даних може надавати актуальні судові рішення."
-        },
-        "en": {
-          "text": "to provide court rulings",
-          "example": "The database can provide current court rulings."
-        }
-      }
-    },
-    {
-      "id": "word-75",
-      "translations": {
-        "de": {
-          "text": "Gerichtsbarkeit",
-          "article": "die",
-          "plural": "Gerichtsbarkeiten",
-          "example": "Dieser Fall fällt unter die ordentliche Gerichtsbarkeit."
-        },
-        "uk": {
-          "text": "юрисдикція",
-          "plural": "юрисдикції",
-          "example": "Ця справа належить до загальної юрисдикції."
-        },
-        "en": {
-          "text": "jurisdiction",
-          "plural": "jurisdictions",
-          "example": "This case falls under ordinary jurisdiction."
-        }
-      }
-    },
-    {
-      "id": "word-76",
-      "translations": {
-        "de": {
-          "text": "Gerichtsstand",
+          "text": "Anspruch / Forderung",
           "article": "der",
-          "plural": "Gerichtsstände",
-          "example": "Der Gerichtsstand für diesen Vertrag ist München."
+          "plural": "Ansprüche",
+          "example": "Sie hat einen Anspruch auf Entschädigung.",
+          "notes": "Also verb 'behaupten / beanspruchen'."
         },
         "uk": {
-          "text": "підсудність, місце розгляду судом",
-          "plural": "підсудності",
-          "example": "Місцем підсудності за цим договором є Мюнхен."
+          "text": "вимога",
+          "plural": "вимоги",
+          "example": "Вона подала вимогу про компенсацію."
         },
         "en": {
-          "text": "place of jurisdiction",
-          "plural": "places of jurisdiction",
-          "example": "The place of jurisdiction for this contract is Munich."
+          "text": "claim",
+          "plural": "claims",
+          "example": "She filed a claim for compensation."
         }
       }
     },
     {
-      "id": "word-77",
+      "id": "word-32",
       "translations": {
         "de": {
-          "text": "Gerichtsschöffe",
-          "article": "der",
-          "plural": "die Gerichtsschöffen",
-          "example": "Als ehrenamtlicher Gerichtsschöffe wirkt man bei Urteilen mit."
-        },
-        "uk": {
-          "text": "присяжний засідатель",
-          "plural": "присяжні засідателі",
-          "example": "Як присяжний засідатель, громадянин бере участь у винесенні вироків."
-        },
-        "en": {
-          "text": "lay judge",
-          "plural": "lay judges",
-          "example": "As a lay judge, one participates in court verdicts."
-        }
-      }
-    },
-    {
-      "id": "word-78",
-      "translations": {
-        "de": {
-          "text": "Gerichtsschöffin",
+          "text": "Klausel",
           "article": "die",
-          "plural": "die Gerichtsschöffinnen",
-          "example": "Die Gerichtsschöffin nimmt ehrenamtlich an der Verhandlung teil."
+          "plural": "Klauseln",
+          "example": "Diese Klausel im Vertrag sollten wir genauer prüfen.",
+          "notes": "Variants also list 'пункт договору'."
         },
         "uk": {
-          "text": "судова засідателька",
-          "plural": "судові засідательки",
-          "example": "Судова засідателька бере участь у засіданні на громадських засадах."
+          "text": "пункт договору, застереження",
+          "plural": "пункти договору",
+          "example": "Нам варто детальніше перевірити цей пункт у договорі."
         },
         "en": {
-          "text": "female lay judge",
-          "plural": "female lay judges",
-          "example": "The female lay judge participates in the hearing on a voluntary basis."
+          "text": "clause",
+          "plural": "clauses",
+          "example": "We should examine this clause in the contract more closely."
         }
       }
     },
     {
-      "id": "word-79",
-      "translations": {
-        "de": {
-          "text": "Schöffe",
-          "article": "der",
-          "plural": "die Schöffen",
-          "example": "Der Schöffe hat im Prozess die gleiche Stimme wie der Berufsrichter."
-        },
-        "uk": {
-          "text": "судовий засідатель",
-          "plural": "судові засідателі",
-          "example": "Судовий засідатель має в процесі такий самий голос, як і професійний суддя."
-        },
-        "en": {
-          "text": "lay judge",
-          "plural": "lay judges",
-          "example": "The lay judge has the same vote in the trial as the professional judge."
-        }
-      }
-    },
-    {
-      "id": "word-80",
-      "translations": {
-        "de": {
-          "text": "Richter",
-          "article": "der",
-          "plural": "die Richter",
-          "example": "Der Richter hört beide Seiten genau an."
-        },
-        "uk": {
-          "text": "суддя",
-          "plural": "судді",
-          "example": "Суддя уважно вислуховує обидві сторони."
-        },
-        "en": {
-          "text": "judge",
-          "plural": "judges",
-          "example": "The judge listens carefully to both sides."
-        }
-      }
-    },
-    {
-      "id": "word-81",
-      "translations": {
-        "de": {
-          "text": "Richterin",
-          "article": "die",
-          "plural": "die Richterinnen",
-          "example": "Die Richterin verkündete das Urteil im Gerichtssaal."
-        },
-        "uk": {
-          "text": "суддя (жінка)",
-          "plural": "судді (жінки)",
-          "example": "Суддя оголосила вирок у залі суду."
-        },
-        "en": {
-          "text": "female judge",
-          "plural": "female judges",
-          "example": "The female judge announced the verdict in the courtroom."
-        }
-      }
-    },
-    {
-      "id": "word-82",
-      "translations": {
-        "de": {
-          "text": "Nichterfüllung",
-          "article": "die",
-          "plural": "Nichterfüllungen",
-          "example": "Bei Nichterfüllung des Vertrags droht eine Vertragsstrafe."
-        },
-        "uk": {
-          "text": "невиконання (зобов'язань)",
-          "plural": "невиконання",
-          "example": "У разі невиконання договору загрожує штраф."
-        },
-        "en": {
-          "text": "non-fulfillment, breach",
-          "plural": "non-fulfillments",
-          "example": "Non-fulfillment of the contract may result in a penalty."
-        }
-      }
-    },
-    {
-      "id": "word-83",
-      "translations": {
-        "de": {
-          "text": "Erfüllung",
-          "article": "die",
-          "plural": "Erfüllungen",
-          "example": "Die rechtzeitige Erfüllung des Vertrags ist für uns selbstverständlich."
-        },
-        "uk": {
-          "text": "виконання (зобов’язання)",
-          "plural": "виконання",
-          "example": "Своєчасне виконання договору є для нас само собою зрозумілим."
-        },
-        "en": {
-          "text": "fulfillment, performance",
-          "plural": "fulfillments",
-          "example": "Timely fulfillment of the contract is a matter of course for us."
-        }
-      }
-    },
-    {
-      "id": "word-84",
-      "translations": {
-        "de": {
-          "text": "erfüllen",
-          "example": "Das Produkt muss alle gesetzlichen Anforderungen erfüllen.",
-          "notes": "Merged duplicates: to fulfill, to meet (виконувати, задовольняти)"
-        },
-        "uk": {
-          "text": "виконувати, відповідати вимогам",
-          "example": "Продукт повинен відповідати всім законодавчим вимогам."
-        },
-        "en": {
-          "text": "to fulfill, to meet",
-          "example": "The product must meet all legal requirements."
-        }
-      }
-    },
-    {
-      "id": "word-85",
-      "translations": {
-        "de": {
-          "text": "entfallen",
-          "example": "Bei einer Stornierung bis Montag entfallen die zusätzlichen Gebühren."
-        },
-        "uk": {
-          "text": "скасовуватися, припадати",
-          "example": "У разі скасування до понеділка додаткові збори скасовуються."
-        },
-        "en": {
-          "text": "to be omitted, to be waived",
-          "example": "If canceled by Monday, the additional fees are waived."
-        }
-      }
-    },
-    {
-      "id": "word-86",
-      "translations": {
-        "de": {
-          "text": "Alle Rechte vorbehalten",
-          "example": "Am Ende des Buches steht: Alle Rechte vorbehalten.",
-          "notes": "Normalized casing from 'aller Rechte vorbehalten'."
-        },
-        "uk": {
-          "text": "усі права застережені",
-          "example": "У кінці книги зазначено: усі права застережені."
-        },
-        "en": {
-          "text": "All rights reserved",
-          "example": "At the end of the book it says: All rights reserved."
-        }
-      }
-    },
-    {
-      "id": "word-87",
-      "translations": {
-        "de": {
-          "text": "Vorbehalt",
-          "article": "der",
-          "plural": "Vorbehalte",
-          "example": "Ich stimme diesem Vertrag nur unter Vorbehalt zu."
-        },
-        "uk": {
-          "text": "застереження / умова",
-          "plural": "застереження",
-          "example": "Я погоджуюся на цей договір лише із застереженням."
-        },
-        "en": {
-          "text": "reservation / proviso",
-          "plural": "reservations / provisos",
-          "example": "I agree to this contract only with reservations."
-        }
-      }
-    },
-    {
-      "id": "word-88",
-      "translations": {
-        "de": {
-          "text": "gesetzliche Behandlung",
-          "example": "Die gesetzliche Behandlung solcher Fälle ist klar geregelt.",
-          "notes": "Noun phrase (feminine: die gesetzliche Behandlung)."
-        },
-        "uk": {
-          "text": "законне опрацювання, правове врегулювання",
-          "example": "Законне опрацювання таких випадків чітко врегульоване."
-        },
-        "en": {
-          "text": "legal treatment, statutory handling",
-          "example": "The legal handling of such cases is clearly regulated."
-        }
-      }
-    },
-    {
-      "id": "word-89",
-      "translations": {
-        "de": {
-          "text": "gesetzlich",
-          "example": "Das ist eine gesetzlich vorgeschriebene Frist."
-        },
-        "uk": {
-          "text": "законний, передбачений законом",
-          "example": "Це строк, передбачений законом."
-        },
-        "en": {
-          "text": "statutory, legal",
-          "example": "That is a statutory deadline."
-        }
-      }
-    },
-    {
-      "id": "word-90",
-      "translations": {
-        "de": {
-          "text": "gesetzeskonform",
-          "example": "Alle Prozesse müssen gesetzeskonform gestaltet sein."
-        },
-        "uk": {
-          "text": "такий, що відповідає закону",
-          "example": "Усі процеси мають бути організовані відповідно до закону."
-        },
-        "en": {
-          "text": "legally compliant",
-          "example": "All processes must be designed to be legally compliant."
-        }
-      }
-    },
-    {
-      "id": "word-91",
-      "translations": {
-        "de": {
-          "text": "Gesetzestreue",
-          "article": "die",
-          "example": "Gesetzestreue ist eine Grundpflicht aller Bürger.",
-          "notes": "Usually uncountable."
-        },
-        "uk": {
-          "text": "законослухняність",
-          "example": "Законослухняність є основним обов'язком усіх громадян."
-        },
-        "en": {
-          "text": "law-abidingness",
-          "example": "Being law-abiding is a basic duty of all citizens."
-        }
-      }
-    },
-    {
-      "id": "word-92",
-      "translations": {
-        "de": {
-          "text": "Gesetz",
-          "article": "das",
-          "plural": "Gesetze",
-          "example": "Dieses neue Gesetz tritt am ersten Januar in Kraft."
-        },
-        "uk": {
-          "text": "закон",
-          "plural": "закони",
-          "example": "Цей новий закон набуває чинності першого січня."
-        },
-        "en": {
-          "text": "law, statute",
-          "plural": "laws, statutes",
-          "example": "This new law comes into force on January 1st."
-        }
-      }
-    },
-    {
-      "id": "word-93",
-      "translations": {
-        "de": {
-          "text": "Gesetzgebung",
-          "article": "die",
-          "example": "Die Gesetzgebung liegt in der Hand des Parlaments.",
-          "notes": "Merged duplicates: legislation (законодавство, законотворчість)"
-        },
-        "uk": {
-          "text": "законодавство",
-          "example": "Законодавча діяльність перебуває в руках парламенту."
-        },
-        "en": {
-          "text": "legislation",
-          "example": "Legislation is in the hands of parliament."
-        }
-      }
-    },
-    {
-      "id": "word-94",
+      "id": "word-33",
       "translations": {
         "de": {
           "text": "Handelsgesetzbuch (HGB)",
@@ -1865,7 +686,7 @@
       }
     },
     {
-      "id": "word-95",
+      "id": "word-34",
       "translations": {
         "de": {
           "text": "Handelsregister",
@@ -1886,313 +707,49 @@
       }
     },
     {
-      "id": "word-96",
+      "id": "word-35",
       "translations": {
         "de": {
-          "text": "Sicherheitsregel",
+          "text": "Auftragsverarbeitung",
           "article": "die",
-          "plural": "die Sicherheitsregeln",
-          "example": "Die fünf Sicherheitsregeln schützen bei Arbeiten an Anlagen.",
-          "notes": "Original form in list: Sicherheitsregeln (plural)."
+          "plural": "Auftragsverarbeitungen",
+          "example": "Wir haben einen Vertrag zur Auftragsverarbeitung abgeschlossen."
         },
         "uk": {
-          "text": "правило безпеки",
-          "plural": "правила безпеки",
-          "example": "П'ять правил безпеки захищають під час робіт з установками."
+          "text": "обробка персональних даних за дорученням",
+          "plural": "обробки за дорученням",
+          "example": "Ми уклали договір про обробку даних за дорученням."
         },
         "en": {
-          "text": "safety rule",
-          "plural": "safety rules",
-          "example": "The five safety rules protect when working on systems."
+          "text": "commissioned data processing",
+          "plural": "commissioned data processings",
+          "example": "We concluded a commissioned data processing agreement."
         }
       }
     },
     {
-      "id": "word-97",
+      "id": "word-36",
       "translations": {
         "de": {
-          "text": "Sicherheitsvorschrift",
-          "article": "die",
-          "plural": "die Sicherheitsvorschriften",
-          "example": "Jeder muss sich an die Sicherheitsvorschriften halten."
+          "text": "Gemeinschaftsgesetz",
+          "article": "das",
+          "plural": "Gemeinschaftsgesetze",
+          "example": "Das Gemeinschaftsgesetz regelt die Rechte aller Mitglieder."
         },
         "uk": {
-          "text": "правило безпеки",
-          "plural": "правила безпеки",
-          "example": "Кожен повинен дотримуватися правил безпеки."
+          "text": "спільний закон",
+          "plural": "спільні закони",
+          "example": "Спільний закон регулює права всіх учасників."
         },
         "en": {
-          "text": "safety regulation",
-          "plural": "safety regulations",
-          "example": "Everyone must comply with the safety regulations."
+          "text": "community law, joint law",
+          "plural": "community laws",
+          "example": "Community law regulates the rights of all members."
         }
       }
     },
     {
-      "id": "word-98",
-      "translations": {
-        "de": {
-          "text": "Rechtsvorschrift",
-          "article": "die",
-          "plural": "Rechtsvorschriften",
-          "example": "Alle Betriebe müssen diese neue Rechtsvorschrift einhalten."
-        },
-        "uk": {
-          "text": "правовий акт / правова норма",
-          "plural": "правові норми",
-          "example": "Усі підприємства повинні дотримуватися цієї нової правової норми."
-        },
-        "en": {
-          "text": "legal provision / regulation",
-          "plural": "legal provisions",
-          "example": "All businesses must comply with this new legal provision."
-        }
-      }
-    },
-    {
-      "id": "word-99",
-      "translations": {
-        "de": {
-          "text": "Vorschrift",
-          "article": "die",
-          "plural": "Vorschriften",
-          "example": "Bei der Arbeit auf der Baustelle gelten strenge Sicherheitsvorschriften."
-        },
-        "uk": {
-          "text": "припис, правило",
-          "plural": "приписи, правила",
-          "example": "Під час роботи на будівельному майданчику діють суворі правила безпеки."
-        },
-        "en": {
-          "text": "regulation, rule",
-          "plural": "regulations, rules",
-          "example": "Strict safety regulations apply when working on the construction site."
-        }
-      }
-    },
-    {
-      "id": "word-100",
-      "translations": {
-        "de": {
-          "text": "vorschreiben",
-          "example": "Niemand darf dir vorschreiben, was du glauben sollst.",
-          "notes": "Separable verb (ich schreibe vor)."
-        },
-        "uk": {
-          "text": "приписувати, диктувати",
-          "example": "Ніхто не має права диктувати тобі, у що вірити."
-        },
-        "en": {
-          "text": "to prescribe, to dictate",
-          "example": "No one may dictate to you what you should believe."
-        }
-      }
-    },
-    {
-      "id": "word-101",
-      "translations": {
-        "de": {
-          "text": "beschränken",
-          "example": "Wir müssen den Zugriff auf diese Daten beschränken."
-        },
-        "uk": {
-          "text": "обмежувати",
-          "example": "Нам потрібно обмежити доступ до цих даних."
-        },
-        "en": {
-          "text": "to restrict, to limit",
-          "example": "We must restrict access to this data."
-        }
-      }
-    },
-    {
-      "id": "word-102",
-      "translations": {
-        "de": {
-          "text": "Beschränkung",
-          "article": "die",
-          "plural": "Beschränkungen",
-          "example": "Diese Beschränkung gilt bis Ende des Monats."
-        },
-        "uk": {
-          "text": "обмеження",
-          "plural": "обмеження",
-          "example": "Це обмеження діє до кінця місяця."
-        },
-        "en": {
-          "text": "restriction, limitation",
-          "plural": "restrictions",
-          "example": "This restriction applies until the end of the month."
-        }
-      }
-    },
-    {
-      "id": "word-103",
-      "translations": {
-        "de": {
-          "text": "Haftungsbeschränkung",
-          "article": "die",
-          "plural": "Haftungsbeschränkungen",
-          "example": "Eine GmbH bietet den Gesellschaftern eine Haftungsbeschränkung."
-        },
-        "uk": {
-          "text": "обмеження відповідальності",
-          "plural": "обмеження відповідальності",
-          "example": "ТзОВ надає учасникам обмеження відповідальності."
-        },
-        "en": {
-          "text": "limitation of liability",
-          "plural": "limitations of liability",
-          "example": "A limited liability company offers shareholders a limitation of liability."
-        }
-      }
-    },
-    {
-      "id": "word-104",
-      "translations": {
-        "de": {
-          "text": "Haftungsschutz",
-          "article": "der",
-          "example": "Die Versicherung bietet umfassenden Haftungsschutz."
-        },
-        "uk": {
-          "text": "захист від відповідальності",
-          "example": "Страхування забезпечує комплексний захист від відповідальності."
-        },
-        "en": {
-          "text": "liability protection",
-          "example": "The insurance provides comprehensive liability protection."
-        }
-      }
-    },
-    {
-      "id": "word-105",
-      "translations": {
-        "de": {
-          "text": "Haftung",
-          "article": "die",
-          "plural": "Haftungen",
-          "example": "Wir übernehmen keine Haftung für Schäden."
-        },
-        "uk": {
-          "text": "відповідальність",
-          "plural": "відповідальності",
-          "example": "Ми не несемо відповідальності за збитки."
-        },
-        "en": {
-          "text": "liability",
-          "plural": "liabilities",
-          "example": "We assume no liability for damages."
-        }
-      }
-    },
-    {
-      "id": "word-106",
-      "translations": {
-        "de": {
-          "text": "Verbindlichkeit",
-          "article": "die",
-          "plural": "Verbindlichkeiten",
-          "example": "Die Firma hat alle Verbindlichkeiten bezahlt."
-        },
-        "uk": {
-          "text": "зобов’язання, обов’язковість",
-          "plural": "зобов’язання",
-          "example": "Компанія сплатила всі зобов’язання."
-        },
-        "en": {
-          "text": "liability, obligation",
-          "plural": "liabilities",
-          "example": "The company paid all liabilities."
-        }
-      }
-    },
-    {
-      "id": "word-107",
-      "translations": {
-        "de": {
-          "text": "Persönlichkeitsverletzung",
-          "article": "die",
-          "plural": "Persönlichkeitsverletzungen",
-          "example": "Die heimliche Aufnahme kann eine schwere Persönlichkeitsverletzung sein."
-        },
-        "uk": {
-          "text": "порушення особистих прав",
-          "plural": "порушення особистих прав",
-          "example": "Таємний запис може бути серйозним порушенням особистих прав."
-        },
-        "en": {
-          "text": "violation of personal rights",
-          "plural": "violations of personal rights",
-          "example": "Secretly recording someone can be a serious violation of personal rights."
-        }
-      }
-    },
-    {
-      "id": "word-108",
-      "translations": {
-        "de": {
-          "text": "Pflichtverletzung",
-          "article": "die",
-          "plural": "Pflichtverletzungen",
-          "example": "Eine grobe Pflichtverletzung kann zur Kündigung führen."
-        },
-        "uk": {
-          "text": "порушення обов’язку",
-          "plural": "порушення обов’язків",
-          "example": "Грубе порушення обов’язку може призвести до звільнення."
-        },
-        "en": {
-          "text": "breach of duty",
-          "plural": "breaches of duty",
-          "example": "A gross breach of duty can lead to termination."
-        }
-      }
-    },
-    {
-      "id": "word-109",
-      "translations": {
-        "de": {
-          "text": "Körperverletzung",
-          "article": "die",
-          "plural": "die Körperverletzungen",
-          "example": "Körperverletzung wird nach dem Strafgesetzbuch bestraft."
-        },
-        "uk": {
-          "text": "тілесне ушкодження",
-          "plural": "тілесні ушкодження",
-          "example": "Тілесне ушкодження карається за кримінальним кодексом."
-        },
-        "en": {
-          "text": "bodily injury, assault",
-          "plural": "bodily injuries",
-          "example": "Bodily injury is punished under the criminal code."
-        }
-      }
-    },
-    {
-      "id": "word-110",
-      "translations": {
-        "de": {
-          "text": "Körperschaft",
-          "article": "die",
-          "plural": "Körperschaften",
-          "example": "Eine Universität ist eine Körperschaft des öffentlichen Rechts."
-        },
-        "uk": {
-          "text": "корпорація / юридична особа",
-          "plural": "корпорації",
-          "example": "Університет є юридичною особою публічного права."
-        },
-        "en": {
-          "text": "corporation / corporate body",
-          "plural": "corporations",
-          "example": "A university is a public-law corporation."
-        }
-      }
-    },
-    {
-      "id": "word-111",
+      "id": "word-37",
       "translations": {
         "de": {
           "text": "Schadenersatz",
@@ -2210,223 +767,349 @@
       }
     },
     {
-      "id": "word-112",
+      "id": "word-38",
       "translations": {
         "de": {
-          "text": "Betroffener",
+          "text": "Einhaltung",
+          "article": "die",
+          "example": "Die Einhaltung aller Fristen ist für das Projekt entscheidend.",
+          "notes": "Merged duplicates: compliance, adherence (дотримання)"
+        },
+        "uk": {
+          "text": "дотримання, виконання",
+          "example": "Дотримання всіх термінів є вирішальним для проєкту."
+        },
+        "en": {
+          "text": "compliance, adherence",
+          "example": "Compliance with all deadlines is crucial for the project."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Regelkonformität",
+          "article": "die",
+          "example": "Die Einhaltung der Datenschutz-Regelkonformität ist Pflicht.",
+          "notes": "Also 'Compliance' (die); variants list 'дотримання правил'."
+        },
+        "uk": {
+          "text": "відповідність / дотримання правил",
+          "example": "Дотримання правил захисту даних є обов’язковим."
+        },
+        "en": {
+          "text": "compliance",
+          "example": "Compliance with data protection rules is mandatory."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Geheimhaltung",
+          "article": "die",
+          "example": "Alle Mitarbeitenden sind zur Geheimhaltung verpflichtet."
+        },
+        "uk": {
+          "text": "конфіденційність, нерозголошення",
+          "example": "Усі працівники зобов’язані дотримуватися конфіденційності."
+        },
+        "en": {
+          "text": "confidentiality, secrecy",
+          "example": "All employees are bound to confidentiality."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Konformität",
+          "article": "die",
+          "example": "Wir prüfen die Konformität des Produkts mit den EU-Normen.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "відповідність",
+          "example": "Ми перевіряємо відповідність продукту нормам ЄС."
+        },
+        "en": {
+          "text": "conformity, compliance",
+          "example": "We check the product's conformity with EU standards."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Einverständnis",
+          "article": "das",
+          "example": "Ohne Ihr Einverständnis ändern wir nichts."
+        },
+        "uk": {
+          "text": "згода",
+          "example": "Без вашої згоди ми нічого не змінюємо."
+        },
+        "en": {
+          "text": "consent, agreement",
+          "example": "Without your consent, we will not change anything."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Einwilligung",
+          "article": "die",
+          "plural": "Einwilligungen",
+          "example": "Ohne Ihre Einwilligung geben wir keine Daten weiter."
+        },
+        "uk": {
+          "text": "згода",
+          "plural": "згоди",
+          "example": "Без вашої згоди ми не передаємо жодних даних."
+        },
+        "en": {
+          "text": "consent",
+          "plural": "consents",
+          "example": "Without your consent we do not pass on any data."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Verfassungsklage",
+          "article": "die",
+          "plural": "die Verfassungsklagen",
+          "example": "Die Opposition hat eine Verfassungsklage eingereicht."
+        },
+        "uk": {
+          "text": "конституційна скарга",
+          "plural": "конституційні скарги",
+          "example": "Опозиція подала конституційну скаргу."
+        },
+        "en": {
+          "text": "constitutional complaint",
+          "plural": "constitutional complaints",
+          "example": "The opposition filed a constitutional complaint."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Rechtsstaat",
           "article": "der",
-          "plural": "Betroffene",
-          "example": "Jeder Betroffene hat das Recht auf Information.",
-          "notes": "Nominalized adjective (GDPR: data subject). Feminine: die Betroffene."
+          "plural": "die Rechtsstaaten",
+          "example": "In einem Rechtsstaat sind auch die Behörden an das Gesetz gebunden."
         },
         "uk": {
-          "text": "суб’єкт даних; постраждала особа",
-          "plural": "суб’єкти даних",
-          "example": "Кожен суб’єкт даних має право на інформацію."
+          "text": "правова держава",
+          "plural": "правові держави",
+          "example": "У правовій державі навіть органи влади зобов'язані дотримуватися закону."
         },
         "en": {
-          "text": "data subject; affected person",
-          "plural": "data subjects",
-          "example": "Every data subject has the right to information."
+          "text": "constitutional state, rule-of-law state",
+          "plural": "constitutional states",
+          "example": "In a constitutional state, the authorities are also bound by the law."
         }
       }
     },
     {
-      "id": "word-113",
+      "id": "word-46",
       "translations": {
         "de": {
-          "text": "betroffene Person",
-          "example": "Jede betroffene Person hat das Recht auf Auskunft über ihre Daten.",
-          "notes": "Legal/GDPR term; feminine noun phrase (die betroffene Person)."
+          "text": "Vertrag",
+          "article": "der",
+          "plural": "Verträge",
+          "example": "Bitte lesen Sie den Vertrag vor der Unterschrift genau durch.",
+          "notes": "Masculine noun. | EN: contract | Can also be used as a verb meaning 'to contract' (укладати контракт)."
         },
         "uk": {
-          "text": "зацікавлена особа, постраждала особа",
-          "example": "Кожна відповідна особа має право на отримання інформації про свої дані."
+          "text": "договір, угода",
+          "plural": "договори, угоди",
+          "example": "Будь ласка, уважно прочитайте договір перед підписанням."
         },
         "en": {
-          "text": "data subject, affected person",
-          "example": "Every affected person has the right to information about their data."
+          "text": "contract, agreement",
+          "plural": "contracts, agreements",
+          "example": "Please read the contract carefully before signing."
         }
       }
     },
     {
-      "id": "word-114",
+      "id": "word-47",
       "translations": {
         "de": {
-          "text": "Offenlegung",
+          "text": "Vertragsdauer",
           "article": "die",
-          "plural": "Offenlegungen",
-          "example": "Das Gesetz verlangt die Offenlegung der Jahresabschlüsse."
+          "plural": "die Vertragsdauern",
+          "example": "Die Vertragsdauer beträgt mindestens zwölf Monate."
         },
         "uk": {
-          "text": "розкриття / оприлюднення",
-          "plural": "розкриття",
-          "example": "Закон вимагає оприлюднення річної фінансової звітності."
+          "text": "термін дії договору",
+          "example": "Термін дії договору становить щонайменше дванадцять місяців."
         },
         "en": {
-          "text": "disclosure",
-          "plural": "disclosures",
-          "example": "The law requires the disclosure of annual financial statements."
+          "text": "contract duration",
+          "plural": "contract durations",
+          "example": "The contract duration is at least twelve months."
         }
       }
     },
     {
-      "id": "word-115",
+      "id": "word-48",
       "translations": {
         "de": {
-          "text": "Auslegung",
+          "text": "Vertragsverlängerung",
           "article": "die",
-          "plural": "die Auslegungen",
-          "example": "Die Auslegung des Gesetzes obliegt den Gerichten."
+          "plural": "Vertragsverlängerungen",
+          "example": "Beide Seiten wünschen eine Vertragsverlängerung um ein Jahr."
         },
         "uk": {
-          "text": "тлумачення, інтерпретація",
-          "plural": "тлумачення",
-          "example": "Тлумачення закону належить судам."
+          "text": "пролонгація, продовження договору",
+          "plural": "продовження договорів",
+          "example": "Обидві сторони бажають продовження договору на один рік."
         },
         "en": {
-          "text": "interpretation",
-          "plural": "interpretations",
-          "example": "The interpretation of the law is up to the courts."
+          "text": "contract extension, renewal",
+          "plural": "contract extensions",
+          "example": "Both sides want a one-year contract extension."
         }
       }
     },
     {
-      "id": "word-116",
+      "id": "word-49",
       "translations": {
         "de": {
-          "text": "Besitzübertragung",
+          "text": "Werkvertrag",
+          "article": "der",
+          "plural": "Werkverträge",
+          "example": "Beim Werkvertrag schuldet der Unternehmer ein konkretes Ergebnis."
+        },
+        "uk": {
+          "text": "договір підряду",
+          "plural": "договори підряду",
+          "example": "За договором підряду виконавець зобов'язаний надати конкретний результат."
+        },
+        "en": {
+          "text": "contract for work and services",
+          "plural": "contracts for work",
+          "example": "Under a contract for work, the contractor owes a specific result."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Vertragsrecht",
+          "article": "das",
+          "example": "Sie ist Spezialistin für deutsches Vertragsrecht."
+        },
+        "uk": {
+          "text": "договірне право",
+          "example": "Вона є фахівчинею з німецького договірного права."
+        },
+        "en": {
+          "text": "contract law",
+          "example": "She is a specialist in German contract law."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Vertragsverhandlung",
           "article": "die",
-          "plural": "Besitzübertragungen",
-          "example": "Die Besitzübertragung erfolgt bei der Übergabe des Schlüssels."
+          "plural": "Vertragsverhandlungen",
+          "example": "Die Vertragsverhandlung verlief sehr konstruktiv."
         },
         "uk": {
-          "text": "передача володіння",
-          "plural": "передачі володіння",
-          "example": "Передача володіння відбувається під час вручення ключа."
+          "text": "переговори щодо договору",
+          "plural": "переговори щодо договору",
+          "example": "Переговори щодо договору пройшли дуже конструктивно."
         },
         "en": {
-          "text": "transfer of possession",
-          "plural": "transfers of possession",
-          "example": "The transfer of possession takes place when handing over the key."
+          "text": "contract negotiation",
+          "plural": "contract negotiations",
+          "example": "The contract negotiation proceeded very constructively."
         }
       }
     },
     {
-      "id": "word-117",
+      "id": "word-52",
       "translations": {
         "de": {
-          "text": "übertragen",
-          "example": "Wir übertragen die Rechte auf den Käufer.",
-          "notes": "Inseparable here (überträgt, übertrug, übertragen) when meaning 'to transfer'."
-        },
-        "uk": {
-          "text": "передавати",
-          "example": "Ми передаємо права покупцеві."
-        },
-        "en": {
-          "text": "to transfer",
-          "example": "We transfer the rights to the buyer."
-        }
-      }
-    },
-    {
-      "id": "word-118",
-      "translations": {
-        "de": {
-          "text": "übertreten",
-          "example": "Wer das Gesetz übertritt, muss mit Strafe rechnen.",
-          "notes": "Normalized from 3rd person singular 'übertritt' to infinitive 'übertreten'."
-        },
-        "uk": {
-          "text": "порушувати, переходити",
-          "example": "Хто порушує закон, повинен очікувати покарання."
-        },
-        "en": {
-          "text": "to violate, to cross",
-          "example": "Whoever violates the law must expect punishment."
-        }
-      }
-    },
-    {
-      "id": "word-119",
-      "translations": {
-        "de": {
-          "text": "zurücktreten",
-          "example": "Der Käufer kann innerhalb von 14 Tagen vom Vertrag zurücktreten.",
-          "notes": "Separable verb; takes 'von' + Dat. for contracts or positions."
-        },
-        "uk": {
-          "text": "відступати, відмовлятися",
-          "example": "Покупець може відмовитися від договору протягом 14 днів."
-        },
-        "en": {
-          "text": "to withdraw, to step down",
-          "example": "The buyer can withdraw from the contract within 14 days."
-        }
-      }
-    },
-    {
-      "id": "word-120",
-      "translations": {
-        "de": {
-          "text": "verbieten",
-          "example": "Das Gesetz verbietet das Rauchen in öffentlichen Gebäuden."
-        },
-        "uk": {
-          "text": "забороняти",
-          "example": "Закон забороняє куріння в громадських будівлях."
-        },
-        "en": {
-          "text": "to prohibit, to forbid",
-          "example": "The law prohibits smoking in public buildings."
-        }
-      }
-    },
-    {
-      "id": "word-121",
-      "translations": {
-        "de": {
-          "text": "Besitzverbindung",
+          "text": "Vertragsprüfung",
           "article": "die",
-          "plural": "die Besitzverbindungen",
-          "example": "Im Vertrag wird die rechtliche Besitzverbindung geklärt."
+          "plural": "Vertragsprüfungen",
+          "example": "Vor der Unterschrift empfehlen wir eine genaue Vertragsprüfung."
         },
         "uk": {
-          "text": "зв'язок із володінням",
-          "plural": "зв'язки з володінням",
-          "example": "У договорі з'ясовується правовий зв'язок із володінням."
+          "text": "перевірка договору",
+          "plural": "перевірки договорів",
+          "example": "Перед підписанням ми рекомендуємо ретельну перевірку договору."
         },
         "en": {
-          "text": "ownership connection",
-          "plural": "ownership connections",
-          "example": "The legal ownership connection is clarified in the contract."
+          "text": "contract review",
+          "plural": "contract reviews",
+          "example": "Before signing, we recommend a thorough contract review."
         }
       }
     },
     {
-      "id": "word-122",
+      "id": "word-53",
       "translations": {
         "de": {
-          "text": "Preisbindung",
+          "text": "Vertragspartei",
           "article": "die",
-          "plural": "Preisbindungen",
-          "example": "In Deutschland gibt es eine gesetzliche Preisbindung für Bücher."
+          "plural": "die Vertragsparteien",
+          "example": "Beide Vertragsparteien haben das Dokument unterschrieben."
         },
         "uk": {
-          "text": "цінова прив’язка, фіксована ціна",
-          "plural": "цінові прив’язки",
-          "example": "У Німеччині діє законодавче регулювання фіксованої ціни на книги."
+          "text": "сторона договору",
+          "plural": "сторони договору",
+          "example": "Обидві сторони договору підписали документ."
         },
         "en": {
-          "text": "price fixing, resale price maintenance",
-          "plural": "price maintenance rules",
-          "example": "In Germany, there is statutory price maintenance for books."
+          "text": "contracting party",
+          "plural": "contracting parties",
+          "example": "Both contracting parties signed the document."
         }
       }
     },
     {
-      "id": "word-123",
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Vertragspartner",
+          "article": "der",
+          "plural": "Vertragspartner",
+          "example": "Beide Vertragspartner haben das Dokument unterschrieben."
+        },
+        "uk": {
+          "text": "сторона договору",
+          "plural": "сторони договору",
+          "example": "Обидві сторони договору підписали документ."
+        },
+        "en": {
+          "text": "contracting party",
+          "plural": "contracting parties",
+          "example": "Both contracting parties signed the document."
+        }
+      }
+    },
+    {
+      "id": "word-55",
       "translations": {
         "de": {
           "text": "Vertragsbindung",
@@ -2448,7 +1131,7 @@
       }
     },
     {
-      "id": "word-124",
+      "id": "word-56",
       "translations": {
         "de": {
           "text": "Vertragsstrafe",
@@ -2469,28 +1152,51 @@
       }
     },
     {
-      "id": "word-125",
+      "id": "word-57",
       "translations": {
         "de": {
-          "text": "Todesstrafe",
-          "article": "die",
-          "plural": "die Todesstrafen",
-          "example": "In Deutschland ist die Todesstrafe abgeschafft."
+          "text": "Verantwortlicher",
+          "article": "der",
+          "plural": "Verantwortliche",
+          "example": "Der Verantwortliche haftet für die Sicherheit der Daten.",
+          "notes": "Nominalized adjective (GDPR: controller). Feminine: die Verantwortliche."
         },
         "uk": {
-          "text": "смертна кара",
-          "plural": "смертні кари",
-          "example": "У Німеччині смертну кару скасовано."
+          "text": "відповідальна особа; контролер",
+          "plural": "відповідальні особи",
+          "example": "Відповідальна особа несе відповідальність за безпеку даних."
         },
         "en": {
-          "text": "death penalty",
-          "plural": "death penalties",
-          "example": "The death penalty is abolished in Germany."
+          "text": "controller; person responsible",
+          "plural": "controllers",
+          "example": "The controller is liable for data security."
         }
       }
     },
     {
-      "id": "word-126",
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Urheberrecht",
+          "article": "das",
+          "plural": "Urheberrechte",
+          "example": "Fotos aus dem Internet unterliegen oft dem Urheberrecht.",
+          "notes": "Compound noun: Urheber + Recht."
+        },
+        "uk": {
+          "text": "авторське право",
+          "plural": "авторські права",
+          "example": "Фотографії з інтернету часто захищені авторським правом."
+        },
+        "en": {
+          "text": "copyright",
+          "plural": "copyrights",
+          "example": "Photos from the internet are often subject to copyright."
+        }
+      }
+    },
+    {
+      "id": "word-59",
       "translations": {
         "de": {
           "text": "Prügelstrafe",
@@ -2511,7 +1217,177 @@
       }
     },
     {
-      "id": "word-127",
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Körperschaft",
+          "article": "die",
+          "plural": "Körperschaften",
+          "example": "Eine Universität ist eine Körperschaft des öffentlichen Rechts."
+        },
+        "uk": {
+          "text": "корпорація / юридична особа",
+          "plural": "корпорації",
+          "example": "Університет є юридичною особою публічного права."
+        },
+        "en": {
+          "text": "corporation / corporate body",
+          "plural": "corporations",
+          "example": "A university is a public-law corporation."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Fälschung",
+          "article": "die",
+          "example": "Vorsicht vor billigen Fälschungen im Internet.",
+          "plural": "Fälschungen"
+        },
+        "uk": {
+          "text": "контрафакт",
+          "example": "Остерігайтеся дешевого контрафакту в інтернеті."
+        },
+        "en": {
+          "text": "counterfeit",
+          "example": "Beware of cheap counterfeits online.",
+          "plural": "counterfeits"
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Gericht",
+          "article": "das",
+          "plural": "Gerichte",
+          "example": "Das Gericht hat heute das Urteil verkündet.",
+          "notes": "Homonym: means both 'court' (law) and 'dish/meal' (food). | Merged duplicates: court (суд) | EN: court"
+        },
+        "uk": {
+          "text": "суд, страва",
+          "plural": "суди, страви",
+          "example": "Сьогодні суд оголосив вирок."
+        },
+        "en": {
+          "text": "court, dish",
+          "plural": "courts, dishes",
+          "example": "The court announced the verdict today."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Gerichtsverfahren",
+          "article": "das",
+          "plural": "die Gerichtsverfahren",
+          "example": "Das Gerichtsverfahren dauerte mehrere Monate.",
+          "notes": "EN: trial"
+        },
+        "uk": {
+          "text": "судовий процес, судове провадження",
+          "plural": "судові процеси",
+          "example": "Судовий процес тривав кілька місяців."
+        },
+        "en": {
+          "text": "court proceedings",
+          "plural": "court proceedings",
+          "example": "The court proceedings lasted several months."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Gerichtsurteil",
+          "article": "das",
+          "plural": "Gerichtsurteile",
+          "example": "Das Gerichtsurteil wurde heute verkündet."
+        },
+        "uk": {
+          "text": "судове рішення",
+          "plural": "судові рішення",
+          "example": "Судове рішення оголосили сьогодні."
+        },
+        "en": {
+          "text": "court ruling, verdict",
+          "plural": "court rulings",
+          "example": "The court ruling was announced today."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Gerichtsgebäude",
+          "article": "das",
+          "example": "Die Verhandlung findet im neuen Gerichtsgebäude statt.",
+          "plural": "Gerichtsgebäude"
+        },
+        "uk": {
+          "text": "суд",
+          "example": "Слухання відбудеться в новій будівлі суду.",
+          "plural": "суди"
+        },
+        "en": {
+          "text": "courthouse",
+          "example": "The hearing takes place in the new courthouse.",
+          "plural": "courthouses"
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Verbrechen",
+          "article": "das",
+          "plural": "Verbrechen",
+          "example": "Die Polizei untersucht das schwere Verbrechen.",
+          "notes": "Also: Verbrechen, Straftat"
+        },
+        "uk": {
+          "text": "злочин",
+          "plural": "злочини",
+          "example": "Поліція розслідує цей тяжкий злочин."
+        },
+        "en": {
+          "text": "crime",
+          "plural": "crimes",
+          "example": "The police are investigating the serious crime."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Verbrecher",
+          "article": "der",
+          "plural": "Verbrecher",
+          "example": "Die Polizei hat den Verbrecher gefasst."
+        },
+        "uk": {
+          "text": "злочинець",
+          "plural": "злочинці",
+          "example": "Поліція затримала злочинця."
+        },
+        "en": {
+          "text": "criminal",
+          "plural": "criminals",
+          "example": "The police caught the criminal."
+        }
+      }
+    },
+    {
+      "id": "word-68",
       "translations": {
         "de": {
           "text": "Straftat",
@@ -2532,282 +1408,958 @@
       }
     },
     {
-      "id": "word-128",
+      "id": "word-69",
       "translations": {
         "de": {
-          "text": "Straftäter",
+          "text": "Strafverfahren",
+          "article": "das",
+          "plural": "die Strafverfahren",
+          "example": "Gegen den Verdächtigen wurde ein Strafverfahren eingeleitet."
+        },
+        "uk": {
+          "text": "кримінальне провадження",
+          "plural": "кримінальні провадження",
+          "example": "Проти підозрюваного було відкрито кримінальне провадження."
+        },
+        "en": {
+          "text": "criminal proceedings",
+          "plural": "criminal proceedings",
+          "example": "Criminal proceedings were initiated against the suspect."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Datenschutzbeauftragter",
           "article": "der",
-          "plural": "die Straftäter",
-          "example": "Der Straftäter wurde vom Gericht verurteilt."
+          "plural": "Datenschutzbeauftragte",
+          "example": "Unser Datenschutzbeauftragter berät die Geschäftsführung.",
+          "notes": "Nominalized adjective. Feminine: die Datenschutzbeauftragte."
         },
         "uk": {
-          "text": "злочинець, правопорушник",
-          "plural": "злочинці",
-          "example": "Злочинця засудив суд."
+          "text": "уповноважений із захисту даних",
+          "plural": "уповноважені із захисту даних",
+          "example": "Наш уповноважений із захисту даних консультує керівництво."
         },
         "en": {
-          "text": "offender, criminal",
-          "plural": "offenders",
-          "example": "The offender was sentenced by the court."
+          "text": "data protection officer",
+          "plural": "data protection officers",
+          "example": "Our data protection officer advises management."
         }
       }
     },
     {
-      "id": "word-129",
+      "id": "word-71",
       "translations": {
         "de": {
-          "text": "strafrechtlich",
-          "example": "Dieser Verstoß wird strafrechtlich verfolgt."
+          "text": "Betroffener",
+          "article": "der",
+          "plural": "Betroffene",
+          "example": "Jeder Betroffene hat das Recht auf Information.",
+          "notes": "Nominalized adjective (GDPR: data subject). Feminine: die Betroffene."
         },
         "uk": {
-          "text": "кримінально-правовий",
-          "example": "Це порушення переслідується в кримінально-правовому порядку."
+          "text": "суб’єкт даних; постраждала особа",
+          "plural": "суб’єкти даних",
+          "example": "Кожен суб’єкт даних має право на інформацію."
         },
         "en": {
-          "text": "criminal-law, under criminal law",
-          "example": "This offense is prosecuted under criminal law."
+          "text": "data subject; affected person",
+          "plural": "data subjects",
+          "example": "Every data subject has the right to information."
         }
       }
     },
     {
-      "id": "word-130",
+      "id": "word-72",
       "translations": {
         "de": {
-          "text": "bürgerlich-rechtlich",
-          "example": "Es gelten die bürgerlich-rechtlichen Vorschriften."
-        },
-        "uk": {
-          "text": "цивільно-правовий",
-          "example": "Діють цивільно-правові норми."
-        },
-        "en": {
-          "text": "under civil law",
-          "example": "Civil law regulations apply."
-        }
-      }
-    },
-    {
-      "id": "word-131",
-      "translations": {
-        "de": {
-          "text": "zivilrechtlich",
-          "example": "Der Streit wird zivilrechtlich geklärt."
-        },
-        "uk": {
-          "text": "цивільно-правовий",
-          "example": "Суперечка вирішується в цивільно-правовому порядку."
-        },
-        "en": {
-          "text": "civil-law, under civil law",
-          "example": "The dispute is settled under civil law."
-        }
-      }
-    },
-    {
-      "id": "word-132",
-      "translations": {
-        "de": {
-          "text": "zivilrechtliche Ansprüche",
-          "example": "Der Geschädigte macht zivilrechtliche Ansprüche geltend."
-        },
-        "uk": {
-          "text": "цивільно-правові вимоги",
-          "example": "Потерпілий висуває цивільно-правові вимоги."
-        },
-        "en": {
-          "text": "civil law claims",
-          "example": "The injured party asserts civil law claims."
-        }
-      }
-    },
-    {
-      "id": "word-133",
-      "translations": {
-        "de": {
-          "text": "rechtliche Aspekte",
-          "example": "Vor dem Vertragsabschluss prüfen wir alle rechtlichen Aspekte."
-        },
-        "uk": {
-          "text": "юридичні аспекти",
-          "example": "Перед укладенням договору ми перевіряємо всі юридичні аспекти."
-        },
-        "en": {
-          "text": "legal aspects",
-          "example": "Before concluding the contract, we review all legal aspects."
-        }
-      }
-    },
-    {
-      "id": "word-134",
-      "translations": {
-        "de": {
-          "text": "rechtlich",
-          "example": "Wir müssen die rechtlichen Folgen genau prüfen."
-        },
-        "uk": {
-          "text": "юридичний, правовий",
-          "example": "Ми маємо ретельно перевірити правові наслідки."
-        },
-        "en": {
-          "text": "legal",
-          "example": "We must carefully examine the legal consequences."
-        }
-      }
-    },
-    {
-      "id": "word-135",
-      "translations": {
-        "de": {
-          "text": "Rechtlichkeit",
+          "text": "Todesstrafe",
           "article": "die",
-          "example": "Der Ausschuss prüft die Rechtlichkeit des gesamten Verfahrens."
+          "plural": "die Todesstrafen",
+          "example": "In Deutschland ist die Todesstrafe abgeschafft."
         },
         "uk": {
-          "text": "правомірність, законність",
-          "example": "Комітет перевіряє правомірність усієї процедури."
+          "text": "смертна кара",
+          "plural": "смертні кари",
+          "example": "У Німеччині смертну кару скасовано."
         },
         "en": {
-          "text": "legality, lawfulness",
-          "example": "The committee is reviewing the legality of the entire procedure."
+          "text": "death penalty",
+          "plural": "death penalties",
+          "example": "The death penalty is abolished in Germany."
         }
       }
     },
     {
-      "id": "word-136",
+      "id": "word-73",
       "translations": {
         "de": {
-          "text": "Rechtsstaatlichkeit",
+          "text": "Zustimmungserklärung",
           "article": "die",
-          "example": "Rechtsstaatlichkeit garantiert faire Verfahren für alle.",
+          "plural": "Zustimmungserklärungen",
+          "example": "Bitte senden Sie uns die unterschriebene Zustimmungserklärung zurück."
+        },
+        "uk": {
+          "text": "декларація згоди",
+          "plural": "декларації згоди",
+          "example": "Будь ласка, надішліть нам назад підписану декларацію згоди."
+        },
+        "en": {
+          "text": "declaration of consent",
+          "plural": "declarations of consent",
+          "example": "Please send back the signed declaration of consent."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Verleumdung",
+          "article": "die",
+          "plural": "Verleumdungen",
+          "example": "Verleumdung ist eine strafbare Handlung.",
+          "notes": "EN: smearing | Also 'das Beschmieren' (smearing physically)."
+        },
+        "uk": {
+          "text": "наклеп, обмовляння",
+          "plural": "наклепи",
+          "example": "Наклеп є караним діянням."
+        },
+        "en": {
+          "text": "defamation, slander",
+          "plural": "defamations",
+          "example": "Defamation is a punishable offense."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Angeklagte",
+          "article": "der",
+          "plural": "die Angeklagten",
+          "example": "Der Angeklagte bestreitet alle Vorwürfe vor Gericht.",
+          "notes": "Nominalized adjective; feminine: die Angeklagte."
+        },
+        "uk": {
+          "text": "обвинувачений",
+          "plural": "обвинувачені",
+          "example": "Обвинувачений заперечує всі звинувачення в суді."
+        },
+        "en": {
+          "text": "defendant, accused",
+          "plural": "defendants",
+          "example": "The defendant denies all charges in court."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Offenlegung",
+          "article": "die",
+          "plural": "Offenlegungen",
+          "example": "Das Gesetz verlangt die Offenlegung der Jahresabschlüsse."
+        },
+        "uk": {
+          "text": "розкриття / оприлюднення",
+          "plural": "розкриття",
+          "example": "Закон вимагає оприлюднення річної фінансової звітності."
+        },
+        "en": {
+          "text": "disclosure",
+          "plural": "disclosures",
+          "example": "The law requires the disclosure of annual financial statements."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Auflösung",
+          "article": "die",
+          "plural": "Auflösungen",
+          "example": "Beide Parteien einigten sich auf die Auflösung des Vertrags.",
+          "notes": "Means 'dissolution/termination', 'resolution (of a screen)', or 'solution (of a riddle)'."
+        },
+        "uk": {
+          "text": "розірвання, розпуск, ліквідація",
+          "plural": "розірвання",
+          "example": "Обидві сторони домовилися про розірвання договору."
+        },
+        "en": {
+          "text": "dissolution, termination, resolution",
+          "plural": "dissolutions, terminations, resolutions",
+          "example": "Both parties agreed on the termination of the contract."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Schenker",
+          "article": "der",
+          "plural": "Schenker",
+          "example": "Der Schenker verlangt keine Gegenleistung."
+        },
+        "uk": {
+          "text": "дарувальник",
+          "plural": "дарувальники",
+          "example": "Дарувальник не вимагає зустрічного виконання."
+        },
+        "en": {
+          "text": "donor, giver",
+          "plural": "donors",
+          "example": "The donor demands no consideration in return."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Vertragsentwurf",
+          "article": "der",
+          "plural": "die Vertragsentwürfe",
+          "example": "Wir prüfen gerade den neuen Vertragsentwurf."
+        },
+        "uk": {
+          "text": "проєкт договору",
+          "plural": "проєкти договорів",
+          "example": "Ми зараз перевіряємо новий проєкт договору."
+        },
+        "en": {
+          "text": "draft contract",
+          "plural": "draft contracts",
+          "example": "We are currently reviewing the new draft contract."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Mahnverfahren",
+          "article": "das",
+          "plural": "die Mahnverfahren",
+          "example": "Bei unbezahlten Rechnungen kann man ein Mahnverfahren einleiten."
+        },
+        "uk": {
+          "text": "судова процедура стягнення боргу",
+          "plural": "судові процедури стягнення боргу",
+          "example": "У разі несплачених рахунків можна розпочати процедуру стягнення боргу."
+        },
+        "en": {
+          "text": "dunning procedure, order-for-payment procedure",
+          "plural": "dunning procedures",
+          "example": "For unpaid invoices, one can initiate a dunning procedure."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Pflicht",
+          "example": "Es ist unsere Pflicht, die Daten zu schützen.",
+          "article": "die",
+          "plural": "Pflichten",
+          "notes": "From input 'duty (duties)'."
+        },
+        "uk": {
+          "text": "обов'язок",
+          "example": "Виконання цього завдання — мій прямий обов'язок.",
+          "plural": "обов'язки"
+        },
+        "en": {
+          "text": "duty",
+          "example": "It is our duty to help new team members.",
+          "plural": "duties"
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Beistandspflicht",
+          "article": "die",
+          "plural": "die Beistandspflichten",
+          "example": "Zwischen Ehepartnern besteht eine rechtliche Beistandspflicht."
+        },
+        "uk": {
+          "text": "обов'язок надання допомоги",
+          "plural": "обов'язки надання допомоги",
+          "example": "Між подружжям існує правовий обов'язок підтримки."
+        },
+        "en": {
+          "text": "duty of assistance",
+          "plural": "duties of assistance",
+          "example": "There is a legal duty of assistance between spouses."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Fürsorgepflicht",
+          "article": "die",
+          "plural": "die Fürsorgepflichten",
+          "example": "Der Arbeitgeber hat eine gesetzliche Fürsorgepflicht."
+        },
+        "uk": {
+          "text": "обов'язок піклування",
+          "plural": "обов'язки піклування",
+          "example": "Роботодавець має законний обов'язок піклування."
+        },
+        "en": {
+          "text": "duty of care",
+          "plural": "duties of care",
+          "example": "The employer has a legal duty of care."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Schweigepflicht",
+          "article": "die",
+          "plural": "Schweigepflichten",
+          "example": "Ärzte und Anwälte unterliegen einer strengen Schweigepflicht."
+        },
+        "uk": {
+          "text": "обов’язок збереження таємниці",
+          "plural": "обов’язки конфіденційності",
+          "example": "Лікарі та адвокати зобов’язані суворо зберігати професійну таємницю."
+        },
+        "en": {
+          "text": "duty of confidentiality",
+          "plural": "duties of confidentiality",
+          "example": "Doctors and lawyers are subject to strict confidentiality."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Teilnahmeberechtigung",
+          "article": "die",
+          "plural": "Teilnahmeberechtigungen",
+          "example": "Ohne gültige Teilnahmeberechtigung ist der Zutritt nicht möglich.",
+          "notes": "Compound noun: Teilnahme + Berechtigung."
+        },
+        "uk": {
+          "text": "право на участь",
+          "plural": "права на участь",
+          "example": "Без дійсного права на участь доступ неможливий."
+        },
+        "en": {
+          "text": "eligibility to participate",
+          "plural": "eligibilities to participate",
+          "example": "Without valid eligibility to participate, access is not possible."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Beweismaterial",
+          "article": "das",
+          "plural": "die Beweismaterialien",
+          "example": "Die Ermittler haben viel Beweismaterial gesichert."
+        },
+        "uk": {
+          "text": "доказові матеріали, докази",
+          "plural": "доказові матеріали",
+          "example": "Слідчі зібрали багато доказових матеріалів."
+        },
+        "en": {
+          "text": "evidence, evidential material",
+          "plural": "evidence",
+          "example": "Investigators secured a lot of evidence."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Bundesverfassungsgericht",
+          "article": "das",
+          "plural": "die Bundesverfassungsgerichte",
+          "example": "Das Bundesverfassungsgericht prüft, ob Gesetze verfassungsmäßig sind."
+        },
+        "uk": {
+          "text": "Федеральний конституційний суд",
+          "plural": "Федеральні конституційні суди",
+          "example": "Федеральний конституційний суд перевіряє, чи відповідають закони конституції."
+        },
+        "en": {
+          "text": "Federal Constitutional Court",
+          "plural": "Federal Constitutional Courts",
+          "example": "The Federal Constitutional Court checks whether laws are constitutional."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Richterin",
+          "article": "die",
+          "plural": "die Richterinnen",
+          "example": "Die Richterin verkündete das Urteil im Gerichtssaal."
+        },
+        "uk": {
+          "text": "суддя (жінка)",
+          "plural": "судді (жінки)",
+          "example": "Суддя оголосила вирок у залі суду."
+        },
+        "en": {
+          "text": "female judge",
+          "plural": "female judges",
+          "example": "The female judge announced the verdict in the courtroom."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Anwältin",
+          "article": "die",
+          "plural": "die Anwältinnen",
+          "example": "Die Anwältin berät ihre Klienten vor Gericht."
+        },
+        "uk": {
+          "text": "адвокатка, юристка",
+          "plural": "адвокатки",
+          "example": "Адвокатка консультує своїх клієнтів у суді."
+        },
+        "en": {
+          "text": "female lawyer, attorney",
+          "plural": "female lawyers",
+          "example": "The lawyer advises her clients in court."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Gerichtsschöffin",
+          "article": "die",
+          "plural": "die Gerichtsschöffinnen",
+          "example": "Die Gerichtsschöffin nimmt ehrenamtlich an der Verhandlung teil."
+        },
+        "uk": {
+          "text": "судова засідателька",
+          "plural": "судові засідательки",
+          "example": "Судова засідателька бере участь у засіданні на громадських засадах."
+        },
+        "en": {
+          "text": "female lay judge",
+          "plural": "female lay judges",
+          "example": "The female lay judge participates in the hearing on a voluntary basis."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Staatsanwältin",
+          "article": "die",
+          "plural": "die Staatsanwältinnen",
+          "example": "Die Staatsanwältin forderte eine gerechte Strafe."
+        },
+        "uk": {
+          "text": "прокурорка",
+          "plural": "прокурорки",
+          "example": "Прокурорка вимагала справедливого покарання."
+        },
+        "en": {
+          "text": "female public prosecutor",
+          "plural": "female public prosecutors",
+          "example": "The female public prosecutor demanded a fair sentence."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Zeugin",
+          "article": "die",
+          "plural": "die Zeuginnen",
+          "example": "Die Zeugin hat den Unfall genau gesehen."
+        },
+        "uk": {
+          "text": "свідок (жінка)",
+          "plural": "свідки (жінки)",
+          "example": "Свідок бачила аварію дуже чітко."
+        },
+        "en": {
+          "text": "female witness",
+          "plural": "female witnesses",
+          "example": "The female witness saw the accident clearly."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Betrug",
+          "article": "der",
+          "plural": "Betrügereien",
+          "example": "Online-Betrug sollte man sofort der Polizei melden.",
+          "notes": "Plural of 'Betrug' is rarely used; 'Betrügereien' is used instead. | EN: cheating"
+        },
+        "uk": {
+          "text": "шахрайство",
+          "plural": "шахрайства",
+          "example": "Про онлайн-шахрайство слід негайно повідомити поліцію."
+        },
+        "en": {
+          "text": "fraud",
+          "plural": "frauds",
+          "example": "Online fraud should be reported to the police immediately."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Erfüllung",
+          "article": "die",
+          "plural": "Erfüllungen",
+          "example": "Die rechtzeitige Erfüllung des Vertrags ist für uns selbstverständlich."
+        },
+        "uk": {
+          "text": "виконання (зобов’язання)",
+          "plural": "виконання",
+          "example": "Своєчасне виконання договору є для нас само собою зрозумілим."
+        },
+        "en": {
+          "text": "fulfillment, performance",
+          "plural": "fulfillments",
+          "example": "Timely fulfillment of the contract is a matter of course for us."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "AGG",
+          "article": "das",
+          "example": "Das AGG schützt vor Diskriminierung im Alltag und Beruf.",
+          "notes": "Abbreviation for 'das Allgemeine Gleichbehandlungsgesetz'."
+        },
+        "uk": {
+          "text": "Закон про загальне рівне ставлення",
+          "example": "AGG захищає від дискримінації в повсякденному житті та на роботі."
+        },
+        "en": {
+          "text": "General Equal Treatment Act",
+          "example": "The AGG protects against discrimination in everyday life and at work."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Schenkungsvertrag",
+          "article": "der",
+          "plural": "Schenkungsverträge",
+          "example": "Bei größeren Beträgen ist ein Schenkungsvertrag sinnvoll."
+        },
+        "uk": {
+          "text": "договір дарування",
+          "plural": "договори дарування",
+          "example": "Для великих сум доцільно укласти договір дарування."
+        },
+        "en": {
+          "text": "gift agreement",
+          "plural": "gift agreements",
+          "example": "For larger amounts, a gift agreement makes sense."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Nutzungsvergabe",
+          "article": "die",
+          "plural": "Nutzungsvergaben",
+          "example": "Die Nutzungsvergabe erfolgt über zentrale Lizenzen."
+        },
+        "uk": {
+          "text": "надання права користування",
+          "plural": "надання права користування",
+          "example": "Надання права користування здійснюється через центральні ліцензії."
+        },
+        "en": {
+          "text": "granting of usage rights",
+          "example": "Usage rights are granted via central licenses."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Gewähr",
+          "article": "die",
+          "example": "Alle Angaben sind ohne Gewähr."
+        },
+        "uk": {
+          "text": "гарантія",
+          "example": "Усі дані надано без гарантії."
+        },
+        "en": {
+          "text": "guarantee, warranty",
+          "example": "All information is provided without guarantee."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Richtlinie",
+          "article": "die",
+          "plural": "Richtlinien",
+          "example": "Alle Mitarbeitenden müssen diese Richtlinie einhalten.",
+          "notes": "Merged duplicates: guideline, directive (директива, інструкція) | EN: guideline | Normalized from plural input 'guidelines'. | EN: guideline | Variants also list 'настанова', 'рекомендація', 'методика дій'. | EN: directive | Variants also list 'вказівка'."
+        },
+        "uk": {
+          "text": "політика, директива, інструкція",
+          "plural": "директиви",
+          "example": "Усі працівники повинні дотримуватися цієї інструкції."
+        },
+        "en": {
+          "text": "guideline, policy",
+          "plural": "guidelines",
+          "example": "All employees must comply with this policy."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Ehrenmord",
+          "article": "der",
+          "plural": "die Ehrenmorde",
+          "example": "Ein sogenannter Ehrenmord wird als schweres Verbrechen bestraft."
+        },
+        "uk": {
+          "text": "вбивство «заради честі»",
+          "plural": "вбивства «заради честі»",
+          "example": "Так зване вбивство «заради честі» карається як тяжкий злочин."
+        },
+        "en": {
+          "text": "honor killing",
+          "plural": "honor killings",
+          "example": "A so-called honor killing is punished as a serious crime."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Volksverhetzung",
+          "article": "die",
+          "example": "Volksverhetzung wird in Deutschland gesetzlich verfolgt."
+        },
+        "uk": {
+          "text": "розпалювання ненависті",
+          "example": "Розпалювання ненависті в Німеччині переслідується за законом."
+        },
+        "en": {
+          "text": "incitement to hatred",
+          "example": "Incitement to hatred is prosecuted by law in Germany."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Zuwiderhandlung",
+          "article": "die",
+          "plural": "Zuwiderhandlungen",
+          "example": "Bei Zuwiderhandlung droht eine Geldstrafe."
+        },
+        "uk": {
+          "text": "порушення, протидія",
+          "plural": "порушення",
+          "example": "У разі порушення загрожує штраф."
+        },
+        "en": {
+          "text": "infringement, contravention",
+          "plural": "infringements",
+          "example": "A fine is imposed in the event of infringement."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Ungerechtigkeit",
+          "article": "die",
+          "plural": "Ungerechtigkeiten",
+          "example": "Wir müssen gegen jede Art von Ungerechtigkeit kämpfen."
+        },
+        "uk": {
+          "text": "несправедливість",
+          "example": "Ми повинні боротися проти будь-якої несправедливості."
+        },
+        "en": {
+          "text": "injustice",
+          "plural": "injustices",
+          "example": "We must fight against every kind of injustice."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Unrecht",
+          "article": "das",
+          "example": "Das Gericht hat dieses Unrecht endlich korrigiert.",
           "notes": "Usually uncountable."
         },
         "uk": {
-          "text": "принцип правової держави, правовладдя",
-          "example": "Принцип правової держави гарантує справедливі процеси для всіх."
+          "text": "несправедливість",
+          "example": "Суд нарешті виправив цю несправедливість."
         },
         "en": {
-          "text": "rule of law",
-          "example": "The rule of law guarantees fair proceedings for everyone."
+          "text": "injustice, wrong",
+          "example": "The court has finally corrected this injustice."
         }
       }
     },
     {
-      "id": "word-137",
+      "id": "word-105",
       "translations": {
         "de": {
-          "text": "Rechtsstaat",
+          "text": "Auslegung",
+          "article": "die",
+          "plural": "die Auslegungen",
+          "example": "Die Auslegung des Gesetzes obliegt den Gerichten.",
+          "notes": "Also: Interpretation"
+        },
+        "uk": {
+          "text": "тлумачення, інтерпретація",
+          "plural": "тлумачення",
+          "example": "Тлумачення закону належить судам."
+        },
+        "en": {
+          "text": "interpretation",
+          "plural": "interpretations",
+          "example": "The interpretation of the law is up to the courts."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Untersuchung, Ermittlung",
+          "article": "die",
+          "plural": "Untersuchungen",
+          "example": "Die Polizei hat eine Untersuchung eingeleitet."
+        },
+        "uk": {
+          "text": "розслідування",
+          "plural": "розслідування",
+          "example": "Поліція розпочала розслідування."
+        },
+        "en": {
+          "text": "investigation",
+          "plural": "investigations",
+          "example": "The police have launched an investigation."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Ermittler",
           "article": "der",
-          "plural": "die Rechtsstaaten",
-          "example": "In einem Rechtsstaat sind auch die Behörden an das Gesetz gebunden."
+          "plural": "Ermittler",
+          "example": "Der Ermittler befragte alle Zeugen."
         },
         "uk": {
-          "text": "правова держава",
-          "plural": "правові держави",
-          "example": "У правовій державі навіть органи влади зобов'язані дотримуватися закону."
+          "text": "слідчий",
+          "plural": "слідчі",
+          "example": "Слідчий допитав усіх свідків."
         },
         "en": {
-          "text": "constitutional state, rule-of-law state",
-          "plural": "constitutional states",
-          "example": "In a constitutional state, the authorities are also bound by the law."
+          "text": "investigator",
+          "plural": "investigators",
+          "example": "The investigator questioned all witnesses."
         }
       }
     },
     {
-      "id": "word-138",
+      "id": "word-108",
       "translations": {
         "de": {
-          "text": "Archivrecht",
-          "article": "das",
-          "example": "Das Archivrecht regelt den Umgang mit historischen Dokumenten.",
-          "notes": "Legal field; usually singular."
+          "text": "Richter",
+          "article": "der",
+          "plural": "die Richter",
+          "example": "Der Richter hört beide Seiten genau an.",
+          "notes": "Variants also include verb sense 'оцінювати' ('urteilen' / 'beurteilen')."
         },
         "uk": {
-          "text": "архівне право",
-          "example": "Архівне право регулює поводження з історичними документами."
+          "text": "суддя",
+          "plural": "судді",
+          "example": "Суддя уважно вислуховує обидві сторони."
         },
         "en": {
-          "text": "archival law",
-          "example": "Archival law regulates the handling of historical documents."
+          "text": "judge",
+          "plural": "judges",
+          "example": "The judge listens carefully to both sides."
         }
       }
     },
     {
-      "id": "word-139",
+      "id": "word-109",
       "translations": {
         "de": {
-          "text": "Faustrecht",
-          "article": "das",
-          "example": "In einem Rechtsstaat gilt nicht das Faustrecht, sondern das Gesetz."
+          "text": "Gerichtsbarkeit",
+          "article": "die",
+          "plural": "Gerichtsbarkeiten",
+          "example": "Dieser Fall fällt unter die ordentliche Gerichtsbarkeit."
         },
         "uk": {
-          "text": "право сильного",
-          "example": "У правовій державі діє не право сильного, а закон."
+          "text": "юрисдикція",
+          "plural": "юрисдикції",
+          "example": "Ця справа належить до загальної юрисдикції."
         },
         "en": {
-          "text": "law of the jungle, club law",
-          "example": "In a constitutional state, the law applies, not the law of the jungle."
+          "text": "jurisdiction",
+          "plural": "jurisdictions",
+          "example": "This case falls under ordinary jurisdiction."
         }
       }
     },
     {
-      "id": "word-140",
+      "id": "word-110",
       "translations": {
         "de": {
-          "text": "Recht",
-          "article": "das",
-          "plural": "Rechte",
-          "example": "Jeder Bürger hat das Recht auf freie Meinungsäußerung.",
-          "notes": "Merged duplicates: right, law (право)"
+          "text": "Rechtsprechung",
+          "article": "die",
+          "example": "Unabhängige Gerichte sichern eine faire Rechtsprechung.",
+          "notes": "Merged duplicates: jurisdiction, case law (судочинство, судова практика)"
         },
         "uk": {
-          "text": "право",
-          "plural": "права",
-          "example": "Кожен громадянин має право на свободу слова."
+          "text": "правосуддя, судочинство",
+          "example": "Незалежні суди забезпечують справедливе правосуддя."
         },
         "en": {
-          "text": "law, right",
-          "plural": "rights",
-          "example": "Every citizen has the right to freedom of expression."
+          "text": "jurisdiction, administration of justice",
+          "example": "Independent courts ensure fair administration of justice."
         }
       }
     },
     {
-      "id": "word-141",
+      "id": "word-111",
       "translations": {
         "de": {
-          "text": "Mitrecht",
-          "article": "das",
-          "example": "Die Bürger fordern mehr Mitrecht bei lokalen Projekten.",
-          "notes": "Rare term; in standard German 'das Mitspracherecht' or 'das Mitbestimmungsrecht' is much more common."
+          "text": "Juristik",
+          "article": "die",
+          "example": "Er interessiert sich für Juristik.",
+          "notes": "Rare/colloquial; standard German uses 'Jura', 'Jurisprudenz', or 'Rechtswissenschaft'."
         },
         "uk": {
-          "text": "право співучасті",
-          "example": "Громадяни вимагають більшого права співучасті в місцевих проєктах."
+          "text": "юриспруденція",
+          "example": "Він цікавиться юриспруденцією."
         },
         "en": {
-          "text": "right to participate, co-determination right",
-          "example": "Citizens demand more right to participate in local projects."
+          "text": "jurisprudence, law",
+          "example": "He is interested in jurisprudence."
         }
       }
     },
     {
-      "id": "word-142",
+      "id": "word-112",
       "translations": {
         "de": {
-          "text": "Selbstbestimmungsrecht",
-          "article": "das",
-          "plural": "Selbstbestimmungsrechte",
-          "example": "Das informationelle Selbstbestimmungsrecht schützt die Daten der Bürger."
+          "text": "Gerechtigkeit, Justiz",
+          "article": "die",
+          "example": "Alle Bürger fordern soziale Gerechtigkeit."
         },
         "uk": {
-          "text": "право на самовизначення",
-          "plural": "права на самовизначення",
-          "example": "Право на інформаційне самовизначення захищає дані громадян."
+          "text": "справедливість, правосуддя",
+          "example": "Усі громадяни вимагають соціальної справедливості."
         },
         "en": {
-          "text": "right to self-determination",
-          "plural": "rights to self-determination",
-          "example": "The right to informational self-determination protects citizens' data."
+          "text": "justice",
+          "example": "All citizens demand social justice."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Gerechtigkeit / Angemessenheit",
+          "article": "die",
+          "example": "Niemand zweifelt an der Gerechtigkeit dieses Urteils."
+        },
+        "uk": {
+          "text": "справедливість",
+          "example": "Ніхто не сумнівається у справедливості цього рішення."
+        },
+        "en": {
+          "text": "justness",
+          "example": "Nobody doubts the justness of this decision."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Gesetz",
+          "article": "das",
+          "plural": "Gesetze",
+          "example": "Dieses neue Gesetz tritt am ersten Januar in Kraft.",
+          "notes": "EN: law"
+        },
+        "uk": {
+          "text": "закон",
+          "plural": "закони",
+          "example": "Цей новий закон набуває чинності першого січня."
+        },
+        "en": {
+          "text": "law, statute",
+          "plural": "laws, statutes",
+          "example": "This new law comes into force on January 1st."
         }
       }
     }

@@ -1,0 +1,2045 @@
+{
+  "schemaVersion": 1,
+  "id": "shopping-food-clothing-3",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Sushi",
+          "article": "das",
+          "example": "Am Freitag bestellen wir oft Sushi."
+        },
+        "uk": {
+          "text": "суші",
+          "example": "У п’ятницю ми часто замовляємо суші."
+        },
+        "en": {
+          "text": "sushi",
+          "example": "On Friday we often order sushi."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Pullover",
+          "example": "Im Herbst trage ich gern einen warmen Pullover.",
+          "article": "der",
+          "plural": "Pullover"
+        },
+        "uk": {
+          "text": "светр",
+          "example": "Вона купила теплий вовняний светр.",
+          "plural": "светри"
+        },
+        "en": {
+          "text": "sweater",
+          "example": "Put on a sweater if you feel cold.",
+          "plural": "sweaters"
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Badeanzug",
+          "article": "der",
+          "plural": "Badeanzüge",
+          "example": "Vergiss nicht, deinen Badeanzug für den Strand einzupacken."
+        },
+        "uk": {
+          "text": "купальник",
+          "plural": "купальники",
+          "example": "Не забудь узяти купальник на пляж."
+        },
+        "en": {
+          "text": "swimsuit",
+          "plural": "swimsuits",
+          "example": "Don't forget to pack your swimsuit for the beach."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Tischbedienung",
+          "article": "die",
+          "example": "In diesem Café gibt es schnelle Tischbedienung."
+        },
+        "uk": {
+          "text": "обслуговування за столом",
+          "example": "У цьому кафе швидке обслуговування за столом."
+        },
+        "en": {
+          "text": "table service",
+          "example": "This café offers fast table service."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Geschmack",
+          "article": "der",
+          "plural": "Geschmäcker",
+          "example": "Die Suppe hat einen sehr angenehmen Geschmack.",
+          "notes": "EN: taste"
+        },
+        "uk": {
+          "text": "смак",
+          "plural": "смаки",
+          "example": "Суп має дуже приємний смак."
+        },
+        "en": {
+          "text": "taste, flavor",
+          "plural": "tastes",
+          "example": "The soup has a very pleasant taste."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Tee",
+          "article": "der",
+          "plural": "Tees",
+          "example": "Trinkst du lieber grünen oder schwarzen Tee?"
+        },
+        "uk": {
+          "text": "чай",
+          "plural": "чаї",
+          "example": "Ти більше любиш зелений чи чорний чай?"
+        },
+        "en": {
+          "text": "tea",
+          "plural": "teas",
+          "example": "Do you prefer green or black tea?"
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Toast",
+          "article": "der",
+          "plural": "Toasts",
+          "example": "Zum Frühstück esse ich gern Toast mit Marmelade.",
+          "notes": "Also 'der Trinkspruch' (drinking toast)."
+        },
+        "uk": {
+          "text": "тост",
+          "plural": "тости",
+          "example": "На сніданок я люблю їсти тост із джемом."
+        },
+        "en": {
+          "text": "toast",
+          "plural": "toasts",
+          "example": "I like eating toast with jam for breakfast."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Sendungsverfolgung",
+          "article": "die",
+          "example": "Mit der Sendungsverfolgung sehen Sie den Lieferstatus.",
+          "plural": "Sendungsverfolgungen"
+        },
+        "uk": {
+          "text": "відстеження",
+          "example": "За допомогою відстеження ви бачите статус доставки."
+        },
+        "en": {
+          "text": "tracking",
+          "example": "With tracking you can see the delivery status."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Tracht",
+          "article": "die",
+          "plural": "die Trachten",
+          "example": "Auf dem Volksfest tragen viele eine traditionelle Tracht."
+        },
+        "uk": {
+          "text": "традиційний одяг, народний костюм",
+          "plural": "народні костюми",
+          "example": "На народному святі багато хто носить традиційний костюм."
+        },
+        "en": {
+          "text": "traditional costume",
+          "plural": "traditional costumes",
+          "example": "At the folk festival, many people wear a traditional costume."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Hose",
+          "article": "die",
+          "plural": "Hosen",
+          "example": "Er kauft eine neue Hose.",
+          "notes": "Plural-only in English and Ukrainian; singular 'die Hose' in German. | EN: pants"
+        },
+        "uk": {
+          "text": "штани",
+          "example": "Він купує нові штани."
+        },
+        "en": {
+          "text": "trousers",
+          "example": "He is buying new trousers."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Regenschirm",
+          "article": "der",
+          "plural": "Regenschirme",
+          "example": "Nimm einen Regenschirm mit, es sieht nach Regen aus."
+        },
+        "uk": {
+          "text": "парасолька",
+          "plural": "парасольки",
+          "example": "Візьми парасольку, схоже, буде дощ."
+        },
+        "en": {
+          "text": "umbrella",
+          "plural": "umbrellas",
+          "example": "Take an umbrella, it looks like rain."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Uniform",
+          "article": "die",
+          "plural": "Uniformen",
+          "example": "Die Piloten tragen bei der Arbeit eine Uniform."
+        },
+        "uk": {
+          "text": "уніформа, форма",
+          "plural": "уніформи",
+          "example": "Пілоти носять уніформу на роботі."
+        },
+        "en": {
+          "text": "uniform",
+          "plural": "uniforms",
+          "example": "Pilots wear a uniform at work."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Gemüse",
+          "article": "das",
+          "plural": "Gemüse",
+          "example": "Kinder sollten viel Gemüse essen."
+        },
+        "uk": {
+          "text": "овоч",
+          "plural": "овочі",
+          "example": "Дітям варто їсти багато овочів."
+        },
+        "en": {
+          "text": "vegetable",
+          "plural": "vegetables",
+          "example": "Children should eat lots of vegetables."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Vegetarier",
+          "example": "Als Vegetarier isst er kein Fleisch.",
+          "article": "der",
+          "plural": "Vegetarier"
+        },
+        "uk": {
+          "text": "вегетаріанець",
+          "example": "У меню є окремі страви для вегетаріанців.",
+          "plural": "вегетаріанці"
+        },
+        "en": {
+          "text": "vegetarian",
+          "example": "My sister has been a vegetarian for years.",
+          "plural": "vegetarians"
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Vinaigrette",
+          "article": "die",
+          "plural": "Vinaigretten",
+          "example": "Der Salat schmeckt mit einer leichten Vinaigrette."
+        },
+        "uk": {
+          "text": "вінегрет",
+          "example": "Салат смакує з легким вінегретом."
+        },
+        "en": {
+          "text": "vinaigrette",
+          "example": "The salad tastes great with a light vinaigrette."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Essig",
+          "article": "der",
+          "example": "Für das Dressing mischen wir Öl und Essig."
+        },
+        "uk": {
+          "text": "оцет",
+          "example": "Для заправки ми змішуємо олію та оцет."
+        },
+        "en": {
+          "text": "vinegar",
+          "example": "For the dressing we mix oil and vinegar."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Gutschein",
+          "article": "der",
+          "plural": "Gutscheine",
+          "example": "Ich habe einen Gutschein für das Kino."
+        },
+        "uk": {
+          "text": "ваучер / сертифікат",
+          "plural": "ваучери",
+          "example": "У мене є ваучер у кіно."
+        },
+        "en": {
+          "text": "voucher",
+          "plural": "vouchers",
+          "example": "I have a voucher for the cinema."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Kellner",
+          "article": "der",
+          "plural": "die Kellner",
+          "example": "Der Kellner bringt uns die Speisekarte."
+        },
+        "uk": {
+          "text": "офіціант",
+          "plural": "офіціанти",
+          "example": "Офіціант приносить нам меню."
+        },
+        "en": {
+          "text": "waiter",
+          "plural": "waiters",
+          "example": "The waiter brings us the menu."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Geldbörse",
+          "article": "die",
+          "plural": "Geldbörsen",
+          "example": "Ich habe meine Geldbörse zu Hause vergessen."
+        },
+        "uk": {
+          "text": "гаманець",
+          "plural": "гаманці",
+          "example": "Я забув свій гаманець удома."
+        },
+        "en": {
+          "text": "wallet",
+          "plural": "wallets",
+          "example": "I forgot my wallet at home."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Garantie",
+          "article": "die",
+          "example": "Das Gerät hat zwei Jahre Garantie.",
+          "plural": "Garantien"
+        },
+        "uk": {
+          "text": "гарантія",
+          "example": "Пристрій має дворічну гарантію.",
+          "plural": "гарантії"
+        },
+        "en": {
+          "text": "warranty",
+          "example": "The device comes with a two-year warranty.",
+          "plural": "warranties"
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Armbanduhr",
+          "article": "die",
+          "plural": "Armbanduhren",
+          "example": "Diese klassische Armbanduhr geht auf die Sekunde genau.",
+          "notes": "Also verb 'beobachten' / 'schauen' (дивитися)."
+        },
+        "uk": {
+          "text": "наручний годинник",
+          "plural": "годинники",
+          "example": "Цей класичний наручний годинник іде точно до секунди."
+        },
+        "en": {
+          "text": "watch",
+          "plural": "watches",
+          "example": "This classic watch keeps time to the second."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Wassermelone",
+          "article": "die",
+          "plural": "Wassermelonen",
+          "example": "Im Sommer schmeckt kalte Wassermelone besonders gut."
+        },
+        "uk": {
+          "text": "кавун",
+          "plural": "кавуни",
+          "example": "Улітку холодний кавун смакує особливо добре."
+        },
+        "en": {
+          "text": "watermelon",
+          "plural": "watermelons",
+          "example": "Cold watermelon tastes especially good in summer."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Frachtbrief",
+          "article": "der",
+          "plural": "Frachtbriefe",
+          "example": "Der Fahrer muss den Frachtbrief unterschreiben."
+        },
+        "uk": {
+          "text": "накладна, транспортна накладна",
+          "plural": "накладні",
+          "example": "Водій має підписати накладну."
+        },
+        "en": {
+          "text": "waybill, consignment note",
+          "plural": "waybills",
+          "example": "The driver must sign the waybill."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Wohlfühlpaket",
+          "article": "das",
+          "plural": "Wohlfühlpakete",
+          "example": "Das Hotel bietet ein spezielles Wohlfühlpaket für Paare an.",
+          "notes": "Removed leading article 'das'."
+        },
+        "uk": {
+          "text": "пакет послуг для комфорту",
+          "plural": "пакети для комфорту",
+          "example": "Готель пропонує спеціальний пакет послуг для комфорту пар."
+        },
+        "en": {
+          "text": "wellness package, comfort package",
+          "plural": "wellness packages",
+          "example": "The hotel offers a special wellness package for couples."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Großhandel",
+          "article": "der",
+          "example": "Wir beziehen unsere Waren direkt aus dem Großhandel."
+        },
+        "uk": {
+          "text": "оптова торгівля",
+          "example": "Ми закуповуємо товари безпосередньо в оптовій торгівлі."
+        },
+        "en": {
+          "text": "wholesale",
+          "example": "We source our goods directly from wholesale."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Wein",
+          "article": "der",
+          "plural": "Weine",
+          "example": "Zum Essen trinken wir ein Glas Wein."
+        },
+        "uk": {
+          "text": "вино",
+          "plural": "вина",
+          "example": "До їжі ми п’ємо келих вина."
+        },
+        "en": {
+          "text": "wine",
+          "plural": "wines",
+          "example": "We drink a glass of wine with dinner."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Wolle",
+          "article": "die",
+          "example": "Dieser Pullover besteht aus warmer Wolle."
+        },
+        "uk": {
+          "text": "вовна",
+          "example": "Цей светр зроблений із теплої вовни."
+        },
+        "en": {
+          "text": "wool",
+          "example": "This sweater is made of warm wool."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Joghurt",
+          "article": "der",
+          "plural": "Joghurts",
+          "example": "Zum Frühstück esse ich gern Joghurt mit Früchten."
+        },
+        "uk": {
+          "text": "йогурт",
+          "plural": "йогурти",
+          "example": "На сніданок я люблю їсти йогурт із фруктами."
+        },
+        "en": {
+          "text": "yogurt",
+          "plural": "yogurts",
+          "example": "I like eating yogurt with fruit for breakfast."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Zeppole",
+          "article": "die",
+          "plural": "Zeppole",
+          "example": "In der Bäckerei gibt es heute frische Zeppole.",
+          "notes": "Italian deep-fried dough pastry, usually used in the plural"
+        },
+        "uk": {
+          "text": "цеполе",
+          "example": "У пекарні сьогодні є свіжі цеполе."
+        },
+        "en": {
+          "text": "zeppole",
+          "example": "The bakery has fresh zeppole today."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "backen",
+          "example": "Am Sonntag backen wir einen Apfelkuchen.",
+          "notes": "From input 'bake / bakes'."
+        },
+        "uk": {
+          "text": "пекти",
+          "example": "У неділю ми печемо яблучний пиріг."
+        },
+        "en": {
+          "text": "bake",
+          "example": "On Sunday we bake an apple pie."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "kochen",
+          "example": "Lass das Wasser noch fünf Minuten kochen."
+        },
+        "uk": {
+          "text": "кипіти",
+          "example": "Дай воді покипіти ще п’ять хвилин."
+        },
+        "en": {
+          "text": "boil",
+          "example": "Let the water boil for five more minutes."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "kaufen",
+          "example": "Ich möchte mir ein neues Fahrrad kaufen.",
+          "notes": "From input 'buy (buy / buys)'. | EN: purchase | From input 'purchase / purchases'; also 'erwerben'."
+        },
+        "uk": {
+          "text": "купувати",
+          "example": "Ми вирішили купувати продукти на ринку."
+        },
+        "en": {
+          "text": "buy",
+          "example": "Where did you buy that jacket?"
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "speisen",
+          "example": "Wir speisen heute Abend in einem kleinen italienischen Restaurant.",
+          "notes": "From input 'dine / dines'; formal for eating dinner/lunch."
+        },
+        "uk": {
+          "text": "обідати / вечеряти",
+          "example": "Сьогодні ввечері ми вечеряємо в маленькому італійському ресторані."
+        },
+        "en": {
+          "text": "dine",
+          "example": "We are going to dine at a small Italian restaurant tonight."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "trinken",
+          "example": "Er trinkt viel Wasser.",
+          "notes": "From input 'drink (drink / drinks)'."
+        },
+        "uk": {
+          "text": "пити",
+          "example": "Він п'є багато води."
+        },
+        "en": {
+          "text": "drink",
+          "example": "He drinks a lot of water."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "essen",
+          "example": "Wir essen um zwölf Uhr zu Mittag.",
+          "notes": "From input 'eat (eat / eats)'."
+        },
+        "uk": {
+          "text": "їсти",
+          "example": "Ми обідаємо о дванадцятій годині."
+        },
+        "en": {
+          "text": "eat",
+          "example": "We eat lunch at twelve o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "passen",
+          "example": "Diese Jacke passt mir perfekt.",
+          "notes": "Verb 'passen' (to fit) or adjective 'fit' (in good physical shape). | From input 'fit / fits'."
+        },
+        "uk": {
+          "text": "підходити, пасувати",
+          "example": "Ця куртка ідеально мені пасує."
+        },
+        "en": {
+          "text": "fit",
+          "example": "This jacket fits me perfectly."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "grillen",
+          "example": "Bei schönem Wetter grillen wir gerne im Garten.",
+          "notes": "From input 'grill / grills'."
+        },
+        "uk": {
+          "text": "грилювати / смажити на грилі",
+          "example": "За гарної погоди ми любимо готувати на грилі в саду."
+        },
+        "en": {
+          "text": "grill",
+          "example": "In nice weather, we like to grill in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "schälen",
+          "example": "Ich muss noch die Kartoffeln schälen.",
+          "notes": "From input 'peel / peels'."
+        },
+        "uk": {
+          "text": "чистити (від шкірки)",
+          "example": "Мені ще потрібно почистити картоплю."
+        },
+        "en": {
+          "text": "peel",
+          "example": "I still need to peel the potatoes."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "vorheizen",
+          "example": "Bitte den Backofen auf 180 Grad vorheizen.",
+          "notes": "From input 'preheat (preheat / preheats)'."
+        },
+        "uk": {
+          "text": "попередньо нагрівати",
+          "example": "Будь ласка, попередньо розігрійте духовку до 180 градусів."
+        },
+        "en": {
+          "text": "preheat",
+          "example": "Please preheat the oven to 180 degrees."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "versenden",
+          "example": "Wir versenden Ihre Bestellung noch heute.",
+          "notes": "From input 'ship / ships'."
+        },
+        "uk": {
+          "text": "відправляти",
+          "example": "Ми відправляємо ваше замовлення вже сьогодні."
+        },
+        "en": {
+          "text": "ship",
+          "example": "We ship your order today."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "in Scheiben schneiden",
+          "example": "Kannst du bitte das Brot in Scheiben schneiden?",
+          "notes": "From input 'slice / slices'; also noun 'Scheibe' (die)."
+        },
+        "uk": {
+          "text": "різати скибками",
+          "example": "Чи можеш ти, будь ласка, нарізати хліб скибками?"
+        },
+        "en": {
+          "text": "slice",
+          "example": "Can you please slice the bread?"
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "dämpfen",
+          "example": "Wenn man Gemüse dämpft, bleiben mehr Vitamine erhalten.",
+          "notes": "From input 'steam / steams'."
+        },
+        "uk": {
+          "text": "готувати на пару",
+          "example": "Якщо готувати овочі на пару, зберігається більше вітамінів."
+        },
+        "en": {
+          "text": "steam",
+          "example": "When you steam vegetables, more vitamins are preserved."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "umrühren",
+          "example": "Die Soße regelmäßig umrühren, damit nichts anbrennt.",
+          "notes": "From input 'stir / stirs'."
+        },
+        "uk": {
+          "text": "помішувати",
+          "example": "Потрібно регулярно помішувати соус, щоб не пригорів."
+        },
+        "en": {
+          "text": "stir",
+          "example": "Stir the sauce regularly so nothing burns."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Essen zum Mitnehmen",
+          "example": "Heute Abend bestellen wir Essen zum Mitnehmen.",
+          "notes": "In meetings also 'wichtigste Erkenntnis' (головний висновок)."
+        },
+        "uk": {
+          "text": "їжа на виніс",
+          "example": "Сьогодні ввечері ми замовимо їжу на виніс."
+        },
+        "en": {
+          "text": "takeaway",
+          "example": "Tonight we are ordering takeaway."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "schmecken",
+          "example": "Die Suppe schmeckt heute besonders gut.",
+          "notes": "From input 'taste / tastes'; also 'probieren' (to taste/try)."
+        },
+        "uk": {
+          "text": "смакувати / куштувати",
+          "example": "Цей суп сьогодні особливо смакує."
+        },
+        "en": {
+          "text": "taste",
+          "example": "The soup tastes especially good today."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Acryl-",
+          "example": "Sie malt am liebsten mit Acrylfarben."
+        },
+        "uk": {
+          "text": "акриловий",
+          "example": "Вона найбільше любить малювати акриловими фарбами."
+        },
+        "en": {
+          "text": "acrylic",
+          "example": "She prefers painting with acrylic paints."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "erschwinglich",
+          "example": "Diese Jacke hat eine gute Qualität zu einem erschwinglichen Preis.",
+          "notes": "Also 'bezahlbar'."
+        },
+        "uk": {
+          "text": "доступний",
+          "example": "Ця куртка має гарну якість за доступною ціною."
+        },
+        "en": {
+          "text": "affordable",
+          "example": "This jacket has good quality at an affordable price."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "meistverkauft",
+          "example": "Das ist unser meistverkauftes Produkt."
+        },
+        "uk": {
+          "text": "найпопулярніший",
+          "example": "Це наш найпопулярніший товар."
+        },
+        "en": {
+          "text": "best-selling",
+          "example": "This is our best-selling product."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "bitter",
+          "example": "Dunkle Schokolade hat einen leicht bitteren Geschmack."
+        },
+        "uk": {
+          "text": "гіркий",
+          "example": "Чорний шоколад без цукру трохи гіркий."
+        },
+        "en": {
+          "text": "bitter",
+          "example": "The coffee tasted too bitter without milk."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "billig",
+          "example": "Dieses Angebot ist überraschend billig.",
+          "notes": "Also 'günstig' (inexpensive). | Also: billig / günstig | Normalized from input 'cheaper (cheap)' (comparative of cheap)."
+        },
+        "uk": {
+          "text": "дешевий",
+          "example": "Ми знайшли дешевий квиток на поїзд."
+        },
+        "en": {
+          "text": "cheap",
+          "example": "The hotel was clean and relatively cheap."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "billig / günstig",
+          "example": "Man kann dort günstig einkaufen."
+        },
+        "uk": {
+          "text": "дешево",
+          "example": "Там можна дешево робити покупки."
+        },
+        "en": {
+          "text": "cheaply",
+          "example": "You can shop cheaply there."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "lockig",
+          "example": "Sie hat lange, lockige Haare."
+        },
+        "uk": {
+          "text": "кучерявий",
+          "example": "У неї довге кучеряве волосся."
+        },
+        "en": {
+          "text": "curly",
+          "example": "She has long, curly hair."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "köstlich / lecker",
+          "example": "Die Suppe schmeckt wirklich lecker."
+        },
+        "uk": {
+          "text": "смачний",
+          "example": "Суп справді дуже смачний."
+        },
+        "en": {
+          "text": "delicious",
+          "example": "The soup tastes really delicious."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Verzehr vor Ort",
+          "example": "Ist Ihre Bestellung zum Mitnehmen oder für den Verzehr vor Ort?"
+        },
+        "uk": {
+          "text": "харчування в закладі",
+          "example": "Ви обираєте замовлення із собою чи харчування в закладі?"
+        },
+        "en": {
+          "text": "dine-in",
+          "example": "Is your order for takeout or dine-in?"
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "angezogen, gekleidet",
+          "example": "Sie ist für das Vorstellungsgespräch schick gekleidet."
+        },
+        "uk": {
+          "text": "одягнений",
+          "example": "Вона елегантно одягнена для співбесіди."
+        },
+        "en": {
+          "text": "dressed",
+          "example": "She is neatly dressed for the job interview."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "modisch",
+          "example": "Er trägt immer modische Kleidung.",
+          "notes": "EN: fashionably"
+        },
+        "uk": {
+          "text": "модний",
+          "example": "Він завжди носить модний одяг."
+        },
+        "en": {
+          "text": "fashionable",
+          "example": "He always wears fashionable clothes."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "fettig",
+          "example": "Abends vermeide ich fettige Speisen."
+        },
+        "uk": {
+          "text": "жирний",
+          "example": "Увечері я уникаю жирної їжі."
+        },
+        "en": {
+          "text": "fatty",
+          "example": "In the evening I avoid fatty foods."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "frisch",
+          "example": "Auf dem Markt gibt es frisches Gemüse."
+        },
+        "uk": {
+          "text": "свіжий",
+          "example": "На ринку є свіжі овочі."
+        },
+        "en": {
+          "text": "fresh",
+          "example": "There are fresh vegetables at the market."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "glutenfrei",
+          "example": "Haben Sie auch glutenfreie Brötchen im Angebot?"
+        },
+        "uk": {
+          "text": "безглютеновий",
+          "example": "Чи є у вас також безглютенові булочки?"
+        },
+        "en": {
+          "text": "gluten-free",
+          "example": "Do you also offer gluten-free bread rolls?"
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "gegrillt",
+          "example": "Ich nehme das gegrillte Gemüse mit Reis."
+        },
+        "uk": {
+          "text": "на грилі",
+          "example": "Я візьму овочі на грилі з рисом."
+        },
+        "en": {
+          "text": "grilled",
+          "example": "I will take the grilled vegetables with rice."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "hausgemacht",
+          "example": "Wir essen gern hausgemachten Kuchen."
+        },
+        "uk": {
+          "text": "домашній",
+          "example": "Ми любимо їсти домашній пиріг."
+        },
+        "en": {
+          "text": "homemade",
+          "example": "We like eating homemade cake."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "heiß",
+          "example": "Vorsicht, der Kaffee ist noch sehr heiß!"
+        },
+        "uk": {
+          "text": "гарячий",
+          "example": "Обережно, чай ще дуже гарячий."
+        },
+        "en": {
+          "text": "hot",
+          "example": "Wait a minute before drinking the hot soup."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "preiswert / günstig",
+          "example": "Das Restaurant ist sehr preiswert.",
+          "notes": "EN: inexpensively"
+        },
+        "uk": {
+          "text": "недорогий",
+          "example": "Цей ресторан дуже недорогий."
+        },
+        "en": {
+          "text": "inexpensive",
+          "example": "The restaurant is very inexpensive."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "koscher",
+          "example": "In diesem Restaurant gibt es koscheres Essen."
+        },
+        "uk": {
+          "text": "кошерний",
+          "example": "У цьому ресторані подають кошерну їжу."
+        },
+        "en": {
+          "text": "kosher",
+          "example": "This restaurant serves kosher food."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "laktosefrei",
+          "example": "Ich trinke meinen Kaffee am liebsten mit laktosefreier Milch."
+        },
+        "uk": {
+          "text": "безлактозний",
+          "example": "Я найбільше люблю пити каву з безлактозним молоком."
+        },
+        "en": {
+          "text": "lactose-free",
+          "example": "I prefer drinking my coffee with lactose-free milk."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "überteuert",
+          "example": "Die Tickets für das Konzert sind völlig überteuert."
+        },
+        "uk": {
+          "text": "завищений",
+          "example": "Квитки на концерт мають явно завищену ціну."
+        },
+        "en": {
+          "text": "overpriced",
+          "example": "The concert tickets are completely overpriced."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "plüschig / Plüsch-",
+          "example": "Das Kind schläft mit seinem plüschigen Teddybären."
+        },
+        "uk": {
+          "text": "плюшевий",
+          "example": "Дитина спить зі своїм плюшевим ведмедиком."
+        },
+        "en": {
+          "text": "plush",
+          "example": "The child sleeps with a plush teddy bear."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "bepreist",
+          "example": "Die Waren sind fair bepreist.",
+          "notes": "Usually in compounds like 'fairly priced' or 'overpriced'."
+        },
+        "uk": {
+          "text": "оцінений",
+          "example": "Товари оцінені справедливо."
+        },
+        "en": {
+          "text": "priced",
+          "example": "The goods are fairly priced."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "teuer, kostspielig",
+          "example": "Dieses Restaurant ist zwar gut, aber ziemlich teuer."
+        },
+        "uk": {
+          "text": "дорогий",
+          "example": "Цей ресторан справді хороший, але досить дорогий."
+        },
+        "en": {
+          "text": "pricey",
+          "example": "This restaurant is good, though quite pricey."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "reif",
+          "example": "Die Bananen sind jetzt endlich reif."
+        },
+        "uk": {
+          "text": "стиглий",
+          "example": "Цей персик дуже соковитий і стиглий."
+        },
+        "en": {
+          "text": "ripe",
+          "example": "Pick only the ripe strawberries."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "salzig",
+          "example": "Die Suppe ist heute etwas zu salzig geworden."
+        },
+        "uk": {
+          "text": "солоний",
+          "example": "Цей сир досить солоний на смак."
+        },
+        "en": {
+          "text": "salty",
+          "example": "Chips are usually very salty."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "sauer",
+          "example": "Zitronen schmecken bekanntlich sehr sauer."
+        },
+        "uk": {
+          "text": "кислий",
+          "example": "Лимон має дуже кислий смак."
+        },
+        "en": {
+          "text": "sour",
+          "example": "The milk turned sour because it was left out."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "scharf",
+          "example": "Ich esse gern scharfe asiatische Gerichte.",
+          "notes": "EN: sharply | EN: sharp"
+        },
+        "uk": {
+          "text": "гострий",
+          "example": "Цей соус занадто гострий для мене."
+        },
+        "en": {
+          "text": "spicy",
+          "example": "Do you like spicy food?"
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "ausgehungert",
+          "example": "Nach dem langen Tag bin ich völlig ausgehungert."
+        },
+        "uk": {
+          "text": "голодний",
+          "example": "Після довгого дня я страшенно голодний."
+        },
+        "en": {
+          "text": "starving",
+          "example": "I am starving after the long day."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "gestreift",
+          "example": "Er trägt heute ein blau-weiß gestreiftes Hemd."
+        },
+        "uk": {
+          "text": "смугастий",
+          "example": "Він сьогодні одягнений у синьо-білу смугасту сорочку."
+        },
+        "en": {
+          "text": "striped",
+          "example": "He is wearing a blue-and-white striped shirt today."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "stilvoll",
+          "example": "Sie trägt einen sehr stilvollen Mantel."
+        },
+        "uk": {
+          "text": "стильний",
+          "example": "Вона носить дуже стильне пальто."
+        },
+        "en": {
+          "text": "stylish",
+          "example": "She wears a very stylish coat."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "süß",
+          "example": "Dieser Tee ist mir etwas zu süß.",
+          "notes": "From input 'sweeter (sweet)' (comparative form)."
+        },
+        "uk": {
+          "text": "солодкий",
+          "example": "Я не люблю занадто солодкий десерт."
+        },
+        "en": {
+          "text": "sweet",
+          "example": "The melon was surprisingly sweet."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "geschmacklos",
+          "example": "Ohne Gewürze wirkt das Gericht etwas geschmacklos."
+        },
+        "uk": {
+          "text": "несмачний",
+          "example": "Без спецій страва здається трохи несмачною."
+        },
+        "en": {
+          "text": "tasteless",
+          "example": "Without spices, the dish seems somewhat tasteless."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "lecker / schmackhaft",
+          "example": "Die Suppe ist sehr lecker."
+        },
+        "uk": {
+          "text": "смачний",
+          "example": "Суп дуже смачний."
+        },
+        "en": {
+          "text": "tasty",
+          "example": "The soup is very tasty."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "gebraucht, verwendet",
+          "example": "Ich habe ein gebrauchtes Fahrrad gekauft.",
+          "notes": "Variants include 'використаний' and 'вживаний'."
+        },
+        "uk": {
+          "text": "використаний, вживаний",
+          "example": "Я купив вживаний велосипед."
+        },
+        "en": {
+          "text": "used",
+          "example": "I bought a used bicycle."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "vegan",
+          "example": "Dieses Restaurant bietet viele vegane Gerichte an."
+        },
+        "uk": {
+          "text": "веганський",
+          "example": "У кафе є смачне веганське меню."
+        },
+        "en": {
+          "text": "vegan",
+          "example": "She ordered a vegan lunch."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "anschaffen",
+          "example": "Die Firma will neue Drucker anschaffen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "придбавати, купувати",
+          "example": "Компанія хоче придбати нові принтери."
+        },
+        "en": {
+          "text": "to acquire, to purchase",
+          "example": "The company wants to purchase new printers."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "erwerben",
+          "example": "Die Firma möchte ein neues Grundstück am Stadtrand erwerben.",
+          "notes": "Also used for acquiring skills ('Kenntnisse erwerben'). | EN: acquire"
+        },
+        "uk": {
+          "text": "придбати, набувати",
+          "example": "Компанія хоче придбати нову земельну ділянку на околиці міста."
+        },
+        "en": {
+          "text": "to acquire, to purchase",
+          "example": "The company wants to acquire a new plot of land on the outskirts."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "anziehend",
+          "example": "Das Schaufenster war sehr modern und anziehend gestaltet."
+        },
+        "uk": {
+          "text": "привабливий",
+          "example": "Вітрина була оформлена дуже сучасно та привабливо."
+        },
+        "en": {
+          "text": "attractive, appealing",
+          "example": "The shop window was designed very modernly and attractively."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "kahl",
+          "example": "Im Winter sind die Bäume völlig kahl."
+        },
+        "uk": {
+          "text": "лисий / голий",
+          "example": "Узимку дерева зовсім голі."
+        },
+        "en": {
+          "text": "bald / bare",
+          "example": "In winter, the trees are completely bare."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "anhand von Angeboten",
+          "example": "Wir vergleichen die Preise anhand von Angeboten."
+        },
+        "uk": {
+          "text": "на підставі пропозицій",
+          "example": "Ми порівнюємо ціни на підставі пропозицій."
+        },
+        "en": {
+          "text": "based on offers / quotes",
+          "example": "We compare prices based on quotes."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "ausleihen",
+          "example": "Kann ich mir dein Wörterbuch kurz ausleihen?",
+          "notes": "Separable verb (ich leihe aus)."
+        },
+        "uk": {
+          "text": "позичати, брати напрокат",
+          "example": "Чи можу я позичити твій словник на хвилинку?"
+        },
+        "en": {
+          "text": "to borrow, to lend",
+          "example": "Can I borrow your dictionary for a moment?"
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "zurückkaufen",
+          "example": "Das Unternehmen will eigene Aktien zurückkaufen."
+        },
+        "uk": {
+          "text": "викупити назад",
+          "example": "Компанія хоче викупити назад власні акції."
+        },
+        "en": {
+          "text": "to buy back",
+          "example": "The company wants to buy back its own shares."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "abkaufen",
+          "example": "Er hat seinem Nachbarn das Fahrrad abgekauft."
+        },
+        "uk": {
+          "text": "купувати в когось",
+          "example": "Він купив велосипед у свого сусіда."
+        },
+        "en": {
+          "text": "to buy from someone",
+          "example": "He bought the bicycle from his neighbor."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "aufkaufen",
+          "example": "Der Konzern will kleinere Start-ups aufkaufen."
+        },
+        "uk": {
+          "text": "скуповувати",
+          "example": "Концерн хоче скуповувати менші стартапи."
+        },
+        "en": {
+          "text": "to buy up, to acquire",
+          "example": "The corporation wants to buy up smaller startups."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "reklamieren",
+          "example": "Wenn die Ware defekt ist, kann man sie im Geschäft reklamieren.",
+          "notes": "Stripped conjugation hint '(ich reklamiere)' to notes."
+        },
+        "uk": {
+          "text": "скаржитися, пред'являти претензію",
+          "example": "Якщо товар пошкоджений, можна пред'явити претензію в магазині."
+        },
+        "en": {
+          "text": "to complain, to make a claim",
+          "example": "If the goods are defective, you can complain at the store."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "kostengünstig",
+          "example": "Cloud-Dienste bieten eine kostengünstige Alternative."
+        },
+        "uk": {
+          "text": "економічний, вигідний за ціною",
+          "example": "Хмарні сервіси пропонують вигідну за ціною альтернативу."
+        },
+        "en": {
+          "text": "cost-effective, inexpensive",
+          "example": "Cloud services offer a cost-effective alternative."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "anliefern",
+          "example": "Die Spedition wird die Möbel am Freitag anliefern."
+        },
+        "uk": {
+          "text": "доставляти",
+          "example": "Експедиторська компанія доставить меблі в п’ятницю."
+        },
+        "en": {
+          "text": "to deliver",
+          "example": "The shipping company will deliver the furniture on Friday."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "vertreiben",
+          "example": "Wir vertreiben unsere Software weltweit."
+        },
+        "uk": {
+          "text": "збувати, продавати",
+          "example": "Ми продаємо наше програмне забезпечення по всьому світу."
+        },
+        "en": {
+          "text": "to distribute, to market",
+          "example": "We distribute our software worldwide."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "auswärts essen",
+          "example": "Heute haben wir keine Lust zu kochen und essen auswärts.",
+          "notes": "From input 'eat out / eats out'."
+        },
+        "uk": {
+          "text": "їсти поза домом",
+          "example": "Сьогодні ми не хочемо готувати і підемо їсти поза домом."
+        },
+        "en": {
+          "text": "eat out",
+          "example": "Today we do not feel like cooking and will eat out."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "kostenfrei",
+          "example": "Die Nutzung dieser App ist völlig kostenfrei."
+        },
+        "uk": {
+          "text": "безкоштовний",
+          "example": "Користування цим застосунком є повністю безкоштовним."
+        },
+        "en": {
+          "text": "free of charge",
+          "example": "Using this app is completely free of charge."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "braten",
+          "example": "Ich brate das Gemüse kurz in Olivenöl."
+        },
+        "uk": {
+          "text": "смажити",
+          "example": "Я коротко обсмажую овочі на оливковій олії."
+        },
+        "en": {
+          "text": "to fry, to roast",
+          "example": "I briefly fry the vegetables in olive oil."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "zum Mitnehmen",
+          "example": "Einen Kaffee zum Mitnehmen, bitte!"
+        },
+        "uk": {
+          "text": "із собою",
+          "example": "Одну каву із собою, будь ласка!"
+        },
+        "en": {
+          "text": "to go",
+          "example": "One coffee to go, please!"
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "aufschöpfen",
+          "example": "Sie können die heiße Suppe jetzt mit der Kelle aufschöpfen."
+        },
+        "uk": {
+          "text": "зачерпувати, наливати черпаком",
+          "example": "Тепер ви можете налити гарячий суп черпаком."
+        },
+        "en": {
+          "text": "to ladle out, to scoop up",
+          "example": "You can ladle out the hot soup now."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "bestellen",
+          "example": "Wir müssen neues Druckerpapier fürs Büro bestellen.",
+          "notes": "Inseparable verb (bestellt, bestellte, hat bestellt). | EN: order | From input 'order / orders'."
+        },
+        "uk": {
+          "text": "замовляти",
+          "example": "Нам потрібно замовити новий папір для принтера в офіс."
+        },
+        "en": {
+          "text": "to order",
+          "example": "We need to order new printer paper for the office."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "ausverkauft",
+          "example": "Dieser Artikel ist leider ausverkauft."
+        },
+        "uk": {
+          "text": "відсутній на складі",
+          "example": "Цього товару, на жаль, немає на складі."
+        },
+        "en": {
+          "text": "out of stock",
+          "example": "This item is currently out of stock."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "online bezahlen",
+          "example": "Sie können hier bequem online bezahlen.",
+          "notes": "From input 'pay online / pays online'."
+        },
+        "uk": {
+          "text": "оплачувати онлайн",
+          "example": "Ви можете зручно оплатити онлайн тут."
+        },
+        "en": {
+          "text": "pay online",
+          "example": "You can pay online conveniently here."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "ankaufen",
+          "example": "Der Händler will gebrauchte Laptops ankaufen."
+        },
+        "uk": {
+          "text": "скуповувати, закуповувати",
+          "example": "Продавець хоче скуповувати вживані ноутбуки."
+        },
+        "en": {
+          "text": "to purchase, to buy up",
+          "example": "The dealer wants to buy up used laptops."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "einkaufen",
+          "example": "Das Unternehmen muss neues Material einkaufen.",
+          "notes": "Separable verb (kauft ein, kaufte ein, eingekauft)."
+        },
+        "uk": {
+          "text": "робити закупівлі, купувати",
+          "example": "Компанія повинна закупити новий матеріал."
+        },
+        "en": {
+          "text": "to purchase, to shop",
+          "example": "The company needs to purchase new material."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "angeschafft",
+          "example": "Die neu angeschafften Laptops sind schon im Einsatz.",
+          "notes": "Participle II of 'anschaffen' (to purchase/acquire)."
+        },
+        "uk": {
+          "text": "придбаний",
+          "example": "Нещодавно придбані ноутбуки вже використовуються."
+        },
+        "en": {
+          "text": "purchased, acquired",
+          "example": "The newly acquired laptops are already in use."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "verkaufen",
+          "example": "Sie möchte ihr altes Auto im Internet verkaufen.",
+          "notes": "EN: sell | From input 'sell (sells)'. | EN: sell | From input 'sell (sell / sells)'."
+        },
+        "uk": {
+          "text": "продавати",
+          "example": "Вона хоче продати своє старе авто в інтернеті."
+        },
+        "en": {
+          "text": "to sell",
+          "example": "She wants to sell her old car online."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Ware absetzen",
+          "example": "Der Händler konnte die gesamte Ware schnell absetzen."
+        },
+        "uk": {
+          "text": "збувати товар",
+          "example": "Продавець зміг швидко збути весь товар."
+        },
+        "en": {
+          "text": "to sell goods, to market merchandise",
+          "example": "The dealer was able to sell all the goods quickly."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "angekühlt",
+          "example": "Servieren Sie das Getränk leicht angekühlt.",
+          "notes": "Past participle of 'ankühlen' (cf. 'abgekühlt')."
+        },
+        "uk": {
+          "text": "охолоджений",
+          "example": "Подавайте напій злегка охолодженим."
+        },
+        "en": {
+          "text": "slightly chilled",
+          "example": "Serve the drink slightly chilled."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "mitnehmen",
+          "example": "Wir können das Essen bestellen und mitnehmen.",
+          "notes": "From input 'take away / takes away'."
+        },
+        "uk": {
+          "text": "забирати їжу із собою",
+          "example": "Ми можемо замовити їжу і забрати її із собою."
+        },
+        "en": {
+          "text": "take away",
+          "example": "We can order the food and take it away."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "schmackhaft",
+          "example": "Die Suppe war sehr schmackhaft."
+        },
+        "uk": {
+          "text": "смачний",
+          "example": "Суп був дуже смачним."
+        },
+        "en": {
+          "text": "tasty, delicious",
+          "example": "The soup was very tasty."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "anprobieren",
+          "example": "Kann ich diese Jacke anprobieren?",
+          "notes": "From input 'try on / tries on'. Separable verb: probiere an."
+        },
+        "uk": {
+          "text": "приміряти",
+          "example": "Чи можу я приміряти цю куртку?"
+        },
+        "en": {
+          "text": "try on",
+          "example": "Can I try on this jacket?"
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Gummihandschuhe tragen",
+          "example": "Beim Reinigen mit Chemikalien sollte man Gummihandschuhe tragen."
+        },
+        "uk": {
+          "text": "носити гумові рукавички",
+          "example": "Під час прибирання з хімікатами слід носити гумові рукавички."
+        },
+        "en": {
+          "text": "to wear rubber gloves",
+          "example": "When cleaning with chemicals, you should wear rubber gloves."
+        }
+      }
+    }
+  ]
+}

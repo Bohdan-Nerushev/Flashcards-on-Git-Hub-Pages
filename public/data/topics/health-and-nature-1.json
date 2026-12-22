@@ -1,0 +1,2601 @@
+{
+  "schemaVersion": 1,
+  "id": "health-and-nature-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Akne",
+          "article": "die",
+          "example": "Viele Jugendliche haben Akne."
+        },
+        "uk": {
+          "text": "акне / прищі",
+          "example": "Багато підлітків мають акне."
+        },
+        "en": {
+          "text": "acne",
+          "example": "Many teenagers have acne."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Sucht",
+          "article": "die",
+          "plural": "Süchte",
+          "example": "Eine Sucht lässt sich schwer überwinden."
+        },
+        "uk": {
+          "text": "залежність",
+          "plural": "залежності",
+          "example": "Залежність важко подолати."
+        },
+        "en": {
+          "text": "addiction",
+          "plural": "addictions",
+          "example": "An addiction is hard to overcome."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Suchtberatung",
+          "article": "die",
+          "plural": "die Suchtberatungen",
+          "example": "Die Suchtberatung bietet Betroffenen vertrauliche Hilfe an."
+        },
+        "uk": {
+          "text": "консультація з питань залежностей",
+          "plural": "консультації з питань залежностей",
+          "example": "Консультація з питань залежностей пропонує конфіденційну допомогу."
+        },
+        "en": {
+          "text": "addiction counseling",
+          "plural": "addiction counselings",
+          "example": "Addiction counseling offers confidential help to those affected."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Suchtpotenzial",
+          "article": "das",
+          "example": "Forscher untersuchen das Suchtpotenzial sozialer Medien."
+        },
+        "uk": {
+          "text": "здатність викликати залежність",
+          "example": "Дослідники вивчають здатність соцмереж викликати залежність."
+        },
+        "en": {
+          "text": "addictiveness",
+          "example": "Researchers study the addictiveness of social media."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Landwirtschaft",
+          "article": "die",
+          "example": "Die moderne Landwirtschaft nutzt zunehmend digitale Technik.",
+          "notes": "EN: farming"
+        },
+        "uk": {
+          "text": "сільське господарство",
+          "example": "Сучасне сільське господарство дедалі частіше використовує цифрові технології."
+        },
+        "en": {
+          "text": "agriculture, farming",
+          "example": "Modern agriculture increasingly uses digital technology."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Luft",
+          "article": "die",
+          "plural": "Lüfte",
+          "example": "Nach dem Regen ist die Luft draußen besonders frisch.",
+          "notes": "Usually uncountable; plural 'Lüfte' is poetic."
+        },
+        "uk": {
+          "text": "повітря",
+          "example": "Після дощу повітря надворі особливо свіже."
+        },
+        "en": {
+          "text": "air",
+          "example": "After the rain, the air outside is especially fresh."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Luftverschmutzung",
+          "article": "die",
+          "example": "In Großstädten ist die Luftverschmutzung ein ernstes Problem."
+        },
+        "uk": {
+          "text": "забруднення повітря",
+          "example": "У великих містах забруднення повітря є серйозною проблемою."
+        },
+        "en": {
+          "text": "air pollution",
+          "example": "In big cities, air pollution is a serious problem."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Luftreinhaltung",
+          "article": "die",
+          "example": "Strengere Abgasnormen sind wichtig für die Luftreinhaltung."
+        },
+        "uk": {
+          "text": "очищення повітря / охорона чистоти повітря",
+          "example": "Суворіші норми викидів важливі для збереження чистоти повітря."
+        },
+        "en": {
+          "text": "air pollution control / air quality protection",
+          "example": "Stricter emissions standards are important for air pollution control."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Allergie",
+          "article": "die",
+          "plural": "Allergien",
+          "example": "Sie hat eine Allergie gegen Nüsse."
+        },
+        "uk": {
+          "text": "алергія",
+          "plural": "алергії",
+          "example": "У неї алергія на горіхи."
+        },
+        "en": {
+          "text": "allergy",
+          "plural": "allergies",
+          "example": "She has an allergy to nuts."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Umgebungstemperatur",
+          "article": "die",
+          "plural": "Umgebungstemperaturen",
+          "example": "Das Gerät arbeitet zuverlässig bei einer Umgebungstemperatur bis 40 Grad."
+        },
+        "uk": {
+          "text": "температура довкілля",
+          "plural": "температури довкілля",
+          "example": "Пристрій надійно працює за температури довкілля до 40 градусів."
+        },
+        "en": {
+          "text": "ambient temperature",
+          "plural": "ambient temperatures",
+          "example": "The device operates reliably at an ambient temperature of up to 40 degrees."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Krankenwagen",
+          "article": "der",
+          "example": "Der Krankenwagen war innerhalb von fünf Minuten vor Ort.",
+          "plural": "Krankenwagen"
+        },
+        "uk": {
+          "text": "швидка допомога",
+          "example": "Машина швидкої допомоги прибула на місце за п'ять хвилин."
+        },
+        "en": {
+          "text": "ambulance",
+          "example": "The ambulance arrived on the scene within five minutes.",
+          "plural": "ambulances"
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Tier",
+          "article": "das",
+          "plural": "Tiere",
+          "example": "Im Wald leben viele wilde Tiere.",
+          "notes": "Input was dative plural 'Tieren'; normalized to singular."
+        },
+        "uk": {
+          "text": "тварина",
+          "plural": "тварини",
+          "example": "У лісі живе багато диких тварин."
+        },
+        "en": {
+          "text": "animal",
+          "plural": "animals",
+          "example": "Many wild animals live in the forest."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Tierschutz",
+          "article": "der",
+          "example": "Tierschutz spielt in diesem Gesetz eine große Rolle."
+        },
+        "uk": {
+          "text": "захист тварин",
+          "example": "Захист тварин відіграє велику роль у цьому законі."
+        },
+        "en": {
+          "text": "animal welfare, animal protection",
+          "example": "Animal protection plays a major role in this law."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Antibiotikum",
+          "article": "das",
+          "plural": "Antibiotika",
+          "example": "Der Arzt hat mir ein Antibiotikum verschrieben."
+        },
+        "uk": {
+          "text": "антибіотик",
+          "plural": "антибіотики",
+          "example": "Лікар призначив мені антибіотик."
+        },
+        "en": {
+          "text": "antibiotic",
+          "plural": "antibiotics",
+          "example": "The doctor prescribed an antibiotic for me."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Antiseptikum",
+          "article": "das",
+          "plural": "Antiseptika",
+          "example": "Tragen Sie das Antiseptikum auf den Schnitt auf."
+        },
+        "uk": {
+          "text": "антисептик",
+          "plural": "антисептики",
+          "example": "Нанесіть антисептик на поріз."
+        },
+        "en": {
+          "text": "antiseptic",
+          "plural": "antiseptics",
+          "example": "Apply the antiseptic to the cut."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Dürresand",
+          "article": "der",
+          "example": "Der Wind trägt den feinen Dürresand über die Felder."
+        },
+        "uk": {
+          "text": "сухий пісок",
+          "example": "Вітер переносить дрібний сухий пісок через поля."
+        },
+        "en": {
+          "text": "arid sand, dry sand",
+          "example": "The wind carries the fine dry sand across the fields."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Arm",
+          "article": "der",
+          "plural": "Arme",
+          "example": "Er hat sich den Arm gebrochen."
+        },
+        "uk": {
+          "text": "рука",
+          "plural": "руки",
+          "example": "Він зламав руку."
+        },
+        "en": {
+          "text": "arm",
+          "plural": "arms",
+          "example": "He broke his arm."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Beatmung",
+          "article": "die",
+          "plural": "die Beatmungen",
+          "example": "Bei Atemstillstand ist eine sofortige Beatmung nötig."
+        },
+        "uk": {
+          "text": "штучне дихання, вентиляція легень",
+          "example": "При зупинці дихання необхідне негайне штучне дихання."
+        },
+        "en": {
+          "text": "artificial respiration, ventilation",
+          "plural": "ventilations",
+          "example": "In case of respiratory arrest, immediate ventilation is necessary."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Atmosphäre",
+          "article": "die",
+          "plural": "Atmosphären",
+          "example": "Im Café herrscht eine gemütliche Atmosphäre."
+        },
+        "uk": {
+          "text": "атмосфера",
+          "plural": "атмосфери",
+          "example": "У кафе панує затишна атмосфера."
+        },
+        "en": {
+          "text": "atmosphere",
+          "plural": "atmospheres",
+          "example": "There is a cozy atmosphere in the café."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Anfall",
+          "article": "der",
+          "plural": "Anfälle",
+          "example": "Bei einem plötzlichen Anfall sollte man sofort Hilfe rufen.",
+          "notes": "Medical term for seizure/attack; also used in 'Wutanfall' (fit of rage)."
+        },
+        "uk": {
+          "text": "напад",
+          "plural": "напади",
+          "example": "У разі раптового нападу слід негайно викликати допомогу."
+        },
+        "en": {
+          "text": "attack, seizure",
+          "plural": "attacks, seizures",
+          "example": "In case of a sudden seizure, one should call for help immediately."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Rückenschmerz",
+          "article": "der",
+          "plural": "Rückenschmerzen",
+          "example": "Nach dem langen Sitzen habe ich Rückenschmerzen."
+        },
+        "uk": {
+          "text": "біль у спині",
+          "example": "Після тривалого сидіння у мене болить спина."
+        },
+        "en": {
+          "text": "backache",
+          "plural": "backaches",
+          "example": "After sitting for a long time, I have a backache."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Bellen",
+          "article": "das",
+          "example": "Das Bellen des Hundes weckte mich auf."
+        },
+        "uk": {
+          "text": "гавкіт",
+          "example": "Гавкіт собаки розбудив мене."
+        },
+        "en": {
+          "text": "bark",
+          "plural": "barks",
+          "example": "The dog's bark woke me up."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Bucht",
+          "article": "die",
+          "plural": "Buchten",
+          "example": "Das kleine Boot ankert in einer ruhigen Bucht."
+        },
+        "uk": {
+          "text": "затока",
+          "plural": "затоки",
+          "example": "Невеликий човен стоїть на якорі в тихій затоці."
+        },
+        "en": {
+          "text": "bay",
+          "plural": "bays",
+          "example": "The small boat is anchored in a calm bay."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Bär",
+          "article": "der",
+          "plural": "Bären",
+          "example": "Der Bär lebt im Wald.",
+          "notes": "Also verb 'ertragen' (терпіти) in variants."
+        },
+        "uk": {
+          "text": "ведмідь",
+          "plural": "ведмеді",
+          "example": "Ведмідь живе в лісі."
+        },
+        "en": {
+          "text": "bear",
+          "plural": "bears",
+          "example": "The bear lives in the forest."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Bart",
+          "article": "der",
+          "plural": "Bärte",
+          "example": "Er lässt sich seit einem Monat einen Bart wachsen."
+        },
+        "uk": {
+          "text": "борода",
+          "plural": "бороди",
+          "example": "Він уже місяць відрощує бороду."
+        },
+        "en": {
+          "text": "beard",
+          "plural": "beards",
+          "example": "He has been growing a beard for a month."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Biene",
+          "article": "die",
+          "plural": "Bienen",
+          "example": "Eine Biene fliegt von Blume zu Blume."
+        },
+        "uk": {
+          "text": "бджола",
+          "plural": "бджоли",
+          "example": "Бджола летить з квітки на квітку."
+        },
+        "en": {
+          "text": "bee",
+          "plural": "bees",
+          "example": "A bee flies from flower to flower."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Vogel",
+          "article": "der",
+          "plural": "Vögel",
+          "example": "Am Morgen singt ein Vogel vor dem Fenster."
+        },
+        "uk": {
+          "text": "птах",
+          "plural": "птахи",
+          "example": "Уранці за вікном співає птах."
+        },
+        "en": {
+          "text": "bird",
+          "plural": "birds",
+          "example": "In the morning a bird sings outside the window."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Blutung",
+          "article": "die",
+          "plural": "die Blutungen",
+          "example": "Man muss die Blutung sofort stillen.",
+          "notes": "EN: bleeding"
+        },
+        "uk": {
+          "text": "кровотеча",
+          "plural": "кровотечі",
+          "example": "Кровотечу потрібно негайно зупинити."
+        },
+        "en": {
+          "text": "bleeding, hemorrhage",
+          "plural": "bleedings",
+          "example": "The bleeding must be stopped immediately."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Schneesturm",
+          "article": "der",
+          "plural": "Schneestürme",
+          "example": "Wegen des Schneesturms fielen viele Flüge aus."
+        },
+        "uk": {
+          "text": "хуртовина, заметіль",
+          "plural": "хуртовини",
+          "example": "Через хуртовину скасували багато рейсів."
+        },
+        "en": {
+          "text": "blizzard",
+          "plural": "blizzards",
+          "example": "Many flights were canceled because of the blizzard."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Blut",
+          "article": "das",
+          "example": "Der Arzt hat ihr heute Morgen Blut abgenommen."
+        },
+        "uk": {
+          "text": "кров",
+          "example": "Сьогодні вранці лікар узяв у неї аналіз крові."
+        },
+        "en": {
+          "text": "blood",
+          "example": "The doctor took a blood sample from her this morning."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Blutuntersuchung",
+          "article": "die",
+          "plural": "Blutuntersuchungen",
+          "example": "Die Ergebnisse der Blutuntersuchung liegen morgen vor.",
+          "notes": "Also Blutbild."
+        },
+        "uk": {
+          "text": "аналізи крові",
+          "example": "Результати аналізів крові будуть готові завтра."
+        },
+        "en": {
+          "text": "bloodwork",
+          "example": "The bloodwork results will be ready tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Körper",
+          "article": "der",
+          "plural": "Körper",
+          "example": "Sport hält den Körper gesund.",
+          "notes": "In IT context also refers to HTTP request/response body."
+        },
+        "uk": {
+          "text": "тіло",
+          "plural": "тіла",
+          "example": "Спорт підтримує тіло здоровим."
+        },
+        "en": {
+          "text": "body",
+          "plural": "bodies",
+          "example": "Exercise keeps the body healthy."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Atem",
+          "article": "der",
+          "example": "Hol erst einmal tief Atem."
+        },
+        "uk": {
+          "text": "подих",
+          "example": "Спочатку зроби глибокий подих."
+        },
+        "en": {
+          "text": "breath",
+          "plural": "breaths",
+          "example": "Take a deep breath first."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Zucht",
+          "article": "die",
+          "plural": "Zuchten",
+          "example": "Die Zucht seltener Pflanzen erfordert viel Geduld."
+        },
+        "uk": {
+          "text": "розведення, селекція",
+          "plural": "розведення",
+          "example": "Розведення рідкісних рослин вимагає багато терпіння."
+        },
+        "en": {
+          "text": "breeding, cultivation",
+          "plural": "breedings",
+          "example": "Breeding rare plants requires a lot of patience."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Zuchtverfahren",
+          "article": "das",
+          "plural": "Zuchtverfahren",
+          "example": "Dieses moderne Zuchtverfahren verbessert die Erträge."
+        },
+        "uk": {
+          "text": "процес розведення, метод селекції",
+          "plural": "методи селекції",
+          "example": "Цей сучасний метод селекції підвищує врожайність."
+        },
+        "en": {
+          "text": "breeding method, cultivation process",
+          "plural": "breeding methods",
+          "example": "This modern breeding method improves yields."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Bluterguss",
+          "article": "der",
+          "plural": "Blutergüsse",
+          "example": "Am Arm hat sich ein großer Bluterguss gebildet.",
+          "notes": "Colloquial: blauer Fleck."
+        },
+        "uk": {
+          "text": "синець",
+          "plural": "синці",
+          "example": "На руці з'явився великий синець."
+        },
+        "en": {
+          "text": "bruise",
+          "plural": "bruises",
+          "example": "A large bruise formed on his arm."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Blase",
+          "article": "die",
+          "plural": "Blasen",
+          "example": "Im kochenden Wasser steigen kleine Blasen auf."
+        },
+        "uk": {
+          "text": "бульбашка",
+          "plural": "бульбашки",
+          "example": "У киплячій воді піднімаються маленькі бульбашки."
+        },
+        "en": {
+          "text": "bubble",
+          "plural": "bubbles",
+          "example": "Small bubbles rise in the boiling water."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Klette",
+          "article": "die",
+          "plural": "Kletten",
+          "example": "Nach dem Spaziergang hing eine Klette an meiner Jacke."
+        },
+        "uk": {
+          "text": "реп’ях",
+          "plural": "реп’яхи",
+          "example": "Після прогулянки до моєї куртки причепився реп’ях."
+        },
+        "en": {
+          "text": "burdock / bur",
+          "plural": "burdocks / burs",
+          "example": "After the walk, a bur was stuck to my jacket."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Burnout",
+          "article": "der",
+          "example": "Zu viel Überstunden können zu einem Burnout führen.",
+          "plural": "Burnouts"
+        },
+        "uk": {
+          "text": "вигорання",
+          "example": "Надмірні понаднормові години можуть призвести до вигорання."
+        },
+        "en": {
+          "text": "burnout",
+          "example": "Too much overtime can lead to burnout."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Busch",
+          "article": "der",
+          "plural": "Büsche",
+          "example": "Hinter dem grünen Busch versteckte sich ein Vogel."
+        },
+        "uk": {
+          "text": "кущ",
+          "plural": "кущі",
+          "example": "За зеленим кущем сховався птах."
+        },
+        "en": {
+          "text": "bush",
+          "plural": "bushes",
+          "example": "A bird hid behind the green bush."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Hornschwiele, Schwiele",
+          "article": "die",
+          "plural": "Schwielen",
+          "example": "Durch das Training bekam er Schwielen an den Händen."
+        },
+        "uk": {
+          "text": "мозоль",
+          "plural": "мозолі",
+          "example": "Від тренувань у нього на руках з'явилися мозолі."
+        },
+        "en": {
+          "text": "callus",
+          "plural": "calluses",
+          "example": "He got calluses on his hands from training."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Kalorie",
+          "article": "die",
+          "plural": "Kalorien",
+          "example": "Dieser Apfel hat nur wenige Kalorien."
+        },
+        "uk": {
+          "text": "калорія",
+          "plural": "калорії",
+          "example": "У цьому яблуці зовсім мало калорій."
+        },
+        "en": {
+          "text": "calorie",
+          "plural": "calories",
+          "example": "This apple has very few calories."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Kamel",
+          "article": "das",
+          "plural": "Kamele",
+          "example": "Ein Kamel kann lange ohne Wasser leben."
+        },
+        "uk": {
+          "text": "верблюд",
+          "plural": "верблюди",
+          "example": "Верблюд може довго жити без води."
+        },
+        "en": {
+          "text": "camel",
+          "plural": "camels",
+          "example": "A camel can live a long time without water."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Krebs",
+          "article": "der",
+          "example": "Früherkennung ist bei Krebs sehr wichtig."
+        },
+        "uk": {
+          "text": "рак",
+          "example": "Рання діагностика дуже важлива при раку."
+        },
+        "en": {
+          "text": "cancer",
+          "example": "Early detection is very important for cancer."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Kohlenhydrat",
+          "article": "das",
+          "plural": "Kohlenhydrate",
+          "example": "Nudeln und Reis sind reich an Kohlenhydraten."
+        },
+        "uk": {
+          "text": "вуглевод",
+          "plural": "вуглеводи",
+          "example": "Макарони та рис багаті на вуглеводи."
+        },
+        "en": {
+          "text": "carbohydrate",
+          "plural": "carbohydrates",
+          "example": "Pasta and rice are rich in carbohydrates."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Herzstillstand",
+          "article": "der",
+          "plural": "Herzstillstände",
+          "example": "Bei einem Herzstillstand zählt jede Sekunde."
+        },
+        "uk": {
+          "text": "зупинка серця",
+          "plural": "зупинки серця",
+          "example": "При зупинці серця важлива кожна секунда."
+        },
+        "en": {
+          "text": "cardiac arrest",
+          "plural": "cardiac arrests",
+          "example": "In the event of cardiac arrest, every second counts."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Pflege",
+          "article": "die",
+          "example": "Die Pflege von Daten und Systemen braucht Zeit.",
+          "notes": "Uncountable noun; means care (health/personal) or maintenance (IT/data). | EN: nursing"
+        },
+        "uk": {
+          "text": "догляд, обслуговування",
+          "example": "Обслуговування даних і систем потребує часу."
+        },
+        "en": {
+          "text": "care, maintenance",
+          "example": "Maintaining data and systems takes time."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Katze",
+          "article": "die",
+          "plural": "Katzen",
+          "example": "Die Katze schläft auf dem Sofa."
+        },
+        "uk": {
+          "text": "кіт / кішка",
+          "plural": "коти",
+          "example": "Кіт спить на дивані."
+        },
+        "en": {
+          "text": "cat",
+          "plural": "cats",
+          "example": "The cat is sleeping on the sofa."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Rindvieh",
+          "article": "das",
+          "example": "Auf der Wiese grast das Rindvieh."
+        },
+        "uk": {
+          "text": "велика рогата худоба",
+          "example": "На лузі пасеться велика рогата худоба."
+        },
+        "en": {
+          "text": "cattle",
+          "example": "The cattle are grazing in the meadow."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Höhle",
+          "article": "die",
+          "plural": "Höhlen",
+          "example": "Die Touristen besuchten eine berühmte Tropfsteinhöhle."
+        },
+        "uk": {
+          "text": "печера",
+          "plural": "печери",
+          "example": "Туристи відвідали відому печеру."
+        },
+        "en": {
+          "text": "cave",
+          "plural": "caves",
+          "example": "The tourists visited a famous cave."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Zelle",
+          "article": "die",
+          "plural": "Zellen",
+          "example": "Jedes Lebewesen besteht aus Zellen."
+        },
+        "uk": {
+          "text": "клітина / комірка",
+          "plural": "клітини",
+          "example": "Кожен живий організм складається з клітин."
+        },
+        "en": {
+          "text": "cell",
+          "plural": "cells",
+          "example": "Every living organism consists of cells."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Vorsorgeuntersuchung",
+          "article": "die",
+          "plural": "Vorsorgeuntersuchungen",
+          "example": "Ich gehe einmal im Jahr zur Vorsorgeuntersuchung."
+        },
+        "uk": {
+          "text": "огляд",
+          "plural": "огляди",
+          "example": "Я щороку проходжу профілактичний огляд."
+        },
+        "en": {
+          "text": "checkup",
+          "plural": "checkups",
+          "example": "I go for a medical checkup once a year."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Wange, Backe",
+          "article": "die",
+          "plural": "Wangen",
+          "example": "Ihre Wangen waren rot vor Kälte."
+        },
+        "uk": {
+          "text": "щока",
+          "plural": "щоки",
+          "example": "Її щоки почервоніли від холоду."
+        },
+        "en": {
+          "text": "cheek",
+          "plural": "cheeks",
+          "example": "Her cheeks were red from the cold."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Brust, Brustkorb",
+          "article": "die",
+          "plural": "Brüste",
+          "example": "Er hat leichte Schmerzen in der Brust.",
+          "notes": "Variants also include 'грудна клітка' (Brustkorb, der)."
+        },
+        "uk": {
+          "text": "груди, грудна клітка",
+          "example": "Він відчуває легкий біль у грудях."
+        },
+        "en": {
+          "text": "chest",
+          "plural": "chests",
+          "example": "He has a slight pain in his chest."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Niederkunft",
+          "article": "die",
+          "plural": "Niederkünfte",
+          "example": "Sie hat kurz vor der Niederkunft Mutterschutz beantragt.",
+          "notes": "Formal/legal term for childbirth; everyday word is 'Geburt'."
+        },
+        "uk": {
+          "text": "пологи",
+          "plural": "пологи",
+          "example": "Незадовго до пологів вона подала заяву на декретну відпустку."
+        },
+        "en": {
+          "text": "childbirth, delivery",
+          "plural": "childbirths",
+          "example": "Shortly before childbirth, she applied for maternity leave."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Schüttelfrost",
+          "article": "der",
+          "example": "Bei Grippe bekommt man oft Schüttelfrost.",
+          "notes": "Medical chill; also Kühle (coldness)."
+        },
+        "uk": {
+          "text": "озноб",
+          "example": "При грипі часто виникає озноб."
+        },
+        "en": {
+          "text": "chill",
+          "plural": "chills",
+          "example": "You often get chills with the flu."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Klippe",
+          "article": "die",
+          "plural": "Klippen",
+          "example": "Von der hohen Klippe sieht man das Meer."
+        },
+        "uk": {
+          "text": "скеля",
+          "plural": "скелі",
+          "example": "З високої скелі видно море."
+        },
+        "en": {
+          "text": "cliff",
+          "plural": "cliffs",
+          "example": "From the high cliff you can see the sea."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Klima",
+          "article": "das",
+          "plural": "Klimate",
+          "example": "Das Klima in dieser Region ist mild."
+        },
+        "uk": {
+          "text": "клімат",
+          "example": "Клімат у цьому регіоні м'який."
+        },
+        "en": {
+          "text": "climate",
+          "plural": "climates",
+          "example": "The climate in this region is mild."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Klimaerwärmung",
+          "article": "die",
+          "example": "Die Klimaerwärmung stellt die Landwirtschaft vor neue Probleme."
+        },
+        "uk": {
+          "text": "потепління клімату",
+          "example": "Потепління клімату ставить перед сільським господарством нові проблеми."
+        },
+        "en": {
+          "text": "climate warming",
+          "example": "Climate warming presents agriculture with new problems."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Klinik",
+          "article": "die",
+          "plural": "Kliniken",
+          "example": "Die Klinik befindet sich im Zentrum."
+        },
+        "uk": {
+          "text": "клініка",
+          "plural": "клініки",
+          "example": "Клініка розташована в центрі."
+        },
+        "en": {
+          "text": "clinic",
+          "plural": "clinics",
+          "example": "The clinic is located in the center."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Wolke",
+          "article": "die",
+          "plural": "Wolken",
+          "example": "Am Himmel ziehen heute nur wenige weiße Wolken."
+        },
+        "uk": {
+          "text": "хмара",
+          "plural": "хмари",
+          "example": "Сьогодні на небі пливуть лише кілька білих хмар."
+        },
+        "en": {
+          "text": "cloud",
+          "plural": "clouds",
+          "example": "Only a few white clouds are drifting in the sky today."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Kohle",
+          "article": "die",
+          "plural": "Kohlen",
+          "example": "Früher wurde dieses Kraftwerk mit Kohle betrieben."
+        },
+        "uk": {
+          "text": "вугілля",
+          "example": "Раніше ця електростанція працювала на вугіллі."
+        },
+        "en": {
+          "text": "coal",
+          "example": "In the past, this power plant ran on coal."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Küste",
+          "article": "die",
+          "plural": "Küsten",
+          "example": "Wir verbringen unseren Sommerurlaub an der Küste."
+        },
+        "uk": {
+          "text": "узбережжя",
+          "example": "Ми проводимо літню відпустку на узбережжі."
+        },
+        "en": {
+          "text": "coast",
+          "plural": "coasts",
+          "example": "We spend our summer vacation on the coast."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Hahn",
+          "article": "der",
+          "plural": "Hähne",
+          "example": "Der Hahn kräht früh am Morgen.",
+          "notes": "Variant also notes 'кран' (faucet/tap)."
+        },
+        "uk": {
+          "text": "півень",
+          "plural": "півні",
+          "example": "Півень кукурікає рано-вранці."
+        },
+        "en": {
+          "text": "cock",
+          "plural": "cocks",
+          "example": "The cock crows early in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Koma",
+          "article": "das",
+          "plural": "Komas",
+          "example": "Der Patient lag drei Tage lang im Koma."
+        },
+        "uk": {
+          "text": "кома",
+          "plural": "коми",
+          "example": "Пацієнт три дні перебував у комі."
+        },
+        "en": {
+          "text": "coma",
+          "plural": "comas",
+          "example": "The patient was in a coma for three days."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Komet",
+          "article": "der",
+          "plural": "Kometen",
+          "example": "Heute Nacht kann man einen Kometen sehen."
+        },
+        "uk": {
+          "text": "комета",
+          "plural": "комети",
+          "example": "Сьогодні вночі можна побачити комету."
+        },
+        "en": {
+          "text": "comet",
+          "plural": "comets",
+          "example": "Tonight you can see a comet."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Koralle",
+          "article": "die",
+          "plural": "Korallen",
+          "example": "Beim Tauchen haben wir bunte Korallen gesehen."
+        },
+        "uk": {
+          "text": "корал",
+          "plural": "корали",
+          "example": "Під час дайвінгу ми бачили різнокольорові корали."
+        },
+        "en": {
+          "text": "coral",
+          "plural": "corals",
+          "example": "While diving, we saw colorful corals."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Korrosion",
+          "article": "die",
+          "example": "Eine Schutzschicht verhindert Korrosion am Metall."
+        },
+        "uk": {
+          "text": "корозія",
+          "example": "Захисний шар запобігає корозії металу."
+        },
+        "en": {
+          "text": "corrosion",
+          "example": "A protective coating prevents corrosion on metal."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Husten",
+          "article": "der",
+          "example": "Der trockene Husten stört beim Schlafen.",
+          "notes": "Verb: husten (to cough)."
+        },
+        "uk": {
+          "text": "кашель",
+          "example": "Сухий кашель заважає спати."
+        },
+        "en": {
+          "text": "cough",
+          "plural": "coughs",
+          "example": "A dry cough makes it hard to sleep."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Krokodil",
+          "article": "das",
+          "plural": "Krokodile",
+          "example": "Das Krokodil schwimmt langsam im Fluss."
+        },
+        "uk": {
+          "text": "крокодил",
+          "plural": "крокодили",
+          "example": "Крокодил повільно пливе в річці."
+        },
+        "en": {
+          "text": "crocodile",
+          "plural": "crocodiles",
+          "example": "The crocodile swims slowly in the river."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Anbau",
+          "article": "der",
+          "example": "Der Anbau von Weizen ist in dieser Region weit verbreitet."
+        },
+        "uk": {
+          "text": "вирощування, культивування",
+          "example": "Вирощування пшениці широко поширене в цьому регіоні."
+        },
+        "en": {
+          "text": "cultivation",
+          "example": "The cultivation of wheat is widespread in this region."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Heilmittel",
+          "article": "das",
+          "plural": "Heilmittel",
+          "example": "Forscher suchen nach einem neuen Heilmittel."
+        },
+        "uk": {
+          "text": "ліки",
+          "example": "Науковці шукають нові ліки."
+        },
+        "en": {
+          "text": "cure",
+          "plural": "cures",
+          "example": "Researchers are looking for a new cure."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Dunkelheit",
+          "article": "die",
+          "example": "Bei Einbruch der Dunkelheit gingen die Straßenlaternen an."
+        },
+        "uk": {
+          "text": "темрява",
+          "example": "З настанням темряви увімкнулися вуличні ліхтарі."
+        },
+        "en": {
+          "text": "darkness",
+          "example": "At nightfall, the streetlights came on."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Tod",
+          "article": "der",
+          "plural": "Tode",
+          "example": "Der plötzliche Tod des Künstlers schockierte alle."
+        },
+        "uk": {
+          "text": "смерть",
+          "plural": "смерті",
+          "example": "Раптова смерть митця шокувала всіх."
+        },
+        "en": {
+          "text": "death",
+          "plural": "deaths",
+          "example": "The sudden death of the artist shocked everyone."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "tiefes Atmen",
+          "article": "das",
+          "example": "Tiefes Atmen beruhigt den Puls innerhalb einer Minute."
+        },
+        "uk": {
+          "text": "глибоке дихання",
+          "example": "Глибоке дихання заспокоює пульс за одну хвилину."
+        },
+        "en": {
+          "text": "deep breathing",
+          "example": "Deep breathing calms your pulse within a minute."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Hirsch, Reh",
+          "article": "der",
+          "plural": "Hirsche",
+          "example": "Am Waldrand sahen wir einen jungen Hirsch.",
+          "notes": "English 'deer' has the same form for singular and plural."
+        },
+        "uk": {
+          "text": "олень",
+          "plural": "олені",
+          "example": "На узліссі ми побачили молодого оленя."
+        },
+        "en": {
+          "text": "deer",
+          "plural": "deer",
+          "example": "We saw a young deer at the edge of the forest."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Abholzung",
+          "article": "die",
+          "plural": "die Abholzungen",
+          "example": "Die Abholzung des Regenwaldes schadet dem Klima."
+        },
+        "uk": {
+          "text": "вирубка лісу",
+          "plural": "вирубки",
+          "example": "Вирубка тропічного лісу шкодить клімату."
+        },
+        "en": {
+          "text": "deforestation, logging",
+          "plural": "deforestations",
+          "example": "Deforestation of the rainforest harms the climate."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Zahnarzt",
+          "article": "der",
+          "plural": "Zahnärzte",
+          "example": "Ich habe heute einen Termin beim Zahnarzt."
+        },
+        "uk": {
+          "text": "стоматолог",
+          "plural": "стоматологи",
+          "example": "Сьогодні у мене запис до стоматолога."
+        },
+        "en": {
+          "text": "dentist",
+          "plural": "dentists",
+          "example": "I have a dentist appointment today."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Depression",
+          "article": "die",
+          "plural": "Depressionen",
+          "example": "Bei Depressionen sollte man Hilfe suchen."
+        },
+        "uk": {
+          "text": "депресія",
+          "plural": "депресії",
+          "example": "При депресії варто звернутися по допомогу."
+        },
+        "en": {
+          "text": "depression",
+          "plural": "depressions",
+          "example": "In case of depression, one should seek help."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Wüste",
+          "article": "die",
+          "plural": "Wüsten",
+          "example": "In der Wüste regnet es nur selten."
+        },
+        "uk": {
+          "text": "пустеля",
+          "plural": "пустелі",
+          "example": "У пустелі дощ іде дуже рідко."
+        },
+        "en": {
+          "text": "desert",
+          "plural": "deserts",
+          "example": "It rarely rains in the desert."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Diät, Ernährung",
+          "article": "die",
+          "plural": "Diäten",
+          "example": "Eine ausgewogene Ernährung ist sehr gesund."
+        },
+        "uk": {
+          "text": "дієта, харчування",
+          "plural": "дієти",
+          "example": "Збалансоване харчування дуже корисне для здоров’я."
+        },
+        "en": {
+          "text": "diet",
+          "plural": "diets",
+          "example": "A balanced diet is very healthy."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Schmutz",
+          "article": "der",
+          "example": "Auf dem Boden liegt viel Schmutz."
+        },
+        "uk": {
+          "text": "бруд",
+          "example": "На підлозі багато бруду."
+        },
+        "en": {
+          "text": "dirt",
+          "example": "There is a lot of dirt on the floor."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Behinderung",
+          "article": "die",
+          "plural": "die Behinderungen",
+          "example": "Menschen mit Behinderung erhalten besondere Unterstützung."
+        },
+        "uk": {
+          "text": "інвалідність",
+          "plural": "інвалідності",
+          "example": "Люди з інвалідністю отримують особливу підтримку."
+        },
+        "en": {
+          "text": "disability",
+          "plural": "disabilities",
+          "example": "People with disabilities receive special support."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Unbehagen, Beschwerden",
+          "article": "das",
+          "example": "Die harten Stühle verursachten leichtes Unbehagen."
+        },
+        "uk": {
+          "text": "дискомфорт",
+          "example": "Тверді стільці спричиняли легкий дискомфорт."
+        },
+        "en": {
+          "text": "discomfort",
+          "example": "The hard chairs caused slight discomfort."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Arzt",
+          "article": "der",
+          "plural": "Ärzte",
+          "example": "Ich habe morgen einen Termin beim Arzt.",
+          "notes": "Feminine: 'die Ärztin'."
+        },
+        "uk": {
+          "text": "лікар",
+          "plural": "лікарі",
+          "example": "Завтра у мене прийом у лікаря."
+        },
+        "en": {
+          "text": "doctor",
+          "plural": "doctors",
+          "example": "I have an appointment with the doctor tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Hund",
+          "article": "der",
+          "plural": "Hunde",
+          "example": "Der Hund läuft fröhlich im Park."
+        },
+        "uk": {
+          "text": "собака",
+          "plural": "собаки",
+          "example": "Собака весело бігає в парку."
+        },
+        "en": {
+          "text": "dog",
+          "plural": "dogs",
+          "example": "The dog runs happily in the park."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Esel",
+          "article": "der",
+          "plural": "Esel",
+          "example": "Der Esel trägt schwere Säcke."
+        },
+        "uk": {
+          "text": "осел",
+          "plural": "осли",
+          "example": "Осел несе важкі мішки."
+        },
+        "en": {
+          "text": "donkey",
+          "plural": "donkeys",
+          "example": "The donkey carries heavy sacks."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Dürre",
+          "article": "die",
+          "plural": "Dürren",
+          "example": "Eine lange Dürre gefährdet die Ernte in der Region."
+        },
+        "uk": {
+          "text": "посуха",
+          "plural": "посухи",
+          "example": "Тривала посуха загрожує врожаю в регіоні."
+        },
+        "en": {
+          "text": "drought",
+          "plural": "droughts",
+          "example": "A long drought threatens the harvest in the region."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Droge, Medikament",
+          "article": "die",
+          "plural": "Drogen",
+          "example": "Illegale Drogen sind gefährlich für die Gesundheit."
+        },
+        "uk": {
+          "text": "наркотик, ліки",
+          "plural": "наркотики",
+          "example": "Нелегальні наркотики небезпечні для здоров’я."
+        },
+        "en": {
+          "text": "drug",
+          "plural": "drugs",
+          "example": "Illegal drugs are dangerous to health."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Trinker",
+          "article": "der",
+          "plural": "Trinker",
+          "example": "Der Trinker saß allein an der Ecke."
+        },
+        "uk": {
+          "text": "п’яниця",
+          "plural": "п’яниці",
+          "example": "П’яниця сидів сам на розі."
+        },
+        "en": {
+          "text": "drunkard",
+          "plural": "drunkards",
+          "example": "The drunkard sat alone on the corner."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Mülldeponie",
+          "article": "die",
+          "plural": "Mülldeponien",
+          "example": "Der Abfall wurde zur Mülldeponie gebracht.",
+          "notes": "IT variant in source: 'дамп / робити зріз' (memory/database dump)."
+        },
+        "uk": {
+          "text": "звалище",
+          "plural": "звалища",
+          "example": "Сміття вивезли на міське звалище."
+        },
+        "en": {
+          "text": "dump",
+          "plural": "dumps",
+          "example": "The waste was taken to the city dump."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Ohr",
+          "article": "das",
+          "plural": "Ohren",
+          "example": "Mein linkes Ohr tut weh."
+        },
+        "uk": {
+          "text": "вухо",
+          "plural": "вуха",
+          "example": "У мене болить ліве вухо."
+        },
+        "en": {
+          "text": "ear",
+          "plural": "ears",
+          "example": "My left ear hurts."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Erde",
+          "article": "die",
+          "example": "Die Erde dreht sich um die Sonne."
+        },
+        "uk": {
+          "text": "земля",
+          "example": "Земля обертається навколо Сонця."
+        },
+        "en": {
+          "text": "earth",
+          "example": "The earth revolves around the sun."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Erdbeben",
+          "article": "das",
+          "plural": "Erdbeben",
+          "example": "Das Erdbeben war in der ganzen Region zu spüren."
+        },
+        "uk": {
+          "text": "землетрус",
+          "plural": "землетруси",
+          "example": "Землетрус відчувався в усьому регіоні."
+        },
+        "en": {
+          "text": "earthquake",
+          "plural": "earthquakes",
+          "example": "The earthquake was felt across the entire region."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Echo",
+          "article": "das",
+          "plural": "Echos",
+          "example": "In den Bergen hörten wir ein lautes Echo."
+        },
+        "uk": {
+          "text": "відлуння, ехо",
+          "example": "У горах ми почули гучне відлуння."
+        },
+        "en": {
+          "text": "echo",
+          "plural": "echoes",
+          "example": "In the mountains we heard a loud echo."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Silberreiher",
+          "article": "der",
+          "plural": "Silberreiher",
+          "example": "Ein weißer Silberreiher steht am Ufer."
+        },
+        "uk": {
+          "text": "чапля",
+          "plural": "чаплі",
+          "example": "Біла чапля стоїть на березі."
+        },
+        "en": {
+          "text": "egret",
+          "plural": "egrets",
+          "example": "A white egret stands on the shore."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Stromschlag",
+          "article": "der",
+          "plural": "Stromschläge",
+          "example": "Bei Arbeiten an offenen Kabeln droht ein schwerer Stromschlag."
+        },
+        "uk": {
+          "text": "удар струмом",
+          "plural": "удари струмом",
+          "example": "Під час роботи з відкритими кабелями загрожує сильний удар струмом."
+        },
+        "en": {
+          "text": "electric shock",
+          "plural": "electric shocks",
+          "example": "When working on exposed cables, there is a risk of a severe electric shock."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Elektroschaden",
+          "article": "der",
+          "plural": "die Elektroschäden",
+          "example": "Nach dem Unfall erlitt er einen schweren Elektroschaden."
+        },
+        "uk": {
+          "text": "електротравма, пошкодження струмом",
+          "plural": "електротравми",
+          "example": "Після нещасного випадку він зазнав важкої електротравми."
+        },
+        "en": {
+          "text": "electrical injury, electrical damage",
+          "plural": "electrical injuries",
+          "example": "After the accident, he suffered severe electrical injury."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Elefant",
+          "article": "der",
+          "plural": "Elefanten",
+          "example": "Der Elefant ist das größte Landsäugetier."
+        },
+        "uk": {
+          "text": "слон",
+          "plural": "слони",
+          "example": "Слон — найбільший наземний ссавець."
+        },
+        "en": {
+          "text": "elephant",
+          "plural": "elephants",
+          "example": "The elephant is the largest land mammal."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Notruf",
+          "article": "der",
+          "plural": "Notrufe",
+          "example": "Bei einem Unfall muss man sofort den Notruf wählen."
+        },
+        "uk": {
+          "text": "екстрений виклик",
+          "plural": "екстрені виклики",
+          "example": "У разі нещасного випадку потрібно негайно телефонувати на екстрений номер."
+        },
+        "en": {
+          "text": "emergency call",
+          "plural": "emergency calls",
+          "example": "In case of an accident, you must dial the emergency number immediately."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Notfallversorgung",
+          "article": "die",
+          "example": "Die Notfallversorgung im Krankenhaus funktioniert rund um die Uhr."
+        },
+        "uk": {
+          "text": "екстрена допомога, аварійне забезпечення",
+          "example": "Екстрена допомога в лікарні працює цілодобово."
+        },
+        "en": {
+          "text": "emergency care, emergency supply",
+          "example": "Emergency care in the hospital operates around the clock."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Ausstoß",
+          "article": "der",
+          "plural": "Ausstöße",
+          "example": "Die Fabrik muss ihren CO2-Ausstoß deutlich senken."
+        },
+        "uk": {
+          "text": "викид",
+          "plural": "викиди",
+          "example": "Фабрика має суттєво зменшити свої викиди CO2."
+        },
+        "en": {
+          "text": "emission, output",
+          "plural": "emissions",
+          "example": "The factory must significantly reduce its CO2 emissions."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Emission",
+          "article": "die",
+          "plural": "Emissionen",
+          "example": "Die Industrie muss ihre Emissionen deutlich senken.",
+          "notes": "Normalized from plural 'Emissionen'. Note: means emissions/issuance, though raw variant listed 'витрати'. | Merged duplicates: emission, issuance (викид, емісія)"
+        },
+        "uk": {
+          "text": "викиди, емісія",
+          "plural": "викиди, емісії",
+          "example": "Промисловість має суттєво скоротити свої викиди."
+        },
+        "en": {
+          "text": "emission, issuance",
+          "plural": "emissions, issuances",
+          "example": "Industry must significantly reduce its emissions."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "emotionale Gesundheit",
+          "article": "die",
+          "example": "Ausreichend Schlaf stärkt die emotionale Gesundheit."
+        },
+        "uk": {
+          "text": "емоційне здоров'я",
+          "example": "Достатній сон зміцнює емоційне здоров'я."
+        },
+        "en": {
+          "text": "emotional health",
+          "example": "Getting enough sleep strengthens emotional health."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Energie",
+          "article": "die",
+          "plural": "Energien",
+          "example": "Solarenergie ist eine saubere Form von Energie."
+        },
+        "uk": {
+          "text": "енергія",
+          "example": "Сонячна енергія є чистою формою енергії."
+        },
+        "en": {
+          "text": "energy",
+          "example": "Usually uncountable; plural 'Energien' used in specific contexts."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Energiegewinnung",
+          "article": "die",
+          "example": "Windkraft spielt eine große Rolle bei der Energiegewinnung."
+        },
+        "uk": {
+          "text": "отримання енергії, виробництво енергії",
+          "example": "Вітрова енергетика відіграє велику роль у виробництві енергії."
+        },
+        "en": {
+          "text": "energy generation, energy production",
+          "example": "Wind power plays a major role in energy generation."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Energieauftanken",
+          "article": "das",
+          "example": "Ein Spaziergang am Mittag sorgt für ein schnelles Energieauftanken."
+        },
+        "uk": {
+          "text": "відновлення енергії",
+          "example": "Прогулянка в обід забезпечує швидке відновлення енергії."
+        },
+        "en": {
+          "text": "energy recharge",
+          "example": "A midday walk provides a quick energy recharge."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Energieversorgung",
+          "article": "die",
+          "example": "Eine sichere Energieversorgung ist für die Industrie zentral.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "енергопостачання",
+          "example": "Надійне енергопостачання є центральним для промисловості."
+        },
+        "en": {
+          "text": "energy supply",
+          "example": "A secure energy supply is central to industry."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Umgebung",
+          "article": "die",
+          "plural": "Umgebungen",
+          "example": "Die Sensoren erfassen die gesamte Umgebung."
+        },
+        "uk": {
+          "text": "середовище, оточення",
+          "plural": "оточення",
+          "example": "Сенсори фіксують усе навколишнє середовище."
+        },
+        "en": {
+          "text": "environment, surroundings",
+          "plural": "environments",
+          "example": "The sensors capture the entire environment."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Umwelt, Umgebung",
+          "article": "die",
+          "plural": "Umwelten",
+          "example": "Wir müssen unsere Umwelt besser schützen."
+        },
+        "uk": {
+          "text": "середовище, довкілля",
+          "example": "Ми повинні краще захищати навколишнє середовище."
+        },
+        "en": {
+          "text": "environment",
+          "plural": "environments",
+          "example": "We must do a better job of protecting our environment."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Umweltverträglichkeit",
+          "article": "die",
+          "example": "Bei neuen Produkten prüfen wir die Umweltverträglichkeit."
+        },
+        "uk": {
+          "text": "екологічна сумісність",
+          "example": "Для нових продуктів ми перевіряємо екологічну сумісність."
+        },
+        "en": {
+          "text": "environmental compatibility",
+          "example": "For new products, we check environmental compatibility."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Umweltverschmutzung",
+          "article": "die",
+          "plural": "die Umweltverschmutzungen",
+          "example": "Plastikmüll verursacht eine starke Umweltverschmutzung."
+        },
+        "uk": {
+          "text": "забруднення довкілля",
+          "plural": "забруднення довкілля",
+          "example": "Пластикове сміття спричиняє сильне забруднення довкілля."
+        },
+        "en": {
+          "text": "environmental pollution",
+          "plural": "environmental pollutions",
+          "example": "Plastic waste causes severe environmental pollution."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Umweltschutz",
+          "article": "der",
+          "example": "Umweltschutz geht uns alle an.",
+          "notes": "Uncountable noun. | Merged duplicates: environmental protection (охорона довкілля)"
+        },
+        "uk": {
+          "text": "захист довкілля",
+          "example": "Захист довкілля стосується кожного з нас."
+        },
+        "en": {
+          "text": "environmental protection",
+          "example": "Environmental protection concerns us all."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Erschöpfung",
+          "article": "die",
+          "example": "Wegen völliger Erschöpfung musste er sich ausruhen.",
+          "notes": "EN: fatigue"
+        },
+        "uk": {
+          "text": "виснаження",
+          "example": "Через повне виснаження йому довелося відпочити."
+        },
+        "en": {
+          "text": "exhaustion",
+          "example": "Due to complete exhaustion, he had to rest."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Aussterben",
+          "article": "das",
+          "example": "Viele Tierarten sind vom Aussterben bedroht."
+        },
+        "uk": {
+          "text": "вимирання",
+          "example": "Багатьом видам тварин загрожує вимирання."
+        },
+        "en": {
+          "text": "extinction",
+          "example": "Many animal species are threatened with extinction."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Auge",
+          "article": "das",
+          "plural": "Augen",
+          "example": "Sie hat grüne Augen."
+        },
+        "uk": {
+          "text": "око",
+          "plural": "очі",
+          "example": "Очі втомлюються після довгої роботи за екраном."
+        },
+        "en": {
+          "text": "eye",
+          "plural": "eyes",
+          "example": "Keep an eye on the server logs."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "Sehvermögen",
+          "article": "das",
+          "example": "Regelmäßiges Lesen bei gutem Licht schont das Sehvermögen."
+        },
+        "uk": {
+          "text": "зір",
+          "example": "Регулярні перевірки допомагають зберегти зір."
+        },
+        "en": {
+          "text": "eyesight",
+          "example": "Regular checkups help protect your eyesight."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Gesicht",
+          "article": "das",
+          "plural": "Gesichter",
+          "example": "Er wäscht sich jeden Morgen das Gesicht mit kaltem Wasser.",
+          "notes": "As a verb, means 'to face / encounter' (стикатися)."
+        },
+        "uk": {
+          "text": "обличчя",
+          "plural": "обличчя",
+          "example": "Він щоранку миє обличчя холодною водою."
+        },
+        "en": {
+          "text": "face",
+          "plural": "faces",
+          "example": "He washes his face with cold water every morning."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Bauernhof, Farm",
+          "article": "der",
+          "plural": "Bauernhöfe",
+          "example": "Seine Großeltern besitzen einen kleinen Bauernhof."
+        },
+        "uk": {
+          "text": "ферма",
+          "plural": "ферми",
+          "example": "Його дідусь і бабуся мають невелику ферму."
+        },
+        "en": {
+          "text": "farm",
+          "plural": "farms",
+          "example": "His grandparents own a small farm."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Bauer",
+          "article": "der",
+          "plural": "Bauern",
+          "example": "Der Bauer erntet im Sommer das Getreide."
+        },
+        "uk": {
+          "text": "фермер, селянин",
+          "plural": "фермери",
+          "example": "Фермер улітку збирає зерно."
+        },
+        "en": {
+          "text": "farmer",
+          "plural": "farmers",
+          "example": "The farmer harvests the grain in summer."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Landwirt",
+          "article": "der",
+          "plural": "Landwirte",
+          "example": "Der Landwirt bestellt seine Felder schon früh am Morgen."
+        },
+        "uk": {
+          "text": "фермер",
+          "plural": "фермери",
+          "example": "Фермер обробляє свої поля вже рано-вранці."
+        },
+        "en": {
+          "text": "farmer",
+          "plural": "farmers",
+          "example": "Variant rawUk 'ферме' corrected to 'фермер'."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "Feder",
+          "article": "die",
+          "plural": "Federn",
+          "example": "Auf dem Weg lag eine weiße Feder."
+        },
+        "uk": {
+          "text": "пір’їна, перо",
+          "plural": "пір’їни",
+          "example": "На стежці лежала біла пір’їна."
+        },
+        "en": {
+          "text": "feather",
+          "plural": "feathers",
+          "example": "A white feather lay on the path."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Rollstuhlfahrerin",
+          "article": "die",
+          "plural": "die Rollstuhlfahrerinnen",
+          "example": "Für die Rollstuhlfahrerin gibt es am Eingang eine Rampe."
+        },
+        "uk": {
+          "text": "жінка в інвалідному візку",
+          "plural": "жінки в інвалідних візках",
+          "example": "Для жінки в інвалідному візку біля входу є пандус."
+        },
+        "en": {
+          "text": "female wheelchair user",
+          "plural": "female wheelchair users",
+          "example": "There is a ramp at the entrance for the female wheelchair user."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "Fieber",
+          "article": "das",
+          "example": "Bei hohem Fieber sollte man im Bett bleiben."
+        },
+        "uk": {
+          "text": "гарячка",
+          "example": "При високій гарячці слід залишатися в ліжку."
+        },
+        "en": {
+          "text": "fever",
+          "plural": "fevers",
+          "example": "You should stay in bed with a high fever."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "Ballaststoff",
+          "article": "der",
+          "plural": "Ballaststoffe",
+          "example": "Gemüse enthält viele gesunde Ballaststoffe.",
+          "notes": "Dietary fiber; in textiles/tech 'Faser' (die)."
+        },
+        "uk": {
+          "text": "клітковина",
+          "example": "Овочі містять багато корисної клітковини."
+        },
+        "en": {
+          "text": "fiber",
+          "example": "Vegetables contain plenty of healthy fiber."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Feld, Bereich",
+          "article": "das",
+          "plural": "Felder",
+          "example": "Er arbeitet im Bereich der Informatik.",
+          "notes": "'das Feld' (physical field) and 'der Bereich / das Fachgebiet' (field of study/work)."
+        },
+        "uk": {
+          "text": "поле, галузь",
+          "plural": "поля",
+          "example": "Він працює в галузі інформатики."
+        },
+        "en": {
+          "text": "field",
+          "plural": "fields",
+          "example": "He works in the field of computer science."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "Finger",
+          "article": "der",
+          "plural": "Finger",
+          "example": "Ich habe mir in den Finger geschnitten."
+        },
+        "uk": {
+          "text": "палець",
+          "plural": "пальці",
+          "example": "Я порізав палець."
+        },
+        "en": {
+          "text": "finger",
+          "plural": "fingers",
+          "example": "I cut my finger."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "Feuer",
+          "article": "das",
+          "plural": "Feuer",
+          "example": "Im Kamin brennt ein warmes Feuer."
+        },
+        "uk": {
+          "text": "вогонь",
+          "plural": "вогні",
+          "example": "У каміні горить теплий вогонь."
+        },
+        "en": {
+          "text": "fire",
+          "plural": "fires",
+          "example": "A warm fire is burning in the fireplace."
+        }
+      }
+    }
+  ]
+}

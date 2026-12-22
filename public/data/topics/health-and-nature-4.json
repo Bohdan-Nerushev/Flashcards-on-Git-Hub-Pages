@@ -1,0 +1,2228 @@
+{
+  "schemaVersion": 1,
+  "id": "health-and-nature-4",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "schmerzen",
+          "example": "Meine Beine schmerzen nach dem langen Lauf.",
+          "notes": "Can also be a noun 'der Schmerz' (біль)."
+        },
+        "uk": {
+          "text": "боліти",
+          "example": "Після довгої пробіжки у мене болять ноги."
+        },
+        "en": {
+          "text": "ache",
+          "example": "My legs ache after the long run."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "lebendig, am Leben",
+          "example": "Zum Glück sind alle Passagiere am Leben."
+        },
+        "uk": {
+          "text": "живий",
+          "example": "На щастя, усі пасажири живі."
+        },
+        "en": {
+          "text": "alive",
+          "example": "Fortunately, all passengers are alive."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "bluten",
+          "example": "Die kleine Wunde blutet nicht mehr.",
+          "notes": "From input 'bleed / bleeds'."
+        },
+        "uk": {
+          "text": "кровоточити",
+          "example": "Невелика рана вже не кровоточить."
+        },
+        "en": {
+          "text": "bleed",
+          "example": "The small cut is no longer bleeding."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "wehen, blasen",
+          "example": "Heute weht ein kalter Wind."
+        },
+        "uk": {
+          "text": "дути",
+          "example": "Сьогодні дме холодний вітер."
+        },
+        "en": {
+          "text": "blow",
+          "example": "A cold wind is blowing today."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "reinigen",
+          "example": "Man sollte die Wunde gründlich reinigen.",
+          "notes": "From input 'cleanse / cleanses'."
+        },
+        "uk": {
+          "text": "очищати",
+          "example": "Рану потрібно ретельно очищати."
+        },
+        "en": {
+          "text": "cleanse",
+          "example": "You should cleanse the wound thoroughly."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Stress abbauen",
+          "example": "Musik hilft mir abends, Stress abzubauen.",
+          "notes": "From input 'de-stress / de-stresses'."
+        },
+        "uk": {
+          "text": "знімати стрес",
+          "example": "Музика допомагає мені знімати стрес увечері."
+        },
+        "en": {
+          "text": "de-stress",
+          "example": "Music helps me de-stress in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "verdauen",
+          "example": "Leichtes Essen lässt sich abends besser verdauen.",
+          "notes": "From input 'digest / digests'."
+        },
+        "uk": {
+          "text": "перетравлювати",
+          "example": "Легку їжу ввечері легше перетравлювати."
+        },
+        "en": {
+          "text": "digest",
+          "example": "Light food is easier to digest in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "dösen",
+          "example": "Am Nachmittag döst die Katze gern auf dem Sofa."
+        },
+        "uk": {
+          "text": "дрімати",
+          "example": "Удень кішка любить дрімати на дивані."
+        },
+        "en": {
+          "text": "doze",
+          "example": "In the afternoon, the cat likes to doze on the sofa."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "betrunken",
+          "example": "Man darf betrunken kein Auto fahren."
+        },
+        "uk": {
+          "text": "п’яний",
+          "example": "П’яним не можна сідати за кермо."
+        },
+        "en": {
+          "text": "drunk",
+          "example": "You must not drive while drunk."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Umwelt-, umweltbezogen",
+          "example": "Umweltschutz ist heute ein zentrales Thema."
+        },
+        "uk": {
+          "text": "екологічний",
+          "example": "Екологічні проблеми сьогодні дуже важливі."
+        },
+        "en": {
+          "text": "environmental",
+          "example": "Environmental issues are very important today."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "ausatmen",
+          "example": "Jetzt ruhig durch den Mund ausatmen.",
+          "notes": "From input 'exhale / exhales'."
+        },
+        "uk": {
+          "text": "видихати",
+          "example": "Тепер спокійно видихайте через рот."
+        },
+        "en": {
+          "text": "exhale",
+          "example": "Now exhale calmly through your mouth."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "ausgestorben",
+          "example": "Diese Tierart gilt seit Jahrzehnten als ausgestorben."
+        },
+        "uk": {
+          "text": "вимерлий",
+          "example": "Цей вид тварин вважається вимерлим уже десятиліттями."
+        },
+        "en": {
+          "text": "extinct",
+          "example": "This animal species has been considered extinct for decades."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "ohnmächtig werden",
+          "example": "In der Hitze wäre er beinahe ohnmächtig geworden."
+        },
+        "uk": {
+          "text": "непритомніти",
+          "example": "У спеку він ледь не знепритомнів."
+        },
+        "en": {
+          "text": "faint",
+          "example": "He almost fainted in the heat."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "einfrieren, frieren",
+          "example": "Bei minus zehn Grad friert das Wasser im See."
+        },
+        "uk": {
+          "text": "заморожувати",
+          "example": "Можна заморозити ці ягоди на зиму."
+        },
+        "en": {
+          "text": "freeze",
+          "example": "You can freeze these berries for the winter."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "heilen",
+          "example": "Die Wunde wird in ein paar Tagen heilen.",
+          "notes": "From input 'heal / heals'. Variants also list 'гоїти'."
+        },
+        "uk": {
+          "text": "заживати",
+          "example": "Рана заживе за кілька днів."
+        },
+        "en": {
+          "text": "heal",
+          "example": "The wound will heal in a few days."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "weh tun, verletzen",
+          "example": "Mein Rücken tut mir heute sehr weh."
+        },
+        "uk": {
+          "text": "боліти, поранити",
+          "example": "У мене сьогодні дуже болить спина."
+        },
+        "en": {
+          "text": "hurt",
+          "example": "My back hurts a lot today."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "mit Feuchtigkeit versorgen",
+          "example": "Viel Wasser trinken hilft, den Körper zu hydrieren.",
+          "notes": "From input 'hydrate / hydrates'. Also hydrieren."
+        },
+        "uk": {
+          "text": "зволожувати",
+          "example": "Цей крем добре зволожує шкіру."
+        },
+        "en": {
+          "text": "hydrate",
+          "example": "Drinking water helps hydrate your body."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "einatmen",
+          "example": "Bitte langsam durch die Nase einatmen.",
+          "notes": "From input 'inhale / inhales'."
+        },
+        "uk": {
+          "text": "вдихати",
+          "example": "Будь ласка, повільно вдихайте через ніс."
+        },
+        "en": {
+          "text": "inhale",
+          "example": "Please inhale slowly through your nose."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "jucken",
+          "example": "Mein Arm juckt nach dem Stich.",
+          "notes": "Also used as noun 'der Juckreiz' (itch)."
+        },
+        "uk": {
+          "text": "свербіти",
+          "example": "Моя рука свербить після укусу."
+        },
+        "en": {
+          "text": "itch",
+          "example": "My arm itches after the bite."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "schmelzen",
+          "example": "Im Frühling beginnt der Schnee zu schmelzen."
+        },
+        "uk": {
+          "text": "танути",
+          "example": "Навесні сніг починає танути."
+        },
+        "en": {
+          "text": "melt",
+          "example": "In spring, the snow begins to melt."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "verschreiben",
+          "example": "Der Arzt verschreibt ein wirksames Medikament.",
+          "notes": "From input 'prescribe / prescribes'."
+        },
+        "uk": {
+          "text": "призначати",
+          "example": "Лікар призначає ефективні ліки."
+        },
+        "en": {
+          "text": "prescribe",
+          "example": "The doctor prescribes an effective medicine."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "neue Kraft tanken",
+          "example": "Am Wochenende kann ich endlich neue Kraft tanken.",
+          "notes": "From input 'recharge / recharges'. Also 'aufladen' for batteries."
+        },
+        "uk": {
+          "text": "відновлювати сили",
+          "example": "На вихідних я нарешті зможу відновлювати сили."
+        },
+        "en": {
+          "text": "recharge",
+          "example": "On the weekend I can finally recharge."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "sich erholen",
+          "example": "Nach der Krankheit muss er sich gut erholen.",
+          "notes": "EN: rejuvenate | From input 'rejuvenate / rejuvenates'."
+        },
+        "uk": {
+          "text": "відновлюватися",
+          "example": "Після хвороби йому потрібно добре відновитися."
+        },
+        "en": {
+          "text": "recover",
+          "example": "After the illness, he needs to recover well."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "recyceln",
+          "example": "Wir sollten Papier und Glas konsequent recyceln.",
+          "notes": "From input 'recycle / recycles'; also 'wiederverwerten'."
+        },
+        "uk": {
+          "text": "переробляти",
+          "example": "Нам варто послідовно переробляти папір і скло."
+        },
+        "en": {
+          "text": "recycle",
+          "example": "We should consistently recycle paper and glass."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "erfrischen",
+          "example": "Ein Glas kaltes Wasser erfrischt nach dem Sport.",
+          "notes": "From input 'refresh / refreshes'; reflexive 'sich erfrischen' = 'освіжатися'."
+        },
+        "uk": {
+          "text": "освіжатися / освіжати",
+          "example": "Склянка холодної води чудово освіжає після тренування."
+        },
+        "en": {
+          "text": "refresh",
+          "example": "A glass of cold water refreshes you after exercise."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "entspannen",
+          "example": "Am Wochenende möchte ich entspannen.",
+          "notes": "EN: unwind | From input 'unwind / unwinds'; also 'abschalten'."
+        },
+        "uk": {
+          "text": "відпочивати / розслаблятися",
+          "example": "На вихідних я хочу розслабитися."
+        },
+        "en": {
+          "text": "relax",
+          "example": "I want to relax on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "lindern",
+          "example": "Das Medikament kann die Schmerzen schnell lindern.",
+          "notes": "From input 'relieve / relieves'. Also 'erleichtern' (to relieve stress/burden)."
+        },
+        "uk": {
+          "text": "полегшувати",
+          "example": "Ці ліки допомагають швидко полегшити біль."
+        },
+        "en": {
+          "text": "relieve",
+          "example": "The medicine can quickly relieve the pain."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "scheinen",
+          "example": "Die Sterne scheinen klar am Nachthimmel.",
+          "notes": "EN: seem"
+        },
+        "uk": {
+          "text": "сяяти",
+          "example": "Зірки яскраво сяють на нічному небі."
+        },
+        "en": {
+          "text": "shine",
+          "example": "The stars shine brightly in the night sky."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "schlafen",
+          "example": "Das Baby schläft ruhig."
+        },
+        "uk": {
+          "text": "спати",
+          "example": "Дитина спокійно спить."
+        },
+        "en": {
+          "text": "sleep",
+          "example": "The baby sleeps peacefully."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "niesen",
+          "example": "Durch die Pollen muss ich im Frühling oft niesen.",
+          "notes": "From input 'sneeze / sneezes'."
+        },
+        "uk": {
+          "text": "чхати",
+          "example": "Через пилок навесні мені часто доводиться чхати."
+        },
+        "en": {
+          "text": "sneeze",
+          "example": "Because of pollen, I often have to sneeze in spring."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "sich dehnen",
+          "example": "Nach langem Sitzen sollte man sich kurz dehnen.",
+          "notes": "From input 'stretch / stretches'; variants also list 'робити розтяжку'."
+        },
+        "uk": {
+          "text": "розтягуватися / робити розтяжку",
+          "example": "Після тривалого сидіння варто трохи розтягнутися."
+        },
+        "en": {
+          "text": "stretch",
+          "example": "After sitting for a long time, you should stretch."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "leiden",
+          "example": "Viele Menschen leiden unter Stress."
+        },
+        "uk": {
+          "text": "страждати",
+          "example": "Багато людей страждають від стресу."
+        },
+        "en": {
+          "text": "suffer",
+          "example": "Many people suffer from stress."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "geschwollen",
+          "example": "Mein Knöchel ist nach dem Sturz geschwollen."
+        },
+        "uk": {
+          "text": "набряклий",
+          "example": "Після падіння щиколотка стала набряклою."
+        },
+        "en": {
+          "text": "swollen",
+          "example": "My ankle is swollen after the fall."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "erbrechen",
+          "example": "Bei einer Lebensmittelvergiftung muss man oft erbrechen.",
+          "notes": "From input 'vomit / vomits'."
+        },
+        "uk": {
+          "text": "блювати",
+          "example": "При харчовому отруєнні людина може блювати."
+        },
+        "en": {
+          "text": "vomit",
+          "example": "Food poisoning can cause a person to vomit."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "akut",
+          "example": "Er hat akute Rückenschmerzen."
+        },
+        "uk": {
+          "text": "гострий",
+          "example": "У нього гострий біль у спині."
+        },
+        "en": {
+          "text": "acute",
+          "example": "He has acute back pain."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "süchtig, abhängig",
+          "example": "Viele Jugendliche sind abhängig von ihrem Smartphone."
+        },
+        "uk": {
+          "text": "залежний",
+          "example": "Багато підлітків залежні від свого смартфона."
+        },
+        "en": {
+          "text": "addicted",
+          "example": "Many teenagers are addicted to their smartphones."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "süchtig machend",
+          "example": "Dieses Spiel wirkt ziemlich süchtig machend."
+        },
+        "uk": {
+          "text": "викликаючи залежність",
+          "example": "Ця гра діє так, що швидко викликає залежність."
+        },
+        "en": {
+          "text": "addictively",
+          "example": "This game is designed addictively."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "landwirtschaftlich",
+          "example": "Diese Region ist stark landwirtschaftlich geprägt."
+        },
+        "uk": {
+          "text": "сільськогосподарський",
+          "example": "Цей регіон має виражений сільськогосподарський характер."
+        },
+        "en": {
+          "text": "agricultural",
+          "example": "This region is strongly agricultural."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "schlafend",
+          "example": "Das Kind liegt friedlich schlafend im Bett."
+        },
+        "uk": {
+          "text": "сплячий",
+          "example": "Дитина мирно спить у ліжку."
+        },
+        "en": {
+          "text": "asleep",
+          "example": "The child is fast asleep in bed."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "athletisch, sportlich",
+          "example": "Durch das tägliche Training ist er sehr athletisch."
+        },
+        "uk": {
+          "text": "атлетичний",
+          "example": "Завдяки щоденним тренуванням він дуже атлетичний."
+        },
+        "en": {
+          "text": "athletic",
+          "example": "Thanks to daily training, he is very athletic."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "blond",
+          "example": "Meine Schwester hat blonde Haare."
+        },
+        "uk": {
+          "text": "білявий / блондин",
+          "example": "У моєї сестри біляве волосся."
+        },
+        "en": {
+          "text": "blonde",
+          "example": "My sister has blonde hair."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "kühl",
+          "example": "Heute Morgen ist es ziemlich kühl."
+        },
+        "uk": {
+          "text": "прохолодний",
+          "example": "Сьогодні вранці досить прохолодно."
+        },
+        "en": {
+          "text": "chilly",
+          "example": "It is quite chilly this morning."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "chronisch",
+          "example": "Er leidet unter chronischen Rückenschmerzen."
+        },
+        "uk": {
+          "text": "хронічний",
+          "example": "Він страждає на хронічний біль у спині."
+        },
+        "en": {
+          "text": "chronic",
+          "example": "He suffers from chronic back pain."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "klinisch",
+          "example": "Das Medikament befindet sich in einer klinischen Studie."
+        },
+        "uk": {
+          "text": "клінічний",
+          "example": "Препарат проходить клінічне дослідження."
+        },
+        "en": {
+          "text": "clinical",
+          "example": "The medication is in a clinical trial."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "bewölkt",
+          "example": "Heute bleibt der Himmel den ganzen Tag bewölkt."
+        },
+        "uk": {
+          "text": "хмарний",
+          "example": "Сьогодні небо весь день залишатиметься хмарним."
+        },
+        "en": {
+          "text": "cloudy",
+          "example": "Today the sky will stay cloudy all day."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "kalt",
+          "example": "Im Winter ist es hier sehr kalt.",
+          "notes": "As a noun, means 'a cold' (застуда / die Erkältung)."
+        },
+        "uk": {
+          "text": "холодний",
+          "example": "Узимку тут дуже холодно."
+        },
+        "en": {
+          "text": "cold",
+          "example": "It is very cold here in winter."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "ansteckend",
+          "example": "Diese Erkältung ist sehr ansteckend."
+        },
+        "uk": {
+          "text": "заразний",
+          "example": "Ця застуда дуже заразна."
+        },
+        "en": {
+          "text": "contagious",
+          "example": "This cold is very contagious."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "kontaminiert",
+          "example": "Das Wasser war leider kontaminiert.",
+          "notes": "Also 'verunreinigt'."
+        },
+        "uk": {
+          "text": "забруднений",
+          "example": "Вода виявилася забрудненою."
+        },
+        "en": {
+          "text": "contaminated",
+          "example": "The water was contaminated."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "tot",
+          "example": "Der Baum im Garten ist leider tot."
+        },
+        "uk": {
+          "text": "мертвий",
+          "example": "Дерево в саду, на жаль, мертве."
+        },
+        "en": {
+          "text": "dead",
+          "example": "The tree in the garden is sadly dead."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "taub / gehörlos",
+          "example": "Er ist seit seiner Geburt gehörlos."
+        },
+        "uk": {
+          "text": "глухий",
+          "example": "Він глухий від народження."
+        },
+        "en": {
+          "text": "deaf",
+          "example": "He has been deaf since birth."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "schwindelig",
+          "example": "Mir ist nach dem Aufstehen etwas schwindelig."
+        },
+        "uk": {
+          "text": "запаморочений",
+          "example": "Він почувався запамороченим після швидкого підйому."
+        },
+        "en": {
+          "text": "dizzy",
+          "example": "I feel a bit dizzy after standing up quickly."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "dick / fett",
+          "example": "Dieser Fisch ist ziemlich fett."
+        },
+        "uk": {
+          "text": "товстий",
+          "example": "Ця риба досить жирна."
+        },
+        "en": {
+          "text": "fat",
+          "example": "This fish is quite fat."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "fiebrig",
+          "example": "Das Kind fühlt sich warm und fiebrig an."
+        },
+        "uk": {
+          "text": "гарячковий",
+          "example": "Дитина виглядає втомленою та гарячковою."
+        },
+        "en": {
+          "text": "feverish",
+          "example": "The child feels warm and feverish."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "überflutet",
+          "example": "Nach dem Sturm waren viele Straßen überflutet."
+        },
+        "uk": {
+          "text": "затоплений",
+          "example": "Після шторму багато вулиць були затоплені."
+        },
+        "en": {
+          "text": "flooded",
+          "example": "After the storm, many streets were flooded."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Süßwasser-",
+          "example": "Forellen sind bekannte Süßwasserfische."
+        },
+        "uk": {
+          "text": "прісноводний",
+          "example": "Форель — відома прісноводна риба."
+        },
+        "en": {
+          "text": "freshwater",
+          "example": "Trout are well-known freshwater fish."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "gesund",
+          "example": "Eine gesunde Ernährung ist wichtig."
+        },
+        "uk": {
+          "text": "здоровий",
+          "example": "Здоровий спосіб життя додає енергії."
+        },
+        "en": {
+          "text": "healthy",
+          "example": "Regular exercise keeps you healthy."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "hungrig",
+          "example": "Nach der Arbeit bin ich sehr hungrig."
+        },
+        "uk": {
+          "text": "голодний",
+          "example": "Після роботи я дуже голодний."
+        },
+        "en": {
+          "text": "hungry",
+          "example": "I am very hungry after work."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "krank",
+          "example": "Er ist heute leider krank.",
+          "notes": "EN: sick"
+        },
+        "uk": {
+          "text": "хворий",
+          "example": "На жаль, він сьогодні хворий."
+        },
+        "en": {
+          "text": "ill",
+          "example": "Unfortunately, he is ill today."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "immun",
+          "example": "Nach der Impfung ist man gegen diese Krankheit immun."
+        },
+        "uk": {
+          "text": "імунний, несприйнятливий",
+          "example": "Після щеплення людина має імунітет до цієї хвороби."
+        },
+        "en": {
+          "text": "immune",
+          "example": "After vaccination, you are immune to this disease."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "unheilbar",
+          "example": "Er ist unheilbar krank."
+        },
+        "uk": {
+          "text": "невиліковно",
+          "example": "Він невиліковно хворий."
+        },
+        "en": {
+          "text": "incurably",
+          "example": "He is incurably ill."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "verletzt",
+          "example": "Bei dem Unfall wurde niemand verletzt."
+        },
+        "uk": {
+          "text": "поранений",
+          "example": "Під час аварії ніхто не був поранений."
+        },
+        "en": {
+          "text": "injured",
+          "example": "Nobody was injured in the accident."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "juckend",
+          "example": "Der Mückenstich ist sehr juckend."
+        },
+        "uk": {
+          "text": "сверблячий",
+          "example": "Укус комара дуже сверблячий."
+        },
+        "en": {
+          "text": "itchy",
+          "example": "The mosquito bite is very itchy."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "mager, schlank",
+          "example": "Er ist durch das Training sehr schlank geworden."
+        },
+        "uk": {
+          "text": "худий, стрункий",
+          "example": "Завдяки тренуванням він став дуже струнким."
+        },
+        "en": {
+          "text": "lean",
+          "example": "He has become very lean through training."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "üppig",
+          "example": "Im Garten wächst üppiges grünes Gras."
+        },
+        "uk": {
+          "text": "пишний",
+          "example": "У саду росте пишна зелена трава."
+        },
+        "en": {
+          "text": "lush",
+          "example": "Lush green grass grows in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "medizinisch",
+          "example": "Er benötigt dringend medizinische Hilfe."
+        },
+        "uk": {
+          "text": "медичний",
+          "example": "Йому терміново потрібна медична допомога."
+        },
+        "en": {
+          "text": "medical",
+          "example": "He urgently needs medical help."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "meteorologisch",
+          "example": "Die meteorologischen Daten sind sehr genau."
+        },
+        "uk": {
+          "text": "метеорологічний",
+          "example": "Метеорологічні дані є дуже точними."
+        },
+        "en": {
+          "text": "meteorological",
+          "example": "The meteorological data are very accurate."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "achtsam",
+          "example": "Gehen Sie achtsam mit Ihrer eigenen Energie um."
+        },
+        "uk": {
+          "text": "усвідомлений",
+          "example": "Будьте усвідомленими та бережливо ставтеся до власної енергії."
+        },
+        "en": {
+          "text": "mindful",
+          "example": "Be mindful of how you spend your own energy."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "neblig",
+          "example": "Am Morgen war es sehr neblig."
+        },
+        "uk": {
+          "text": "туманний",
+          "example": "Вранці було дуже туманно."
+        },
+        "en": {
+          "text": "misty",
+          "example": "It was very misty in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "natürlich",
+          "example": "Wir mögen natürliche Materialien."
+        },
+        "uk": {
+          "text": "природний",
+          "example": "Нам подобаються природні матеріали."
+        },
+        "en": {
+          "text": "natural",
+          "example": "We like natural materials."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "nahrhaft",
+          "example": "Haferflocken sind ein sehr nahrhaftes Frühstück."
+        },
+        "uk": {
+          "text": "поживний",
+          "example": "Вівсянка — це дуже поживний сніданок."
+        },
+        "en": {
+          "text": "nutritious",
+          "example": "Oatmeal is a very nutritious breakfast."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "schmerzhaft",
+          "example": "Die Verletzung am Knie war sehr schmerzhaft.",
+          "notes": "Variants include 'болючий' and 'болісний'. | EN: painfully | EN: sore | Also wund (raw/sore)."
+        },
+        "uk": {
+          "text": "болючий, болісний",
+          "example": "Травма коліна була дуже болючою."
+        },
+        "en": {
+          "text": "painful",
+          "example": "The knee injury was very painful."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "blass",
+          "example": "Du siehst heute etwas blass aus."
+        },
+        "uk": {
+          "text": "блідий",
+          "example": "Ти сьогодні виглядаєш трохи блідим."
+        },
+        "en": {
+          "text": "pale",
+          "example": "You look a bit pale today."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "physisch",
+          "example": "Regelmäßige Bewegung stärkt die physische Gesundheit.",
+          "notes": "Also 'körperlich'."
+        },
+        "uk": {
+          "text": "фізичний",
+          "example": "Фізична активність дуже корисна для здоров'я."
+        },
+        "en": {
+          "text": "physical",
+          "example": "The job requires good physical stamina."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "körperlich, physisch",
+          "example": "Regelmäßiger Sport hält uns körperlich fit."
+        },
+        "uk": {
+          "text": "фізично",
+          "example": "Регулярний спорт підтримує нас у гарній фізичній формі."
+        },
+        "en": {
+          "text": "physically",
+          "example": "Regular exercise keeps us physically fit."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "giftig",
+          "example": "Diese Pilze sind sehr giftig."
+        },
+        "uk": {
+          "text": "отруйний",
+          "example": "Ці гриби дуже отруйні."
+        },
+        "en": {
+          "text": "poisonous",
+          "example": "These mushrooms are very poisonous."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "verschmutzt",
+          "example": "Der Fluss ist leider stark verschmutzt."
+        },
+        "uk": {
+          "text": "забруднений",
+          "example": "На жаль, річка сильно забруднена."
+        },
+        "en": {
+          "text": "polluted",
+          "example": "Unfortunately, the river is heavily polluted."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "schwanger",
+          "example": "Schwangere Frauen genießen besonderen Schutz am Arbeitsplatz."
+        },
+        "uk": {
+          "text": "вагітна",
+          "example": "Вагітні жінки користуються особливим захистом на робочому місці."
+        },
+        "en": {
+          "text": "pregnant",
+          "example": "Pregnant women enjoy special protection at the workplace."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "psychisch",
+          "example": "Psychische Belastungen sollte man ernst nehmen.",
+          "notes": "Also noun 'das Medium' (clairvoyant)."
+        },
+        "uk": {
+          "text": "психічний",
+          "example": "Психічне навантаження не варто ігнорувати."
+        },
+        "en": {
+          "text": "psychic",
+          "example": "Psychic strain should not be ignored."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "regnerisch",
+          "example": "Der Herbst ist oft regnerisch."
+        },
+        "uk": {
+          "text": "дощовий",
+          "example": "Осінь часто буває дощовою."
+        },
+        "en": {
+          "text": "rainy",
+          "example": "Autumn is often rainy."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "erneuerbar",
+          "example": "Sonnenenergie gehört zu den erneuerbaren Energien."
+        },
+        "uk": {
+          "text": "відновлюваний",
+          "example": "Сонячна енергія належить до відновлюваних джерел."
+        },
+        "en": {
+          "text": "renewable",
+          "example": "Solar power is a form of renewable energy."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "salzhaltig",
+          "example": "Die Wunde wurde mit einer salzhaltigen Lösung gereinigt."
+        },
+        "uk": {
+          "text": "сольовий",
+          "example": "Рану промили сольовим розчином."
+        },
+        "en": {
+          "text": "saline",
+          "example": "The wound was cleaned with a saline solution."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "schlaflos",
+          "example": "Nach dem langen Flug hatte er eine schlaflose Nacht."
+        },
+        "uk": {
+          "text": "безсонний",
+          "example": "Після тривалого перельоту в нього була безсонна ніч."
+        },
+        "en": {
+          "text": "sleepless",
+          "example": "After the long flight, he had a sleepless night."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "sternenklar",
+          "example": "Wir blickten in den sternenklaren Himmel."
+        },
+        "uk": {
+          "text": "зоряний",
+          "example": "Ми дивилися на зоряне небо."
+        },
+        "en": {
+          "text": "starry",
+          "example": "We looked up at the starry sky."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "sonnig",
+          "example": "Heute ist ein sonniger Tag."
+        },
+        "uk": {
+          "text": "сонячний",
+          "example": "Сьогодні сонячний день."
+        },
+        "en": {
+          "text": "sunny",
+          "example": "Today is a sunny day."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "verschwitzt",
+          "example": "Nach dem Lauf war sein T-Shirt verschwitzt."
+        },
+        "uk": {
+          "text": "пітливий",
+          "example": "Після пробіжки його футболка була спітнілою."
+        },
+        "en": {
+          "text": "sweaty",
+          "example": "After the run, his shirt was sweaty."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "müde",
+          "example": "Ich bin müde und gehe schlafen."
+        },
+        "uk": {
+          "text": "втомлений",
+          "example": "Я втомлений і йду спати."
+        },
+        "en": {
+          "text": "tired",
+          "example": "I am tired and going to sleep."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "bewusstlos",
+          "example": "Nach dem Sturz war er kurz bewusstlos."
+        },
+        "uk": {
+          "text": "непритомний",
+          "example": "Після падіння він був короткочасно непритомний."
+        },
+        "en": {
+          "text": "unconscious",
+          "example": "After the fall he was briefly unconscious."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "ungesund",
+          "example": "Zu viel Zucker ist ungesund für die Zähne."
+        },
+        "uk": {
+          "text": "нездоровий",
+          "example": "Надмірне споживання цукру є нездоровим."
+        },
+        "en": {
+          "text": "unhealthy",
+          "example": "Too much sugar is unhealthy for your teeth."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "geadert",
+          "example": "Das Holz hat eine fein geaderte Oberfläche."
+        },
+        "uk": {
+          "text": "прожилкований",
+          "example": "Деревина має дрібно прожилковану поверхню."
+        },
+        "en": {
+          "text": "veined",
+          "example": "The wood has a finely veined surface."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "warm",
+          "example": "Zieh dir einen warmen Pullover an."
+        },
+        "uk": {
+          "text": "теплий",
+          "example": "Одягни теплий светр."
+        },
+        "en": {
+          "text": "warm",
+          "example": "Put on a warm sweater."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "nass",
+          "example": "Nach dem Regen war die Straße völlig nass."
+        },
+        "uk": {
+          "text": "мокрий",
+          "example": "Після дощу дорога була зовсім мокра."
+        },
+        "en": {
+          "text": "wet",
+          "example": "After the rain, the street was completely wet."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "wild",
+          "example": "In diesem Wald leben viele wilde Tiere."
+        },
+        "uk": {
+          "text": "дикий",
+          "example": "У цьому лісі живе багато диких тварин."
+        },
+        "en": {
+          "text": "wild",
+          "example": "Many wild animals live in this forest."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "windig",
+          "example": "Heute ist es sehr windig am Meer."
+        },
+        "uk": {
+          "text": "вітряний",
+          "example": "Сьогодні біля моря дуже вітряно."
+        },
+        "en": {
+          "text": "windy",
+          "example": "It is very windy by the sea today."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "holzig",
+          "example": "Der Wein hat ein leicht holziges Aroma."
+        },
+        "uk": {
+          "text": "дерев’янистий",
+          "example": "Вино має легкий дерев’янистий аромат."
+        },
+        "en": {
+          "text": "woody",
+          "example": "The wine has a slightly woody aroma."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "verabreichen",
+          "example": "Der Arzt wird dem Patienten das Medikament direkt verabreichen."
+        },
+        "uk": {
+          "text": "вводити, призначати",
+          "example": "Лікар введе пацієнтові ліки безпосередньо."
+        },
+        "en": {
+          "text": "to administer (medicine)",
+          "example": "The doctor will administer the medication directly to the patient."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Überlastung vermeiden",
+          "example": "Durch gute Planung lässt sich Überlastung vermeiden.",
+          "notes": "From input 'avoid overload / avoids overload'."
+        },
+        "uk": {
+          "text": "уникати перевантаження",
+          "example": "Завдяки гарному плануванню можна уникати перевантаження."
+        },
+        "en": {
+          "text": "avoid overload",
+          "example": "With good planning, we can avoid overload."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Überforderung vermeiden",
+          "example": "Kleine Schritte helfen, Überforderung zu vermeiden.",
+          "notes": "From input 'avoid overwhelm / avoids overwhelm'."
+        },
+        "uk": {
+          "text": "уникати перевантаження",
+          "example": "Невеликі кроки допомагають уникати перевантаження."
+        },
+        "en": {
+          "text": "avoid overwhelm",
+          "example": "Small steps help avoid overwhelm."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Überarbeitung vermeiden",
+          "example": "Klare Grenzen helfen, Überarbeitung zu vermeiden.",
+          "notes": "From input 'avoid overwork / avoids overwork'."
+        },
+        "uk": {
+          "text": "уникати перевантаження",
+          "example": "Чіткі межі допомагають уникати перевантаження."
+        },
+        "en": {
+          "text": "avoid overwork",
+          "example": "Clear boundaries help avoid overwork."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "atmen",
+          "example": "Im Wald kann man tief und ruhig atmen.",
+          "notes": "EN: breathe | EN: breathe | From input 'breathe / breathes'."
+        },
+        "uk": {
+          "text": "дихати",
+          "example": "У лісі можна дихати глибоко й спокійно."
+        },
+        "en": {
+          "text": "to breathe",
+          "example": "In the forest you can breathe deeply and calmly."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "lichten",
+          "example": "Am späten Vormittag begann sich der dichte Nebel zu lichten."
+        },
+        "uk": {
+          "text": "розсіюватися, проріджувати",
+          "example": "Пізно вранці густий туман почав розсіюватися."
+        },
+        "en": {
+          "text": "to clear, to thin out",
+          "example": "In the late morning, the dense fog began to clear."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "erfolgreich anbauen",
+          "example": "Auf diesem Boden kann man Kartoffeln erfolgreich anbauen."
+        },
+        "uk": {
+          "text": "успішно вирощувати",
+          "example": "На цьому ґрунті можна успішно вирощувати картоплю."
+        },
+        "en": {
+          "text": "to cultivate successfully",
+          "example": "Potatoes can be cultivated successfully in this soil."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "sterben",
+          "example": "Viele Pflanzen sterben im Winter ohne Schutz.",
+          "notes": "EN: die | From input 'die (die / dies)'."
+        },
+        "uk": {
+          "text": "помирати",
+          "example": "Багато рослин гинуть взимку без захисту."
+        },
+        "en": {
+          "text": "to die",
+          "example": "Many plants die in winter without protection."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "fressen",
+          "example": "Die Kühe fressen frisches Gras auf der Weide."
+        },
+        "uk": {
+          "text": "їсти (про тварин)",
+          "example": "Корови їдять свіжу траву на пасовищі."
+        },
+        "en": {
+          "text": "to eat (of animals)",
+          "example": "The cows eat fresh grass in the pasture."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "ausstoßen",
+          "example": "Alte Autos stoßen oft zu viele Schadstoffe aus.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "викидати, виділяти",
+          "example": "Старі автомобілі часто викидають занадто багато шкідливих речовин."
+        },
+        "en": {
+          "text": "to emit, to expel",
+          "example": "Old cars often emit too many pollutants."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "umweltbewusst",
+          "example": "Sie kauft sehr umweltbewusst ein."
+        },
+        "uk": {
+          "text": "екологічно свідомий",
+          "example": "Вона робить покупки дуже екологічно свідомо."
+        },
+        "en": {
+          "text": "environmentally conscious",
+          "example": "She shops in an environmentally conscious way."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "umweltbedingt",
+          "example": "Es handelt sich um umweltbedingte Schäden."
+        },
+        "uk": {
+          "text": "зумовлений навколишнім середовищем",
+          "example": "Йдеться про пошкодження, зумовлені довкіллям."
+        },
+        "en": {
+          "text": "environmentally induced",
+          "example": "These are environmentally induced damages."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Erste Hilfe",
+          "example": "Jeder Autofahrer muss einen Kurs in Erster Hilfe absolvieren.",
+          "notes": "Fixed spacing from 'Erstehilfe'."
+        },
+        "uk": {
+          "text": "перша допомога",
+          "example": "Кожен водій повинен пройти курс першої допомоги."
+        },
+        "en": {
+          "text": "first aid",
+          "example": "Every driver must complete a first aid course."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "flackern",
+          "example": "Die alte Lampe im Flur beginnt manchmal zu flackern."
+        },
+        "uk": {
+          "text": "мерехтіти",
+          "example": "Стара лампа в коридорі іноді починає мерехтіти."
+        },
+        "en": {
+          "text": "to flicker",
+          "example": "The old lamp in the hallway sometimes starts to flicker."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "überfluten",
+          "example": "Der starke Regen droht die Straßen zu überfluten."
+        },
+        "uk": {
+          "text": "затоплювати, заливати",
+          "example": "Сильний дощ загрожує затопити вулиці."
+        },
+        "en": {
+          "text": "to flood, to inundate",
+          "example": "The heavy rain threatens to flood the streets."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "fließen",
+          "example": "Der Fluss fließt ruhig durch das Tal."
+        },
+        "uk": {
+          "text": "текти",
+          "example": "Річка спокійно тече долиною."
+        },
+        "en": {
+          "text": "to flow",
+          "example": "The river flows calmly through the valley."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "nass werden",
+          "example": "Nimm einen Regenschirm mit, sonst wirst du nass."
+        },
+        "uk": {
+          "text": "промокати",
+          "example": "Візьми парасольку, інакше промокнеш."
+        },
+        "en": {
+          "text": "get wet",
+          "example": "Take an umbrella, otherwise you will get wet."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "gesundheitlich",
+          "example": "Aus gesundheitlichen Gründen musste er pausieren."
+        },
+        "uk": {
+          "text": "здоровий, корисний для здоров’я",
+          "example": "Зі стану здоров’я він мусив зробити паузу."
+        },
+        "en": {
+          "text": "health-related, healthy",
+          "example": "He had to take a break for health reasons."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "jagen",
+          "example": "Der Fuchs jagt nachts im Wald nach Mäusen.",
+          "notes": "EN: hunt | EN: chase"
+        },
+        "uk": {
+          "text": "полювати",
+          "example": "Лисиця вночі полює в лісі на мишей."
+        },
+        "en": {
+          "text": "to hunt",
+          "example": "The fox hunts mice in the forest at night."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "verletzen",
+          "example": "Er hat sich beim Fußballspielen am Knie verletzt.",
+          "notes": "Inseparable verb (verletzt, verletzte, hat verletzt); means 'to injure' or 'to violate (rules/rights)'. | Merged duplicates: to injure, to violate (травмувати, порушувати)"
+        },
+        "uk": {
+          "text": "поранити, порушувати",
+          "example": "Він травмував коліно під час гри у футбол."
+        },
+        "en": {
+          "text": "to injure, to violate",
+          "example": "He injured his knee while playing football."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "sich verletzen",
+          "example": "Pass auf, damit du dich nicht am Werkzeug verletzt.",
+          "notes": "Normalized word order from 'verletzen sich' to 'sich verletzen'."
+        },
+        "uk": {
+          "text": "поранитися, травмуватися",
+          "example": "Будь обережний, щоб не поранитися інструментом."
+        },
+        "en": {
+          "text": "to injure oneself",
+          "example": "Be careful not to injure yourself on the tool."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "der erzeugende Bauer",
+          "example": "Der erzeugende Bauer liefert frisches Gemüse direkt an den Markt."
+        },
+        "uk": {
+          "text": "фермер-виробник",
+          "example": "Фермер-виробник постачає свіжі овочі безпосередньо на ринок."
+        },
+        "en": {
+          "text": "the producing farmer",
+          "example": "The producing farmer delivers fresh vegetables directly to the market."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "aufzüchten",
+          "example": "Der Betrieb will junge Tiere aufzüchten.",
+          "notes": "Separable verb. Less common than 'aufziehen' or 'züchten'."
+        },
+        "uk": {
+          "text": "вирощувати, розводити",
+          "example": "Господарство хоче вирощувати молодих тварин."
+        },
+        "en": {
+          "text": "to raise, to breed",
+          "example": "The farm wants to raise young animals."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Emissionen erhalten",
+          "example": "Das System kann Daten über Emissionen erhalten und speichern."
+        },
+        "uk": {
+          "text": "отримувати викиди",
+          "example": "Система може отримувати та зберігати дані про викиди."
+        },
+        "en": {
+          "text": "to receive emissions",
+          "example": "The system can receive and store data on emissions."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Energie aufladen",
+          "example": "Im Urlaub können wir unsere Energie wieder aufladen.",
+          "notes": "From input 'recharge energy / recharges energy'."
+        },
+        "uk": {
+          "text": "відновлювати енергію",
+          "example": "У відпустці ми можемо знову відновлювати енергію."
+        },
+        "en": {
+          "text": "recharge energy",
+          "example": "During vacation, we can recharge energy."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Emissionen erfassen",
+          "example": "Die Fabrik muss alle CO2-Emissionen genau erfassen."
+        },
+        "uk": {
+          "text": "фіксувати викиди",
+          "example": "Завод має точно фіксувати всі викиди CO2."
+        },
+        "en": {
+          "text": "to record emissions",
+          "example": "The factory must accurately record all CO2 emissions."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Müdigkeit verringern",
+          "example": "Ausreichend Wasser zu trinken hilft, Müdigkeit zu verringern.",
+          "notes": "From input 'reduce fatigue / reduces fatigue'."
+        },
+        "uk": {
+          "text": "зменшувати втому",
+          "example": "Достатнє пиття води допомагає зменшувати втому."
+        },
+        "en": {
+          "text": "reduce fatigue",
+          "example": "Drinking enough water helps reduce fatigue."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "Druck verringern",
+          "example": "Realistische Fristen helfen, den Druck zu verringern.",
+          "notes": "From input 'reduce pressure / reduces pressure'."
+        },
+        "uk": {
+          "text": "зменшувати тиск",
+          "example": "Реалістичні терміни допомагають зменшувати тиск."
+        },
+        "en": {
+          "text": "reduce pressure",
+          "example": "Realistic deadlines help reduce pressure."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Anspannung lösen",
+          "example": "Kurze Dehnübungen helfen, Anspannung zu lösen.",
+          "notes": "From input 'relieve tension / relieves tension'."
+        },
+        "uk": {
+          "text": "знімати напруження",
+          "example": "Короткі вправи на розтяжку допомагають знімати напруження."
+        },
+        "en": {
+          "text": "relieve tension",
+          "example": "Short stretching exercises help relieve tension."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "empfindlicher Fußabdruck",
+          "example": "Das Projekt hinterlässt einen empfindlichen ökologischen Fußabdruck.",
+          "notes": "Source had 'empfindliche Fußabdruck' without nominative masculine ending '-r'."
+        },
+        "uk": {
+          "text": "чутливий слід",
+          "example": "Проєкт залишає чутливий екологічний слід."
+        },
+        "en": {
+          "text": "sensitive footprint",
+          "example": "The project leaves a sensitive ecological footprint."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "rauchen",
+          "example": "In diesem Gebäude darf man nicht rauchen.",
+          "notes": "Regular verb (ich rauche)."
+        },
+        "uk": {
+          "text": "курити, палити",
+          "example": "У цій будівлі не можна курити."
+        },
+        "en": {
+          "text": "to smoke",
+          "example": "Smoking is not allowed in this building."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "nachhaltig",
+          "example": "Wir setzen auf eine nachhaltige Produktion ohne unnötigen Abfall.",
+          "notes": "EN: sustainable"
+        },
+        "uk": {
+          "text": "сталий, довготривалий",
+          "example": "Ми робимо ставку на стале виробництво без зайвих відходів."
+        },
+        "en": {
+          "text": "sustainable, lasting",
+          "example": "We rely on sustainable production without unnecessary waste."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "behandeln",
+          "example": "Der Arzt behandelt den Patienten sehr sorgfältig.",
+          "notes": "EN: treat | Also means 'to treat someone' or a noun 'treat' (die Belohnung / der Genuss)."
+        },
+        "uk": {
+          "text": "лікувати, розглядати",
+          "example": "Лікар дуже ретельно лікує пацієнта."
+        },
+        "en": {
+          "text": "to treat",
+          "example": "The doctor treats the patient very carefully."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "beatmen",
+          "example": "Auf der Intensivstation musste der Patient beatmet werden."
+        },
+        "uk": {
+          "text": "забезпечувати штучну вентиляцію легень",
+          "example": "У реанімації пацієнтові довелося проводити штучну вентиляцію легень."
+        },
+        "en": {
+          "text": "to ventilate (medically)",
+          "example": "In the intensive care unit, the patient had to be ventilated."
+        }
+      }
+    }
+  ]
+}

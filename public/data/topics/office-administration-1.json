@@ -1,0 +1,2467 @@
+{
+  "schemaVersion": 1,
+  "id": "office-administration-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Unfallbericht",
+          "article": "der",
+          "plural": "die Unfallberichte",
+          "example": "Der Meister füllte den Unfallbericht sofort aus."
+        },
+        "uk": {
+          "text": "звіт про нещасний випадок",
+          "plural": "звіти про нещасні випадки",
+          "example": "Майстер одразу заповнив звіт про нещасний випадок."
+        },
+        "en": {
+          "text": "accident report",
+          "plural": "accident reports",
+          "example": "The supervisor filled out the accident report immediately."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Quittierung",
+          "article": "die",
+          "plural": "Quittierungen",
+          "example": "Die Quittierung des Pakets erfolgt per Unterschrift."
+        },
+        "uk": {
+          "text": "підтвердження отримання",
+          "plural": "підтвердження отримання",
+          "example": "Підтвердження отримання посилки відбувається за підписом."
+        },
+        "en": {
+          "text": "acknowledgment of receipt",
+          "plural": "acknowledgments of receipt",
+          "example": "Acknowledgment of receipt of the package is done by signature."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Ergänzung",
+          "article": "die",
+          "plural": "Ergänzungen",
+          "example": "Vielen Dank für diese hilfreiche Ergänzung."
+        },
+        "uk": {
+          "text": "доповнення",
+          "plural": "доповнення",
+          "example": "Дякуємо за це корисне доповнення."
+        },
+        "en": {
+          "text": "addition, supplement",
+          "plural": "additions",
+          "example": "Thank you for this helpful addition."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Adresse",
+          "article": "die",
+          "plural": "Adressen",
+          "example": "Wie lautet deine aktuelle Adresse?",
+          "notes": "Also verb 'ansprechen / adressieren' (звертатися)."
+        },
+        "uk": {
+          "text": "адреса",
+          "plural": "адреси",
+          "example": "Яка твоя теперішня адреса?"
+        },
+        "en": {
+          "text": "address",
+          "plural": "addresses",
+          "example": "What is your current address?"
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Adressbuch",
+          "article": "das",
+          "plural": "Adressbücher",
+          "example": "Ich habe seine neue Nummer direkt im Adressbuch gespeichert."
+        },
+        "uk": {
+          "text": "адресна книга",
+          "plural": "адресні книги",
+          "example": "Я одразу зберіг його новий номер в адресній книзі."
+        },
+        "en": {
+          "text": "address book",
+          "plural": "address books",
+          "example": "I saved his new number directly in the address book."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Verwaltung",
+          "article": "die",
+          "plural": "Verwaltungen",
+          "example": "Die Verwaltung bearbeitet alle Anträge innerhalb von zwei Wochen.",
+          "notes": "Refers to administration or public/corporate management."
+        },
+        "uk": {
+          "text": "управління, адміністрування",
+          "plural": "управління",
+          "example": "Адміністрація опрацьовує всі заяви протягом двох тижнів."
+        },
+        "en": {
+          "text": "administration, management",
+          "plural": "administrations",
+          "example": "The administration processes all applications within two weeks."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Verwaltung / Administration",
+          "article": "die",
+          "plural": "Verwaltungen",
+          "example": "Die Verwaltung befindet sich im zweiten Stock."
+        },
+        "uk": {
+          "text": "адміністрація",
+          "plural": "адміністрації",
+          "example": "Адміністрація розташована на другому поверсі."
+        },
+        "en": {
+          "text": "administration",
+          "plural": "administrations",
+          "example": "The administration office is on the second floor."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Verwaltungsbau",
+          "article": "der",
+          "plural": "die Verwaltungsbauten",
+          "example": "Der neue Verwaltungsbau steht im Zentrum der Stadt."
+        },
+        "uk": {
+          "text": "адміністративна будівля",
+          "plural": "адміністративні будівлі",
+          "example": "Нова адміністративна будівля розташована в центрі міста."
+        },
+        "en": {
+          "text": "administrative building",
+          "plural": "administrative buildings",
+          "example": "The new administrative building is in the city center."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Anzeige",
+          "article": "die",
+          "plural": "Anzeigen",
+          "example": "Wir haben eine neue Anzeige im Portal geschaltet.",
+          "notes": "Capitalized noun from 'anzeige'. | Merged duplicates: police report, advertisement (заява до поліції, оголошення) | EN: advert"
+        },
+        "uk": {
+          "text": "оголошення, повідомлення, заява",
+          "plural": "оголошення",
+          "example": "Ми розмістили нове оголошення на порталі."
+        },
+        "en": {
+          "text": "advertisement, notice, report",
+          "plural": "advertisements",
+          "example": "We placed a new advertisement on the portal."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Agenda",
+          "article": "die",
+          "plural": "Agenden",
+          "example": "Welche Punkte stehen heute auf der Agenda?",
+          "notes": "Also: Tagesordnung / Agenda"
+        },
+        "uk": {
+          "text": "порядок денний",
+          "plural": "порядки денні",
+          "example": "Які пункти сьогодні на порядку денному?"
+        },
+        "en": {
+          "text": "agenda",
+          "plural": "agendas",
+          "example": "Which items are on the agenda today?"
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Anrufbeantworter",
+          "article": "der",
+          "plural": "Anrufbeantworter",
+          "example": "Bitte hinterlassen Sie eine Nachricht auf dem Anrufbeantworter.",
+          "notes": "Compound noun: Anruf + Beantworter."
+        },
+        "uk": {
+          "text": "автовідповідач",
+          "plural": "автовідповідачі",
+          "example": "Будь ласка, залиште повідомлення на автовідповідачі."
+        },
+        "en": {
+          "text": "answering machine",
+          "plural": "answering machines",
+          "example": "Please leave a message on the answering machine."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Termin",
+          "article": "der",
+          "plural": "Termine",
+          "example": "Ich habe morgen um zehn Uhr einen Termin beim Arzt.",
+          "notes": "Variants include 'зустріч', 'запис', 'призначення'."
+        },
+        "uk": {
+          "text": "зустріч, запис",
+          "plural": "зустрічі",
+          "example": "У мене завтра о десятій запис до лікаря."
+        },
+        "en": {
+          "text": "appointment",
+          "plural": "appointments",
+          "example": "I have a doctor's appointment tomorrow at ten."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Genehmigung",
+          "article": "die",
+          "plural": "Genehmigungen",
+          "example": "Für den Umbau brauchen wir eine offizielle Genehmigung der Stadt.",
+          "notes": "EN: approval"
+        },
+        "uk": {
+          "text": "дозвіл, затвердження",
+          "plural": "дозволи",
+          "example": "Для перебудови нам потрібен офіційний дозвіл міста."
+        },
+        "en": {
+          "text": "approval, permit",
+          "plural": "approvals, permits",
+          "example": "For the renovation, we need an official permit from the city."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Genehmigungsprozess",
+          "example": "Der Genehmigungsprozess für Ausgaben wurde vereinfacht.",
+          "article": "der",
+          "plural": "Genehmigungsprozesse"
+        },
+        "uk": {
+          "text": "процес затвердження",
+          "example": "Процес затвердження витрат було спрощено.",
+          "plural": "процеси затвердження"
+        },
+        "en": {
+          "text": "approval process",
+          "example": "The approval process for expenses has been simplified.",
+          "plural": "approval processes"
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Anordnung, Vereinbarung",
+          "article": "die",
+          "plural": "Anordnungen",
+          "example": "Die Anordnung der Tische im Raum ist praktisch.",
+          "notes": "Variants include 'розташування' (layout) and 'домовленість' (agreement)."
+        },
+        "uk": {
+          "text": "розташування, домовленість",
+          "plural": "домовленості",
+          "example": "Розташування столів у кімнаті дуже зручне."
+        },
+        "en": {
+          "text": "arrangement",
+          "plural": "arrangements",
+          "example": "The arrangement of the tables in the room is practical."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Zuordnung",
+          "article": "die",
+          "plural": "Zuordnungen",
+          "example": "Die Zuordnung der Aufgaben ist jetzt eindeutig.",
+          "notes": "EN: mapping"
+        },
+        "uk": {
+          "text": "віднесення, призначення, зіставлення",
+          "plural": "призначення",
+          "example": "Призначення завдань тепер однозначне."
+        },
+        "en": {
+          "text": "assignment, mapping, allocation",
+          "plural": "assignments",
+          "example": "The assignment of tasks is now unambiguous."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Zuweisung",
+          "article": "die",
+          "plural": "Zuweisungen",
+          "example": "Die Zuweisung der Aufgaben erfolgt durch den Projektleiter."
+        },
+        "uk": {
+          "text": "призначення",
+          "plural": "призначення",
+          "example": "Призначення завдань здійснює керівник проєкту."
+        },
+        "en": {
+          "text": "assignment; allocation",
+          "plural": "assignments",
+          "example": "The assignment of tasks is done by the project manager."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Anhang",
+          "article": "der",
+          "plural": "Anhänge",
+          "example": "Die Rechnung finden Sie im Anhang dieser E-Mail.",
+          "notes": "Merged duplicates: appendix, attachment (додаток, вкладення) | EN: attachment | EN: appendix"
+        },
+        "uk": {
+          "text": "додаток, вкладення",
+          "plural": "додатки, вкладення",
+          "example": "Рахунок ви знайдете у вкладенні до цього листа."
+        },
+        "en": {
+          "text": "attachment, appendix",
+          "plural": "attachments",
+          "example": "You will find the invoice in the attachment of this email."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Teilnehmer",
+          "article": "der",
+          "plural": "Teilnehmer",
+          "example": "Jeder Teilnehmer erhielt die Tagesordnung per E-Mail."
+        },
+        "uk": {
+          "text": "учасник",
+          "plural": "учасники",
+          "example": "Кожен учасник отримав порядок денний електронною поштою."
+        },
+        "en": {
+          "text": "attendee",
+          "plural": "attendees",
+          "example": "Each attendee received the agenda by email."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Hilfsauszeichnung",
+          "article": "die",
+          "plural": "Hilfsauszeichnungen",
+          "example": "Die Hilfsauszeichnung erleichtert die Orientierung im Text."
+        },
+        "uk": {
+          "text": "допоміжне позначення",
+          "plural": "допоміжні позначення",
+          "example": "Допоміжне позначення полегшує орієнтацію в тексті."
+        },
+        "en": {
+          "text": "auxiliary marking, helper label",
+          "plural": "auxiliary markings",
+          "example": "The auxiliary marking makes it easier to navigate the text."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Klammer",
+          "article": "die",
+          "plural": "Klammern",
+          "example": "Bitte setzen Sie das Wort in Klammern."
+        },
+        "uk": {
+          "text": "дужка, затискач",
+          "plural": "дужки, затискачі",
+          "example": "Будь ласка, візьміть слово в дужки."
+        },
+        "en": {
+          "text": "bracket, clip",
+          "plural": "brackets, clips",
+          "example": "Means 'parenthesis/bracket' in typography and 'clip/clamp' as a tool."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Aktentasche",
+          "article": "die",
+          "plural": "Aktentaschen",
+          "example": "Alle wichtigen Dokumente sind in meiner Aktentasche."
+        },
+        "uk": {
+          "text": "портфель",
+          "plural": "портфелі",
+          "example": "Усі важливі документи лежать у моєму портфелі."
+        },
+        "en": {
+          "text": "briefcase",
+          "plural": "briefcases",
+          "example": "All important documents are in my briefcase."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Aufgabenbündel",
+          "article": "das",
+          "plural": "Aufgabenbündel",
+          "example": "Diese Stelle umfasst ein breites Aufgabenbündel."
+        },
+        "uk": {
+          "text": "комплекс завдань",
+          "plural": "комплекси завдань",
+          "example": "Ця посада охоплює широкий комплекс завдань."
+        },
+        "en": {
+          "text": "bundle of tasks",
+          "plural": "bundles of tasks",
+          "example": "This position encompasses a broad bundle of tasks."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Kantine",
+          "article": "die",
+          "plural": "Kantinen",
+          "example": "In der Kantine gibt es heute frischen Salat.",
+          "notes": "Also Cafeteria."
+        },
+        "uk": {
+          "text": "кафетерій",
+          "plural": "кафетерії",
+          "example": "У кафетерії сьогодні подають свіжі салати."
+        },
+        "en": {
+          "text": "cafeteria",
+          "plural": "cafeterias",
+          "example": "The cafeteria serves fresh salads today."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Taschenrechner",
+          "article": "der",
+          "plural": "Taschenrechner",
+          "example": "Darf ich bei der Prüfung einen Taschenrechner benutzen?"
+        },
+        "uk": {
+          "text": "калькулятор",
+          "plural": "калькулятори",
+          "example": "Чи можна користуватися калькулятором на іспиті?"
+        },
+        "en": {
+          "text": "calculator",
+          "plural": "calculators",
+          "example": "May I use a calculator during the exam?"
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Entfall",
+          "article": "der",
+          "plural": "Entfälle",
+          "example": "Bei Entfall des Termins informieren wir Sie rechtzeitig.",
+          "notes": "Formal/administrative noun derived from 'entfallen' (cancellation/omission)."
+        },
+        "uk": {
+          "text": "скасування, відміна",
+          "plural": "скасування",
+          "example": "У разі скасування зустрічі ми повідомимо вас завчасно."
+        },
+        "en": {
+          "text": "cancellation, omission",
+          "plural": "cancellations, omissions",
+          "example": "In case of cancellation of the appointment, we will inform you in good time."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Stornierung",
+          "article": "die",
+          "plural": "Stornierungen",
+          "example": "Die Stornierung des Termins ist kostenlos."
+        },
+        "uk": {
+          "text": "скасування",
+          "example": "Скасування зустрічі є безкоштовним."
+        },
+        "en": {
+          "text": "cancellation",
+          "plural": "cancellations",
+          "example": "The cancellation of the appointment is free of charge."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Checkliste",
+          "article": "die",
+          "plural": "Checklisten",
+          "example": "Gehe vor dem Release die Checkliste durch."
+        },
+        "uk": {
+          "text": "контрольний список / чекліст",
+          "plural": "контрольні списки",
+          "example": "Перевірте всі пункти контрольного списку."
+        },
+        "en": {
+          "text": "checklist",
+          "plural": "checklists",
+          "example": "Follow the deployment checklist step by step."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Stadtverwaltung",
+          "article": "die",
+          "plural": "die Stadtverwaltungen",
+          "example": "Die Stadtverwaltung hat ihren Sitz im Rathaus."
+        },
+        "uk": {
+          "text": "міська адміністрація",
+          "plural": "міські адміністрації",
+          "example": "Міська адміністрація розташована в ратуші."
+        },
+        "en": {
+          "text": "city administration",
+          "plural": "city administrations",
+          "example": "The city administration has its seat in the town hall."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Sachbearbeiter",
+          "article": "der",
+          "plural": "Sachbearbeiter",
+          "example": "Der Sachbearbeiter prüft Ihren Antrag innerhalb von drei Tagen."
+        },
+        "uk": {
+          "text": "спеціаліст / діловод",
+          "plural": "спеціалісти",
+          "example": "Спеціаліст розгляне вашу заяву протягом трьох днів."
+        },
+        "en": {
+          "text": "clerk / case handler",
+          "plural": "clerks",
+          "example": "The case handler will review your application within three days."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Kollege",
+          "example": "Mein Kollege hilft mir bei dieser Aufgabe.",
+          "article": "der",
+          "plural": "Kollegen",
+          "notes": "From input 'colleague (colleagues)'. | Feminine form: die Kollegin (pl. Kolleginnen). | EN: coworker | Normalized from capitalized input 'Coworker'. | EN: peer | Also Gleichgestellter (equal-status peer)."
+        },
+        "uk": {
+          "text": "колега",
+          "example": "Мій колега підказав, як виправити помилку.",
+          "plural": "колеги"
+        },
+        "en": {
+          "text": "colleague",
+          "example": "I discussed the idea with a colleague.",
+          "plural": "colleagues"
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Spalte",
+          "article": "die",
+          "plural": "Spalten",
+          "example": "Tragen Sie das Datum in die rechte Spalte ein."
+        },
+        "uk": {
+          "text": "колонка",
+          "plural": "колонки",
+          "example": "Впишіть дату у праву колонку."
+        },
+        "en": {
+          "text": "column",
+          "plural": "columns",
+          "example": "Enter the date in the right column."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Erledigung",
+          "article": "die",
+          "plural": "Erledigungen",
+          "example": "Die schnelle Erledigung der Aufgaben ist wichtig."
+        },
+        "uk": {
+          "text": "виконання, завершення",
+          "plural": "виконання",
+          "example": "Швидке виконання завдань є важливим."
+        },
+        "en": {
+          "text": "completion, handling",
+          "example": "Prompt completion of the tasks is important."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Bestätigung",
+          "article": "die",
+          "plural": "Bestätigungen",
+          "example": "Sie erhalten eine Bestätigung per E-Mail."
+        },
+        "uk": {
+          "text": "підтвердження",
+          "plural": "підтвердження",
+          "example": "Ви отримаєте підтвердження електронною поштою."
+        },
+        "en": {
+          "text": "confirmation",
+          "plural": "confirmations",
+          "example": "You will receive a confirmation by email."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Inhaltsaufbau",
+          "article": "der",
+          "plural": "Inhaltsaufbauten",
+          "example": "Der Inhaltsaufbau der Präsentation ist logisch gegliedert."
+        },
+        "uk": {
+          "text": "структура змісту",
+          "plural": "структури змісту",
+          "example": "Структура змісту презентації логічно впорядкована."
+        },
+        "en": {
+          "text": "content structure",
+          "plural": "content structures",
+          "example": "The content structure of the presentation is logically organized."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Kopie",
+          "article": "die",
+          "plural": "Kopien",
+          "example": "Bitte machen Sie eine Kopie des Vertrags für Ihre Unterlagen.",
+          "notes": "Can also be used as a verb ('kopieren' / 'копіювати')"
+        },
+        "uk": {
+          "text": "копія",
+          "plural": "копії",
+          "example": "Будь ласка, зробіть копію договору для своїх документів."
+        },
+        "en": {
+          "text": "copy",
+          "plural": "copies",
+          "example": "Please make a copy of the contract for your records."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Berichtigung",
+          "article": "die",
+          "plural": "Berichtigungen",
+          "example": "Wir bitten um eine schnelle Berichtigung der Rechnung.",
+          "notes": "Formal term for correction or rectification. | Merged duplicates: correction, rectification (виправлення)"
+        },
+        "uk": {
+          "text": "виправлення, коригування",
+          "plural": "виправлення, коригування",
+          "example": "Ми просимо про швидке коригування рахунку."
+        },
+        "en": {
+          "text": "correction, rectification",
+          "plural": "corrections, rectifications",
+          "example": "We ask for a quick correction of the invoice."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Coworking",
+          "article": "das",
+          "example": "Immer mehr Freiberufler schätzen flexibles Coworking."
+        },
+        "uk": {
+          "text": "коворкінг",
+          "plural": "коворкінги",
+          "example": "Фрилансери часто обирають коворкінг для роботи."
+        },
+        "en": {
+          "text": "coworking",
+          "example": "Many freelancers prefer coworking spaces."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Kiste",
+          "article": "die",
+          "example": "Alle Teile sind sicher in einer Holzkiste verpackt.",
+          "plural": "Kisten"
+        },
+        "uk": {
+          "text": "ящик",
+          "example": "Усі деталі надійно запаковані в дерев'яний ящик.",
+          "plural": "ящики"
+        },
+        "en": {
+          "text": "crate",
+          "example": "All parts are packed safely in a wooden crate.",
+          "plural": "crates"
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Ersteller",
+          "article": "der",
+          "plural": "Ersteller",
+          "example": "Der Ersteller des Dokuments ist im Kopf vermerkt."
+        },
+        "uk": {
+          "text": "створювач; автор",
+          "plural": "автори",
+          "example": "Автор документа зазначений у заголовку."
+        },
+        "en": {
+          "text": "creator; author",
+          "plural": "creators; authors",
+          "example": "The creator of the document is noted in the header."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Querverweis",
+          "article": "der",
+          "plural": "Querverweise",
+          "example": "Der Text enthält einen Querverweis auf Kapitel drei."
+        },
+        "uk": {
+          "text": "перехресне посилання",
+          "plural": "перехресні посилання",
+          "example": "Текст містить перехресне посилання на третій розділ."
+        },
+        "en": {
+          "text": "cross-reference",
+          "plural": "cross-references",
+          "example": "The text includes a cross-reference to chapter three."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Fristverlängerung",
+          "example": "Wir haben eine Fristverlängerung bis Montag beantragt.",
+          "article": "die",
+          "plural": "Fristverlängerungen",
+          "notes": "Variants also include 'продовження терміну'."
+        },
+        "uk": {
+          "text": "продовження дедлайну, продовження терміну",
+          "example": "Ми подали запит на продовження дедлайну до понеділка.",
+          "plural": "продовження дедлайнів"
+        },
+        "en": {
+          "text": "deadline extension",
+          "example": "We requested a deadline extension until Monday.",
+          "plural": "deadline extensions"
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Entscheidungsprotokoll",
+          "example": "Wir tragen jede wichtige Wahl ins Entscheidungsprotokoll ein.",
+          "article": "das",
+          "plural": "Entscheidungsprotokolle"
+        },
+        "uk": {
+          "text": "журнал рішень",
+          "example": "Ми заносимо кожне важливе рішення до журналу рішень.",
+          "plural": "журнали рішень"
+        },
+        "en": {
+          "text": "decision log",
+          "example": "We record every key choice in the decision log.",
+          "plural": "decision logs"
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Entscheidungsvorlage",
+          "article": "die",
+          "plural": "Entscheidungsvorlagen",
+          "example": "Die Entscheidungsvorlage liegt dem Vorstand vor."
+        },
+        "uk": {
+          "text": "матеріали для прийняття рішення",
+          "plural": "матеріали для прийняття рішень",
+          "example": "Матеріали для прийняття рішення вже подано правлінню."
+        },
+        "en": {
+          "text": "decision paper; decision template",
+          "plural": "decision papers",
+          "example": "The decision paper has been submitted to the board."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Präsentation / Kartensatz",
+          "article": "die",
+          "plural": "Präsentationen",
+          "example": "Ich bereite das Slide-Deck für das Meeting vor.",
+          "notes": "Also 'das Kartendeck / der Kartensatz' (flashcard deck)."
+        },
+        "uk": {
+          "text": "презентація / колода карток",
+          "plural": "презентації",
+          "example": "Вона відкрила нову колоду карток для повторення."
+        },
+        "en": {
+          "text": "deck",
+          "plural": "decks",
+          "example": "Choose a vocabulary deck to start studying."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Resort",
+          "article": "das",
+          "plural": "Resorts",
+          "example": "Dieses Thema fällt nicht in mein Resort."
+        },
+        "uk": {
+          "text": "сфера, відомство",
+          "plural": "сфери, відомства",
+          "example": "Ця тема не належить до мого відомства."
+        },
+        "en": {
+          "text": "department, resort",
+          "plural": "departments, resorts",
+          "example": "Note: standard spelling for 'department/portfolio' in German is 'Ressort'; 'Resort' means holiday resort."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Bezeichnung",
+          "article": "die",
+          "plural": "Bezeichnungen",
+          "example": "Wie lautet die genaue Bezeichnung des Produkts?",
+          "notes": "Merged duplicates: designation, name (назва, позначення)"
+        },
+        "uk": {
+          "text": "позначення, назва",
+          "plural": "позначення",
+          "example": "Яка точна назва цього продукту?"
+        },
+        "en": {
+          "text": "designation, name",
+          "plural": "designations",
+          "example": "What is the exact designation of the product?"
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Schreibtisch",
+          "article": "der",
+          "plural": "Schreibtische",
+          "example": "Mein Laptop steht auf dem Schreibtisch."
+        },
+        "uk": {
+          "text": "письмовий стіл / стійка",
+          "plural": "столи",
+          "example": "На робочому столі панує порядок."
+        },
+        "en": {
+          "text": "desk",
+          "plural": "desks",
+          "example": "I left the notes on your desk."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Verfügung",
+          "article": "die",
+          "plural": "Verfügungen",
+          "example": "Die Unterlagen stehen Ihnen ab sofort zur Verfügung."
+        },
+        "uk": {
+          "text": "розпорядження, наявність",
+          "plural": "розпорядження",
+          "example": "Документи доступні у вашому розпорядженні вже зараз."
+        },
+        "en": {
+          "text": "disposal, decree",
+          "plural": "decrees",
+          "example": "Frequently used in 'zur Verfügung stehen' (to be available) or 'zur Verfügung stellen' (to provide)."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Verteilung",
+          "article": "die",
+          "plural": "die Verteilungen",
+          "example": "Die gerechte Verteilung der Aufgaben ist wichtig.",
+          "notes": "EN: distribution"
+        },
+        "uk": {
+          "text": "розподіл",
+          "plural": "розподіли",
+          "example": "Справедливий розподіл завдань є важливим."
+        },
+        "en": {
+          "text": "distribution, allocation",
+          "plural": "distributions",
+          "example": "The fair distribution of tasks is important."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Aufteilung",
+          "article": "die",
+          "plural": "die Aufteilungen",
+          "example": "Die Aufteilung der Arbeit war fair."
+        },
+        "uk": {
+          "text": "розподіл, поділ",
+          "plural": "розподіли",
+          "example": "Розподіл роботи був справедливим."
+        },
+        "en": {
+          "text": "division, allocation",
+          "plural": "divisions",
+          "example": "The division of work was fair."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Aufgabenteilung",
+          "article": "die",
+          "plural": "die Aufgabenteilungen",
+          "example": "Eine klare Aufgabenteilung erleichtert die Teamarbeit."
+        },
+        "uk": {
+          "text": "розподіл обов'язків",
+          "plural": "розподіли обов'язків",
+          "example": "Чіткий розподіл обов'язків полегшує командну роботу."
+        },
+        "en": {
+          "text": "division of tasks",
+          "plural": "divisions of tasks",
+          "example": "A clear division of tasks makes teamwork easier."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Dokument",
+          "article": "das",
+          "plural": "Dokumente",
+          "example": "Bitte speichern Sie das Dokument als PDF."
+        },
+        "uk": {
+          "text": "документ",
+          "plural": "документи",
+          "example": "Будь ласка, збережіть документ у форматі PDF."
+        },
+        "en": {
+          "text": "document",
+          "plural": "documents",
+          "example": "Please save the document as a PDF."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Dokumentation",
+          "article": "die",
+          "plural": "Dokumentationen",
+          "example": "Die Dokumentation des Projekts ist vollständig."
+        },
+        "uk": {
+          "text": "документація",
+          "plural": "документації",
+          "example": "Документація проєкту є повною."
+        },
+        "en": {
+          "text": "documentation",
+          "plural": "documentations",
+          "example": "The project documentation is complete."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Stromunfallbericht",
+          "article": "der",
+          "plural": "die Stromunfallberichte",
+          "example": "Jeder Vorfall muss im Stromunfallbericht dokumentiert werden."
+        },
+        "uk": {
+          "text": "звіт про електроаварію",
+          "plural": "звіти про електроаварію",
+          "example": "Кожен інцидент має бути задокументований у звіті про електроаварію."
+        },
+        "en": {
+          "text": "electrical accident report",
+          "plural": "electrical accident reports",
+          "example": "Every incident must be documented in the electrical accident report."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Endnote",
+          "article": "die",
+          "plural": "Endnoten",
+          "example": "Alle Endnoten befinden sich am Ende des Kapitels."
+        },
+        "uk": {
+          "text": "кінцева примітка",
+          "plural": "кінцеві примітки",
+          "example": "Усі кінцеві примітки розміщені в кінці розділу."
+        },
+        "en": {
+          "text": "endnote",
+          "plural": "endnotes",
+          "example": "All endnotes are placed at the end of the chapter."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Eingang",
+          "article": "der",
+          "plural": "Eingänge",
+          "example": "Der Eingang der Zahlung wird sofort bestätigt.",
+          "notes": "EN: entrance | EN: entry | Also 'Eintrag' (запис) or 'Eintritt' (вступ)."
+        },
+        "uk": {
+          "text": "вхід, надходження",
+          "plural": "надходження",
+          "example": "Надходження платежу підтверджується негайно."
+        },
+        "en": {
+          "text": "entrance, receipt",
+          "plural": "entrances, receipts",
+          "example": "The receipt of the payment is confirmed immediately."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Eintragung",
+          "article": "die",
+          "plural": "Eintragungen",
+          "example": "Die Eintragung ins Handelsregister ist abgeschlossen."
+        },
+        "uk": {
+          "text": "запис, реєстрація",
+          "plural": "записи",
+          "example": "Реєстрацію в торговому реєстрі завершено."
+        },
+        "en": {
+          "text": "entry, registration",
+          "plural": "entries",
+          "example": "The entry in the commercial register is complete."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Umschlag",
+          "article": "der",
+          "plural": "Umschläge",
+          "example": "Legen Sie den unterschriebenen Brief in einen Umschlag.",
+          "notes": "Also means 'turnover' in logistics/finance (see variants). | Merged duplicates: envelope, cover (конверт, обкладинка)"
+        },
+        "uk": {
+          "text": "конверт / обіг",
+          "plural": "конверти",
+          "example": "Покладіть підписаний лист у конверт."
+        },
+        "en": {
+          "text": "envelope / turnover",
+          "plural": "envelopes",
+          "example": "Put the signed letter into an envelope."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Ausstattung",
+          "article": "die",
+          "plural": "Ausstattungen",
+          "example": "Die technische Ausstattung des neuen Büros ist auf dem neuesten Stand.",
+          "notes": "Merged duplicates: equipment, furnishing (обладнання, оснащення)"
+        },
+        "uk": {
+          "text": "оснащення, обладнання",
+          "plural": "оснащення",
+          "example": "Технічне оснащення нового офісу відповідає найсучаснішим стандартам."
+        },
+        "en": {
+          "text": "equipment, fittings",
+          "plural": "equipments",
+          "example": "The technical equipment of the new office is state of the art."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Eskalationsverfahren",
+          "example": "Das Eskalationsverfahren beschreibt, wen man nachts anruft.",
+          "article": "das",
+          "plural": "Eskalationsverfahren"
+        },
+        "uk": {
+          "text": "процедура ескалації",
+          "example": "Процедура ескалації описує, кому телефонувати вночі.",
+          "plural": "процедури ескалації"
+        },
+        "en": {
+          "text": "escalation procedure",
+          "example": "The escalation procedure describes whom to call at night.",
+          "plural": "escalation procedures"
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Auszug",
+          "article": "der",
+          "plural": "Auszüge",
+          "example": "Hier ist ein kurzer Auszug aus dem Protokoll."
+        },
+        "uk": {
+          "text": "витяг, уривок",
+          "plural": "витяги",
+          "example": "Ось короткий витяг із протоколу."
+        },
+        "en": {
+          "text": "excerpt, extract",
+          "plural": "excerpts",
+          "example": "Here is a short excerpt from the minutes."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Durchführung",
+          "article": "die",
+          "plural": "Durchführungen",
+          "example": "Die Durchführung des Tests dauert zwei Stunden.",
+          "notes": "Merged duplicates: execution, implementation (здійснення, проведення, виконання)"
+        },
+        "uk": {
+          "text": "виконання, проведення",
+          "plural": "проведення",
+          "example": "Проведення тесту триває дві години."
+        },
+        "en": {
+          "text": "execution, implementation",
+          "plural": "executions",
+          "example": "The execution of the test takes two hours."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Einrichtung, Anlage",
+          "article": "die",
+          "plural": "Einrichtungen",
+          "example": "Diese sportliche Einrichtung steht allen offen.",
+          "notes": "Variants include 'об’єкт' and 'приміщення'."
+        },
+        "uk": {
+          "text": "об’єкт, приміщення",
+          "plural": "об’єкти",
+          "example": "Цей спортивний об’єкт відкритий для всіх."
+        },
+        "en": {
+          "text": "facility",
+          "plural": "facilities",
+          "example": "This sports facility is open to everyone."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Fokusmodus",
+          "article": "der",
+          "example": "Ich schalte mein Handy in den Fokusmodus."
+        },
+        "uk": {
+          "text": "режим концентрації",
+          "example": "Я перемикаю телефон у режим концентрації."
+        },
+        "en": {
+          "text": "focus mode",
+          "example": "I am switching my phone to focus mode."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Hefter",
+          "article": "der",
+          "plural": "Hefter",
+          "example": "Leg die Verträge bitte in den blauen Hefter."
+        },
+        "uk": {
+          "text": "папка-швидкозшивач",
+          "plural": "папки-швидкозшивачі",
+          "example": "Поклади, будь ласка, договори в синій швидкозшивач."
+        },
+        "en": {
+          "text": "folder, binder",
+          "plural": "folders",
+          "example": "Please put the contracts into the blue binder."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Nachbereitung",
+          "article": "die",
+          "plural": "Nachbereitungen",
+          "example": "Die Nachbereitung des Workshops dauert eine Stunde."
+        },
+        "uk": {
+          "text": "післяопрацювання, підбиття підсумків",
+          "plural": "підбиття підсумків",
+          "example": "Підбиття підсумків воркшопу триває одну годину."
+        },
+        "en": {
+          "text": "follow-up, debriefing",
+          "plural": "follow-ups",
+          "example": "The follow-up to the workshop takes one hour."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Fußnote",
+          "article": "die",
+          "plural": "Fußnoten",
+          "example": "Weitere Details stehen in der Fußnote."
+        },
+        "uk": {
+          "text": "виноска, примітка",
+          "plural": "виноски",
+          "example": "Додаткові деталі наведено у виносці."
+        },
+        "en": {
+          "text": "footnote",
+          "plural": "footnotes",
+          "example": "Further details can be found in the footnote."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Form / Formular",
+          "article": "die",
+          "plural": "Formen",
+          "example": "Bitte füllen Sie dieses Formular aus.",
+          "notes": "Also verb 'bilden / formen' (to form)."
+        },
+        "uk": {
+          "text": "форма / бланк",
+          "plural": "форми",
+          "example": "Будь ласка, заповніть цю форму."
+        },
+        "en": {
+          "text": "form",
+          "plural": "forms",
+          "example": "Please fill out this form."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Formblatt",
+          "article": "das",
+          "plural": "Formblätter",
+          "example": "Bitte füllen Sie dieses Formblatt vollständig aus."
+        },
+        "uk": {
+          "text": "формуляр, бланк",
+          "plural": "формуляри",
+          "example": "Будь ласка, повністю заповніть цей бланк."
+        },
+        "en": {
+          "text": "form, blank form",
+          "plural": "forms",
+          "example": "Please fill out this form completely."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Formalität",
+          "article": "die",
+          "plural": "Formalitäten",
+          "example": "Die Unterschrift ist nur eine reine Formalität."
+        },
+        "uk": {
+          "text": "формальність",
+          "plural": "формальності",
+          "example": "Підпис — це лише чиста формальність."
+        },
+        "en": {
+          "text": "formality",
+          "plural": "formalities",
+          "example": "Signing the form is just a formality."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Klebstoff",
+          "article": "der",
+          "plural": "Klebstoffe",
+          "example": "Für Papier reicht ein einfacher Klebstoff."
+        },
+        "uk": {
+          "text": "клей",
+          "plural": "клеї",
+          "example": "Для паперу достатньо звичайного клею."
+        },
+        "en": {
+          "text": "glue",
+          "plural": "glues",
+          "example": "A simple glue is enough for paper."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Erteilung",
+          "article": "die",
+          "plural": "Erteilungen",
+          "example": "Die Erteilung der Genehmigung dauert etwa zwei Wochen.",
+          "notes": "Formal noun derived from 'erteilen' (to grant/issue)."
+        },
+        "uk": {
+          "text": "надання, видача",
+          "plural": "надання, видачі",
+          "example": "Надання дозволу триває приблизно два тижні."
+        },
+        "en": {
+          "text": "granting, issuance",
+          "plural": "grantings, issuances",
+          "example": "The granting of the permit takes about two weeks."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Gewährung",
+          "article": "die",
+          "plural": "Gewährungen",
+          "example": "Die Gewährung des Rabatts erfolgt nur bei Barzahlung."
+        },
+        "uk": {
+          "text": "надання",
+          "plural": "надання",
+          "example": "Надання знижки відбувається лише при оплаті готівкою."
+        },
+        "en": {
+          "text": "granting, provision",
+          "plural": "grantings",
+          "example": "The granting of the discount only applies to cash payments."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Leitfaden",
+          "article": "der",
+          "plural": "Leitfäden",
+          "example": "Dieser Leitfaden erklärt alle Schritte für neue Mitarbeiter."
+        },
+        "uk": {
+          "text": "посібник / керівництво",
+          "plural": "посібники",
+          "example": "Цей посібник пояснює всі кроки для нових працівників."
+        },
+        "en": {
+          "text": "guideline / manual",
+          "plural": "guidelines / manuals",
+          "example": "This guideline explains all steps for new employees."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Richtlinienverweis",
+          "article": "der",
+          "plural": "Richtlinienverweise",
+          "example": "Füge im Bericht einen Richtlinienverweis hinzu."
+        },
+        "uk": {
+          "text": "посилання на керівництво",
+          "plural": "посилання на керівництво",
+          "example": "Додайте у звіт посилання на відповідне керівництво."
+        },
+        "en": {
+          "text": "guideline reference",
+          "plural": "guideline references",
+          "example": "Add a guideline reference in the report."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Textmarker",
+          "article": "der",
+          "plural": "Textmarker",
+          "example": "Ich markiere wichtige Sätze mit dem Textmarker."
+        },
+        "uk": {
+          "text": "текстовий маркер",
+          "plural": "текстові маркери",
+          "example": "Я виділяю важливі речення текстовим маркером."
+        },
+        "en": {
+          "text": "highlighter",
+          "plural": "highlighters",
+          "example": "I highlight important sentences with a highlighter."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Inhaber",
+          "example": "Der Inhaber des Kontos muss die Änderung bestätigen.",
+          "article": "der",
+          "plural": "Inhaber",
+          "notes": "Also 'der Halter' (physical holder)."
+        },
+        "uk": {
+          "text": "власник, тримач",
+          "example": "Власник картки повинен підтвердити операцію.",
+          "plural": "власники"
+        },
+        "en": {
+          "text": "holder",
+          "example": "The ticket holder must show an ID at the entrance.",
+          "plural": "holders"
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Ausweis",
+          "article": "der",
+          "plural": "die Ausweise",
+          "example": "Bitte zeigen Sie Ihren Ausweis am Eingang vor.",
+          "notes": "EN: badge | Also Namensschild / Abzeichen."
+        },
+        "uk": {
+          "text": "посвідчення особи",
+          "plural": "посвідчення особи",
+          "example": "Будь ласка, пред'явіть своє посвідчення особи на вході."
+        },
+        "en": {
+          "text": "ID card, identity document",
+          "plural": "ID cards",
+          "example": "Please show your ID card at the entrance."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Posteingang",
+          "article": "der",
+          "plural": "Posteingänge",
+          "example": "Ich überprüfe meinen Posteingang jeden Morgen."
+        },
+        "uk": {
+          "text": "вхідні",
+          "example": "Я перевіряю папку вхідних щоранку."
+        },
+        "en": {
+          "text": "inbox",
+          "plural": "inboxes",
+          "example": "I check my inbox every morning."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Kontrollgang",
+          "article": "der",
+          "plural": "die Kontrollgänge",
+          "example": "Der Sicherheitsdienst macht abends einen Kontrollgang."
+        },
+        "uk": {
+          "text": "контрольний обхід",
+          "plural": "контрольні обходи",
+          "example": "Служба безпеки ввечері робить контрольний обхід."
+        },
+        "en": {
+          "text": "inspection round, patrol",
+          "plural": "inspection rounds",
+          "example": "The security service does an inspection round in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Anweisung",
+          "article": "die",
+          "plural": "Anweisungen",
+          "example": "Bitte folgen Sie genau den Anweisungen des Technikers.",
+          "notes": "Feminine noun. | Merged duplicates: instruction, directive (інструкція, вказівка)"
+        },
+        "uk": {
+          "text": "вказівка, інструкція",
+          "plural": "вказівки, інструкції",
+          "example": "Будь ласка, точно дотримуйтеся вказівок техніка."
+        },
+        "en": {
+          "text": "instruction, directive",
+          "plural": "instructions, directives",
+          "example": "Please follow the technician's instructions carefully."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Anweisung, Anleitung",
+          "article": "die",
+          "plural": "Anweisungen",
+          "example": "Lesen Sie vor dem Start die Anleitung."
+        },
+        "uk": {
+          "text": "інструкція, вказівка",
+          "plural": "інструкції",
+          "example": "Перед початком прочитайте інструкцію."
+        },
+        "en": {
+          "text": "instruction",
+          "plural": "instructions",
+          "example": "Read the instructions before starting."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Kennzeichnung",
+          "article": "die",
+          "plural": "Kennzeichnungen",
+          "example": "Eine klare Kennzeichnung der Pakete vermeidet Verwechslungen."
+        },
+        "uk": {
+          "text": "маркування",
+          "plural": "маркування",
+          "example": "Чітке маркування посилок допомагає уникнути плутанини."
+        },
+        "en": {
+          "text": "labeling / marking",
+          "plural": "labelings / markings",
+          "example": "Clear labeling of packages avoids mix-ups."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Liste",
+          "article": "die",
+          "plural": "Listen",
+          "example": "Ich habe alle Einkäufe auf eine Liste geschrieben."
+        },
+        "uk": {
+          "text": "список",
+          "plural": "списки",
+          "example": "Я записав усі покупки в список."
+        },
+        "en": {
+          "text": "list",
+          "plural": "lists",
+          "example": "I wrote all the groceries on a list."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Auflistung",
+          "article": "die",
+          "plural": "Auflistungen",
+          "example": "Hier finden Sie eine vollständige Auflistung aller Kosten."
+        },
+        "uk": {
+          "text": "перелік, список",
+          "plural": "переліки",
+          "example": "Тут ви знайдете повний перелік усіх витрат."
+        },
+        "en": {
+          "text": "listing, enumeration",
+          "plural": "listings",
+          "example": "Here you will find a complete listing of all costs."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Poststelle",
+          "article": "die",
+          "plural": "die Poststellen",
+          "example": "Alle Briefe werden morgens in der Poststelle sortiert."
+        },
+        "uk": {
+          "text": "поштове відділення, поштовий відділ",
+          "plural": "поштові відділення",
+          "example": "Усі листи вранці сортують у поштовому відділі."
+        },
+        "en": {
+          "text": "mailroom, post office",
+          "plural": "mailrooms",
+          "example": "All letters are sorted in the mailroom in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Handbuch",
+          "article": "das",
+          "plural": "Handbücher",
+          "example": "Schauen Sie bei Fragen zuerst ins Handbuch.",
+          "notes": "Noun: handbook/manual. Variants also list adjective 'manuell' (ручний)."
+        },
+        "uk": {
+          "text": "інструкція",
+          "plural": "інструкції",
+          "example": "У разі запитань спочатку перегляньте інструкцію."
+        },
+        "en": {
+          "text": "manual",
+          "plural": "manuals",
+          "example": "Check the manual first if you have questions."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Marker, Filzstift",
+          "article": "der",
+          "plural": "Marker",
+          "example": "Schreib das Datum mit einem schwarzen Marker auf die Tafel."
+        },
+        "uk": {
+          "text": "маркер",
+          "plural": "маркери",
+          "example": "Напиши дату чорним маркером на дошці."
+        },
+        "en": {
+          "text": "marker",
+          "plural": "markers",
+          "example": "Write the date on the board with a black marker."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Angelegenheit",
+          "article": "die",
+          "plural": "Angelegenheiten",
+          "example": "Das ist eine rein geschäftliche Angelegenheit."
+        },
+        "uk": {
+          "text": "справа, питання",
+          "plural": "справи",
+          "example": "Це суто ділове питання."
+        },
+        "en": {
+          "text": "matter, affair",
+          "plural": "matters",
+          "example": "This is a purely business matter."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Tagesordnung",
+          "example": "Wir schicken die Tagesordnung einen Tag vor dem Treffen.",
+          "article": "die",
+          "plural": "Tagesordnungen"
+        },
+        "uk": {
+          "text": "порядок денний наради",
+          "example": "Ми надсилаємо порядок денний наради за день до зустрічі."
+        },
+        "en": {
+          "text": "meeting agenda",
+          "example": "We send the meeting agenda one day before the meeting.",
+          "plural": "meeting agendas"
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Überwachung",
+          "article": "die",
+          "plural": "Überwachungen",
+          "example": "Die ständige Überwachung der Server verhindert längere Ausfälle.",
+          "notes": "EN: monitoring | Also das Monitoring."
+        },
+        "uk": {
+          "text": "спостереження, моніторинг",
+          "plural": "спостереження",
+          "example": "Постійний моніторинг серверів запобігає тривалим збоям."
+        },
+        "en": {
+          "text": "monitoring, supervision",
+          "plural": "monitorings",
+          "example": "Continuous monitoring of the servers prevents prolonged outages."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Notiz",
+          "article": "die",
+          "plural": "Notizen",
+          "example": "Ich mache mir während des Gesprächs eine kurze Notiz."
+        },
+        "uk": {
+          "text": "примітка; нотатка",
+          "plural": "нотатки",
+          "example": "Під час розмови я роблю коротку нотатку."
+        },
+        "en": {
+          "text": "note",
+          "plural": "notes",
+          "example": "I take a quick note during the conversation."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Vermerk",
+          "article": "der",
+          "plural": "Vermerke",
+          "example": "Auf dem Dokument steht ein handschriftlicher Vermerk.",
+          "notes": "Official note or endorsement on a document."
+        },
+        "uk": {
+          "text": "примітка, позначка",
+          "plural": "примітки, позначки",
+          "example": "На документі є рукописна примітка."
+        },
+        "en": {
+          "text": "note, endorsement",
+          "plural": "notes, endorsements",
+          "example": "There is a handwritten note on the document."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Notizzettel",
+          "article": "der",
+          "plural": "die Notizzettel",
+          "example": "Die Telefonnummer steht auf dem gelben Notizzettel."
+        },
+        "uk": {
+          "text": "аркуш для нотаток, записка",
+          "plural": "аркуші для нотаток",
+          "example": "Номер телефону записаний на жовтому аркуші для нотаток."
+        },
+        "en": {
+          "text": "note pad, sticky note",
+          "plural": "notes",
+          "example": "The phone number is written on the yellow note."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Notizbuch, Notebook",
+          "article": "das",
+          "plural": "Notizbücher",
+          "example": "Sie schreibt ihre Ideen in ein Notizbuch."
+        },
+        "uk": {
+          "text": "блокнот, ноутбук",
+          "plural": "блокноти",
+          "example": "Вона записує свої ідеї в блокнот."
+        },
+        "en": {
+          "text": "notebook",
+          "plural": "notebooks",
+          "example": "She writes her ideas in a notebook."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Bescheid",
+          "article": "der",
+          "plural": "Bescheide",
+          "example": "Der schriftliche Bescheid kam heute per Post.",
+          "notes": "Official notice/decision; also in 'Bescheid geben/sagen' (to let someone know)."
+        },
+        "uk": {
+          "text": "повідомлення, офіційне рішення",
+          "plural": "повідомлення, рішення",
+          "example": "Письмове повідомлення надійшло сьогодні поштою."
+        },
+        "en": {
+          "text": "notification, official decision",
+          "plural": "notifications, official decisions",
+          "example": "The written notification arrived by mail today."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Außentermin",
+          "article": "der",
+          "plural": "Außentermine",
+          "example": "Am Nachmittag habe ich einen Außentermin beim Kunden."
+        },
+        "uk": {
+          "text": "виїзна зустріч, зустріч поза офісом",
+          "plural": "виїзні зустрічі",
+          "example": "Після обіду в мене виїзна зустріч із клієнтом."
+        },
+        "en": {
+          "text": "off-site appointment, field visit",
+          "plural": "off-site appointments",
+          "example": "In the afternoon I have an off-site appointment with a client."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Amt",
+          "article": "das",
+          "plural": "die Ämter",
+          "example": "Ich muss morgen früh zum Amt gehen."
+        },
+        "uk": {
+          "text": "відомство, установа",
+          "plural": "відомства",
+          "example": "Завтра вранці мені потрібно піти до установи."
+        },
+        "en": {
+          "text": "office, authority",
+          "plural": "offices",
+          "example": "I have to go to the office tomorrow morning."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Büro",
+          "example": "Unser Büro befindet sich in der Stadtmitte.",
+          "article": "das",
+          "plural": "Büros"
+        },
+        "uk": {
+          "text": "офіс",
+          "example": "У нашому офісі облаштували нову переговорну.",
+          "plural": "офіси"
+        },
+        "en": {
+          "text": "office",
+          "example": "I work in the office three days a week.",
+          "plural": "offices"
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Innendienst",
+          "article": "der",
+          "plural": "Innendienste",
+          "example": "Der Innendienst bearbeitet Angebote und telefonische Anfragen."
+        },
+        "uk": {
+          "text": "внутрішня служба / офісна служба",
+          "plural": "внутрішні служби",
+          "example": "Офісна служба опрацьовує пропозиції та телефонні запити."
+        },
+        "en": {
+          "text": "office staff / back office",
+          "example": "The back office handles quotes and telephone inquiries."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Büroarbeit",
+          "article": "die",
+          "example": "Langes Sitzen ist typisch für die Büroarbeit."
+        },
+        "uk": {
+          "text": "офісна робота",
+          "example": "Тривале сидіння є типовим для офісної роботи."
+        },
+        "en": {
+          "text": "office work",
+          "example": "Long periods of sitting are typical for office work."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Dienstweg",
+          "article": "der",
+          "plural": "Dienstwege",
+          "example": "Der Antrag muss auf dem offiziellen Dienstweg eingereicht werden."
+        },
+        "uk": {
+          "text": "службовий канал, офіційний порядок",
+          "plural": "службові канали",
+          "example": "Заяву потрібно подати офіційним службовим каналом."
+        },
+        "en": {
+          "text": "official channels",
+          "plural": "official channels",
+          "example": "The application must be submitted through official channels."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Großraumbüro",
+          "article": "das",
+          "plural": "Großraumbüros",
+          "example": "In einem Großraumbüro ist es oft lauter als in Einzelbüros.",
+          "notes": "Corrected 'Grossraumbüros' (ss -> ß) and normalized to singular."
+        },
+        "uk": {
+          "text": "відкритий офіс",
+          "plural": "відкриті офіси",
+          "example": "У відкритому офісі часто гучніше, ніж в окремих кабінетах."
+        },
+        "en": {
+          "text": "open-plan office",
+          "plural": "open-plan offices",
+          "example": "In an open-plan office, it is often louder than in single offices."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Auftragsbestätigung",
+          "article": "die",
+          "plural": "Auftragsbestätigungen",
+          "example": "Sie erhalten die Auftragsbestätigung per E-Mail."
+        },
+        "uk": {
+          "text": "підтвердження замовлення",
+          "plural": "підтвердження замовлень",
+          "example": "Ви отримаєте підтвердження замовлення електронною поштою."
+        },
+        "en": {
+          "text": "order confirmation",
+          "plural": "order confirmations",
+          "example": "You will receive the order confirmation by email."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Auftragserstellung",
+          "article": "die",
+          "plural": "Auftragserstellungen",
+          "example": "Die Auftragserstellung erfolgt jetzt digital."
+        },
+        "uk": {
+          "text": "створення замовлення",
+          "plural": "створення замовлень",
+          "example": "Створення замовлення тепер відбувається в цифровому вигляді."
+        },
+        "en": {
+          "text": "order creation",
+          "plural": "order creations",
+          "example": "Order creation now takes place digitally."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Bestellungsüberwachung",
+          "article": "die",
+          "plural": "Bestellungsüberwachungen",
+          "example": "Die Bestellungsüberwachung stellt pünktliche Lieferungen sicher.",
+          "notes": "Merged duplicates: order monitoring (контроль виконання замовлень)"
+        },
+        "uk": {
+          "text": "контроль замовлень",
+          "plural": "контролі замовлень",
+          "example": "Контроль замовлень забезпечує вчасні поставки."
+        },
+        "en": {
+          "text": "order monitoring",
+          "plural": "order monitorings",
+          "example": "Order monitoring ensures timely deliveries."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Auftragsabwicklung",
+          "article": "die",
+          "plural": "Auftragsabwicklungen",
+          "example": "Eine schnelle Auftragsabwicklung erhöht die Kundenzufriedenheit."
+        },
+        "uk": {
+          "text": "обробка замовлень",
+          "plural": "обробки замовлень",
+          "example": "Швидка обробка замовлень підвищує задоволеність клієнтів."
+        },
+        "en": {
+          "text": "order processing",
+          "plural": "order processings",
+          "example": "Fast order processing increases customer satisfaction."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Gliederung",
+          "article": "die",
+          "plural": "Gliederungen",
+          "example": "Die Gliederung des Berichts ist übersichtlich.",
+          "notes": "Merged duplicates: structure, outline (структура, поділ) | EN: outline | Also 'Entwurf' or 'Struktur'."
+        },
+        "uk": {
+          "text": "структура, поділ",
+          "plural": "структури",
+          "example": "Структура звіту є зрозумілою."
+        },
+        "en": {
+          "text": "outline, structure",
+          "plural": "outlines",
+          "example": "The structure of the report is clear."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Überblick",
+          "article": "der",
+          "plural": "Überblicke",
+          "example": "Er hat den Überblick über alle laufenden Aufgaben behalten.",
+          "notes": "Commonly used in 'den Überblick behalten/verlieren'."
+        },
+        "uk": {
+          "text": "огляд, загальне уявлення",
+          "plural": "огляди",
+          "example": "Він зберіг загальне уявлення про всі поточні завдання."
+        },
+        "en": {
+          "text": "overview",
+          "plural": "overviews",
+          "example": "He kept an overview of all ongoing tasks."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Übersicht",
+          "article": "die",
+          "plural": "Übersichten",
+          "example": "Diese Tabelle gibt eine gute Übersicht über alle Ausgaben.",
+          "notes": "Feminine noun. | Merged duplicates: overview (огляд, загальна картина)"
+        },
+        "uk": {
+          "text": "огляд, зведення",
+          "plural": "огляди, зведення",
+          "example": "Ця таблиця дає добрий огляд усіх витрат."
+        },
+        "en": {
+          "text": "overview, summary",
+          "plural": "overviews, summaries",
+          "example": "This table gives a good overview of all expenses."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Seite",
+          "article": "die",
+          "plural": "Seiten",
+          "example": "Öffnen Sie bitte Seite zwanzig.",
+          "notes": "EN: side"
+        },
+        "uk": {
+          "text": "сторінка",
+          "plural": "сторінки",
+          "example": "Будь ласка, відкрийте двадцяту сторінку."
+        },
+        "en": {
+          "text": "page",
+          "plural": "pages",
+          "example": "Please open page twenty."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Papier",
+          "article": "das",
+          "plural": "Papiere",
+          "example": "Der Drucker braucht neues Papier.",
+          "notes": "Also means 'document' (документ)."
+        },
+        "uk": {
+          "text": "папір",
+          "example": "Принтеру потрібен новий папір."
+        },
+        "en": {
+          "text": "paper",
+          "plural": "papers",
+          "example": "The printer needs new paper."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Papierkram",
+          "article": "der",
+          "example": "Nach dem Umzug gibt es immer viel Papierkram."
+        },
+        "uk": {
+          "text": "документація, паперова робота",
+          "example": "Після переїзду завжди багато паперової роботи."
+        },
+        "en": {
+          "text": "paperwork",
+          "example": "After moving, there is always a lot of paperwork."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Paket",
+          "article": "das",
+          "plural": "Pakete",
+          "example": "Der Postbote hat ein Paket gebracht.",
+          "notes": "EN: package"
+        },
+        "uk": {
+          "text": "посилка",
+          "plural": "посилки",
+          "example": "Листоноша приніс посилку."
+        },
+        "en": {
+          "text": "parcel",
+          "plural": "parcels",
+          "example": "The postman brought a parcel."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Elterngeldstelle",
+          "article": "die",
+          "plural": "die Elterngeldstellen",
+          "example": "Den Antrag reicht man bei der zuständigen Elterngeldstelle ein.",
+          "notes": "Merged duplicates: parental allowance office (відділ виплат батьківської допомоги)"
+        },
+        "uk": {
+          "text": "установа з питань батьківської допомоги",
+          "plural": "установи з питань батьківської допомоги",
+          "example": "Заяву подають до відповідної установи з питань батьківської допомоги."
+        },
+        "en": {
+          "text": "parental allowance office",
+          "plural": "parental allowance offices",
+          "example": "The application is submitted to the responsible parental allowance office."
+        }
+      }
+    }
+  ]
+}

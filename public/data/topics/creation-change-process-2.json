@@ -1,0 +1,1983 @@
+{
+  "schemaVersion": 1,
+  "id": "creation-change-process-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "beschleunigen, auslösen",
+          "example": "Dieser Skandal könnte politische Veränderungen beschleunigen."
+        },
+        "uk": {
+          "text": "прискорювати",
+          "example": "Цей скандал може прискорити політичні зміни."
+        },
+        "en": {
+          "text": "precipitate",
+          "example": "This scandal could precipitate political changes."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "vorbereiten",
+          "example": "Ich muss mich auf die Präsentation vorbereiten.",
+          "notes": "From input 'prepare (prepare / prepares)'."
+        },
+        "uk": {
+          "text": "готувати, підготувати",
+          "example": "Потрібно заздалегідь підготувати всі матеріали."
+        },
+        "en": {
+          "text": "prepare",
+          "example": "Let us prepare the agenda for tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "produzieren",
+          "example": "Dieses Werk produziert umweltfreundliche Batterien.",
+          "notes": "From input 'produce (produce / produces)'. Also 'herstellen'. | Also: produzieren / herstellen"
+        },
+        "uk": {
+          "text": "виробляти",
+          "example": "Завод планує виробляти електромобілі."
+        },
+        "en": {
+          "text": "produce",
+          "example": "Solar panels produce clean energy."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "wiederaufbauen",
+          "example": "Die Stadt wird die zerstörten Brücken wiederaufbauen."
+        },
+        "uk": {
+          "text": "перебудовувати, відбудовувати",
+          "example": "Місто відбудує зруйновані мости."
+        },
+        "en": {
+          "text": "rebuild",
+          "example": "The city will rebuild the destroyed bridges."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "rekonstruieren",
+          "example": "Die Experten versuchen, den Unfallhergang zu rekonstruieren."
+        },
+        "uk": {
+          "text": "реконструювати",
+          "example": "Експерти намагаються реконструювати перебіг подій."
+        },
+        "en": {
+          "text": "reconstruct",
+          "example": "Experts are trying to reconstruct the sequence of events."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "neu definieren",
+          "example": "Wir müssen unsere Prioritäten neu definieren."
+        },
+        "uk": {
+          "text": "перевизначати",
+          "example": "Потрібно перевизначити цілі проєкту."
+        },
+        "en": {
+          "text": "redefine",
+          "example": "This update will redefine how users interact with the app."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "verfeinern",
+          "example": "Wir verfeinern den Entwurf nach dem Kundenfeedback.",
+          "notes": "Normalized from input 'refine / refines'."
+        },
+        "uk": {
+          "text": "вдосконалювати",
+          "example": "Ми вдосконалюємо макет після відгуку клієнта."
+        },
+        "en": {
+          "text": "refine",
+          "example": "We refine the design after client feedback."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "neu erfinden",
+          "example": "Wir müssen das Rad nicht neu erfinden."
+        },
+        "uk": {
+          "text": "винаходити заново",
+          "example": "Нам не потрібно винаходити велосипед заново."
+        },
+        "en": {
+          "text": "reinvent",
+          "example": "We do not need to reinvent the wheel."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "erneuern, verlängern",
+          "example": "Ich muss meinen Reisepass bald verlängern."
+        },
+        "uk": {
+          "text": "поновлювати",
+          "example": "Мені потрібно незабаром поновити свій паспорт."
+        },
+        "en": {
+          "text": "renew",
+          "example": "I need to renew my passport soon."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "reproduzieren",
+          "example": "Wir konnten den Fehler leider nicht reproduzieren."
+        },
+        "uk": {
+          "text": "відтворювати",
+          "example": "На жаль, ми не змогли відтворити помилку."
+        },
+        "en": {
+          "text": "reproduce",
+          "example": "Unfortunately, we could not reproduce the bug."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "wiederherstellen",
+          "example": "Das Backup kann alle Dateien wiederherstellen.",
+          "notes": "From input 'restore / restores'. | EN: redo | From input 'redo / redoes'. | EN: recover | From input 'recover / recovers'. Variants also include 'відновлюватися' and 'одужувати' (sich erholen / genesen)."
+        },
+        "uk": {
+          "text": "відновлювати",
+          "example": "Резервна копія може відновити всі файли."
+        },
+        "en": {
+          "text": "restore",
+          "example": "The backup can restore all files."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "überarbeiten",
+          "example": "Er überarbeitet den Text vor der Veröffentlichung.",
+          "notes": "From input 'revise / revises'; variants also include 'переглядати'."
+        },
+        "uk": {
+          "text": "редагувати, переглядати",
+          "example": "Він редагує текст перед публікацією."
+        },
+        "en": {
+          "text": "revise",
+          "example": "He revises the text before publication."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "wiederbeleben / beleben",
+          "example": "Das Projekt soll das Stadtzentrum wiederbeleben."
+        },
+        "uk": {
+          "text": "оживляти",
+          "example": "Проєкт має на меті оживити центр міста."
+        },
+        "en": {
+          "text": "revive",
+          "example": "The project aims to revive the city center."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "umschreiben",
+          "example": "Ich muss diesen Absatz noch einmal umschreiben."
+        },
+        "uk": {
+          "text": "переписувати",
+          "example": "Мені потрібно переписати цей абзац ще раз."
+        },
+        "en": {
+          "text": "rewrite",
+          "example": "I need to rewrite this paragraph once more."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "steigen, zunehmen",
+          "example": "Die Preise steigen jedes Jahr."
+        },
+        "uk": {
+          "text": "зростати, підніматися",
+          "example": "Ціни зростають щороку."
+        },
+        "en": {
+          "text": "rise",
+          "example": "Prices rise every year."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "vereinfachen",
+          "example": "Wir sollten diesen Prozess deutlich vereinfachen."
+        },
+        "uk": {
+          "text": "спрощувати",
+          "example": "Нам варто значно спростити цей процес."
+        },
+        "en": {
+          "text": "simplify",
+          "example": "We should simplify this process significantly."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "verderben / verwöhnen",
+          "example": "Zu viel Regen kann die Ernte verderben."
+        },
+        "uk": {
+          "text": "псувати",
+          "example": "Надмірний дощ може зіпсувати врожай."
+        },
+        "en": {
+          "text": "spoil",
+          "example": "Too much rain can spoil the harvest."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "stabilisieren",
+          "example": "Die neuen Maßnahmen sollen die Wirtschaft stabilisieren.",
+          "notes": "From input 'stabilize / stabilizes'."
+        },
+        "uk": {
+          "text": "стабілізувати",
+          "example": "Нові заходи мають стабілізувати економіку."
+        },
+        "en": {
+          "text": "stabilize",
+          "example": "The new measures should stabilize the economy."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "starten / beginnen",
+          "example": "Der Kurs beginnt nächste Woche."
+        },
+        "uk": {
+          "text": "починати",
+          "example": "Курс починається наступного тижня."
+        },
+        "en": {
+          "text": "start",
+          "example": "The course starts next week."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "optimieren",
+          "example": "Die neue Software wird unsere Abläufe optimieren.",
+          "notes": "Normalized from input 'streamline / streamlines'. | EN: optimize | From input 'optimize / optimizes'. | EN: optimize"
+        },
+        "uk": {
+          "text": "оптимізувати",
+          "example": "Нове програмне забезпечення оптимізує наші процеси."
+        },
+        "en": {
+          "text": "streamline",
+          "example": "The new software will streamline our workflows."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "aufrechterhalten",
+          "example": "Wir müssen die hohe Qualität langfristig aufrechterhalten.",
+          "notes": "From input 'sustain / sustains'."
+        },
+        "uk": {
+          "text": "підтримувати",
+          "example": "Важливо підтримувати високу якість роботи."
+        },
+        "en": {
+          "text": "sustain",
+          "example": "We must sustain high quality over the long term."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "durchmachen / sich unterziehen",
+          "example": "Das Gebäude wird einer Renovierung unterzogen."
+        },
+        "uk": {
+          "text": "зазнавати",
+          "example": "Будівля зазнає капітального ремонту."
+        },
+        "en": {
+          "text": "undergo",
+          "example": "The building will undergo a major renovation."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "verbreitern, erweitern",
+          "example": "Die Stadt will die Hauptstraße verbreitern."
+        },
+        "uk": {
+          "text": "розширювати",
+          "example": "Місто планує розширити головну вулицю."
+        },
+        "en": {
+          "text": "widen",
+          "example": "The city wants to widen the main street."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "angepasst",
+          "example": "Der Text wurde für Kinder angepasst."
+        },
+        "uk": {
+          "text": "адаптований",
+          "example": "Текст був адаптований для дітей."
+        },
+        "en": {
+          "text": "adapted",
+          "example": "The text was adapted for children."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "grafisch / Grafik",
+          "example": "Die grafische Darstellung ist sehr klar.",
+          "notes": "Adjective 'grafisch' or noun 'die Grafik'."
+        },
+        "uk": {
+          "text": "графічний",
+          "example": "Графічний інтерфейс став набагато зручнішим."
+        },
+        "en": {
+          "text": "graphic",
+          "plural": "graphics",
+          "example": "The app uses clean vector graphics."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "erhitzt",
+          "example": "Die Diskussion wurde schnell sehr erhitzt."
+        },
+        "uk": {
+          "text": "нагрітий",
+          "example": "Нагріта вода швидко закипіла."
+        },
+        "en": {
+          "text": "heated",
+          "example": "The heated water boiled quickly."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "unumkehrbar / irreversibel",
+          "example": "Manche Schäden an der Umwelt sind unumkehrbar."
+        },
+        "uk": {
+          "text": "незворотний",
+          "example": "Деякі пошкодження довкілля є незворотними."
+        },
+        "en": {
+          "text": "irreversible",
+          "example": "Some damage to the environment is irreversible."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "modifiziert",
+          "example": "Wir verwenden eine leicht modifizierte Version."
+        },
+        "uk": {
+          "text": "модифікований",
+          "example": "Ми використовуємо дещо модифіковану версію."
+        },
+        "en": {
+          "text": "modified",
+          "example": "We are using a slightly modified version."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "vorverkleidet",
+          "example": "Wir verwenden vorverkleidete Paneele für die Fassade."
+        },
+        "uk": {
+          "text": "попередньо покритий",
+          "example": "Ми використовуємо попередньо покриті панелі для фасаду."
+        },
+        "en": {
+          "text": "pre-clad",
+          "example": "We use pre-clad panels for the facade."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "reparieren, Reparatur",
+          "example": "Wir müssen das Fahrrad heute reparieren.",
+          "notes": "Verb 'reparieren' or noun 'die Reparatur'."
+        },
+        "uk": {
+          "text": "ремонтувати, ремонт",
+          "example": "Нам потрібно сьогодні відремонтувати велосипед."
+        },
+        "en": {
+          "text": "repair",
+          "example": "We need to repair the bicycle today."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "revolutioniert",
+          "example": "Das Internet hat die Kommunikation revolutioniert.",
+          "notes": "Past participle/adjective of 'revolutionize'."
+        },
+        "uk": {
+          "text": "революціонізований",
+          "example": "Сфера зв’язку була революціонізована інтернетом."
+        },
+        "en": {
+          "text": "revolutionized",
+          "example": "Communication has been revolutionized by the internet."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "reibungslos, glatt",
+          "example": "Die Umstellung verlief völlig reibungslos."
+        },
+        "uk": {
+          "text": "плавно, безперебійно",
+          "example": "Перехід пройшов цілком плавно."
+        },
+        "en": {
+          "text": "smoothly",
+          "example": "The transition went completely smoothly."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "unverändert",
+          "example": "Die Preise bleiben bis Ende des Jahres unverändert."
+        },
+        "uk": {
+          "text": "незмінний",
+          "example": "Ціни залишаються незмінними до кінця року."
+        },
+        "en": {
+          "text": "unchanged",
+          "example": "Prices remain unchanged until the end of the year."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "beschleunigen",
+          "example": "Ein schnellerer Prozessor kann den Vorgang beschleunigen.",
+          "notes": "EN: accelerate | EN: accelerate | From input 'accelerate / accelerates'."
+        },
+        "uk": {
+          "text": "прискорювати",
+          "example": "Швидший процесор може прискорити процес."
+        },
+        "en": {
+          "text": "to accelerate, to speed up",
+          "example": "A faster processor can speed up the process."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "anpassen",
+          "example": "Wir können das Layout jederzeit an Ihre Wünsche anpassen.",
+          "notes": "Separable verb (passt an, passte an, hat angepasst). | EN: adjust | EN: adjust | Normalized from input 'adjust / adjusts'. | EN: adapt | From input 'adapt / adapts'."
+        },
+        "uk": {
+          "text": "адаптувати, пристосовувати",
+          "example": "Ми можемо будь-коли адаптувати макет під ваші побажання."
+        },
+        "en": {
+          "text": "to adapt, to adjust",
+          "example": "We can adjust the layout to your wishes at any time."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "erscheinen",
+          "example": "Der neue Bericht wird nächste Woche auf der Website erscheinen.",
+          "notes": "Forms perfect with 'sein'. | EN: appear"
+        },
+        "uk": {
+          "text": "з'являтися, виходити",
+          "example": "Новий звіт з'явиться на вебсайті наступного тижня."
+        },
+        "en": {
+          "text": "to appear, to be published",
+          "example": "The new report will appear on the website next week."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "anfallen",
+          "example": "Bei der Produktion fallen geringe Kosten an."
+        },
+        "uk": {
+          "text": "виникати, накопичуватися",
+          "example": "Під час виробництва виникають незначні витрати."
+        },
+        "en": {
+          "text": "to arise, to incur",
+          "example": "Low costs are incurred during production."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "entstehen",
+          "example": "Durch das Missverständnis sind unnötige Kosten entstanden.",
+          "notes": "Inseparable verb; forms perfect with 'sein'. | EN: arise"
+        },
+        "uk": {
+          "text": "виникати, утворюватися",
+          "example": "Через непорозуміння виникли зайві витрати."
+        },
+        "en": {
+          "text": "to arise, to emerge",
+          "example": "Unnecessary costs arose due to the misunderstanding."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "zusammenbauen",
+          "example": "Wir müssen den neuen Server noch zusammenbauen."
+        },
+        "uk": {
+          "text": "збирати, монтувати",
+          "example": "Нам ще потрібно зібрати новий сервер."
+        },
+        "en": {
+          "text": "to assemble",
+          "example": "We still need to assemble the new server."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "automatisierter Schritt",
+          "example": "Jeder automatisierte Schritt spart dem Team viel Zeit."
+        },
+        "uk": {
+          "text": "автоматизований крок",
+          "plural": "автоматизовані кроки",
+          "example": "Кожен автоматизований крок заощаджує команді багато часу."
+        },
+        "en": {
+          "text": "automated step",
+          "plural": "automated steps",
+          "example": "Each automated step saves the team a lot of time."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "wegfallen",
+          "example": "Diese Gebühr fällt ab dem nächsten Monat komplett weg.",
+          "notes": "Separable irregular verb (fällt weg, fiel weg, ist weggefallen). | Merged duplicates: to be omitted, to be canceled (відпадати, скасовуватися)"
+        },
+        "uk": {
+          "text": "скасовуватися, відпадати",
+          "example": "Ця плата з наступного місяця повністю скасовується."
+        },
+        "en": {
+          "text": "to be eliminated, to cease to apply",
+          "example": "This fee will be completely eliminated starting next month."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "werden",
+          "example": "Im Sommer werden die Tage deutlich länger.",
+          "notes": "EN: will | From input 'will (would)'. Future auxiliary verb. | EN: become | From input 'become (become / becomes)'. | EN: become"
+        },
+        "uk": {
+          "text": "ставати",
+          "example": "Улітку дні стають помітно довшими."
+        },
+        "en": {
+          "text": "to become",
+          "example": "In summer the days become noticeably longer."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "aufbauen",
+          "example": "Wir wollen eine langfristige Partnerschaft aufbauen.",
+          "notes": "Separable verb. | EN: construct | From input 'construct / constructs'."
+        },
+        "uk": {
+          "text": "будувати, розвивати",
+          "example": "Ми хочемо побудувати довгострокове партнерство."
+        },
+        "en": {
+          "text": "to build up, to establish",
+          "example": "We want to build a long-term partnership."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "bewirken",
+          "example": "Diese kleine Änderung kann viel Positives bewirken.",
+          "notes": "Inseparable verb (bewirkt, bewirkte, hat bewirkt)."
+        },
+        "uk": {
+          "text": "спричиняти, зумовлювати",
+          "example": "Ця невелика зміна може спричинити багато позитивного."
+        },
+        "en": {
+          "text": "to cause, to bring about",
+          "example": "This small change can bring about a lot of positive results."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "verursachen",
+          "example": "Der Fehler hat einen langen Systemausfall verursacht.",
+          "notes": "Inseparable verb (verursacht, verursachte, hat verursacht)."
+        },
+        "uk": {
+          "text": "спричиняти",
+          "example": "Помилка спричинила тривалий збій системи."
+        },
+        "en": {
+          "text": "to cause",
+          "example": "The error caused a long system outage."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "verändern",
+          "example": "Wir müssen das Passwort regelmäßig verändern."
+        },
+        "uk": {
+          "text": "змінювати",
+          "example": "Ми повинні регулярно змінювати пароль."
+        },
+        "en": {
+          "text": "to change, to alter",
+          "example": "We need to change the password regularly."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "wechseln",
+          "example": "Sie möchte im nächsten Jahr die Abteilung wechseln.",
+          "notes": "EN: change | From input 'change / changes'. In transit context, also 'umsteigen'."
+        },
+        "uk": {
+          "text": "змінювати, міняти",
+          "example": "Наступного року вона хоче змінити відділ."
+        },
+        "en": {
+          "text": "to change, to switch",
+          "example": "She wants to switch departments next year."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "mitgründen",
+          "example": "Sie hat vor fünf Jahren ein erfolgreiches Start-up mitgegründet.",
+          "notes": "Separable verb: ich gründe mit."
+        },
+        "uk": {
+          "text": "співзасновувати",
+          "example": "П'ять років тому вона співзаснувала успішний стартап."
+        },
+        "en": {
+          "text": "to co-found",
+          "example": "She co-founded a successful start-up five years ago."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "fertigstellen",
+          "example": "Wir wollen den Bericht noch diese Woche fertigstellen.",
+          "notes": "Separable verb (stellt fertig, stellte fertig, hat fertiggestellt)."
+        },
+        "uk": {
+          "text": "завершувати, закінчувати",
+          "example": "Ми хочемо завершити звіт ще цього тижня."
+        },
+        "en": {
+          "text": "to complete, to finish",
+          "example": "We want to complete the report this week."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "vervollständigen",
+          "example": "Bitte vervollständigen Sie das Formular."
+        },
+        "uk": {
+          "text": "доповнювати, завершувати",
+          "example": "Будь ласка, заповніть форму до кінця."
+        },
+        "en": {
+          "text": "to complete, to supplement",
+          "example": "Please complete the form."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "vollenden",
+          "example": "Der Künstler konnte sein Werk endlich vollenden.",
+          "notes": "Inseparable verb (vollendet, vollendete, hat vollendet); elevated/formal style."
+        },
+        "uk": {
+          "text": "завершувати, довершувати",
+          "example": "Митець нарешті зміг завершити свій твір."
+        },
+        "en": {
+          "text": "to complete, to finish",
+          "example": "The artist was finally able to complete his work."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "bedingt verursachen",
+          "example": "Der Fehler kann bedingt Verzögerungen verursachen."
+        },
+        "uk": {
+          "text": "спричиняти за певних умов",
+          "example": "Ця помилка може за певних умов спричинити затримки."
+        },
+        "en": {
+          "text": "to conditionally cause",
+          "example": "The error can conditionally cause delays."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "bedingt stoßen",
+          "example": "Dieser Vorgang kann bedingt auf Widerstand stoßen."
+        },
+        "uk": {
+          "text": "спричиняти за певних умов",
+          "example": "Цей процес за певних умов може наражатися на опір."
+        },
+        "en": {
+          "text": "to conditionally trigger / encounter",
+          "example": "Under certain conditions, this process may encounter resistance."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "umwandeln",
+          "example": "Solarzellen wandeln Sonnenlicht in Strom um."
+        },
+        "uk": {
+          "text": "перетворювати",
+          "example": "Сонячні панелі перетворюють сонячне світло на електрику."
+        },
+        "en": {
+          "text": "to convert, to transform",
+          "example": "Solar cells convert sunlight into electricity."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "anlegen",
+          "example": "Wir legen heute einen neuen Ordner an.",
+          "notes": "Separable verb. Also means 'to invest' (Geld anlegen) or 'to dock'."
+        },
+        "uk": {
+          "text": "створювати, закладати",
+          "example": "Сьогодні ми створюємо нову папку."
+        },
+        "en": {
+          "text": "to create, to set up",
+          "example": "We are creating a new folder today."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "erschaffen",
+          "example": "Die Designer haben eine völlig neue Benutzeroberfläche erschaffen.",
+          "notes": "Inseparable irregular verb (erschafft, erschuf, hat erschaffen)."
+        },
+        "uk": {
+          "text": "створювати",
+          "example": "Дизайнери створили абсолютно новий інтерфейс користувача."
+        },
+        "en": {
+          "text": "to create",
+          "example": "The designers created a completely new user interface."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "erstellen",
+          "example": "Wir müssen bis morgen einen detaillierten Bericht erstellen."
+        },
+        "uk": {
+          "text": "створювати",
+          "example": "До завтра ми повинні створити детальний звіт."
+        },
+        "en": {
+          "text": "to create, to draw up",
+          "example": "We need to draw up a detailed report by tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "entwickeln",
+          "example": "Wir entwickeln eine neue Webanwendung.",
+          "notes": "EN: develop | EN: develop | From input 'develope' (typo for 'develop')."
+        },
+        "uk": {
+          "text": "розробляти",
+          "example": "Ми розробляємо новий вебзастосунок."
+        },
+        "en": {
+          "text": "to develop",
+          "example": "We are developing a new web application."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "weiterentwickeln",
+          "example": "Wir wollen unsere Fähigkeiten ständig weiterentwickeln.",
+          "notes": "Separable verb (ich entwickle weiter)."
+        },
+        "uk": {
+          "text": "розвивати далі, удосконалювати",
+          "example": "Ми хочемо постійно розвивати наші навички."
+        },
+        "en": {
+          "text": "to develop further, to advance",
+          "example": "We want to continuously develop our skills further."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "abbauen",
+          "example": "Das Unternehmen muss leider Stellen abbauen.",
+          "notes": "Separable verb (baut ab, baute ab, hat abgebaut); means 'to dismantle' or 'to reduce/cut'."
+        },
+        "uk": {
+          "text": "демонтувати, скорочувати",
+          "example": "Компанія, на жаль, змушена скорочувати робочі місця."
+        },
+        "en": {
+          "text": "to dismantle, to reduce",
+          "example": "Unfortunately, the company has to cut jobs."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "auflösen",
+          "example": "Nach dem Streit wollte man die Arbeitsgruppe nicht sofort auflösen.",
+          "notes": "Separable verb; also means 'to dissolve' (in water)."
+        },
+        "uk": {
+          "text": "розпускати, скасовувати",
+          "example": "Після суперечки робочу групу не хотіли одразу розпускати."
+        },
+        "en": {
+          "text": "to dissolve, to resolve",
+          "example": "After the dispute, they did not want to dissolve the working group immediately."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "entwerfen",
+          "example": "Die Regierung entwirft ein neues Gesetz.",
+          "notes": "Normalized from 3rd person singular 'entwirft' to infinitive 'entwerfen'."
+        },
+        "uk": {
+          "text": "розробляти, проєктувати",
+          "example": "Уряд розробляє новий закон."
+        },
+        "en": {
+          "text": "to draft, to design",
+          "example": "The government is drafting a new law."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Konstruktion zeichnen",
+          "example": "Der Ingenieur muss die Konstruktion zeichnen."
+        },
+        "uk": {
+          "text": "креслити конструкцію",
+          "example": "Інженер має накреслити конструкцію."
+        },
+        "en": {
+          "text": "to draw a design / structure",
+          "example": "The engineer has to draw the structure."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "bei Verlegung",
+          "example": "Bei Verlegung im Außenbereich ist ein UV-Schutz nötig.",
+          "notes": "Prepositional phrase."
+        },
+        "uk": {
+          "text": "під час укладання",
+          "example": "Під час укладання на вулиці потрібен захист від ультрафіолету."
+        },
+        "en": {
+          "text": "during installation, when laying",
+          "example": "When laying outdoors, UV protection is required."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "beseitigen",
+          "example": "Wir müssen alle Hindernisse schnell beseitigen.",
+          "notes": "Source entry was English 'eliminate'; mapped to German 'beseitigen' (or 'eliminieren'). | Merged duplicates: to eliminate, to remove (усувати, ліквідовувати) | EN: eliminate | Normalized from input 'eliminate / eliminates'."
+        },
+        "uk": {
+          "text": "усувати",
+          "example": "Ми маємо швидко усунути всі перешкоди."
+        },
+        "en": {
+          "text": "to eliminate, to remove",
+          "example": "We must eliminate all obstacles quickly."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "entstanden",
+          "example": "Aus der Idee ist ein großes Projekt entstanden.",
+          "notes": "Participle II of entstehen."
+        },
+        "uk": {
+          "text": "виниклий, утворений",
+          "example": "З цієї ідеї виник великий проєкт."
+        },
+        "en": {
+          "text": "emerged, arisen",
+          "example": "A big project emerged from the idea."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "eintreten",
+          "example": "Bei einem Schadenfall tritt die Versicherung ein.",
+          "notes": "Separable verb; also means 'to join' or 'to happen'. | Merged duplicates: to enter, to occur (входити, наставати)"
+        },
+        "uk": {
+          "text": "вступати, наставати",
+          "example": "У разі настання збитків діє страхування."
+        },
+        "en": {
+          "text": "to enter, to occur",
+          "example": "In the event of damage, the insurance steps in."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "ausstatten",
+          "example": "Wir statten alle Büros mit neuen Monitoren aus.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "оснащувати, обладнувати",
+          "example": "Ми оснащуємо всі офіси новими моніторами."
+        },
+        "en": {
+          "text": "to equip, to furnish",
+          "example": "We equip all offices with new monitors."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "errichten",
+          "example": "Auf dem Gelände wird ein neues Rechenzentrum errichtet.",
+          "notes": "Merged duplicates: to erect, to establish (створювати, споруджувати)"
+        },
+        "uk": {
+          "text": "споруджувати, засновувати",
+          "example": "На території споруджують новий дата-центр."
+        },
+        "en": {
+          "text": "to erect, to establish",
+          "example": "A new data center is being erected on the site."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "ausdehnen",
+          "example": "Wir möchten den Service auf weitere Länder ausdehnen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "розширювати",
+          "example": "Ми хочемо розширити сервіс на інші країни."
+        },
+        "en": {
+          "text": "to expand, to extend",
+          "example": "We would like to expand the service to more countries."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "erweitern",
+          "example": "Wir möchten unser Angebot im nächsten Jahr erweitern.",
+          "notes": "EN: expand | From input 'expand / expands'."
+        },
+        "uk": {
+          "text": "розширювати",
+          "example": "Ми хочемо розширити нашу пропозицію наступного року."
+        },
+        "en": {
+          "text": "to expand, to extend",
+          "example": "We would like to expand our offer next year."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "verpuffen",
+          "example": "Die Wirkung der Werbung ist leider verpufft."
+        },
+        "uk": {
+          "text": "зникнути без ефекту, розвіятися",
+          "example": "Ефект від реклами, на жаль, зійшов нанівець."
+        },
+        "en": {
+          "text": "to fizzle out, to have no effect",
+          "example": "Unfortunately, the effect of the advertising fizzled out."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "bilden",
+          "example": "Diese Werte bilden die Grundlage für die Berechnung.",
+          "notes": "Merged duplicates: to form, to educate (формувати, утворювати)"
+        },
+        "uk": {
+          "text": "утворювати, формувати",
+          "example": "Ці значення утворюють основу для розрахунку."
+        },
+        "en": {
+          "text": "to form, to build",
+          "example": "These values form the basis for the calculation."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "erzeugen",
+          "example": "Die Solaranlage kann genug Strom für das ganze Haus erzeugen.",
+          "notes": "EN: generate"
+        },
+        "uk": {
+          "text": "створювати, виробляти",
+          "example": "Сонячна електростанція може виробляти достатньо струму для всього будинку."
+        },
+        "en": {
+          "text": "to generate, to produce",
+          "example": "The solar system can generate enough electricity for the whole house."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "sich gewöhnen",
+          "example": "Man muss sich erst an das kalte Wetter gewöhnen.",
+          "notes": "Inseparable reflexive verb (ich gewöhne mich); used with 'an + Akk'."
+        },
+        "uk": {
+          "text": "звикати",
+          "example": "Спершу треба звикнути до холодної погоди."
+        },
+        "en": {
+          "text": "to get used to",
+          "example": "You first have to get used to the cold weather."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "wachsen",
+          "example": "Die Nachfrage nach Cloud-Diensten wächst stetig.",
+          "notes": "EN: grow | EN: grow | From input 'grow / grows'."
+        },
+        "uk": {
+          "text": "зростати, рости",
+          "example": "Попит на хмарні сервіси постійно зростає."
+        },
+        "en": {
+          "text": "to grow",
+          "example": "Demand for cloud services is growing steadily."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "sich auswirken",
+          "example": "Die neuen Regeln wirken sich positiv auf die Arbeit aus.",
+          "notes": "Reflexive separable verb; used with 'auf' + Acc."
+        },
+        "uk": {
+          "text": "впливати, позначатися",
+          "example": "Нові правила позитивно позначаються на роботі."
+        },
+        "en": {
+          "text": "to have an effect on, to impact",
+          "example": "The new rules have a positive impact on the work."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "umsetzen",
+          "example": "Wir setzen den neuen Plan ab sofort um.",
+          "notes": "Separable verb. | EN: implement | Also implementieren."
+        },
+        "uk": {
+          "text": "реалізовувати, впроваджувати",
+          "example": "Ми впроваджуємо новий план негайно."
+        },
+        "en": {
+          "text": "to implement, to realize",
+          "example": "We are implementing the new plan immediately."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "verbessern",
+          "example": "Durch Feedback können wir den Service weiter verbessern.",
+          "notes": "EN: improve | From input 'improved (improve / improves)'. | EN: improve | From input 'improve (improve / improves)'. | EN: improve | EN: enhance | Normalized from input 'enhance / enhances'. | EN: improve | From input 'improve / improves'."
+        },
+        "uk": {
+          "text": "покращувати",
+          "example": "Завдяки відгукам ми можемо далі покращувати сервіс."
+        },
+        "en": {
+          "text": "to improve",
+          "example": "Through feedback we can further improve the service."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "beeinflussen",
+          "example": "Das Wetter kann unsere Stimmung stark beeinflussen.",
+          "notes": "Inseparable verb (beeinflusst, beeinflusste, hat beeinflusst). | EN: influence | From input 'influence / influences'. | EN: affect"
+        },
+        "uk": {
+          "text": "впливати",
+          "example": "Погода може сильно впливати на наш настрій."
+        },
+        "en": {
+          "text": "to influence",
+          "example": "The weather can strongly influence our mood."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "angestoßen",
+          "example": "Die Reform wurde bereits letztes Jahr angestoßen.",
+          "notes": "Past participle of 'anstoßen' (to initiate, trigger)."
+        },
+        "uk": {
+          "text": "ініційований, запущений",
+          "example": "Реформу було ініційовано ще минулого року."
+        },
+        "en": {
+          "text": "initiated, triggered",
+          "example": "The reform was already initiated last year."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "einführen",
+          "example": "Die Firma möchte ein neues System einführen.",
+          "notes": "Separable verb (ich führe ein)."
+        },
+        "uk": {
+          "text": "запроваджувати, вводити",
+          "example": "Компанія хоче запровадити нову систему."
+        },
+        "en": {
+          "text": "to introduce, to implement",
+          "example": "The company wants to introduce a new system."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "erfinden",
+          "example": "Wer hat das erste Telefon erfunden?",
+          "notes": "Inseparable irregular verb (erfindet, erfand, hat erfunden). | EN: invent"
+        },
+        "uk": {
+          "text": "винаходити",
+          "example": "Хто винайшов перший телефон?"
+        },
+        "en": {
+          "text": "to invent",
+          "example": "Who invented the first telephone?"
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "manueller Schritt",
+          "example": "Dieses Deployment erfordert leider noch einen manuellen Schritt."
+        },
+        "uk": {
+          "text": "ручний крок",
+          "plural": "ручні кроки",
+          "example": "Це розгортання, на жаль, усе ще потребує ручного кроку."
+        },
+        "en": {
+          "text": "manual step",
+          "plural": "manual steps",
+          "example": "This deployment still requires one manual step."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "anfertigen",
+          "example": "Die Firma fertigt Möbel nach Maß an.",
+          "notes": "Separable verb (fertigt an, fertigte an, angefertigt)."
+        },
+        "uk": {
+          "text": "виготовляти",
+          "example": "Компанія виготовляє меблі на замовлення."
+        },
+        "en": {
+          "text": "to manufacture, to make",
+          "example": "The company makes custom-made furniture."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "fertigen",
+          "example": "Wir fertigen alle Bauteile im eigenen Werk."
+        },
+        "uk": {
+          "text": "виготовляти",
+          "example": "Ми виготовляємо всі деталі на власному заводі."
+        },
+        "en": {
+          "text": "to manufacture, to produce",
+          "example": "We manufacture all components in our own plant."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "herstellen",
+          "example": "Wir stellen eine sichere Verbindung zum Server her.",
+          "notes": "Merged duplicates: to manufacture, to produce (виготовляти, виробляти)"
+        },
+        "uk": {
+          "text": "виготовляти; встановлювати",
+          "example": "Ми встановлюємо безпечне з’єднання із сервером."
+        },
+        "en": {
+          "text": "to manufacture; to establish",
+          "example": "We establish a secure connection to the server."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "zusammenführen",
+          "example": "Wir müssen die Daten aus beiden Tabellen zusammenführen.",
+          "notes": "EN: squash | In Git context often used as 'squashen'. | EN: consolidate | Normalized from input 'consolidate / consolidates'."
+        },
+        "uk": {
+          "text": "об’єднувати, зводити разом",
+          "example": "Нам потрібно об’єднати дані з обох таблиць."
+        },
+        "en": {
+          "text": "to merge, to bring together",
+          "example": "We need to merge the data from both tables."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "zusammenlegen",
+          "example": "Die beiden kleinen Abteilungen werden nächsten Monat zusammengelegt.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "об'єднувати",
+          "example": "Обидва невеликі відділи об'єднають наступного місяця."
+        },
+        "en": {
+          "text": "to merge, to combine",
+          "example": "The two small departments will be merged next month."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "hinauswachsen",
+          "example": "Sie ist über ihre früheren Aufgaben hinausgewachsen.",
+          "notes": "Often used with 'über + Akkusativ' (über etwas hinauswachsen)."
+        },
+        "uk": {
+          "text": "перерости",
+          "example": "Вона переросла свої колишні завдання."
+        },
+        "en": {
+          "text": "to outgrow",
+          "example": "She has outgrown her former tasks."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "aufbereiten",
+          "example": "Wir bereiten die Daten für den Bericht auf.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "обробляти, готувати",
+          "example": "Ми готуємо дані для звіту."
+        },
+        "en": {
+          "text": "to prepare, to process",
+          "example": "We process the data for the report."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "verlaufen",
+          "example": "Die Besprechung ist sehr konstruktiv verlaufen."
+        },
+        "uk": {
+          "text": "проходити, відбуватися",
+          "example": "Нарада пройшла дуже конструктивно."
+        },
+        "en": {
+          "text": "to proceed, to go",
+          "example": "The meeting went very constructively."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "verarbeiten",
+          "example": "Das System kann große Datenmengen schnell verarbeiten.",
+          "notes": "Inseparable verb (verarbeitet, verarbeitete, hat verarbeitet)."
+        },
+        "uk": {
+          "text": "обробляти",
+          "example": "Система може швидко обробляти великі обсяги даних."
+        },
+        "en": {
+          "text": "to process",
+          "example": "The system can process large amounts of data quickly."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "fortschreitend",
+          "example": "Durch die fortschreitende Digitalisierung verändern sich viele Berufe.",
+          "notes": "Participle adjective from 'fortschreiten'."
+        },
+        "uk": {
+          "text": "прогресуючий",
+          "example": "Через прогресуючу цифровізацію змінюється багато професій."
+        },
+        "en": {
+          "text": "progressive, advancing",
+          "example": "Due to advancing digitalization, many professions are changing."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "verwirklichen",
+          "example": "Sie konnte endlich ihren Plan verwirklichen.",
+          "notes": "Inseparable verb (ich verwirkliche)."
+        },
+        "uk": {
+          "text": "реалізовувати, здійснювати",
+          "example": "Вона нарешті змогла реалізувати свій план."
+        },
+        "en": {
+          "text": "to realize, to put into practice",
+          "example": "She was finally able to realize her plan."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "verwerten",
+          "example": "Altes Papier lässt sich gut verwerten."
+        },
+        "uk": {
+          "text": "переробляти, утилізувати",
+          "example": "Старий папір добре піддається переробці."
+        },
+        "en": {
+          "text": "to recycle, to utilize",
+          "example": "Old paper can be recycled well."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "ersetzen",
+          "example": "Wir müssen die alte Festplatte durch eine schnellere SSD ersetzen.",
+          "notes": "EN: replace"
+        },
+        "uk": {
+          "text": "замінювати",
+          "example": "Ми повинні замінити старий жорсткий диск на швидший SSD."
+        },
+        "en": {
+          "text": "to replace",
+          "example": "We need to replace the old hard drive with a faster SSD."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "einschränken",
+          "example": "Neue Regeln schränken die Nutzung stark ein.",
+          "notes": "Separable verb (schränkt ein, schränkte ein, hat eingeschränkt). | Merged duplicates: to restrict, to limit (обмежувати, скорочувати) | EN: restrict"
+        },
+        "uk": {
+          "text": "обмежувати",
+          "example": "Нові правила суттєво обмежують використання."
+        },
+        "en": {
+          "text": "to restrict, to limit",
+          "example": "New rules severely restrict usage."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "parallel laufen",
+          "example": "Beide Prozesse laufen parallel.",
+          "notes": "Fixed verb phrase; no article or plural."
+        },
+        "uk": {
+          "text": "йти паралельно",
+          "example": "Обидва процеси йдуть паралельно."
+        },
+        "en": {
+          "text": "to run in parallel",
+          "example": "Both processes run in parallel."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "aufziehen",
+          "example": "Wir wollen ein neues Projekt professionell aufziehen."
+        },
+        "uk": {
+          "text": "розгортати, організовувати; піднімати",
+          "example": "Ми хочемо професійно розгорнути новий проєкт."
+        },
+        "en": {
+          "text": "to set up, to launch; to pull up",
+          "example": "We want to set up a new project professionally."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "prägen",
+          "example": "Diese Erfahrung wird ihn sein Leben lang prägen.",
+          "notes": "Merged duplicates: to shape, to influence (формувати, визначати)"
+        },
+        "uk": {
+          "text": "формувати, визначати, карбувати",
+          "example": "Цей досвід формуватиме його все життя."
+        },
+        "en": {
+          "text": "to shape, to coin",
+          "example": "This experience will shape him for the rest of his life."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "zerscherben",
+          "example": "Der Teller fiel zu Boden und zerscherbte sofort."
+        },
+        "uk": {
+          "text": "розбиватися на черепки",
+          "example": "Тарілка впала на підлогу й одразу розбилася на черепки."
+        },
+        "en": {
+          "text": "to shatter into shards",
+          "example": "The plate fell to the floor and shattered into shards immediately."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Prozess vereinfachen",
+          "example": "Wir wollen den gesamten Prozess vereinfachen."
+        },
+        "uk": {
+          "text": "спростити процес",
+          "example": "Ми хочемо спростити весь процес."
+        },
+        "en": {
+          "text": "simplify process",
+          "example": "We want to simplify the entire process."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "standardisieren",
+          "example": "Wir sollten die Abläufe im Büro standardisieren.",
+          "notes": "EN: standardize | Normalized from input 'standardize / standardizes'. | EN: standardize"
+        },
+        "uk": {
+          "text": "стандартизувати",
+          "example": "Нам варто стандартизувати робочі процеси в офісі."
+        },
+        "en": {
+          "text": "to standardize",
+          "example": "We should standardize the workflows in the office."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "vereinheitlichen",
+          "example": "Wir müssen die Prozesse im Unternehmen vereinheitlichen."
+        },
+        "uk": {
+          "text": "уніфіковувати",
+          "example": "Ми повинні уніфікувати процеси в компанії."
+        },
+        "en": {
+          "text": "to standardize, to unify",
+          "example": "We need to standardize the processes in the company."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "stärken",
+          "example": "Regelmäßiger Sport stärkt das Immunsystem.",
+          "notes": "EN: strengthen"
+        },
+        "uk": {
+          "text": "зміцнювати, посилювати",
+          "example": "Регулярний спорт зміцнює імунну систему."
+        },
+        "en": {
+          "text": "to strengthen",
+          "example": "Regular exercise strengthens the immune system."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "gliedern",
+          "example": "Der Vortrag gliedert sich in drei Teile."
+        },
+        "uk": {
+          "text": "структурувати, поділяти",
+          "example": "Доповідь поділяється на три частини."
+        },
+        "en": {
+          "text": "to structure, to divide",
+          "example": "The presentation is divided into three parts."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "abflauen",
+          "example": "Gegen Abend wird der starke Wind langsam abflauen.",
+          "notes": "Separable verb (flaut ab, flaute ab, ist abgeflaut)."
+        },
+        "uk": {
+          "text": "слабшати, спадати",
+          "example": "Над вечір сильний вітер поступово слабшатиме."
+        },
+        "en": {
+          "text": "to subside, to die down",
+          "example": "Toward evening, the strong wind will slowly die down."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "umstellen",
+          "example": "Wir müssen das System auf die neue Version umstellen.",
+          "notes": "Merged duplicates: to switch, to convert (перемикати, переводити)"
+        },
+        "uk": {
+          "text": "переналаштовувати, перебудовувати",
+          "example": "Ми маємо перевести систему на нову версію."
+        },
+        "en": {
+          "text": "to switch over, to reorganize",
+          "example": "We have to switch the system over to the new version."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "entfalten",
+          "example": "Jedes Kind sollte seine Talente frei entfalten können."
+        },
+        "uk": {
+          "text": "розгортати, розвивати",
+          "example": "Кожна дитина повинна мати змогу вільно розвивати свої таланти."
+        },
+        "en": {
+          "text": "to unfold, to develop",
+          "example": "Every child should be able to develop their talents freely."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "vereinigen",
+          "example": "Das Programm soll mehrere Funktionen in einem Tool vereinigen.",
+          "notes": "Merged duplicates: to unite, to merge (об'єднувати)"
+        },
+        "uk": {
+          "text": "об'єднувати",
+          "example": "Програма має об'єднати кілька функцій в одному інструменті."
+        },
+        "en": {
+          "text": "to unite, to combine",
+          "example": "The program is meant to combine several functions in one tool."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "erarbeiten",
+          "example": "Das Team wird eine Lösung erarbeiten."
+        },
+        "uk": {
+          "text": "опрацьовувати, розробляти",
+          "example": "Команда розробить рішення."
+        },
+        "en": {
+          "text": "to work out, to develop",
+          "example": "The team will work out a solution."
+        }
+      }
+    }
+  ]
+}

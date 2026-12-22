@@ -1,0 +1,2336 @@
+{
+  "schemaVersion": 1,
+  "id": "emotions-character-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Schroffheit / Grobheit",
+          "article": "die",
+          "example": "Seine Schroffheit erschwert die Zusammenarbeit."
+        },
+        "uk": {
+          "text": "грубість",
+          "example": "Його грубість ускладнює співпрацю."
+        },
+        "en": {
+          "text": "abrasiveness",
+          "example": "His abrasiveness makes cooperation difficult."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Akzeptanz",
+          "article": "die",
+          "example": "Die Akzeptanz der neuen Lösung wächst stetig."
+        },
+        "uk": {
+          "text": "прийняття",
+          "example": "Прийняття нового рішення постійно зростає."
+        },
+        "en": {
+          "text": "acceptance",
+          "example": "Acceptance of the new solution is growing steadily."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Anpassungsfähigkeit",
+          "article": "die",
+          "example": "Anpassungsfähigkeit ist im Beruf sehr wichtig."
+        },
+        "uk": {
+          "text": "здатність до адаптації",
+          "example": "Здатність до адаптації дуже важлива на роботі."
+        },
+        "en": {
+          "text": "adaptability",
+          "example": "Adaptability is very important at work."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Bewunderung",
+          "article": "die",
+          "example": "Ich habe große Bewunderung für ihre Geduld."
+        },
+        "uk": {
+          "text": "захоплення",
+          "example": "Я відчуваю велике захоплення її терпінням."
+        },
+        "en": {
+          "text": "admiration",
+          "example": "I have great admiration for her patience."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Unruhe / Aufregung",
+          "article": "die",
+          "example": "Man spürte die Aufregung im Raum."
+        },
+        "uk": {
+          "text": "збудження",
+          "example": "У кімнаті відчувалося сильне збудження."
+        },
+        "en": {
+          "text": "agitation",
+          "example": "You could feel the agitation in the room."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Erstaunen",
+          "article": "das",
+          "example": "Zu unserem Erstaunen funktionierte alles sofort.",
+          "notes": "EN: astonishment"
+        },
+        "uk": {
+          "text": "подив",
+          "example": "На наш подив, усе запрацювало одразу."
+        },
+        "en": {
+          "text": "amazement",
+          "example": "To our amazement, everything worked immediately."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Ehrgeiz",
+          "article": "der",
+          "example": "Sein Ehrgeiz hilft ihm, schwierige Ziele zu erreichen.",
+          "notes": "EN: ambition"
+        },
+        "uk": {
+          "text": "амбіційність",
+          "example": "Його амбіційність допомагає йому досягати складних цілей."
+        },
+        "en": {
+          "text": "ambitiousness",
+          "example": "His ambitiousness helps him achieve difficult goals."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Vorfreude",
+          "article": "die",
+          "example": "Die Kinder warten voller Vorfreude auf den Urlaub."
+        },
+        "uk": {
+          "text": "очікування",
+          "example": "Діти з нетерплячим очікуванням чекають на відпустку."
+        },
+        "en": {
+          "text": "anticipation",
+          "example": "The children wait for the vacation with great anticipation."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Angst",
+          "article": "die",
+          "plural": "Ängste",
+          "example": "Vor wichtigen Prüfungen spürt er oft starke Angst."
+        },
+        "uk": {
+          "text": "тривога",
+          "plural": "тривоги",
+          "example": "Перед важливими іспитами він часто відчуває сильну тривогу."
+        },
+        "en": {
+          "text": "anxiety",
+          "plural": "anxieties",
+          "example": "Before important exams, he often feels strong anxiety."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Durchsetzungsfähigkeit",
+          "article": "die",
+          "example": "In Verhandlungen braucht man Ruhe und Durchsetzungsfähigkeit."
+        },
+        "uk": {
+          "text": "наполегливість",
+          "example": "У переговорах потрібні спокій та наполегливість."
+        },
+        "en": {
+          "text": "assertiveness",
+          "example": "In negotiations, you need calmness and assertiveness."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Arschloch",
+          "article": "das",
+          "plural": "Arschlöcher",
+          "example": "Er hat sich wie ein totales Arschloch verhalten.",
+          "notes": "Vulgar/offensive slang."
+        },
+        "uk": {
+          "text": "мудак, покидьок (грубо)",
+          "plural": "мудаки",
+          "example": "Він повівся як повний покидьок."
+        },
+        "en": {
+          "text": "asshole (vulgar)",
+          "plural": "assholes",
+          "example": "He acted like a total asshole."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Hassstimmung",
+          "article": "die",
+          "plural": "Hassstimmungen",
+          "example": "In den Kommentaren herrschte eine aggressive Hassstimmung."
+        },
+        "uk": {
+          "text": "атмосфера ненависті",
+          "plural": "атмосфери ненависті",
+          "example": "У коментарях панувала агресивна атмосфера ненависті."
+        },
+        "en": {
+          "text": "atmosphere of hatred",
+          "plural": "atmospheres of hatred",
+          "example": "An aggressive atmosphere of hatred prevailed in the comments."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Haltung",
+          "article": "die",
+          "plural": "Haltungen",
+          "example": "Seine ruhige Haltung half in der Krise.",
+          "notes": "Capitalized noun from 'haltung'."
+        },
+        "uk": {
+          "text": "позиція, ставлення",
+          "plural": "позиції",
+          "example": "Його спокійна позиція допомогла під час кризи."
+        },
+        "en": {
+          "text": "attitude, posture",
+          "plural": "attitudes",
+          "example": "His calm attitude helped during the crisis."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Anziehungskraft",
+          "article": "die",
+          "example": "Die Anziehungskraft zwischen ihnen war sofort spürbar.",
+          "notes": "Also 'Attraktion' (tourist attraction)."
+        },
+        "uk": {
+          "text": "привабливість",
+          "example": "Привабливість цього місця очевидна."
+        },
+        "en": {
+          "text": "attraction",
+          "plural": "attractions",
+          "example": "The attraction of this place is obvious."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Benehmen",
+          "article": "das",
+          "example": "Sein höfliches Benehmen hinterließ einen guten Eindruck."
+        },
+        "uk": {
+          "text": "манери / поведінка",
+          "example": "Його ввічливі манери справили гарне враження."
+        },
+        "en": {
+          "text": "behavior / manners",
+          "example": "His polite manners left a good impression."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Verhalten",
+          "article": "das",
+          "example": "Sein ruhiges Verhalten hat die Situation entspannt.",
+          "notes": "Nominalized verb; usually uncountable. | EN: conduct | Variants include 'поведінка' and 'поведінкові норми'."
+        },
+        "uk": {
+          "text": "поведінка",
+          "example": "Його спокійна поведінка розрядила ситуацію."
+        },
+        "en": {
+          "text": "behavior",
+          "example": "His calm behavior eased the situation."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Verhaltensweise",
+          "article": "die",
+          "plural": "Verhaltensweisen",
+          "example": "Diese Verhaltensweise ist im Büro nicht akzeptabel.",
+          "notes": "Merged duplicates: behavior, mode of conduct (спосіб поведінки) | behavior, manner of acting (спосіб поведінки)"
+        },
+        "uk": {
+          "text": "спосіб поведінки, модель поведінки",
+          "plural": "моделі поведінки",
+          "example": "Така модель поведінки в офісі є неприйнятною."
+        },
+        "en": {
+          "text": "behavior, pattern of behavior",
+          "plural": "behaviors",
+          "example": "This behavior is not acceptable in the office."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Fanatiker",
+          "example": "Er ist ein engstirniger Fanatiker, der keine Kritik akzeptiert.",
+          "article": "der",
+          "plural": "Fanatiker"
+        },
+        "uk": {
+          "text": "фанатик",
+          "example": "Важко сперечатися з переконаним фанатиком.",
+          "plural": "фанатики"
+        },
+        "en": {
+          "text": "bigot",
+          "example": "A bigot refuses to listen to other perspectives.",
+          "plural": "bigots"
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Glückseligkeit, Wonne",
+          "article": "die",
+          "example": "Ein ruhiger Morgen am See ist pure Glückseligkeit."
+        },
+        "uk": {
+          "text": "блаженство",
+          "example": "Спокійний ранок біля озера — це справжнє блаженство."
+        },
+        "en": {
+          "text": "bliss",
+          "example": "A quiet morning by the lake is pure bliss."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Tapferkeit",
+          "article": "die",
+          "example": "Die Feuerwehrleute zeigten große Tapferkeit."
+        },
+        "uk": {
+          "text": "хоробрість",
+          "example": "Пожежники проявили велику хоробрість."
+        },
+        "en": {
+          "text": "bravery",
+          "example": "The firefighters showed great bravery."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Gelassenheit",
+          "article": "die",
+          "example": "Sie bewahrte in der schwierigen Lage große Gelassenheit."
+        },
+        "uk": {
+          "text": "спокій",
+          "example": "Вона зберегла великий спокій у складній ситуації."
+        },
+        "en": {
+          "text": "calmness",
+          "example": "She maintained great calmness in the difficult situation."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Fürsorge",
+          "article": "die",
+          "example": "Kinder brauchen viel Liebe und Fürsorge.",
+          "notes": "Source had emoji characters in Ukrainian translation. | Merged duplicates: care, welfare (піклування, турбота)"
+        },
+        "uk": {
+          "text": "опіка, догляд",
+          "example": "Дітям потрібно багато любові та турботи."
+        },
+        "en": {
+          "text": "care, welfare",
+          "example": "Children need a lot of love and care."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Fürsorge, Pflege",
+          "article": "die",
+          "example": "Gute Pflege ist für Patienten wichtig.",
+          "notes": "Variant also lists 'догляд' (care/nursing)."
+        },
+        "uk": {
+          "text": "турбота, догляд",
+          "example": "Гарний догляд важливий для пацієнтів."
+        },
+        "en": {
+          "text": "care",
+          "example": "Good care is important for patients."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Charakter",
+          "article": "der",
+          "plural": "Charaktere",
+          "example": "Sie hat einen sehr ruhigen und freundlichen Charakter.",
+          "notes": "Also means 'Figur' (fictional character) in variants ('персонаж')."
+        },
+        "uk": {
+          "text": "характер",
+          "plural": "характери",
+          "example": "Вона має дуже спокійний і доброзичливий характер."
+        },
+        "en": {
+          "text": "character",
+          "plural": "characters",
+          "example": "She has a very calm and friendly character."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Ungeschicklichkeit",
+          "article": "die",
+          "example": "Er entschuldigte sich für seine Ungeschicklichkeit."
+        },
+        "uk": {
+          "text": "незграбність",
+          "example": "Він перепросив за свою незграбність."
+        },
+        "en": {
+          "text": "clumsiness",
+          "example": "He apologized for his clumsiness."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Trost",
+          "article": "der",
+          "example": "Ihre freundlichen Worte spendeten ihm Trost."
+        },
+        "uk": {
+          "text": "втіха, розрада",
+          "example": "Її добрі слова принесли йому втіху."
+        },
+        "en": {
+          "text": "comfort, consolation",
+          "example": "Her kind words brought him comfort."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Engagement",
+          "article": "das",
+          "plural": "Engagements",
+          "example": "Vielen Dank für Ihr großes Engagement in diesem Projekt.",
+          "notes": "Merged duplicates: commitment, involvement (залученість, активна участь) | EN: engagement | Variant translation: 'залученість'. Also means 'Verlobung' (betrothal). | EN: commitment | Variant translations: 'зобов’язання' (die Verpflichtung)."
+        },
+        "uk": {
+          "text": "залученість / відданість",
+          "plural": "залучення",
+          "example": "Щиро дякуємо за вашу велику відданість у цьому проєкті."
+        },
+        "en": {
+          "text": "commitment / engagement",
+          "plural": "commitments",
+          "example": "Thank you very much for your great commitment to this project."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Besorgnis",
+          "article": "die",
+          "example": "Die Sicherheit der Daten ist unsere größte Besorgnis."
+        },
+        "uk": {
+          "text": "занепокоєння",
+          "example": "Безпека даних викликає в нас найбільше занепокоєння."
+        },
+        "en": {
+          "text": "concern",
+          "plural": "concerns",
+          "example": "Data security is our main concern."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Selbstvertrauen / Vertrauen",
+          "article": "das",
+          "example": "Mit etwas Übung wächst das Selbstvertrauen."
+        },
+        "uk": {
+          "text": "впевненість",
+          "example": "З практикою впевненість зростає."
+        },
+        "en": {
+          "text": "confidence",
+          "example": "Confidence grows with practice."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Gewissen",
+          "article": "das",
+          "example": "Ich habe ein ruhiges Gewissen, weil ich ehrlich war.",
+          "notes": "Variants include 'совість' and 'сумління'."
+        },
+        "uk": {
+          "text": "совість, сумління",
+          "example": "Моє сумління чисте, бо я був чесним."
+        },
+        "en": {
+          "text": "conscience",
+          "example": "I have a clear conscience because I was honest."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Rücksicht",
+          "article": "die",
+          "example": "Nehmen Sie bitte Rücksicht auf andere Personen.",
+          "notes": "Commonly used in 'Rücksicht nehmen auf'."
+        },
+        "uk": {
+          "text": "увага; врахування; повага",
+          "example": "Будь ласка, зважайте на інших людей."
+        },
+        "en": {
+          "text": "consideration; regard",
+          "example": "Please show consideration for other people."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Courage",
+          "article": "die",
+          "example": "Er zeigte viel Courage in dieser schwierigen Situation.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "сміливість; відвага",
+          "example": "Він проявив велику сміливість у цій складній ситуації."
+        },
+        "en": {
+          "text": "courage",
+          "example": "He showed great courage in this difficult situation."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Mut",
+          "article": "der",
+          "example": "Es braucht Mut, eine neue Sprache zu lernen."
+        },
+        "uk": {
+          "text": "мужність, сміливість",
+          "example": "Потрібна сміливість, щоб вивчати нову мову."
+        },
+        "en": {
+          "text": "courage",
+          "example": "It takes courage to learn a new language."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Höflichkeit",
+          "article": "die",
+          "example": "Aus Höflichkeit habe ich ihm sofort geantwortet."
+        },
+        "uk": {
+          "text": "ввічливість, чемність",
+          "example": "Із ввічливості я відповів йому одразу."
+        },
+        "en": {
+          "text": "courtesy",
+          "example": "Out of courtesy, I replied to him right away."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Gestaltungskraft",
+          "article": "die",
+          "example": "Das Team zeigte bei der Neugestaltung viel Gestaltungskraft."
+        },
+        "uk": {
+          "text": "творчий потенціал / сила творення",
+          "example": "Команда проявила великий творчий потенціал під час оновлення."
+        },
+        "en": {
+          "text": "creative power / shaping power",
+          "example": "The team showed great creative power during the redesign."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Kreativität",
+          "article": "die",
+          "example": "Kreativität ist in diesem Beruf sehr wichtig.",
+          "notes": "Variants also include 'творчість'. | EN: creativeness"
+        },
+        "uk": {
+          "text": "креативність, творчість",
+          "example": "Креативність дуже важлива в цій професії."
+        },
+        "en": {
+          "text": "creativity",
+          "example": "Creativity is very important in this profession."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Neugier",
+          "article": "die",
+          "example": "Kinder lernen die Welt durch ihre Neugier kennen."
+        },
+        "uk": {
+          "text": "цікавість, допитливість",
+          "example": "Діти пізнають світ завдяки своїй допитливості."
+        },
+        "en": {
+          "text": "curiosity",
+          "example": "Children get to know the world through their curiosity."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Neugierde",
+          "article": "die",
+          "example": "Aus reiner Neugierde öffnete sie den Brief."
+        },
+        "uk": {
+          "text": "цікавість, допитливість",
+          "example": "З чистої цікавості вона відкрила листа."
+        },
+        "en": {
+          "text": "curiosity",
+          "example": "Out of pure curiosity, she opened the letter."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Entschlossenheit",
+          "article": "die",
+          "example": "In Krisenzeiten ist Entschlossenheit besonders wichtig."
+        },
+        "uk": {
+          "text": "рішучість",
+          "example": "У складних ситуаціях особливо цінується рішучість."
+        },
+        "en": {
+          "text": "decisiveness",
+          "example": "Decisiveness is especially important in a crisis."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Hingabe",
+          "article": "die",
+          "example": "Sie arbeitet mit großer Hingabe an ihrem Buch.",
+          "notes": "Variant translation: 'відданість'. Also 'die Widmung' (book dedication). | EN: devotion"
+        },
+        "uk": {
+          "text": "присвята",
+          "plural": "присвяти",
+          "example": "На першій сторінці книги була тепла присвята."
+        },
+        "en": {
+          "text": "dedication",
+          "plural": "dedications",
+          "example": "There was a warm dedication on the first page."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Wunsch",
+          "example": "Ihr Wunsch nach Veränderung ist verständlich.",
+          "article": "der",
+          "plural": "Wünsche",
+          "notes": "From input 'desire (desires)'. Also verb 'wünschen'."
+        },
+        "uk": {
+          "text": "бажання, прагнути",
+          "example": "У нього є сильне бажання вивчити німецьку.",
+          "plural": "бажання"
+        },
+        "en": {
+          "text": "desire",
+          "example": "She has a strong desire to learn new skills.",
+          "plural": "desires"
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Würde",
+          "article": "die",
+          "example": "Jeder Mensch verdient Respekt und Würde.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "гідність",
+          "example": "Кожна людина заслуговує на повагу та гідність."
+        },
+        "en": {
+          "text": "dignity",
+          "example": "Every person deserves respect and dignity."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Enttäuschung",
+          "article": "die",
+          "plural": "Enttäuschungen",
+          "example": "Die Absage war eine große Enttäuschung."
+        },
+        "uk": {
+          "text": "розчарування",
+          "example": "Скасування стало великим розчаруванням."
+        },
+        "en": {
+          "text": "disappointment",
+          "plural": "disappointments",
+          "example": "The cancellation was a huge disappointment."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Missbilligung, Ablehnung",
+          "article": "die",
+          "example": "Er zeigte seine Ablehnung durch Kopfschütteln."
+        },
+        "uk": {
+          "text": "несхвалення",
+          "example": "Він висловив своє несхвалення, похитавши головою."
+        },
+        "en": {
+          "text": "disapproval",
+          "example": "He showed his disapproval by shaking his head."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Disziplin",
+          "article": "die",
+          "plural": "Disziplinen",
+          "example": "Erfolg erfordert viel Disziplin."
+        },
+        "uk": {
+          "text": "дисципліна",
+          "plural": "дисципліни",
+          "example": "Успіх вимагає великої дисципліни."
+        },
+        "en": {
+          "text": "discipline",
+          "plural": "disciplines",
+          "example": "Success requires a lot of discipline."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Unzufriedenheit",
+          "article": "die",
+          "example": "Die Unzufriedenheit der Mitarbeiter wächst seit Monaten.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "незадоволеність, невдоволення",
+          "example": "Невдоволення працівників зростає вже кілька місяців."
+        },
+        "en": {
+          "text": "dissatisfaction",
+          "example": "Employee dissatisfaction has been growing for months."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Misstrauen",
+          "article": "das",
+          "example": "Zwischen den Nachbarn herrschte großes Misstrauen.",
+          "notes": "EN: distrust"
+        },
+        "uk": {
+          "text": "недовіра, підозрілість",
+          "example": "Між сусідами панувала велика недовіра."
+        },
+        "en": {
+          "text": "distrust, suspicion",
+          "example": "There was great distrust between the neighbors."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Liebestraum",
+          "article": "der",
+          "plural": "Liebesträume",
+          "example": "Das Gedicht beschreibt einen romantischen Liebestraum."
+        },
+        "uk": {
+          "text": "любовна мрія",
+          "plural": "любовні мрії",
+          "example": "Вірш описує романтичну любовну мрію."
+        },
+        "en": {
+          "text": "dream of love",
+          "plural": "dreams of love",
+          "example": "The poem describes a romantic dream of love."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Emotion, Gefühl",
+          "article": "die",
+          "plural": "Emotionen",
+          "example": "Musik weckt oft starke Emotionen."
+        },
+        "uk": {
+          "text": "емоція",
+          "plural": "емоції",
+          "example": "Музика часто викликає сильні емоції."
+        },
+        "en": {
+          "text": "emotion",
+          "plural": "emotions",
+          "example": "Music often evokes strong emotions."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Empathie",
+          "article": "die",
+          "example": "Gute Führungskräfte zeigen viel Empathie im Team."
+        },
+        "uk": {
+          "text": "співпереживання",
+          "example": "Хороші керівники виявляють багато співпереживання в команді."
+        },
+        "en": {
+          "text": "empathy",
+          "example": "Good leaders show a lot of empathy in the team."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Ermutigung",
+          "article": "die",
+          "plural": "Ermutigungen",
+          "example": "Ein wenig Ermutigung hilft oft sehr viel."
+        },
+        "uk": {
+          "text": "заохочення",
+          "example": "Трохи заохочення часто дуже допомагає."
+        },
+        "en": {
+          "text": "encouragement",
+          "plural": "encouragements",
+          "example": "A little encouragement often helps a lot."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Ausdauer",
+          "article": "die",
+          "example": "Für einen Marathon braucht man viel Ausdauer.",
+          "notes": "EN: endurance"
+        },
+        "uk": {
+          "text": "витривалість",
+          "example": "Для марафону потрібна велика витривалість."
+        },
+        "en": {
+          "text": "endurance, perseverance",
+          "example": "You need a lot of endurance for a marathon."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Begeisterung",
+          "article": "die",
+          "example": "Er arbeitet mit großer Begeisterung an dem Projekt."
+        },
+        "uk": {
+          "text": "ентузіазм",
+          "example": "Він працює над проєктом із великим ентузіазмом."
+        },
+        "en": {
+          "text": "enthusiasm",
+          "example": "He works on the project with great enthusiasm."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Neid",
+          "article": "der",
+          "example": "Neid macht niemanden glücklich."
+        },
+        "uk": {
+          "text": "заздрість",
+          "example": "Заздрість нікого не робить щасливим."
+        },
+        "en": {
+          "text": "envy",
+          "example": "Envy makes nobody happy."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Achtung",
+          "article": "die",
+          "example": "Sie genießt unter Kollegen höchste Achtung."
+        },
+        "uk": {
+          "text": "повага",
+          "example": "Вона користується найвищою повагою серед колег."
+        },
+        "en": {
+          "text": "esteem",
+          "example": "She enjoys the highest esteem among colleagues."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Aufregung",
+          "article": "die",
+          "plural": "Aufregungen",
+          "example": "Vor der Prüfung war die Aufregung groß.",
+          "notes": "EN: excitement"
+        },
+        "uk": {
+          "text": "хвилювання",
+          "plural": "хвилювання",
+          "example": "Перед іспитом хвилювання було великим."
+        },
+        "en": {
+          "text": "excitement, nervousness",
+          "plural": "excitements",
+          "example": "Before the exam, the excitement was high."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Treue",
+          "article": "die",
+          "example": "Treue und Vertrauen sind die Basis einer Freundschaft."
+        },
+        "uk": {
+          "text": "вірність",
+          "example": "Вірність і довіра — основа міцної дружби."
+        },
+        "en": {
+          "text": "faithfulness",
+          "example": "Faithfulness and trust are the basis of friendship."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Fanatismus",
+          "article": "der",
+          "example": "Blinder Fanatismus führt oft zu Konflikten."
+        },
+        "uk": {
+          "text": "фанатизм",
+          "example": "Сліпий фанатизм часто призводить до конфліктів."
+        },
+        "en": {
+          "text": "fanaticism",
+          "example": "Blind fanaticism often leads to conflicts."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Gefallen, Gunst",
+          "article": "der",
+          "plural": "Gefallen",
+          "example": "Könntest du mir einen kleinen Gefallen tun?"
+        },
+        "uk": {
+          "text": "прихильність, послуга",
+          "plural": "послуги",
+          "example": "Чи міг би ти зробити мені невелику послугу?"
+        },
+        "en": {
+          "text": "favor",
+          "plural": "favors",
+          "example": "Could you do me a small favor?"
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Angst, Furcht",
+          "article": "die",
+          "plural": "Ängste",
+          "example": "Er hat keine Angst vor neuen Herausforderungen."
+        },
+        "uk": {
+          "text": "страх",
+          "plural": "страхи",
+          "example": "Він не має страху перед новими викликами."
+        },
+        "en": {
+          "text": "fear",
+          "plural": "fears",
+          "example": "He has no fear of new challenges."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Gefühl",
+          "article": "das",
+          "plural": "Gefühle",
+          "example": "Ich habe ein gutes Gefühl bei dieser Entscheidung.",
+          "notes": "From input 'feeling (feel / feels)'."
+        },
+        "uk": {
+          "text": "відчуття",
+          "plural": "відчуття",
+          "example": "У мене гарне відчуття щодо цього рішення."
+        },
+        "en": {
+          "text": "feeling",
+          "plural": "feelings",
+          "example": "I have a good feeling about this decision."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Narr",
+          "article": "der",
+          "plural": "Narren",
+          "example": "Nur ein Narr ignoriert alle Warnungen."
+        },
+        "uk": {
+          "text": "дурень",
+          "plural": "дурні",
+          "example": "Лише дурень ігнорує всі попередження."
+        },
+        "en": {
+          "text": "fool",
+          "plural": "fools",
+          "example": "Only a fool ignores all warnings."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Vergebung",
+          "article": "die",
+          "example": "Nach dem Streit bat er um Vergebung."
+        },
+        "uk": {
+          "text": "прощення",
+          "example": "Після сварки він попросив прощення."
+        },
+        "en": {
+          "text": "forgiveness",
+          "example": "After the argument, he asked for forgiveness."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Frustration",
+          "article": "die",
+          "plural": "Frustrationen",
+          "example": "Ständige Verzögerungen sorgen im Team für Frustration."
+        },
+        "uk": {
+          "text": "розчарування",
+          "example": "Постійні затримки викликають розчарування в команді."
+        },
+        "en": {
+          "text": "frustration",
+          "plural": "frustrations",
+          "example": "Constant delays cause frustration in the team."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Spaß",
+          "article": "der",
+          "example": "Wir hatten auf der Party viel Spaß."
+        },
+        "uk": {
+          "text": "веселощі, задоволення",
+          "example": "На вечірці нам було дуже весело."
+        },
+        "en": {
+          "text": "fun",
+          "example": "We had a lot of fun at the party."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Aufhebens, Trubel",
+          "article": "das",
+          "example": "Mach bitte kein großes Aufhebens darum."
+        },
+        "uk": {
+          "text": "метушня",
+          "example": "Не здіймай навколо цього зайвої метушні."
+        },
+        "en": {
+          "text": "fuss",
+          "example": "Please don't make a big fuss about it."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Großzügigkeit",
+          "article": "die",
+          "example": "Wir danken Ihnen herzlich für Ihre Großzügigkeit."
+        },
+        "uk": {
+          "text": "щедрість",
+          "example": "Ми щиро дякуємо вам за вашу щедрість."
+        },
+        "en": {
+          "text": "generosity",
+          "example": "We thank you sincerely for your generosity."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Zielorientierung",
+          "article": "die",
+          "example": "Ihre Zielorientierung motiviert das gesamte Team."
+        },
+        "uk": {
+          "text": "цілеспрямованість",
+          "example": "Її цілеспрямованість мотивує всю команду."
+        },
+        "en": {
+          "text": "goal-orientation",
+          "example": "Her goal-orientation motivates the entire team."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Güte",
+          "article": "die",
+          "example": "Ich danke dir für deine große Güte."
+        },
+        "uk": {
+          "text": "доброта",
+          "example": "Дякую тобі за твою велику доброту."
+        },
+        "en": {
+          "text": "goodness",
+          "example": "I thank you for your great goodness."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Gier",
+          "article": "die",
+          "example": "Gier führt oft zu schlechten Entscheidungen."
+        },
+        "uk": {
+          "text": "жадібність",
+          "example": "Жадібність часто призводить до поганих рішень."
+        },
+        "en": {
+          "text": "greed",
+          "example": "Greed often leads to bad decisions."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Durchhaltevermögen",
+          "article": "das",
+          "example": "Sie hat viel Mut und Durchhaltevermögen gezeigt."
+        },
+        "uk": {
+          "text": "стійкість, сила духу",
+          "example": "Вона проявила неабияку стійкість і силу духу."
+        },
+        "en": {
+          "text": "grit",
+          "example": "She showed real grit under pressure."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Gewohnheit",
+          "article": "die",
+          "plural": "Gewohnheiten",
+          "example": "Früh aufzustehen ist eine gute Gewohnheit."
+        },
+        "uk": {
+          "text": "звичка",
+          "plural": "звички",
+          "example": "Рано прокидатися — гарна звичка."
+        },
+        "en": {
+          "text": "habit",
+          "plural": "habits",
+          "example": "Waking up early is a good habit."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Hass",
+          "article": "der",
+          "example": "Hass führt niemals zu einer guten Lösung."
+        },
+        "uk": {
+          "text": "ненависть",
+          "example": "Ненависть ніколи не веде до доброго рішення."
+        },
+        "en": {
+          "text": "hate",
+          "example": "Hate never leads to a good solution."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Ehrlichkeit",
+          "article": "die",
+          "example": "Ehrlichkeit ist die Basis jeder guten Zusammenarbeit."
+        },
+        "uk": {
+          "text": "чесність",
+          "example": "Чесність є основою будь-якої гарної співпраці."
+        },
+        "en": {
+          "text": "honesty",
+          "example": "Honesty is the basis of any good cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Hoffnung",
+          "article": "die",
+          "plural": "Hoffnungen",
+          "example": "Es gibt noch Hoffnung."
+        },
+        "uk": {
+          "text": "надія",
+          "plural": "надії",
+          "example": "Ще є надія."
+        },
+        "en": {
+          "text": "hope",
+          "plural": "hopes",
+          "example": "There is still hope."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Schrecken",
+          "article": "der",
+          "plural": "Schrecken",
+          "example": "Der Film sorgt für echten Schrecken."
+        },
+        "uk": {
+          "text": "жах",
+          "example": "Фільм викликає справжній жах."
+        },
+        "en": {
+          "text": "horror",
+          "example": "The film causes real horror."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Demut",
+          "article": "die",
+          "example": "Er nahm die Auszeichnung mit großer Demut an."
+        },
+        "uk": {
+          "text": "смирення, покірність",
+          "example": "Він прийняв нагороду з великим смиренням."
+        },
+        "en": {
+          "text": "humility",
+          "example": "He accepted the award with great humility."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Humor",
+          "article": "der",
+          "example": "Er hat einen sehr trockenen Humor."
+        },
+        "uk": {
+          "text": "гумор",
+          "example": "У нього дуже тонке почуття гумору."
+        },
+        "en": {
+          "text": "humor",
+          "example": "He has a very dry sense of humor."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Unreife",
+          "article": "die",
+          "example": "Seine Reaktion zeigte leider eine gewisse Unreife."
+        },
+        "uk": {
+          "text": "незрілість",
+          "example": "Технічна незрілість рішення ускладнює підтримку."
+        },
+        "en": {
+          "text": "immaturity",
+          "example": "Emotional immaturity can hurt team dynamics."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Ungeduld",
+          "article": "die",
+          "example": "Seine Ungeduld war deutlich zu spüren."
+        },
+        "uk": {
+          "text": "нетерпіння",
+          "example": "Його нетерпіння було помітно одразу."
+        },
+        "en": {
+          "text": "impatience",
+          "example": "His impatience was easy to notice."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Neigung / Hang",
+          "article": "die",
+          "plural": "Neigungen",
+          "example": "Er hat eine natürliche Neigung zur Musik."
+        },
+        "uk": {
+          "text": "нахил / схильність",
+          "plural": "схильності",
+          "example": "Він має природну схильність до музики."
+        },
+        "en": {
+          "text": "inclination",
+          "plural": "inclinations",
+          "example": "He has a natural inclination toward music."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Selbstständigkeit",
+          "article": "die",
+          "example": "Die Eltern fördern die Selbstständigkeit ihrer Kinder."
+        },
+        "uk": {
+          "text": "самостійність, незалежність",
+          "example": "Батьки сприяють самостійності своїх дітей."
+        },
+        "en": {
+          "text": "independence, self-reliance",
+          "example": "Parents encourage their children's independence."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Genuss",
+          "article": "der",
+          "plural": "Genüsse",
+          "example": "Ein Stück dunkle Schokolade ist ein kleiner Genuss."
+        },
+        "uk": {
+          "text": "насолода",
+          "example": "Шматочок чорного шоколаду — це справжня насолода."
+        },
+        "en": {
+          "text": "indulgence",
+          "plural": "indulgences",
+          "example": "A piece of dark chocolate is a small indulgence."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Interesse",
+          "article": "das",
+          "plural": "Interessen",
+          "example": "Sie zeigt großes Interesse an Informatik.",
+          "notes": "Also means financial 'interest' = 'Zinsen' (pl., відсоток) or verb 'interessieren' (цікавити)."
+        },
+        "uk": {
+          "text": "інтерес",
+          "plural": "інтереси",
+          "example": "Вона виявляє великий інтерес до інформатики."
+        },
+        "en": {
+          "text": "interest",
+          "plural": "interests",
+          "example": "She shows great interest in computer science."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Reizung / Verärgerung",
+          "article": "die",
+          "plural": "Reizungen",
+          "example": "Die Verzögerung sorgte für Verärgerung bei den Gästen."
+        },
+        "uk": {
+          "text": "роздратування",
+          "example": "Затримка викликала роздратування серед гостей."
+        },
+        "en": {
+          "text": "irritation",
+          "plural": "irritations",
+          "example": "The delay caused irritation among the guests."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Eifersucht, Neid",
+          "article": "die",
+          "example": "Eifersucht kann eine Beziehung belasten.",
+          "notes": "Variants include 'заздрість' and 'ревнощі'."
+        },
+        "uk": {
+          "text": "ревнощі, заздрість",
+          "example": "Ревнощі можуть ускладнювати стосунки."
+        },
+        "en": {
+          "text": "jealousy",
+          "example": "Jealousy can strain a relationship."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Freude",
+          "article": "die",
+          "plural": "Freuden",
+          "example": "Die gute Nachricht bereitete allen große Freude."
+        },
+        "uk": {
+          "text": "радість",
+          "plural": "радощі",
+          "example": "Гарна новина принесла всім велику радість."
+        },
+        "en": {
+          "text": "joy",
+          "plural": "joys",
+          "example": "The good news brought great joy to everyone."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Freundlichkeit",
+          "article": "die",
+          "example": "Ich danke Ihnen für Ihre Freundlichkeit.",
+          "notes": "EN: friendliness"
+        },
+        "uk": {
+          "text": "доброта / доброзичливість",
+          "example": "Дякую вам за вашу доброту."
+        },
+        "en": {
+          "text": "kindness",
+          "example": "Thank you for your kindness."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Kuss",
+          "article": "der",
+          "plural": "Küsse",
+          "example": "Sie gab ihm einen Kuss auf die Wange."
+        },
+        "uk": {
+          "text": "поцілунок",
+          "plural": "поцілунки",
+          "example": "Вона поцілувала його в щоку."
+        },
+        "en": {
+          "text": "kiss",
+          "plural": "kisses",
+          "example": "She gave him a kiss on the cheek."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Faulheit",
+          "article": "die",
+          "example": "Aus purer Faulheit blieb er den ganzen Tag im Bett."
+        },
+        "uk": {
+          "text": "лінь",
+          "example": "Через саму лише лінь він пролежав у ліжку весь день."
+        },
+        "en": {
+          "text": "laziness",
+          "example": "Out of sheer laziness, he stayed in bed all day."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Lügner",
+          "article": "der",
+          "plural": "Lügner",
+          "example": "Niemand glaubt einem bekannten Lügner."
+        },
+        "uk": {
+          "text": "брехун",
+          "plural": "брехуни",
+          "example": "Ніхто не вірить відомому брехунові."
+        },
+        "en": {
+          "text": "liar",
+          "plural": "liars",
+          "example": "Nobody believes a known liar."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Einsamkeit",
+          "article": "die",
+          "example": "Viele Menschen leiden unter Einsamkeit in der Großstadt."
+        },
+        "uk": {
+          "text": "самотність",
+          "example": "Багато людей страждають від самотності у великому місті."
+        },
+        "en": {
+          "text": "loneliness",
+          "example": "Many people suffer from loneliness in the big city."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Verlierer",
+          "article": "der",
+          "plural": "Verlierer",
+          "example": "Niemand möchte als Verlierer gelten."
+        },
+        "uk": {
+          "text": "невдаха",
+          "plural": "невдахи",
+          "example": "Ніхто не хоче вважатися невдахою."
+        },
+        "en": {
+          "text": "loser",
+          "plural": "losers",
+          "example": "Nobody wants to be seen as a loser."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Liebe",
+          "example": "Liebe und Respekt sind die Basis jeder Beziehung.",
+          "article": "die",
+          "notes": "Also verb 'lieben' ('любити')."
+        },
+        "uk": {
+          "text": "любов, любити",
+          "example": "Він відчував щиру любов до своєї справи."
+        },
+        "en": {
+          "text": "love",
+          "example": "They share a deep love of music."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Loyalität",
+          "article": "die",
+          "example": "Gegenseitige Loyalität stärkt die Zusammenarbeit im Team."
+        },
+        "uk": {
+          "text": "лояльність",
+          "example": "Взаємна лояльність зміцнює співпрацю в команді."
+        },
+        "en": {
+          "text": "loyalty",
+          "example": "Mutual loyalty strengthens teamwork."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Werttreue",
+          "article": "die",
+          "example": "Werttreue bedeutet, auch in Krisen zu seinen Prinzipien zu stehen."
+        },
+        "uk": {
+          "text": "вірність цінностям",
+          "example": "Вірність цінностям означає залишатися вірним своїм принципам навіть у кризу."
+        },
+        "en": {
+          "text": "loyalty to values",
+          "example": "Loyalty to values means standing by one's principles even in crises."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Wahnsinn",
+          "article": "der",
+          "example": "Was für ein Wahnsinn bei diesem Verkehr!"
+        },
+        "uk": {
+          "text": "божевілля, шаленство",
+          "example": "Якесь божевілля в цьому дорожньому русі!"
+        },
+        "en": {
+          "text": "madness, insanity",
+          "example": "What madness in this traffic!"
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Bosheit",
+          "article": "die",
+          "example": "Er tat das ohne jede Bosheit.",
+          "notes": "EN: spite"
+        },
+        "uk": {
+          "text": "злість",
+          "example": "Він зробив це без жодної злості."
+        },
+        "en": {
+          "text": "malice",
+          "example": "He did that without any malice."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Laune",
+          "article": "die",
+          "plural": "Launen",
+          "example": "Heute hat mein Chef zum Glück sehr gute Laune.",
+          "notes": "Often in 'gute/schlechte Laune haben'. | Also: Stimmung, Laune"
+        },
+        "uk": {
+          "text": "настрій",
+          "plural": "настрої",
+          "example": "Сьогодні в мого керівника, на щастя, дуже гарний настрій."
+        },
+        "en": {
+          "text": "mood",
+          "plural": "moods",
+          "example": "Today my boss is fortunately in a very good mood."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Motivation",
+          "article": "die",
+          "plural": "Motivationen",
+          "example": "Anerkennung stärkt die Motivation der Mitarbeiter."
+        },
+        "uk": {
+          "text": "мотивація",
+          "plural": "мотивації",
+          "example": "Визнання посилює мотивацію працівників."
+        },
+        "en": {
+          "text": "motivation",
+          "plural": "motivations",
+          "example": "Recognition strengthens employee motivation."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Bedürfnis",
+          "article": "das",
+          "plural": "Bedürfnisse",
+          "example": "Jeder Kunde hat individuelle Bedürfnisse."
+        },
+        "uk": {
+          "text": "потреба",
+          "plural": "потреби",
+          "example": "Кожен клієнт має індивідуальні потреби."
+        },
+        "en": {
+          "text": "need, requirement",
+          "plural": "needs",
+          "example": "Every customer has individual needs."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Nervosität",
+          "article": "die",
+          "example": "Vor dem Auftritt konnte sie ihre Nervosität kaum verbergen."
+        },
+        "uk": {
+          "text": "нервозність",
+          "example": "Перед виступом вона ледве могла приховати свою нервозність."
+        },
+        "en": {
+          "text": "nervousness",
+          "example": "Before the performance, she could barely hide her nervousness."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Albtraum",
+          "article": "der",
+          "plural": "Albträume",
+          "example": "Nach diesem Albtraum bin ich sofort aufgewacht."
+        },
+        "uk": {
+          "text": "кошмар",
+          "plural": "кошмари",
+          "example": "Після цього кошмару я одразу прокинувся."
+        },
+        "en": {
+          "text": "nightmare",
+          "plural": "nightmares",
+          "example": "After this nightmare I woke up immediately."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Aufgeschlossenheit",
+          "article": "die",
+          "example": "Aufgeschlossenheit gegenüber neuen Ideen fördert Innovation."
+        },
+        "uk": {
+          "text": "відкритість мислення",
+          "example": "Відкритість до нових ідей сприяє інноваціям."
+        },
+        "en": {
+          "text": "open-mindedness",
+          "example": "Open-mindedness toward new ideas fosters innovation."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Offenheit",
+          "article": "die",
+          "example": "Offenheit im Team fördert das Vertrauen.",
+          "notes": "Uncountable noun."
+        },
+        "uk": {
+          "text": "відкритість",
+          "example": "Відкритість у команді зміцнює довіру."
+        },
+        "en": {
+          "text": "openness",
+          "example": "Openness in the team fosters trust."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Optimismus",
+          "article": "der",
+          "example": "Sein Optimismus steckt das ganze Team an."
+        },
+        "uk": {
+          "text": "оптимізм",
+          "example": "Його оптимізм заряджає всю команду."
+        },
+        "en": {
+          "text": "optimism",
+          "example": "His optimism is contagious for the whole team."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Leidenschaft",
+          "article": "die",
+          "plural": "Leidenschaften",
+          "example": "Sie programmiert mit großer Leidenschaft."
+        },
+        "uk": {
+          "text": "пристрасть",
+          "plural": "пристрасті",
+          "example": "Вона працює над дизайном зі справжньою пристрастю."
+        },
+        "en": {
+          "text": "passion",
+          "plural": "passions",
+          "example": "She writes code with great passion."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Geduld",
+          "article": "die",
+          "example": "Beim Sprachenlernen braucht man viel Geduld."
+        },
+        "uk": {
+          "text": "терпіння",
+          "example": "Під час вивчення мов потрібне велике терпіння."
+        },
+        "en": {
+          "text": "patience",
+          "example": "Learning languages requires a lot of patience."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Ausdauer / Beharrlichkeit",
+          "article": "die",
+          "example": "Mit viel Ausdauer erreicht man sein Ziel."
+        },
+        "uk": {
+          "text": "наполегливість",
+          "example": "Завдяки великій наполегливості можна досягти мети."
+        },
+        "en": {
+          "text": "persistence",
+          "example": "With persistence you can reach your goal."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Beharrlichkeit",
+          "article": "die",
+          "example": "Mit viel Beharrlichkeit erreichte sie schließlich ihr Ziel."
+        },
+        "uk": {
+          "text": "наполегливість",
+          "example": "Завдяки великій наполегливості вона зрештою досягла своєї мети."
+        },
+        "en": {
+          "text": "persistence, perseverance",
+          "example": "With great persistence, she finally reached her goal."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Eigeninitiative",
+          "article": "die",
+          "example": "Im Team wird viel Eigeninitiative erwartet.",
+          "notes": "EN: initiative mindset"
+        },
+        "uk": {
+          "text": "власна ініціатива",
+          "example": "У команді очікують багато власної ініціативи."
+        },
+        "en": {
+          "text": "personal initiative",
+          "example": "A lot of personal initiative is expected in the team."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Eigenverantwortung",
+          "article": "die",
+          "example": "Flache Hierarchien setzen viel Eigenverantwortung voraus."
+        },
+        "uk": {
+          "text": "власна відповідальність",
+          "example": "Пласкі ієрархії передбачають високу власну відповідальність."
+        },
+        "en": {
+          "text": "personal responsibility",
+          "example": "Flat hierarchies require a high degree of personal responsibility."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Persönlichkeit",
+          "article": "die",
+          "plural": "Persönlichkeiten",
+          "example": "Sie hat eine starke Persönlichkeit."
+        },
+        "uk": {
+          "text": "особистість",
+          "plural": "особистості",
+          "example": "Вона має сильну особистість."
+        },
+        "en": {
+          "text": "personality",
+          "plural": "personalities",
+          "example": "She has a strong personality."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Spießer",
+          "article": "der",
+          "plural": "Spießer",
+          "example": "Er hält seine Nachbarn für echte Spießer."
+        },
+        "uk": {
+          "text": "міщанин, обиватель",
+          "plural": "міщани",
+          "example": "Він вважає своїх сусідів справжніми міщанами."
+        },
+        "en": {
+          "text": "philistine, narrow-minded person",
+          "plural": "philistines",
+          "example": "He considers his neighbors to be real philistines."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Mitleid, schade",
+          "article": "das",
+          "example": "Es ist schade, dass du nicht kommen kannst."
+        },
+        "uk": {
+          "text": "жаль, шкода",
+          "example": "Шкода, що ти не можеш прийти."
+        },
+        "en": {
+          "text": "pity",
+          "example": "It is a pity that you cannot come."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "Vergnügen",
+          "example": "Es war mir ein Vergnügen, mit Ihnen zu arbeiten.",
+          "article": "das",
+          "plural": "Vergnügen"
+        },
+        "uk": {
+          "text": "задоволення",
+          "example": "Читання цієї книги принесло мені велике задоволення.",
+          "plural": "задоволення"
+        },
+        "en": {
+          "text": "pleasure",
+          "example": "It is a pleasure to meet you.",
+          "plural": "pleasures"
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "Haltung / Gelassenheit",
+          "article": "die",
+          "example": "Sie bewahrte in der Krise ihre Gelassenheit."
+        },
+        "uk": {
+          "text": "витримка / самовладання",
+          "example": "Вона зберегла витримку під час кризи."
+        },
+        "en": {
+          "text": "poise",
+          "example": "She kept her poise during the crisis."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "Positivität",
+          "article": "die",
+          "example": "Ihre Positivität steckt das ganze Team an."
+        },
+        "uk": {
+          "text": "позитивність",
+          "example": "Її позитивність заряджає всю команду."
+        },
+        "en": {
+          "text": "positiveness",
+          "example": "Her positiveness inspires the whole team."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Streich",
+          "article": "der",
+          "plural": "Streiche",
+          "example": "Die Schüler spielten dem Lehrer einen harmlosen Streich."
+        },
+        "uk": {
+          "text": "жарт / витівка",
+          "plural": "жарти / витівки",
+          "example": "Це була лише нешкідлива витівка."
+        },
+        "en": {
+          "text": "prank",
+          "plural": "pranks",
+          "example": "It was just a harmless prank."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Präferenz",
+          "article": "die",
+          "plural": "Präferenzen",
+          "example": "Jeder Kunde hat eine persönliche Präferenz bei der Farbe.",
+          "notes": "Also: Vorliebe | Variants also list 'налаштування' ('Einstellung')."
+        },
+        "uk": {
+          "text": "перевага / уподобання",
+          "plural": "уподобання",
+          "example": "Кожен клієнт має особисте уподобання щодо кольору."
+        },
+        "en": {
+          "text": "preference",
+          "plural": "preferences",
+          "example": "Every customer has a personal preference regarding color."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Stolz",
+          "article": "der",
+          "example": "Er blickte voller Stolz auf sein Werk."
+        },
+        "uk": {
+          "text": "гордість",
+          "example": "Він з гордістю дивився на свою роботу."
+        },
+        "en": {
+          "text": "pride",
+          "example": "He looked at his work with pride."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2331 @@
+{
+  "schemaVersion": 1,
+  "id": "it-software-tech-7",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "entschlüsseln",
+          "example": "Nur der Empfänger kann die Nachricht entschlüsseln."
+        },
+        "uk": {
+          "text": "розшифровувати",
+          "example": "Сервер розшифровує отриманий ключ."
+        },
+        "en": {
+          "text": "decrypt",
+          "example": "Decrypt the payload using the private key."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "löschen",
+          "example": "Bitte löschen Sie die alte Datei."
+        },
+        "uk": {
+          "text": "видаляти",
+          "example": "Будь ласка, видаліть старий файл."
+        },
+        "en": {
+          "text": "delete",
+          "example": "Please delete the old file."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "als veraltet markieren",
+          "example": "Wir werden diese Methode in Version zwei als veraltet markieren.",
+          "notes": "From input 'deprecate / deprecates'."
+        },
+        "uk": {
+          "text": "позначати як застаріле",
+          "example": "Ми плануємо позначати цей метод як застарілий у другій версії."
+        },
+        "en": {
+          "text": "deprecate",
+          "example": "We will deprecate this method in version two."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "deserialisieren",
+          "example": "Beim Laden deserialisieren wir die gespeicherten Daten."
+        },
+        "uk": {
+          "text": "десеріалізувати",
+          "example": "Перевіряйте структуру після десеріалізації JSON."
+        },
+        "en": {
+          "text": "deserialize",
+          "example": "Deserialize and validate the stored settings."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "versenden / dispatchen",
+          "example": "Die Aktion wird an den Store gesendet."
+        },
+        "uk": {
+          "text": "відправляти / надсилати",
+          "example": "Натискання кнопки відправляє дію до сховища."
+        },
+        "en": {
+          "text": "dispatch",
+          "example": "Dispatch the action to update the progress state."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "herunterladen",
+          "example": "Du kannst die Datei hier herunterladen.",
+          "notes": "From input 'download (download / downloads)'."
+        },
+        "uk": {
+          "text": "завантажувати",
+          "example": "Ти можеш завантажити файл тут."
+        },
+        "en": {
+          "text": "download",
+          "example": "You can download the file here."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "bearbeiten",
+          "example": "Sie können das Dokument jederzeit bearbeiten.",
+          "notes": "Normalized from input 'edit / edits'."
+        },
+        "uk": {
+          "text": "редагувати",
+          "example": "Ви можете редагувати документ у будь-який час."
+        },
+        "en": {
+          "text": "edit",
+          "example": "You can edit the document at any time."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "aussenden / emittieren",
+          "example": "Die Komponente emittiert ein Event beim Klick."
+        },
+        "uk": {
+          "text": "випускати / генерувати подію",
+          "example": "Компонент генерує подію при зміні напрямку."
+        },
+        "en": {
+          "text": "emit",
+          "example": "Emit an update event when the toggle changes."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "extrahieren / herausziehen",
+          "example": "Wir extrahieren die gemeinsame Logik in eine Hilfsfunktion."
+        },
+        "uk": {
+          "text": "витягувати / виділяти",
+          "example": "Витягніть спільну логіку в окремий хелпер."
+        },
+        "en": {
+          "text": "extract",
+          "example": "Extract the archive into the target directory."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "abrufen / holen",
+          "example": "Der Client ruft die Daten per fetch ab."
+        },
+        "uk": {
+          "text": "отримувати / завантажувати",
+          "example": "Клієнт отримує список тем через fetch."
+        },
+        "en": {
+          "text": "fetch",
+          "example": "Fetch the JSON file using a subpath-safe URL."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "filtern",
+          "example": "Du kannst die Liste nach Kategorien filtern."
+        },
+        "uk": {
+          "text": "фільтрувати",
+          "example": "Відфільтруйте некоректні записи перед імпортом."
+        },
+        "en": {
+          "text": "filter",
+          "example": "Filter out completed items from the queue."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "abflachen / glätten",
+          "example": "Mit flat() lässt sich ein verschachteltes Array abflachen."
+        },
+        "uk": {
+          "text": "вирівнювати",
+          "example": "Вирівняйте вкладений масив в один список."
+        },
+        "en": {
+          "text": "flatten",
+          "example": "Flatten the nested arrays into a single list."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "gefroren, eingefroren",
+          "example": "Der Bildschirm ist plötzlich eingefroren.",
+          "notes": "Variants include 'заморожений' and IT sense 'завислий' (eingefroren)."
+        },
+        "uk": {
+          "text": "заморожений, завислий",
+          "example": "Екран комп'ютера раптом завис."
+        },
+        "en": {
+          "text": "frozen",
+          "example": "The computer screen suddenly became frozen."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "gewähren / erteilen",
+          "example": "Das System gewährt Lesezugriff auf das Dokument."
+        },
+        "uk": {
+          "text": "надавати",
+          "example": "Надайте доступ до репозиторію новим учасникам."
+        },
+        "en": {
+          "text": "grant",
+          "example": "Grant read-only permissions by default."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "erben",
+          "example": "Die Unterklasse erbt alle Methoden der Basisklasse.",
+          "notes": "From input 'inherit / inherits'. | Also: erben / vererben"
+        },
+        "uk": {
+          "text": "успадковувати",
+          "example": "Підклас успадковує всі методи базового класу."
+        },
+        "en": {
+          "text": "inherit",
+          "example": "The subclass inherits all methods from the base class."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "initialisieren",
+          "example": "Initialisiere den Store beim Start der App."
+        },
+        "uk": {
+          "text": "ініціалізувати",
+          "example": "Спочатку потрібно ініціалізувати базу даних."
+        },
+        "en": {
+          "text": "initialize",
+          "example": "Initialize the state with default settings."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "injizieren / einfügen",
+          "example": "Abhängigkeiten lassen sich sauber über Parameter injizieren."
+        },
+        "uk": {
+          "text": "впроваджувати / ін'єктувати",
+          "example": "Залежності можна впроваджувати через конструктор."
+        },
+        "en": {
+          "text": "inject",
+          "example": "Inject the storage adapter during unit tests."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "installieren",
+          "example": "Bitte installieren Sie das neueste Update.",
+          "notes": "From input 'install / installs'."
+        },
+        "uk": {
+          "text": "встановлювати",
+          "example": "Будь ласка, встановіть останнє оновлення."
+        },
+        "en": {
+          "text": "install",
+          "example": "Please install the latest update."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "abfangen",
+          "example": "Der Router fängt ungültige Anfragen ab."
+        },
+        "uk": {
+          "text": "перехоплювати",
+          "example": "Проміжне ПЗ перехоплює помилки авторизації."
+        },
+        "en": {
+          "text": "intercept",
+          "example": "The middleware can intercept outgoing requests."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "iterieren",
+          "example": "Wir iterieren über alle Elemente der Liste."
+        },
+        "uk": {
+          "text": "ітерувати / перебирати",
+          "example": "Цикл перебирає всі елементи масиву по черзі."
+        },
+        "en": {
+          "text": "iterate",
+          "example": "Iterate over the array using a for-of loop."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "verbinden / beitreten",
+          "example": "Wir verbinden die Elemente mit einem Komma."
+        },
+        "uk": {
+          "text": "об'єднувати / приєднуватися",
+          "example": "Об'єднайте рядки масиву в один текст."
+        },
+        "en": {
+          "text": "join",
+          "example": "Join the path segments with a slash."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "zurückbleiben, verzögern",
+          "example": "Die Verbindung hängt, weil der Server überlastet ist.",
+          "notes": "From input 'lag / lags'."
+        },
+        "uk": {
+          "text": "відставати",
+          "example": "З'єднання відстає через перевантаження сервера."
+        },
+        "en": {
+          "text": "lag",
+          "example": "The connection lags because the server is overloaded."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Last verteilen",
+          "example": "Der Proxy verteilt die Last auf drei Server."
+        },
+        "uk": {
+          "text": "балансувати навантаження",
+          "example": "Балансувальник розподіляє трафік між інстансами."
+        },
+        "en": {
+          "text": "load-balance",
+          "example": "Load-balance incoming traffic across regions."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "zusammenführen / mergen",
+          "example": "Wir mergen den Feature-Branch nach dem Review."
+        },
+        "uk": {
+          "text": "зливати / об'єднувати",
+          "example": "Після перевірки ми зіллємо гілку в основну."
+        },
+        "en": {
+          "text": "merge",
+          "example": "Merge the pull request once all checks pass."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "migrieren / umziehen",
+          "example": "Wir migrieren die Daten auf den neuen Server."
+        },
+        "uk": {
+          "text": "переносити / мігрувати",
+          "example": "Нам потрібно мігрувати базу даних без простоїв."
+        },
+        "en": {
+          "text": "migrate",
+          "example": "We plan to migrate the app to TypeScript."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "einbinden / mounten",
+          "example": "Die Komponente lädt die Daten direkt beim Mounten."
+        },
+        "uk": {
+          "text": "монтувати",
+          "example": "Запит на дані виконується під час монтування компонента."
+        },
+        "en": {
+          "text": "mount",
+          "example": "Mount the Vue app onto the #app element."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "auffüllen",
+          "example": "Wir füllen einstellige Zahlen mit einer führenden Null auf."
+        },
+        "uk": {
+          "text": "доповнювати",
+          "example": "Доповніть номер рядка нулями зліва."
+        },
+        "en": {
+          "text": "pad",
+          "example": "Pad the chunk index to two digits."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "koppeln",
+          "example": "Man muss die Kopfhörer zuerst mit dem Handy koppeln.",
+          "notes": "From input 'pair / pairs' (Bluetooth/devices)."
+        },
+        "uk": {
+          "text": "спаровувати",
+          "example": "Спочатку потрібно спарувати навушники з телефоном."
+        },
+        "en": {
+          "text": "pair",
+          "example": "You need to pair the headphones with your phone first."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "runde Klammern",
+          "example": "Setze die Parameter in runde Klammern.",
+          "notes": "Plural of 'parenthesis'; German singular 'die runde Klammer'."
+        },
+        "uk": {
+          "text": "круглі дужки",
+          "example": "Візьміть аргументи функції в круглі дужки."
+        },
+        "en": {
+          "text": "parentheses",
+          "example": "Wrap the condition in parentheses."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "parsen / auswerten",
+          "example": "Die App muss die JSON-Antwort zuerst parsen."
+        },
+        "uk": {
+          "text": "розбирати / парсити",
+          "example": "Скрипт парсить вхідний JSON-файл."
+        },
+        "en": {
+          "text": "parse",
+          "example": "Parse the JSON payload before validating it."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Berechtigungen",
+          "example": "Ohne passende Berechtigungen kannst du die Datei nicht öffnen.",
+          "notes": "Plural noun."
+        },
+        "uk": {
+          "text": "права доступу",
+          "example": "Без відповідних прав доступу ти не зможеш відкрити файл."
+        },
+        "en": {
+          "text": "permissions",
+          "example": "Without proper permissions, you cannot open the file."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "abfragen / pollen",
+          "example": "Der Client fragt den Status alle fünf Sekunden ab."
+        },
+        "uk": {
+          "text": "опитувати",
+          "example": "Уникайте частого опитування сервера в циклі."
+        },
+        "en": {
+          "text": "poll",
+          "example": "Use notifications instead of polling in a loop."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "neu verbinden",
+          "example": "Die App versucht, sich automatisch neu zu verbinden.",
+          "notes": "From input 'reconnect / reconnects'."
+        },
+        "uk": {
+          "text": "перепідключатися",
+          "example": "Застосунок намагається автоматично перепідключатися."
+        },
+        "en": {
+          "text": "reconnect",
+          "example": "The app tries to reconnect automatically."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "rekursiv aufrufen",
+          "example": "Die Funktion ruft sich selbst rekursiv auf."
+        },
+        "uk": {
+          "text": "викликати рекурсивно",
+          "example": "Функція рекурсивно обходить дерево каталогів."
+        },
+        "en": {
+          "text": "recurse",
+          "example": "The tree walker will recurse into subdirectories."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "umstrukturieren",
+          "example": "Wir sollten diese veraltete Klasse bald umstrukturieren.",
+          "notes": "Normalized from input 'refactor / refactors'. 'Refaktorieren' is also used in German IT. | EN: restructure | From input 'restructure / restructures'. | Also: refaktorieren / umstrukturieren"
+        },
+        "uk": {
+          "text": "рефакторити",
+          "example": "Нам варто незабаром відрефакторити цей застарілий клас."
+        },
+        "en": {
+          "text": "refactor",
+          "example": "We should refactor this legacy class soon."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "veröffentlichen, freilassen",
+          "example": "Die Firma veröffentlicht bald eine neue Version.",
+          "notes": "'veröffentlichen' (release software/news) vs 'freilassen' (release a prisoner/animal)."
+        },
+        "uk": {
+          "text": "випускати, звільняти",
+          "example": "Компанія незабаром випустить нову версію."
+        },
+        "en": {
+          "text": "release",
+          "example": "The company will soon release a new version."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "rendern / darstellen",
+          "example": "Vue rendert die Liste sehr effizient."
+        },
+        "uk": {
+          "text": "рендерити / відображати",
+          "example": "Компонент рендерить лише видимі картки."
+        },
+        "en": {
+          "text": "render",
+          "example": "Render an empty state when the deck has no cards."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "abrufen",
+          "example": "Die Anwendung ruft die Daten aus der Datenbank ab.",
+          "notes": "Normalized from input 'retrieve / retrieves'. | EN: fetch | From input 'fetch / fetches'. Separable verb: ruft ab. | Also: abrufen / wiederherstellen"
+        },
+        "uk": {
+          "text": "отримувати",
+          "example": "Застосунок отримує дані з бази даних."
+        },
+        "en": {
+          "text": "retrieve",
+          "example": "The application retrieves the data from the database."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "widerrufen",
+          "example": "Sie können diese Berechtigung jederzeit widerrufen.",
+          "notes": "Normalized from input 'revoke / revokes'."
+        },
+        "uk": {
+          "text": "відкликати",
+          "example": "Ви можете відкликати цей дозвіл у будь-який момент."
+        },
+        "en": {
+          "text": "revoke",
+          "example": "You can revoke this permission at any time."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "skalieren",
+          "example": "Unsere Infrastruktur skaliert automatisch bei hoher Last.",
+          "notes": "Normalized from input 'scale / scales'."
+        },
+        "uk": {
+          "text": "нарощувати масштаби",
+          "example": "Наша інфраструктура автоматично масштабується під високим навантаженням."
+        },
+        "en": {
+          "text": "scale",
+          "example": "Our infrastructure scales automatically under high load."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "scrollen",
+          "example": "Bitte scrollen Sie bis zum Ende der Seite."
+        },
+        "uk": {
+          "text": "прокручувати",
+          "example": "Будь ласка, прокрутіть до кінця сторінки."
+        },
+        "en": {
+          "text": "scroll",
+          "example": "Please scroll to the bottom of the page."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "serialisieren",
+          "example": "Wir serialisieren das Objekt vor dem Speichern als JSON."
+        },
+        "uk": {
+          "text": "серіалізувати",
+          "example": "Серіалізуйте стан у JSON перед записом у сховище."
+        },
+        "en": {
+          "text": "serialize",
+          "example": "Serialize the progress map to a JSON string."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "simulieren",
+          "example": "Mit diesem Programm können wir den Flug simulieren.",
+          "notes": "Normalized from input 'simulate / simulates'."
+        },
+        "uk": {
+          "text": "симулювати, моделювати",
+          "example": "За допомогою цієї програми ми можемо змоделювати політ."
+        },
+        "en": {
+          "text": "simulate",
+          "example": "With this program we can simulate the flight."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "mitschneiden",
+          "example": "Wir können den Netzwerkverkehr zur Analyse mitschneiden.",
+          "notes": "From input 'sniff / sniffs'; in networking also 'abfangen' or 'sniffen'."
+        },
+        "uk": {
+          "text": "перехоплювати",
+          "example": "Ми можемо перехоплювати мережевий трафік для аналізу."
+        },
+        "en": {
+          "text": "sniff",
+          "example": "We can sniff the network traffic for analysis."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "drosseln",
+          "example": "Die API drosselt Anfragen bei zu hoher Last.",
+          "notes": "From input 'throttle / throttles'."
+        },
+        "uk": {
+          "text": "обмежувати",
+          "example": "API обмежує запити за надмірного навантаження."
+        },
+        "en": {
+          "text": "throttle",
+          "example": "The API throttles requests under heavy load."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "auslösen",
+          "example": "Ein Push auf den Branch löst die CI-Pipeline aus."
+        },
+        "uk": {
+          "text": "запускати / спричиняти",
+          "example": "Натискання клавіші запускає перевірку форми."
+        },
+        "en": {
+          "text": "trigger",
+          "example": "Updating the filter will trigger a re-render."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "trimmen / abschneiden",
+          "example": "Entferne überflüssige Leerzeichen mit trim()."
+        },
+        "uk": {
+          "text": "відсікати / обрізати пробіли",
+          "example": "Обріжте зайві пробіли на початку та в кінці рядка."
+        },
+        "en": {
+          "text": "trim",
+          "example": "Trim whitespace from user input before saving."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Fehler beheben",
+          "example": "Wir beheben gerade ein Netzwerkproblem.",
+          "notes": "Normalized from input 'troubleshoot / troubleshoots'."
+        },
+        "uk": {
+          "text": "усувати неполадки, діагностувати",
+          "example": "Ми зараз діагностуємо та усуваємо проблему з мережею."
+        },
+        "en": {
+          "text": "troubleshoot",
+          "example": "We are troubleshooting a network issue right now."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "kürzen / abschneiden",
+          "example": "Lange Titel werden nach zwei Zeilen gekürzt."
+        },
+        "uk": {
+          "text": "обрізати",
+          "example": "Обріжте занадто довгий текст із трикрапкою."
+        },
+        "en": {
+          "text": "truncate",
+          "example": "Truncate long labels to keep the card compact."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "lösen / entbinden",
+          "example": "Beim Verlassen der Ansicht lösen wir den Event-Listener."
+        },
+        "uk": {
+          "text": "відв'язувати",
+          "example": "Відв'яжіть слухача подій при знищенні компонента."
+        },
+        "en": {
+          "text": "unbind",
+          "example": "Unbind keyboard shortcuts when the modal closes."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "deinstallieren",
+          "example": "Sie können alte Programme einfach deinstallieren."
+        },
+        "uk": {
+          "text": "видаляти",
+          "example": "Ви можете легко видалити старі програми."
+        },
+        "en": {
+          "text": "uninstall",
+          "example": "You can easily uninstall old programs."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "aushängen / unmounten",
+          "example": "Bereinige Timer immer vor dem Unmounten."
+        },
+        "uk": {
+          "text": "демонтувати",
+          "example": "Очистіть таймери перед демонтуванням компонента."
+        },
+        "en": {
+          "text": "unmount",
+          "example": "Clean up listeners before the component unmounts."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "abbestellen / abmelden",
+          "example": "Sie können den Newsletter jederzeit abbestellen."
+        },
+        "uk": {
+          "text": "відписуватися",
+          "example": "Ви можете відписатися від розсилки в будь-який час."
+        },
+        "en": {
+          "text": "unsubscribe",
+          "example": "You can unsubscribe from the newsletter at any time."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "auspacken / entpacken",
+          "example": "Wir müssen das Ergebnis sicher auspacken."
+        },
+        "uk": {
+          "text": "розгортати / розпаковувати",
+          "example": "Безпечно розгорніть значення перед використанням."
+        },
+        "en": {
+          "text": "unwrap",
+          "example": "Never unwrap an optional value without checking."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "hochladen",
+          "example": "Bitte laden Sie die Datei in den Ordner hoch.",
+          "notes": "Also used as a noun meaning 'upload' (der Upload)."
+        },
+        "uk": {
+          "text": "завантажувати",
+          "example": "Будь ласка, завантажте файл у папку."
+        },
+        "en": {
+          "text": "upload",
+          "example": "Please upload the file to the folder."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "validieren",
+          "example": "Das Formular validiert jede Eingabe sofort.",
+          "notes": "Normalized from input 'validate / validates'. | Also: validieren / prüfen"
+        },
+        "uk": {
+          "text": "перевіряти відповідність",
+          "example": "Форма миттєво перевіряє кожне введення."
+        },
+        "en": {
+          "text": "validate",
+          "example": "The form validates every input immediately."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "liefern / ergeben",
+          "example": "Ein Generator liefert bei jedem Schritt einen neuen Wert."
+        },
+        "uk": {
+          "text": "генерувати / повертати",
+          "example": "Цей підхід дає стабільний результат."
+        },
+        "en": {
+          "text": "yield",
+          "example": "Generators yield one value at a time."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "zoomen",
+          "example": "Du kannst in das Bild hineinzoomen."
+        },
+        "uk": {
+          "text": "збільшувати",
+          "example": "Ти можеш збільшити це зображення."
+        },
+        "en": {
+          "text": "zoom",
+          "example": "You can zoom in on the image."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "künstlich",
+          "example": "Künstliche Intelligenz wird immer wichtiger.",
+          "notes": "EN: artificially"
+        },
+        "uk": {
+          "text": "штучний",
+          "example": "Штучний інтелект стає дедалі важливішим."
+        },
+        "en": {
+          "text": "artificial",
+          "example": "Artificial intelligence is becoming increasingly important."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "asynchron",
+          "example": "Asynchrone Anfragen blockieren die Benutzeroberfläche nicht."
+        },
+        "uk": {
+          "text": "асинхронний",
+          "example": "Асинхронний код не блокує інтерфейс користувача."
+        },
+        "en": {
+          "text": "asynchronous",
+          "example": "Use async/await for asynchronous data fetching."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "automatisch",
+          "example": "Das System speichert die Daten automatisch."
+        },
+        "uk": {
+          "text": "автоматично",
+          "example": "Система зберігає дані автоматично."
+        },
+        "en": {
+          "text": "automatically",
+          "example": "The system saves the data automatically."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "automatische Skalierung",
+          "example": "Die automatische Skalierung reagiert sofort auf hohe Last.",
+          "notes": "Also 'Autoscaling' (das)."
+        },
+        "uk": {
+          "text": "автоматичне масштабування",
+          "example": "Автоматичне масштабування миттєво реагує на високе навантаження."
+        },
+        "en": {
+          "text": "autoscaling",
+          "example": "Autoscaling responds immediately to high traffic."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "binär",
+          "example": "Computer verarbeiten Daten in binärer Form."
+        },
+        "uk": {
+          "text": "двійковий",
+          "example": "Комп’ютери обробляють дані у двійковій формі."
+        },
+        "en": {
+          "text": "binary",
+          "example": "Computers process data in binary form."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "blockierend",
+          "example": "Eine blockierende Operation friert den Hauptthread ein."
+        },
+        "uk": {
+          "text": "блокуючий",
+          "example": "Блокуючий виклик сповільнює роботу інтерфейсу."
+        },
+        "en": {
+          "text": "blocking",
+          "example": "Replace blocking loops with non-blocking streams."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "boolesch / Wahrheitswert",
+          "example": "Ein boolescher Wert ist entweder wahr oder falsch."
+        },
+        "uk": {
+          "text": "логічний (тип даних)",
+          "example": "Функція повертає логічне значення true або false."
+        },
+        "en": {
+          "text": "boolean",
+          "plural": "booleans",
+          "example": "Store the toggle state as a boolean."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "cloudbasiert",
+          "example": "Unsere Anwendung ist komplett cloudbasiert.",
+          "notes": "Normalized from hyphenated 'Cloud-basiert'."
+        },
+        "uk": {
+          "text": "хмарний",
+          "example": "Наш застосунок є повністю хмарним."
+        },
+        "en": {
+          "text": "cloud-based",
+          "example": "Our application is completely cloud-based."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "kompatibel, vereinbar",
+          "example": "Diese Software ist mit dem neuen System kompatibel."
+        },
+        "uk": {
+          "text": "сумісний",
+          "example": "Це програмне забезпечення сумісне з новою системою."
+        },
+        "en": {
+          "text": "compatible",
+          "example": "This software is compatible with the new system."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "gleichzeitig / nebenläufig",
+          "example": "Der Server verarbeitet viele gleichzeitige Verbindungen."
+        },
+        "uk": {
+          "text": "конкурентний / одночасний",
+          "example": "Система витримує тисячі одночасних запитів."
+        },
+        "en": {
+          "text": "concurrent",
+          "example": "Handle concurrent writes safely."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "verringern / dekrementieren",
+          "example": "Dekrementiere den Wert, bis er null erreicht."
+        },
+        "uk": {
+          "text": "зменшувати на одиницю",
+          "example": "Зменшуйте значення таймера щосекунди."
+        },
+        "en": {
+          "text": "decrement",
+          "example": "Decrement the remaining attempts counter."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "dediziert",
+          "example": "Für die Datenbank nutzen wir einen dedizierten Server."
+        },
+        "uk": {
+          "text": "виділений, призначений для певної мети",
+          "example": "Для бази даних ми використовуємо виділений сервер."
+        },
+        "en": {
+          "text": "dedicated",
+          "example": "We use a dedicated server for the database."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "mehrdimensionaler Schnitt",
+          "example": "In OLAP erstellt ein mehrdimensionaler Schnitt einen Teilwürfel der Daten.",
+          "notes": "OLAP operation; in games 'Würfel' (der)."
+        },
+        "uk": {
+          "text": "багатовимірний зріз",
+          "plural": "багатовимірні зрізи",
+          "example": "Багатовимірний зріз виокремлює підмножину даних за кількома параметрами."
+        },
+        "en": {
+          "text": "dice",
+          "example": "The dice operation selects a subcube across multiple dimensions."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "digital",
+          "example": "Immer mehr Behörden bieten digitale Formulare an.",
+          "notes": "Adjective/adverb. | EN: digitally"
+        },
+        "uk": {
+          "text": "цифровий",
+          "example": "Усе більше установ пропонують цифрові формуляри."
+        },
+        "en": {
+          "text": "digital",
+          "example": "More and more authorities offer digital forms."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "dynamisch",
+          "example": "Die Liste wird dynamisch aus JSON geladen."
+        },
+        "uk": {
+          "text": "динамічний",
+          "example": "Динамічний імпорт зменшує початковий розмір бандла."
+        },
+        "en": {
+          "text": "dynamic",
+          "example": "Dynamic routes adapt to any topic ID."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "elektronisch",
+          "example": "Ich habe ein elektronisches Ticket."
+        },
+        "uk": {
+          "text": "електронний",
+          "example": "У мене є електронний квиток."
+        },
+        "en": {
+          "text": "electronic",
+          "example": "I have an electronic ticket."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "verschlüsselt",
+          "example": "Alle Passwörter werden verschlüsselt gespeichert."
+        },
+        "uk": {
+          "text": "зашифрований",
+          "example": "Усі паролі зберігаються в зашифрованому вигляді."
+        },
+        "en": {
+          "text": "encrypted",
+          "example": "All passwords are stored in encrypted form."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "energieeffizient",
+          "example": "Wir setzen nur noch energieeffiziente Server ein.",
+          "notes": "Normalized from inflected 'energieeffiziente'; raw variant had noun 'енергоефективність'."
+        },
+        "uk": {
+          "text": "енергоефективний",
+          "example": "Ми використовуємо лише енергоефективні сервери."
+        },
+        "en": {
+          "text": "energy-efficient",
+          "example": "We only use energy-efficient servers now."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "ausgestattet",
+          "example": "Das Labor ist mit moderner Technik ausgestattet."
+        },
+        "uk": {
+          "text": "оснащений",
+          "example": "Лабораторія оснащена сучасною технікою."
+        },
+        "en": {
+          "text": "equipped",
+          "example": "The lab is equipped with modern technology."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Full-Stack",
+          "example": "Wir suchen einen erfahrenen Full-Stack-Entwickler.",
+          "notes": "Also fullstack."
+        },
+        "uk": {
+          "text": "повностековий",
+          "example": "Команда шукає повностекового розробника."
+        },
+        "en": {
+          "text": "full-stack",
+          "example": "We are looking for a full-stack developer."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "kopflos",
+          "example": "Die Tests laufen im Headless-Modus ohne sichtbares Fenster.",
+          "notes": "In IT (headless browser/CMS), 'Headless-' is commonly kept in compounds."
+        },
+        "uk": {
+          "text": "безголовий",
+          "example": "Тести запускаються в безголовому режимі без вікна браузера."
+        },
+        "en": {
+          "text": "headless",
+          "example": "The tests run in headless mode without a visible window."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "hyperkonvergent",
+          "example": "Eine hyperkonvergente Infrastruktur bündelt Rechenleistung und Speicher."
+        },
+        "uk": {
+          "text": "гіперконвергентний",
+          "example": "Гіперконвергентна інфраструктура об’єднує обчислення та сховище."
+        },
+        "en": {
+          "text": "hyperconverged",
+          "example": "A hyperconverged infrastructure combines compute and storage."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "untätig / im Leerlauf",
+          "example": "Der Server befindet sich im Leerlauf.",
+          "notes": "Also verb 'im Leerlauf laufen / untätig sein'; from variants: idle / without work."
+        },
+        "uk": {
+          "text": "простоювати / у стані очікування",
+          "example": "Процес перебуває у стані очікування."
+        },
+        "en": {
+          "text": "idle",
+          "example": "The worker stays idle until a task arrives."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "unveränderlich",
+          "example": "Unveränderliche Daten verhindern unerwartete Seiteneffekte."
+        },
+        "uk": {
+          "text": "незмінний",
+          "example": "Незмінні об'єкти роблять стан більш передбачуваним."
+        },
+        "en": {
+          "text": "immutable",
+          "example": "Keep configuration objects immutable."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "inaktiv",
+          "example": "Das Konto ist seit sechs Monaten inaktiv."
+        },
+        "uk": {
+          "text": "неактивний",
+          "example": "Обліковий запис неактивний уже шість місяців."
+        },
+        "en": {
+          "text": "inactive",
+          "example": "The account has been inactive for six months."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "erhöhen / inkrementieren",
+          "example": "Inkrementiere den Zähler nach jedem Schritt."
+        },
+        "uk": {
+          "text": "збільшувати на одиницю",
+          "example": "Збільште лічильник на одиницю після кожної ітерації."
+        },
+        "en": {
+          "text": "increment",
+          "example": "Increment the index before the next check."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "infrarot",
+          "example": "Die Fernbedienung nutzt ein Infrarotsignal."
+        },
+        "uk": {
+          "text": "інфрачервоний",
+          "example": "Пульт використовує інфрачервоний сигнал."
+        },
+        "en": {
+          "text": "infrared",
+          "example": "The remote control uses an infrared signal."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "veralteter Code",
+          "example": "Wir migrieren schrittweise unseren veralteten Code.",
+          "notes": "Also used as an adjective 'veraltet' (see variant 'застарілий') or 'Altlast'."
+        },
+        "uk": {
+          "text": "застарілий код / застарілий",
+          "example": "Ми поступово переносимо наш застарілий код."
+        },
+        "en": {
+          "text": "legacy",
+          "example": "We are gradually migrating our legacy code."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "frei",
+          "example": "Wir bevorzugen freie Software ohne Lizenzkosten.",
+          "notes": "Borrowed from Spanish/French; often used in 'libre software'."
+        },
+        "uk": {
+          "text": "вільний",
+          "example": "Ми надаємо перевагу вільному програмному забезпеченню."
+        },
+        "en": {
+          "text": "libre",
+          "example": "We prefer libre software with open source code."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "wartungsfreundlich",
+          "example": "Sauberer Code ist langfristig gut wartungsfreundlich."
+        },
+        "uk": {
+          "text": "зручний у підтримці",
+          "example": "Чистий код зручний у підтримці в довгостроковій перспективі."
+        },
+        "en": {
+          "text": "maintainable",
+          "example": "Clean code is maintainable in the long run."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "mobil",
+          "example": "Die mobile Version der Website lädt sehr schnell."
+        },
+        "uk": {
+          "text": "мобільний",
+          "example": "Ми розробили новий мобільний додаток."
+        },
+        "en": {
+          "text": "mobile",
+          "example": "Mobile traffic now exceeds desktop traffic."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "veränderbar / mutierbar",
+          "example": "Arrays sind in JavaScript standardmäßig veränderbar."
+        },
+        "uk": {
+          "text": "змінний",
+          "example": "Змінні структури даних потребують обережності."
+        },
+        "en": {
+          "text": "mutable",
+          "example": "Avoid sharing mutable state across components."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Node.js",
+          "example": "Das Build-Skript läuft mit Node.js.",
+          "notes": "Proper noun (JavaScript runtime)."
+        },
+        "uk": {
+          "text": "Node.js",
+          "example": "Скрипти валідації запускаються через Node.js."
+        },
+        "en": {
+          "text": "Node.js",
+          "example": "Node.js runs JavaScript outside the browser."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "nicht-blockierend",
+          "example": "Node.js nutzt nicht-blockierende Ein- und Ausgabe."
+        },
+        "uk": {
+          "text": "неблокуючий",
+          "example": "Неблокуюча архітектура підвищує пропускну здатність."
+        },
+        "en": {
+          "text": "non-blocking",
+          "example": "Non-blocking I/O keeps the UI responsive."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "null / leer",
+          "example": "Prüfe vor dem Zugriff, ob der Wert null ist.",
+          "notes": "Programming literal 'null' (absence of value); distinct from German number 'null' (zero)."
+        },
+        "uk": {
+          "text": "порожній / null",
+          "example": "Перевірте, чи не повертає функція null."
+        },
+        "en": {
+          "text": "null",
+          "example": "Never return null when an empty array works."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "offline",
+          "example": "Mein Gerät ist momentan offline."
+        },
+        "uk": {
+          "text": "офлайн",
+          "example": "Мій пристрій зараз офлайн."
+        },
+        "en": {
+          "text": "offline",
+          "example": "My device is currently offline."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "auf Abruf / bei Bedarf",
+          "example": "Wir bieten Videos auf Abruf an."
+        },
+        "uk": {
+          "text": "на вимогу",
+          "example": "Ми надаємо відео на вимогу."
+        },
+        "en": {
+          "text": "on-demand",
+          "example": "We offer video on-demand."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "online",
+          "example": "Sie können das Ticket bequem online kaufen."
+        },
+        "uk": {
+          "text": "онлайн / в мережі",
+          "example": "Ви можете зручно купити квиток онлайн."
+        },
+        "en": {
+          "text": "online",
+          "example": "You can conveniently buy the ticket online."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "parallel",
+          "example": "Die Tests laufen parallel auf mehreren Kernen."
+        },
+        "uk": {
+          "text": "паралельний",
+          "example": "Запустіть незалежні перевірки паралельно."
+        },
+        "en": {
+          "text": "parallel",
+          "example": "Run independent tool calls in parallel."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "persistent",
+          "example": "Die Daten werden persistent in der Datenbank gespeichert.",
+          "notes": "In IT: persistent (saved permanently); in general: persevering. | Also: beharrlich"
+        },
+        "uk": {
+          "text": "стійкий, постійний",
+          "example": "Дані постійно зберігаються в базі даних."
+        },
+        "en": {
+          "text": "persistent",
+          "example": "The data is stored persistently in the database."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "portiert",
+          "example": "Das Spiel wurde auf Linux portiert.",
+          "notes": "Past participle / adjective from 'port'."
+        },
+        "uk": {
+          "text": "портований",
+          "example": "Гру було портовано на Linux."
+        },
+        "en": {
+          "text": "ported",
+          "example": "The game was ported to Linux."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "geschützt",
+          "example": "Dieser Bereich ist durch ein Passwort geschützt."
+        },
+        "uk": {
+          "text": "захищений",
+          "example": "Ця зона захищена паролем."
+        },
+        "en": {
+          "text": "protected",
+          "example": "This area is protected by a password."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "aus der Ferne",
+          "example": "Unser Team arbeitet komplett aus der Ferne.",
+          "notes": "Also remote / im Homeoffice."
+        },
+        "uk": {
+          "text": "віддалено",
+          "example": "Наша команда працює повністю віддалено."
+        },
+        "en": {
+          "text": "remotely",
+          "example": "Our team works completely remotely."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "zurückgeben / Rückgabe",
+          "example": "Die Funktion gibt ein neues Objekt zurück."
+        },
+        "uk": {
+          "text": "повертати",
+          "example": "Функція повертає відформатований рядок."
+        },
+        "en": {
+          "text": "return",
+          "example": "Return early if the input is invalid."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "laufend / in Betrieb",
+          "example": "Der Dienst ist bereits aktiv und läuft."
+        },
+        "uk": {
+          "text": "запущений / активний",
+          "example": "Перевірте, чи запущений локальний сервер."
+        },
+        "en": {
+          "text": "running",
+          "example": "Keep the dev server running in the background."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "skalierbar",
+          "example": "Wir benötigen eine skalierbare Cloud-Architektur."
+        },
+        "uk": {
+          "text": "масштабований",
+          "example": "Нам потрібна масштабована архітектура для зростання."
+        },
+        "en": {
+          "text": "scalable",
+          "example": "We need a scalable architecture for future growth."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "zuspammen / Spam",
+          "example": "Bitte spamt den Gruppenchat nicht mit Werbung zu.",
+          "notes": "Also noun 'der Spam'."
+        },
+        "uk": {
+          "text": "спамити / спам",
+          "example": "Будь ласка, не спамте в робочому чаті."
+        },
+        "en": {
+          "text": "spam",
+          "example": "Please do not spam the group chat with ads."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "statisch",
+          "example": "Diese Webseite enthält nur statische Inhalte."
+        },
+        "uk": {
+          "text": "статичний",
+          "example": "Цей вебсайт містить лише статичний вміст."
+        },
+        "en": {
+          "text": "static",
+          "example": "This website contains only static content."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "überwacht",
+          "example": "Dieses Modell nutzt überwachtes Lernen mit markierten Daten."
+        },
+        "uk": {
+          "text": "контрольований",
+          "example": "Ця модель використовує контрольоване навчання на розмічених даних."
+        },
+        "en": {
+          "text": "supervised",
+          "example": "This model uses supervised learning with labeled data."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "verdächtig",
+          "example": "Bitte melden Sie jede verdächtige Aktivität sofort."
+        },
+        "uk": {
+          "text": "підозрілий",
+          "example": "Я отримав підозрілий лист із невідомої адреси."
+        },
+        "en": {
+          "text": "suspicious",
+          "example": "Do not click on suspicious links."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "synchron",
+          "example": "Ein synchroner Aufruf blockiert bis zur Antwort."
+        },
+        "uk": {
+          "text": "синхронний",
+          "example": "Синхронне виконання чекає завершення операції."
+        },
+        "en": {
+          "text": "synchronous",
+          "example": "Avoid synchronous disk I/O in request handlers."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "technisch",
+          "example": "Es gab ein kleines technisches Problem."
+        },
+        "uk": {
+          "text": "технічний",
+          "example": "Виникла невелика технічна проблема."
+        },
+        "en": {
+          "text": "technical",
+          "example": "There was a minor technical issue."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "ungepuffert",
+          "example": "Die Daten werden ungepuffert übertragen."
+        },
+        "uk": {
+          "text": "без буфера, небуферизований",
+          "example": "Дані передаються без буферизації."
+        },
+        "en": {
+          "text": "unbuffered",
+          "example": "The data is transmitted unbuffered."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "entsperrt",
+          "example": "Das Telefon ist jetzt entsperrt und einsatzbereit."
+        },
+        "uk": {
+          "text": "розблокований",
+          "example": "Телефон тепер розблокований і готовий до роботи."
+        },
+        "en": {
+          "text": "unlocked",
+          "example": "The phone is now unlocked and ready to use."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "ungeschützt",
+          "example": "Ungeschützte Daten sind ein Sicherheitsrisiko."
+        },
+        "uk": {
+          "text": "незахищений",
+          "example": "Незахищені дані становлять загрозу безпеці."
+        },
+        "en": {
+          "text": "unprotected",
+          "example": "Unprotected data pose a security risk."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "unerreichbar",
+          "example": "Dieser Codeblock ist nach dem Return-Befehl unerreichbar."
+        },
+        "uk": {
+          "text": "недосяжний",
+          "example": "Цей блок коду недосяжний після оператора return."
+        },
+        "en": {
+          "text": "unreachable",
+          "example": "This code block is unreachable after the return statement."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "virtuell",
+          "example": "Wir treffen uns in einem virtuellen Besprechungsraum."
+        },
+        "uk": {
+          "text": "віртуальний",
+          "example": "Ми зустрічаємося у віртуальній переговорній кімнаті."
+        },
+        "en": {
+          "text": "virtual",
+          "example": "We are meeting in a virtual meeting room."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "void / leer",
+          "example": "Eine Funktion mit Rückgabetyp void gibt nichts zurück."
+        },
+        "uk": {
+          "text": "порожній тип / void",
+          "example": "Ця функція має тип повернення void."
+        },
+        "en": {
+          "text": "void",
+          "example": "The event handler returns void."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "kabellos",
+          "example": "Ich benutze eine kabellose Maus im Büro."
+        },
+        "uk": {
+          "text": "бездротовий",
+          "example": "Я користуюся бездротовою мишею в офісі."
+        },
+        "en": {
+          "text": "wireless",
+          "example": "I use a wireless mouse in the office."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "AC (Wechselstrom)",
+          "example": "Aus der Haushaltssteckdose kommt AC (Wechselstrom)."
+        },
+        "uk": {
+          "text": "змінний струм (AC)",
+          "example": "З побутової розетки надходить змінний струм (AC)."
+        },
+        "en": {
+          "text": "AC (alternating current)",
+          "example": "AC (alternating current) comes from a household socket."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "zugreifen",
+          "example": "Nur berechtigte Nutzer können auf diesen Ordner zugreifen.",
+          "notes": "Separable verb; takes 'auf' + Acc."
+        },
+        "uk": {
+          "text": "отримувати доступ",
+          "example": "Лише авторизовані користувачі можуть отримувати доступ до цієї теки."
+        },
+        "en": {
+          "text": "to access",
+          "example": "Only authorized users can access this folder."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "tatsächliches Verhalten",
+          "example": "Das tatsächliche Verhalten weicht von der Spezifikation ab."
+        },
+        "uk": {
+          "text": "фактична поведінка",
+          "example": "Фактична поведінка відрізняється від специфікації."
+        },
+        "en": {
+          "text": "actual behavior",
+          "example": "The actual behavior differs from the specification."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "nach dem Einrichten",
+          "example": "Nach dem Einrichten startet der Computer neu."
+        },
+        "uk": {
+          "text": "після налаштування",
+          "example": "Після налаштування комп’ютер перезавантажується."
+        },
+        "en": {
+          "text": "after setting up",
+          "example": "After setting up, the computer restarts."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "reflexionsfrei",
+          "example": "Ein reflexionsfreier Bildschirm erleichtert die Arbeit."
+        },
+        "uk": {
+          "text": "без відблисків",
+          "example": "Екран без відблисків полегшує роботу."
+        },
+        "en": {
+          "text": "anti-glare, reflection-free",
+          "example": "An anti-glare screen makes work easier."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "automatisieren",
+          "example": "Wir automatisieren die täglichen Tests.",
+          "notes": "Regular verb; often used in IT and industry."
+        },
+        "uk": {
+          "text": "автоматизувати",
+          "example": "Ми автоматизуємо щоденні тести."
+        },
+        "en": {
+          "text": "to automate",
+          "example": "We automate the daily tests."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "automatisiertes Testen",
+          "example": "Automatisiertes Testen spart Zeit und verhindert Regressionen."
+        },
+        "uk": {
+          "text": "автоматизоване тестування",
+          "example": "Автоматизоване тестування економить час і запобігає регресіям."
+        },
+        "en": {
+          "text": "automated testing",
+          "example": "Automated testing saves time and prevents regressions."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "hochfahren",
+          "example": "Der Laptop braucht heute lange zum Hochfahren."
+        },
+        "uk": {
+          "text": "запускати (систему)",
+          "example": "Ноутбуку сьогодні потрібно багато часу для запуску."
+        },
+        "en": {
+          "text": "to boot up, to start up",
+          "example": "The laptop takes a long time to boot up today."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "den Stromkreis unterbrechen",
+          "example": "Schalten Sie die Sicherung aus, um den Stromkreis zu unterbrechen.",
+          "notes": "Corrected case from 'der Stromkreis unterbrechen' to accusative 'den Stromkreis unterbrechen'."
+        },
+        "uk": {
+          "text": "розривати електричне коло",
+          "example": "Вимкніть запобіжник, щоб розірвати електричне коло."
+        },
+        "en": {
+          "text": "to break the circuit",
+          "example": "Turn off the fuse to break the circuit."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "Haltepunkt erreicht",
+          "example": "Der Debugger zeigt an, dass der Haltepunkt erreicht wurde."
+        },
+        "uk": {
+          "text": "досягнення точки зупинки",
+          "example": "Відлагоджувач повідомляє про досягнення точки зупинки."
+        },
+        "en": {
+          "text": "breakpoint hit",
+          "example": "The debugger paused on a breakpoint hit."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "zwischenspeichern",
+          "example": "Vergiss nicht, die Datei regelmäßig zwischenzuspeichern."
+        },
+        "uk": {
+          "text": "тимчасово зберігати, кешувати",
+          "example": "Не забудь регулярно зберігати проміжну версію файлу."
+        },
+        "en": {
+          "text": "to buffer, to cache",
+          "example": "Don't forget to save the file temporarily from time to time."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "erfolgreicher Build",
+          "example": "Nach der Korrektur meldete CI einen erfolgreichen Build."
+        },
+        "uk": {
+          "text": "успішна збірка",
+          "plural": "успішні збірки",
+          "example": "Після виправлення система показала успішну збірку."
+        },
+        "en": {
+          "text": "build success",
+          "example": "After the fix, CI reported a build success."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "standardmäßig",
+          "example": "Diese Funktion ist standardmäßig aktiviert."
+        },
+        "uk": {
+          "text": "стандартно, за замовчуванням",
+          "example": "Ця функція ввімкнена за замовчуванням."
+        },
+        "en": {
+          "text": "by default, standard",
+          "example": "This feature is enabled by default."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "aufrufen",
+          "example": "Bitte rufen Sie die Website im Browser auf.",
+          "notes": "Separable verb. | Merged duplicates: to call upon, to summon (закликати) | EN: invoke"
+        },
+        "uk": {
+          "text": "викликати, відкривати",
+          "example": "Будь ласка, відкрийте вебсайт у браузері."
+        },
+        "en": {
+          "text": "to call, to open",
+          "example": "Please open the website in your browser."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "die Stromleitung prüfen",
+          "example": "Der Elektriker muss zuerst die Stromleitung prüfen."
+        },
+        "uk": {
+          "text": "перевіряти електропровід",
+          "example": "Електрик має спочатку перевірити електропровід."
+        },
+        "en": {
+          "text": "to check the power line",
+          "example": "The electrician must check the power line first."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "die Spannung prüfen",
+          "example": "Vor jeder Reparatur muss man die Spannung prüfen."
+        },
+        "uk": {
+          "text": "перевіряти напругу",
+          "example": "Перед кожним ремонтом потрібно перевіряти напругу."
+        },
+        "en": {
+          "text": "to check the voltage",
+          "example": "Before any repair, you must check the voltage."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "Branch wechseln",
+          "example": "Ich muss zuerst den Branch wechseln, bevor ich committe.",
+          "notes": "Git operation; literally 'to check out a branch'."
+        },
+        "uk": {
+          "text": "перемикання гілки",
+          "example": "Спочатку потрібно виконати перемикання гілки, а потім робити коміт."
+        },
+        "en": {
+          "text": "checkout branch",
+          "example": "I need to checkout the branch before committing."
+        }
+      }
+    }
+  ]
+}

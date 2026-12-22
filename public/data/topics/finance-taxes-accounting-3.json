@@ -6,20 +6,18 @@
       "id": "word-1",
       "translations": {
         "de": {
-          "text": "Anzahlung",
+          "text": "Miete",
           "article": "die",
-          "plural": "Anzahlungen",
-          "example": "Bei Vertragsabschluss ist eine Anzahlung fällig."
+          "plural": "Mieten",
+          "example": "Die Miete wird am ersten Tag des Monats fällig."
         },
         "uk": {
-          "text": "авансовий платіж, передоплата",
-          "plural": "авансові платежі",
-          "example": "При підписанні договору потрібно внести передоплату."
+          "text": "оренда / плата за оренду",
+          "example": "Оренда сплачується першого числа кожного місяця."
         },
         "en": {
-          "text": "down payment, deposit",
-          "plural": "down payments",
-          "example": "A down payment is due upon signing the contract."
+          "text": "rent",
+          "example": "The rent is due on the first day of the month."
         }
       }
     },
@@ -27,20 +25,21 @@
       "id": "word-2",
       "translations": {
         "de": {
-          "text": "Einzahlung",
+          "text": "Mietschuld",
           "article": "die",
-          "plural": "Einzahlungen",
-          "example": "Die Einzahlung auf das Konto wurde sofort verbucht."
+          "plural": "die Mietschulden",
+          "example": "Wegen hoher Mietschulden droht ihm die Kündigung.",
+          "notes": "Almost always used in plural: 'die Mietschulden'."
         },
         "uk": {
-          "text": "внесення коштів / платіж",
-          "plural": "внески",
-          "example": "Внесення коштів на рахунок було зараховано негайно."
+          "text": "борг за оренду",
+          "plural": "борги за оренду",
+          "example": "Через великі борги за оренду йому загрожує розірвання договору."
         },
         "en": {
-          "text": "deposit / payment",
-          "plural": "deposits",
-          "example": "The deposit into the account was booked immediately."
+          "text": "rent arrears, rent debt",
+          "plural": "rent debts",
+          "example": "Due to high rent arrears, he faces eviction."
         }
       }
     },
@@ -48,21 +47,18 @@
       "id": "word-3",
       "translations": {
         "de": {
-          "text": "Ratenzahlung",
+          "text": "Reparaturkosten",
           "article": "die",
-          "plural": "Ratenzahlungen",
-          "example": "Viele Online-Shops bieten eine bequeme Ratenzahlung an.",
-          "notes": "Corrected spelling from 'Ratezahlung' to 'Ratenzahlung'."
+          "example": "Die Reparaturkosten übernimmt der Hersteller.",
+          "notes": "Pluralia tantum (always plural)."
         },
         "uk": {
-          "text": "оплата частинами",
-          "plural": "оплати частинами",
-          "example": "Багато онлайн-магазинів пропонують зручну оплату частинами."
+          "text": "витрати на ремонт",
+          "example": "Витрати на ремонт бере на себе виробник."
         },
         "en": {
-          "text": "installment payment",
-          "plural": "installment payments",
-          "example": "Many online shops offer convenient installment payments."
+          "text": "repair costs",
+          "example": "The manufacturer covers the repair costs."
         }
       }
     },
@@ -70,20 +66,20 @@
       "id": "word-4",
       "translations": {
         "de": {
-          "text": "Teilzahlung",
+          "text": "Rückzahlung",
           "article": "die",
-          "plural": "Teilzahlungen",
-          "example": "Der Kunde hat eine Teilzahlung geleistet."
+          "plural": "Rückzahlungen",
+          "example": "Die Rückzahlung des Kredits erfolgt in monatlichen Raten."
         },
         "uk": {
-          "text": "часткова оплата",
-          "plural": "часткові оплати",
-          "example": "Клієнт здійснив часткову оплату."
+          "text": "повернення коштів, погашення",
+          "plural": "погашення",
+          "example": "Погашення кредиту відбувається щомісячними платежами."
         },
         "en": {
-          "text": "partial payment, installment",
-          "plural": "partial payments",
-          "example": "The customer made a partial payment."
+          "text": "repayment, refund",
+          "plural": "repayments",
+          "example": "The repayment of the loan takes place in monthly installments."
         }
       }
     },
@@ -91,17 +87,20 @@
       "id": "word-5",
       "translations": {
         "de": {
-          "text": "Zahlungsfähigkeit",
+          "text": "Tilgung",
           "article": "die",
-          "example": "Die Zahlungsfähigkeit des Unternehmens ist jederzeit gesichert."
+          "plural": "Tilgungen",
+          "example": "Die monatliche Tilgung beträgt 500 Euro."
         },
         "uk": {
-          "text": "платоспроможність",
-          "example": "Платоспроможність підприємства забезпечена в будь-який момент."
+          "text": "погашення (кредиту)",
+          "plural": "погашення",
+          "example": "Щомісячне погашення становить 500 євро."
         },
         "en": {
-          "text": "solvency, ability to pay",
-          "example": "The company's solvency is secured at all times."
+          "text": "repayment, amortization",
+          "plural": "repayments",
+          "example": "The monthly repayment is 500 euros."
         }
       }
     },
@@ -109,17 +108,20 @@
       "id": "word-6",
       "translations": {
         "de": {
-          "text": "Kreditwürdigkeit",
+          "text": "Abzahlung",
           "article": "die",
-          "example": "Die Bank prüft zuerst die Kreditwürdigkeit des Antragstellers."
+          "plural": "Abzahlungen",
+          "example": "Die Abzahlung des Kredits dauert noch drei Jahre."
         },
         "uk": {
-          "text": "кредитоспроможність",
-          "example": "Банк спочатку перевіряє кредитоспроможність заявника."
+          "text": "виплата частинами, розстрочка",
+          "plural": "виплати частинами",
+          "example": "Виплата кредиту частинами триватиме ще три роки."
         },
         "en": {
-          "text": "creditworthiness",
-          "example": "The bank first checks the applicant's creditworthiness."
+          "text": "repayment in installments",
+          "plural": "installment repayments",
+          "example": "Repaying the loan in installments will take another three years."
         }
       }
     },
@@ -127,20 +129,20 @@
       "id": "word-7",
       "translations": {
         "de": {
-          "text": "Kreditangebot",
-          "article": "das",
-          "plural": "Kreditangebote",
-          "example": "Vergleichen Sie mehrere Kreditangebote vor dem Abschluss."
+          "text": "Rückzahlungsdauer",
+          "article": "die",
+          "plural": "Rückzahlungsdauern",
+          "example": "Eine längere Rückzahlungsdauer senkt die monatliche Belastung."
         },
         "uk": {
-          "text": "кредитна пропозиція",
-          "plural": "кредитні пропозиції",
-          "example": "Порівняйте кілька кредитних пропозицій перед укладанням договору."
+          "text": "строк погашення",
+          "plural": "строки погашення",
+          "example": "Довший строк погашення зменшує щомісячне навантаження."
         },
         "en": {
-          "text": "loan offer",
-          "plural": "loan offers",
-          "example": "Compare several loan offers before signing."
+          "text": "repayment period",
+          "plural": "repayment periods",
+          "example": "A longer repayment period lowers the monthly burden."
         }
       }
     },
@@ -148,20 +150,20 @@
       "id": "word-8",
       "translations": {
         "de": {
-          "text": "Angebotssumme",
+          "text": "Tilgungsrate",
           "article": "die",
-          "plural": "Angebotssummen",
-          "example": "Die gesamte Angebotssumme liegt deutlich unter unserem Budget."
+          "plural": "Tilgungsraten",
+          "example": "Wir haben eine monatliche Tilgungsrate von fünfhundert Euro vereinbart."
         },
         "uk": {
-          "text": "сума пропозиції",
-          "plural": "суми пропозицій",
-          "example": "Загальна сума пропозиції значно нижча за наш бюджет."
+          "text": "ставка погашення, платіж погашення",
+          "plural": "ставки погашення",
+          "example": "Ми погодили щомісячний платіж погашення в розмірі п’ятисот євро."
         },
         "en": {
-          "text": "offer amount, bid total",
-          "plural": "offer amounts",
-          "example": "The total bid amount is well below our budget."
+          "text": "repayment rate, amortization installment",
+          "plural": "repayment rates",
+          "example": "We agreed on a monthly repayment installment of five hundred euros."
         }
       }
     },
@@ -169,20 +171,20 @@
       "id": "word-9",
       "translations": {
         "de": {
-          "text": "Angebotsüberhang",
+          "text": "Tilgungsplan",
           "article": "der",
-          "plural": "Angebotsüberhänge",
-          "example": "Bei einem Angebotsüberhang sinken meist die Preise."
+          "plural": "Tilgungspläne",
+          "example": "Laut Tilgungsplan ist der Kredit in zehn Jahren abbezahlt."
         },
         "uk": {
-          "text": "надлишок пропозиції",
-          "plural": "надлишки пропозиції",
-          "example": "За надлишку пропозиції ціни зазвичай знижуються."
+          "text": "план погашення",
+          "plural": "плани погашення",
+          "example": "Згідно з планом погашення кредит буде виплачено за десять років."
         },
         "en": {
-          "text": "excess supply",
-          "plural": "excess supplies",
-          "example": "When there is excess supply, prices usually fall."
+          "text": "repayment schedule, amortization schedule",
+          "plural": "repayment schedules",
+          "example": "According to the repayment schedule, the loan will be paid off in ten years."
         }
       }
     },
@@ -190,20 +192,20 @@
       "id": "word-10",
       "translations": {
         "de": {
-          "text": "Überschuss",
-          "article": "der",
-          "plural": "Überschüsse",
-          "example": "Am Jahresende erzielte der Verein einen kleinen Überschuss."
+          "text": "Reserve",
+          "article": "die",
+          "plural": "Reserven",
+          "example": "Das Unternehmen hält eine finanzielle Reserve bereit."
         },
         "uk": {
-          "text": "надлишок, профіцит",
-          "plural": "надлишки",
-          "example": "Наприкінці року організація отримала невеликий профіцит."
+          "text": "резерв; запас",
+          "plural": "резерви; запаси",
+          "example": "Підприємство тримає фінансовий резерв."
         },
         "en": {
-          "text": "surplus, excess",
-          "plural": "surpluses",
-          "example": "At the end of the year, the association achieved a small surplus."
+          "text": "reserve; backup",
+          "plural": "reserves",
+          "example": "The company keeps a financial reserve ready."
         }
       }
     },
@@ -211,21 +213,20 @@
       "id": "word-11",
       "translations": {
         "de": {
-          "text": "Zuschuss",
-          "article": "der",
-          "plural": "Zuschüsse",
-          "example": "Für die Weiterbildung gibt es einen Zuschuss vom Staat.",
-          "notes": "Removed leading article 'der'."
+          "text": "Rücklage",
+          "article": "die",
+          "plural": "Rücklagen",
+          "example": "Für unerwartete Ausgaben bildet die Firma eine Rücklage."
         },
         "uk": {
-          "text": "субсидія, фінансова допомога",
-          "plural": "субсидії",
-          "example": "На підвищення кваліфікації надається державна субсидія."
+          "text": "резерв, резервний фонд",
+          "plural": "резерви",
+          "example": "На випадок непередбачуваних витрат фірма формує резерв."
         },
         "en": {
-          "text": "grant, subsidy",
-          "plural": "subsidies",
-          "example": "There is a state subsidy for further training."
+          "text": "reserve, reserve fund",
+          "plural": "reserves",
+          "example": "The company builds a reserve for unexpected expenses."
         }
       }
     },
@@ -233,20 +234,20 @@
       "id": "word-12",
       "translations": {
         "de": {
-          "text": "Zuschlag",
+          "text": "Restpreis",
           "article": "der",
-          "plural": "Zuschläge",
-          "example": "Für Nachtarbeit gibt es einen gesetzlichen Zuschlag."
+          "plural": "Restpreise",
+          "example": "Am Ende zahlt man nur noch den Restpreis."
         },
         "uk": {
-          "text": "надбавка, націнка",
-          "plural": "надбавки, націнки",
-          "example": "За нічну роботу передбачена законодавча надбавка."
+          "text": "залишкова ціна",
+          "plural": "залишкові ціни",
+          "example": "Наприкінці сплачується лише залишкова ціна."
         },
         "en": {
-          "text": "surcharge, supplement",
-          "plural": "surcharges, supplements",
-          "example": "There is a statutory surcharge for night work."
+          "text": "residual price",
+          "plural": "residual prices",
+          "example": "At the end, you only pay the residual price."
         }
       }
     },
@@ -254,25 +255,215 @@
       "id": "word-13",
       "translations": {
         "de": {
-          "text": "Aufschlag",
+          "text": "Restwert",
           "article": "der",
-          "plural": "Aufschläge",
-          "example": "Auf den Grundpreis kommt ein kleiner Aufschlag."
+          "plural": "Restwerte",
+          "example": "Nach fünf Jahren hat das Auto noch einen geringen Restwert."
         },
         "uk": {
-          "text": "надбавка, націнка",
-          "plural": "надбавки",
-          "example": "До базової ціни додається невелика націнка."
+          "text": "залишкова вартість",
+          "plural": "залишкові вартості",
+          "example": "Через п’ять років автомобіль має ще невелику залишкову вартість."
         },
         "en": {
-          "text": "surcharge, markup",
-          "plural": "surcharges",
-          "example": "A small surcharge is added to the base price."
+          "text": "residual value",
+          "plural": "residual values",
+          "example": "After five years, the car still has a small residual value."
         }
       }
     },
     {
       "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Rendite",
+          "article": "die",
+          "plural": "Renditen",
+          "example": "Die Rendite dieser Anlage liegt bei fünf Prozent.",
+          "notes": "Merged duplicates: return, yield (дохідність, прибутковість)"
+        },
+        "uk": {
+          "text": "дохідність, рентабельність",
+          "plural": "дохідності",
+          "example": "Дохідність цього вкладення становить п'ять відсотків."
+        },
+        "en": {
+          "text": "return (on investment), yield",
+          "plural": "returns",
+          "example": "The return on this investment is five percent."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Renditefaktor",
+          "article": "der",
+          "plural": "Renditefaktoren",
+          "example": "Die Lage ist ein entscheidender Renditefaktor."
+        },
+        "uk": {
+          "text": "фактор дохідності",
+          "plural": "фактори дохідності",
+          "example": "Розташування є вирішальним фактором дохідності."
+        },
+        "en": {
+          "text": "return factor; yield factor",
+          "plural": "return factors",
+          "example": "Location is a decisive yield factor."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Rückfluss",
+          "article": "der",
+          "plural": "Rückflüsse",
+          "example": "Der finanzielle Rückfluss aus dem Projekt beginnt nächstes Jahr."
+        },
+        "uk": {
+          "text": "повернення коштів, грошовий потік",
+          "plural": "повернення коштів",
+          "example": "Фінансове повернення коштів від проєкту почнеться наступного року."
+        },
+        "en": {
+          "text": "return flow, cash inflow",
+          "plural": "return flows",
+          "example": "The financial return flow from the project starts next year."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Kapitalrückfluss",
+          "article": "der",
+          "plural": "Kapitalrückflüsse",
+          "example": "Ein schneller Kapitalrückfluss senkt das Risiko."
+        },
+        "uk": {
+          "text": "повернення капіталу",
+          "plural": "повернення капіталу",
+          "example": "Швидке повернення капіталу знижує ризик."
+        },
+        "en": {
+          "text": "return of capital, cash inflow",
+          "plural": "capital returns",
+          "example": "A fast return of capital reduces risk."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Kapitalrendite",
+          "article": "die",
+          "plural": "Kapitalrenditen",
+          "example": "Die Kapitalrendite lag bei acht Prozent."
+        },
+        "uk": {
+          "text": "прибутковість капіталу; рентабельність капіталу",
+          "plural": "прибутковості капіталу",
+          "example": "Прибутковість капіталу становила вісім відсотків."
+        },
+        "en": {
+          "text": "return on capital",
+          "plural": "returns on capital",
+          "example": "The return on capital was eight percent."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Einnahme",
+          "article": "die",
+          "plural": "Einnahmen",
+          "example": "Die Einnahmen sind in diesem Quartal gestiegen."
+        },
+        "uk": {
+          "text": "надходження, дохід",
+          "plural": "надходження",
+          "example": "Надходження в цьому кварталі зросли."
+        },
+        "en": {
+          "text": "revenue, income",
+          "plural": "revenues",
+          "example": "Revenues increased this quarter."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Erlös",
+          "article": "der",
+          "plural": "Erlöse",
+          "example": "Der gesamte Erlös des Konzerts wird gespendet."
+        },
+        "uk": {
+          "text": "виручка / дохід від продажів",
+          "plural": "виручки / доходи",
+          "example": "Усю виручку від концерту буде передано на благодійність."
+        },
+        "en": {
+          "text": "revenue / proceeds",
+          "plural": "revenues",
+          "example": "All proceeds from the concert will be donated."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Umsatz, Einnahmen",
+          "article": "der",
+          "plural": "Umsätze",
+          "example": "Der Umsatz des Unternehmens ist gestiegen."
+        },
+        "uk": {
+          "text": "дохід",
+          "plural": "доходи",
+          "example": "Дохід компанії зріс."
+        },
+        "en": {
+          "text": "revenue",
+          "plural": "revenues",
+          "example": "The company's revenue has increased."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Ertragsseite",
+          "article": "die",
+          "plural": "Ertragsseiten",
+          "example": "Die Ertragsseite hat sich dank neuer Kunden positiv entwickelt."
+        },
+        "uk": {
+          "text": "дохідна частина",
+          "plural": "дохідні частини",
+          "example": "Дохідна частина позитивно зросла завдяки новим клієнтам."
+        },
+        "en": {
+          "text": "revenue side, income side",
+          "plural": "revenue sides",
+          "example": "The revenue side developed positively thanks to new customers."
+        }
+      }
+    },
+    {
+      "id": "word-23",
       "translations": {
         "de": {
           "text": "Risikoaufschlag",
@@ -293,7 +484,7 @@
       }
     },
     {
-      "id": "word-15",
+      "id": "word-24",
       "translations": {
         "de": {
           "text": "Risikoquote",
@@ -314,84 +505,197 @@
       }
     },
     {
-      "id": "word-16",
+      "id": "word-25",
       "translations": {
         "de": {
-          "text": "Anlagevermögen",
-          "article": "das",
-          "example": "Gebäude und Maschinen zählen zum Anlagevermögen."
-        },
-        "uk": {
-          "text": "необоротні активи, основні засоби",
-          "example": "Будівлі та верстати належать до необоротних активів."
-        },
-        "en": {
-          "text": "fixed assets",
-          "example": "Buildings and machinery count as fixed assets."
-        }
-      }
-    },
-    {
-      "id": "word-17",
-      "translations": {
-        "de": {
-          "text": "Umlaufvermögen",
-          "article": "das",
-          "example": "Warenlager und Bankguthaben gehören zum Umlaufvermögen."
-        },
-        "uk": {
-          "text": "оборотні активи",
-          "example": "Складські запаси та кошти на рахунку належать до оборотних активів."
-        },
-        "en": {
-          "text": "current assets",
-          "example": "Inventory and bank balances belong to current assets."
-        }
-      }
-    },
-    {
-      "id": "word-18",
-      "translations": {
-        "de": {
-          "text": "Vermögen",
-          "article": "das",
-          "plural": "Vermögen",
-          "example": "Das gesamte Vermögen wird in der Bilanz erfasst.",
-          "notes": "Also means 'ability/capacity' (e.g. Leistungsvermögen)."
-        },
-        "uk": {
-          "text": "майно, активи; спроможність",
-          "example": "Усе майно відображається в балансі."
-        },
-        "en": {
-          "text": "assets, fortune; capability",
-          "example": "All assets are recorded in the balance sheet."
-        }
-      }
-    },
-    {
-      "id": "word-19",
-      "translations": {
-        "de": {
-          "text": "Anleihe",
+          "text": "Überschlagsrechnung",
           "article": "die",
-          "plural": "Anleihen",
-          "example": "Staatsanleihen gelten meist als relativ sichere Anleihe."
+          "plural": "Überschlagsrechnungen",
+          "example": "Eine kurze Überschlagsrechnung zeigt sofort, ob das Budget reicht."
         },
         "uk": {
-          "text": "облігація",
-          "plural": "облігації",
-          "example": "Державні облігації зазвичай вважаються відносно надійним вкладенням."
+          "text": "приблизний розрахунок",
+          "plural": "приблизні розрахунки",
+          "example": "Короткий приблизний розрахунок одразу показує, чи вистачить бюджету."
         },
         "en": {
-          "text": "bond",
-          "plural": "bonds",
-          "example": "Government bonds are usually considered a relatively safe bond."
+          "text": "rough calculation, ballpark estimate",
+          "plural": "rough calculations",
+          "example": "A quick rough calculation immediately shows whether the budget is enough."
         }
       }
     },
     {
-      "id": "word-20",
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Gehalt",
+          "article": "das",
+          "plural": "Gehälter",
+          "example": "Sein monatliches Gehalt wurde überwiesen."
+        },
+        "uk": {
+          "text": "зарплата",
+          "plural": "зарплати",
+          "example": "Його щомісячну зарплату переказали."
+        },
+        "en": {
+          "text": "salary",
+          "plural": "salaries",
+          "example": "His monthly salary was transferred."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Vertreterprovision",
+          "article": "die",
+          "plural": "Vertreterprovisionen",
+          "example": "Die Vertreterprovision wird monatlich ausgezahlt."
+        },
+        "uk": {
+          "text": "комісія торгового представника",
+          "plural": "комісії торгового представника",
+          "example": "Комісія торгового представника виплачується щомісяця."
+        },
+        "en": {
+          "text": "sales representative commission",
+          "plural": "sales representative commissions",
+          "example": "The sales representative commission is paid out monthly."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Sparer",
+          "article": "der",
+          "plural": "Sparer",
+          "example": "Jeder Sparer sucht nach sicheren Anlagen."
+        },
+        "uk": {
+          "text": "заощадник",
+          "plural": "заощадники",
+          "example": "Кожен заощадник шукає надійні способи зберегти кошти."
+        },
+        "en": {
+          "text": "saver",
+          "plural": "savers",
+          "example": "Every saver looks for safe investments."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Einsparung",
+          "article": "die",
+          "plural": "Einsparungen",
+          "example": "Durch LED-Lampen erzielen wir eine deutliche Einsparung beim Strom."
+        },
+        "uk": {
+          "text": "заощадження / економія",
+          "plural": "заощадження",
+          "example": "Завдяки світлодіодним лампам ми досягаємо значної економії електроенергії."
+        },
+        "en": {
+          "text": "saving",
+          "plural": "savings",
+          "example": "Through LED lamps, we achieve significant electricity savings."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Ersparnis",
+          "article": "die",
+          "plural": "Ersparnisse",
+          "example": "Die jährliche Ersparnis beträgt fast tausend Euro.",
+          "notes": "Also neuter 'das Ersparnis' in some regions, standard is 'die Ersparnis'. | Also: Ersparnisse | Usually used in the plural. | EN: saving"
+        },
+        "uk": {
+          "text": "заощадження, економія",
+          "plural": "заощадження",
+          "example": "Щорічна економія становить майже тисячу євро."
+        },
+        "en": {
+          "text": "savings",
+          "plural": "savings",
+          "example": "The annual savings amount to almost a thousand euros."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Sparkonto",
+          "article": "das",
+          "plural": "Sparkonten",
+          "example": "Jeden Monat überweise ich einen kleinen Betrag auf mein Sparkonto."
+        },
+        "uk": {
+          "text": "ощадний рахунок",
+          "plural": "ощадні рахунки",
+          "example": "Щомісяця я переказую невелику суму на свій ощадний рахунок."
+        },
+        "en": {
+          "text": "savings account",
+          "plural": "savings accounts",
+          "example": "Every month I transfer a small amount to my savings account."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Sekundärsektor",
+          "article": "der",
+          "plural": "Sekundärsektoren",
+          "example": "Der Sekundärsektor umfasst Industrie und Handwerk."
+        },
+        "uk": {
+          "text": "вторинний сектор (економіки)",
+          "plural": "вторинні сектори",
+          "example": "Вторинний сектор охоплює промисловість і ремесла."
+        },
+        "en": {
+          "text": "secondary sector",
+          "plural": "secondary sectors",
+          "example": "The secondary sector includes industry and crafts."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Verkaufspreis",
+          "article": "der",
+          "plural": "Verkaufspreise",
+          "example": "Der empfohlene Verkaufspreis liegt bei zwanzig Euro."
+        },
+        "uk": {
+          "text": "ціна продажу",
+          "plural": "ціни продажу",
+          "example": "Рекомендована ціна продажу становить двадцять євро."
+        },
+        "en": {
+          "text": "selling price, retail price",
+          "plural": "selling prices",
+          "example": "The recommended selling price is twenty euros."
+        }
+      }
+    },
+    {
+      "id": "word-34",
       "translations": {
         "de": {
           "text": "Anteil",
@@ -413,7 +717,46 @@
       }
     },
     {
-      "id": "word-21",
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Stammkapital",
+          "article": "das",
+          "example": "Für die Gründung einer GmbH ist ein bestimmtes Stammkapital nötig."
+        },
+        "uk": {
+          "text": "статутний капітал",
+          "example": "Для заснування ТОВ необхідний певний статутний капітал."
+        },
+        "en": {
+          "text": "share capital, nominal capital",
+          "example": "A certain share capital is required to found a GmbH."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Aktionär",
+          "article": "der",
+          "plural": "Aktionäre",
+          "example": "Die Aktionäre stimmen heute über die Dividende ab."
+        },
+        "uk": {
+          "text": "акціонер",
+          "plural": "акціонери",
+          "example": "Сьогодні акціонери голосують за дивіденди."
+        },
+        "en": {
+          "text": "shareholder",
+          "plural": "shareholders",
+          "example": "The shareholders are voting on the dividend today."
+        }
+      }
+    },
+    {
+      "id": "word-37",
       "translations": {
         "de": {
           "text": "Anteilseigner",
@@ -434,175 +777,68 @@
       }
     },
     {
-      "id": "word-22",
+      "id": "word-38",
       "translations": {
         "de": {
-          "text": "Aufwendung",
+          "text": "Versandkosten",
           "article": "die",
-          "plural": "Aufwendungen",
-          "example": "Alle betrieblichen Aufwendungen werden genau dokumentiert."
+          "plural": "Versandkosten",
+          "example": "Die Versandkosten betragen pauschal fünf Euro.",
+          "notes": "Plural-only noun (Pluraletantum)."
         },
         "uk": {
-          "text": "витрата, затрата",
-          "plural": "витрати, затрати",
-          "example": "Усі операційні витрати ретельно документуються."
+          "text": "витрати на доставку",
+          "example": "Витрати на доставку становлять фіксовано п’ять євро."
         },
         "en": {
-          "text": "expenditure, expense",
-          "plural": "expenditures, expenses",
-          "example": "All operating expenses are carefully documented."
+          "text": "shipping costs",
+          "example": "Shipping costs are a flat rate of five euros."
         }
       }
     },
     {
-      "id": "word-23",
+      "id": "word-39",
       "translations": {
         "de": {
-          "text": "Zinsbindung",
+          "text": "Sozialabgabe",
           "article": "die",
-          "plural": "Zinsbindungen",
-          "example": "Wir haben eine Zinsbindung von zehn Jahren gewählt."
+          "plural": "die Sozialabgaben",
+          "example": "Vom Bruttolohn werden Steuern und Sozialabgaben abgezogen.",
+          "notes": "Original form in list: Sozialabgaben (plural)."
         },
         "uk": {
-          "text": "фіксація процентної ставки",
-          "plural": "фіксації процентної ставки",
-          "example": "Ми обрали фіксацію процентної ставки на десять років."
+          "text": "соціальний внесок",
+          "plural": "соціальні внески",
+          "example": "Із брутто-зарплати вираховуються податки та соціальні внески."
         },
         "en": {
-          "text": "fixed-interest period",
-          "plural": "fixed-interest periods",
-          "example": "We chose a fixed-interest period of ten years."
+          "text": "social security contribution",
+          "plural": "social security contributions",
+          "example": "Taxes and social security contributions are deducted from gross wages."
         }
       }
     },
     {
-      "id": "word-24",
+      "id": "word-40",
       "translations": {
         "de": {
-          "text": "Effektivzins",
-          "article": "der",
-          "plural": "Effektivzinssätze",
-          "example": "Der Effektivzins enthält alle zusätzlichen Kreditkosten."
-        },
-        "uk": {
-          "text": "ефективна процентна ставка",
-          "plural": "ефективні процентні ставки",
-          "example": "Ефективна процентна ставка враховує всі додаткові витрати за кредитом."
-        },
-        "en": {
-          "text": "effective interest rate",
-          "plural": "effective interest rates",
-          "example": "The effective interest rate includes all additional loan costs."
-        }
-      }
-    },
-    {
-      "id": "word-25",
-      "translations": {
-        "de": {
-          "text": "Jahreszins",
-          "article": "der",
-          "plural": "Jahreszinssätze",
-          "example": "Der effektive Jahreszins liegt bei vier Prozent."
-        },
-        "uk": {
-          "text": "річний відсоток",
-          "plural": "річні відсотки",
-          "example": "Ефективний річний відсоток становить чотири відсотки."
-        },
-        "en": {
-          "text": "annual interest rate",
-          "plural": "annual interest rates",
-          "example": "The effective annual interest rate is four percent."
-        }
-      }
-    },
-    {
-      "id": "word-26",
-      "translations": {
-        "de": {
-          "text": "Jahresrate",
+          "text": "Zahlungsfähigkeit",
           "article": "die",
-          "plural": "Jahresraten",
-          "example": "Die Versicherung kann auch als Jahresrate gezahlt werden."
+          "example": "Die Zahlungsfähigkeit des Unternehmens ist jederzeit gesichert.",
+          "notes": "EN: solvency"
         },
         "uk": {
-          "text": "річний платіж, річний внесок",
-          "plural": "річні платежі",
-          "example": "Страхування можна сплачувати також річним платежем."
+          "text": "платоспроможність",
+          "example": "Платоспроможність підприємства забезпечена в будь-який момент."
         },
         "en": {
-          "text": "annual installment",
-          "plural": "annual installments",
-          "example": "The insurance can also be paid as an annual installment."
+          "text": "solvency, ability to pay",
+          "example": "The company's solvency is secured at all times."
         }
       }
     },
     {
-      "id": "word-27",
-      "translations": {
-        "de": {
-          "text": "Tilgungsrate",
-          "article": "die",
-          "plural": "Tilgungsraten",
-          "example": "Wir haben eine monatliche Tilgungsrate von fünfhundert Euro vereinbart."
-        },
-        "uk": {
-          "text": "ставка погашення, платіж погашення",
-          "plural": "ставки погашення",
-          "example": "Ми погодили щомісячний платіж погашення в розмірі п’ятисот євро."
-        },
-        "en": {
-          "text": "repayment rate, amortization installment",
-          "plural": "repayment rates",
-          "example": "We agreed on a monthly repayment installment of five hundred euros."
-        }
-      }
-    },
-    {
-      "id": "word-28",
-      "translations": {
-        "de": {
-          "text": "Tilgungsplan",
-          "article": "der",
-          "plural": "Tilgungspläne",
-          "example": "Laut Tilgungsplan ist der Kredit in zehn Jahren abbezahlt."
-        },
-        "uk": {
-          "text": "план погашення",
-          "plural": "плани погашення",
-          "example": "Згідно з планом погашення кредит буде виплачено за десять років."
-        },
-        "en": {
-          "text": "repayment schedule, amortization schedule",
-          "plural": "repayment schedules",
-          "example": "According to the repayment schedule, the loan will be paid off in ten years."
-        }
-      }
-    },
-    {
-      "id": "word-29",
-      "translations": {
-        "de": {
-          "text": "Tilgung",
-          "article": "die",
-          "plural": "Tilgungen",
-          "example": "Die monatliche Tilgung beträgt 500 Euro."
-        },
-        "uk": {
-          "text": "погашення (кредиту)",
-          "plural": "погашення",
-          "example": "Щомісячне погашення становить 500 євро."
-        },
-        "en": {
-          "text": "repayment, amortization",
-          "plural": "repayments",
-          "example": "The monthly repayment is 500 euros."
-        }
-      }
-    },
-    {
-      "id": "word-30",
+      "id": "word-41",
       "translations": {
         "de": {
           "text": "Sondertilgung",
@@ -623,251 +859,23 @@
       }
     },
     {
-      "id": "word-31",
-      "translations": {
-        "de": {
-          "text": "tilgungsfrei",
-          "example": "In den ersten zwei Jahren ist das Darlehen tilgungsfrei.",
-          "notes": "Normalized casing from 'Tilgungsfrei'."
-        },
-        "uk": {
-          "text": "без погашення основної суми боргу",
-          "example": "У перші два роки позика надається без погашення основної суми боргу."
-        },
-        "en": {
-          "text": "repayment-free, grace-period",
-          "example": "In the first two years, the loan is repayment-free."
-        }
-      }
-    },
-    {
-      "id": "word-32",
-      "translations": {
-        "de": {
-          "text": "Verteidigungshaushalt",
-          "article": "der",
-          "plural": "die Verteidigungshaushalte",
-          "example": "Das Parlament hat den Verteidigungshaushalt erhöht."
-        },
-        "uk": {
-          "text": "оборонний бюджет",
-          "plural": "оборонні бюджети",
-          "example": "Парламент збільшив оборонний бюджет."
-        },
-        "en": {
-          "text": "defense budget",
-          "plural": "defense budgets",
-          "example": "Parliament increased the defense budget."
-        }
-      }
-    },
-    {
-      "id": "word-33",
-      "translations": {
-        "de": {
-          "text": "Haushaltsdefizit",
-          "article": "das",
-          "plural": "Haushaltsdefizite",
-          "example": "Die Regierung will das Haushaltsdefizit im nächsten Jahr senken."
-        },
-        "uk": {
-          "text": "дефіцит бюджету",
-          "plural": "дефіцити бюджету",
-          "example": "Уряд хоче зменшити дефіцит бюджету наступного року."
-        },
-        "en": {
-          "text": "budget deficit",
-          "plural": "budget deficits",
-          "example": "The government wants to reduce the budget deficit next year."
-        }
-      }
-    },
-    {
-      "id": "word-34",
-      "translations": {
-        "de": {
-          "text": "Haushaltsplan",
-          "article": "der",
-          "plural": "Haushaltspläne",
-          "example": "Der Haushaltsplan für das kommende Jahr wurde genehmigt."
-        },
-        "uk": {
-          "text": "бюджетний план",
-          "plural": "бюджетні плани",
-          "example": "Бюджетний план на наступний рік було затверджено."
-        },
-        "en": {
-          "text": "budget plan",
-          "plural": "budget plans",
-          "example": "The budget plan for the coming year was approved."
-        }
-      }
-    },
-    {
-      "id": "word-35",
-      "translations": {
-        "de": {
-          "text": "Ratenplan",
-          "article": "der",
-          "plural": "Ratenpläne",
-          "example": "Mit dem Ratenplan behalten Sie alle Zahlungen im Blick."
-        },
-        "uk": {
-          "text": "графік платежів",
-          "plural": "графіки платежів",
-          "example": "Завдяки графіку платежів ви тримаєте всі виплати під контролем."
-        },
-        "en": {
-          "text": "installment plan",
-          "plural": "installment plans",
-          "example": "With the installment plan, you keep track of all payments."
-        }
-      }
-    },
-    {
-      "id": "word-36",
-      "translations": {
-        "de": {
-          "text": "Ratendarlehen",
-          "article": "das",
-          "plural": "Ratendarlehen",
-          "example": "Bei einem Ratendarlehen bleibt die Tilgungsrate konstant."
-        },
-        "uk": {
-          "text": "кредит із погашенням частинами",
-          "plural": "кредити з погашенням частинами",
-          "example": "У кредиті з погашенням частинами сума погашення залишається незмінною."
-        },
-        "en": {
-          "text": "installment loan",
-          "plural": "installment loans",
-          "example": "In an installment loan, the principal repayment remains constant."
-        }
-      }
-    },
-    {
-      "id": "word-37",
-      "translations": {
-        "de": {
-          "text": "Blankodarlehen",
-          "article": "das",
-          "plural": "Blankodarlehen",
-          "example": "Ein Blankodarlehen wird ohne dingliche Sicherheiten vergeben."
-        },
-        "uk": {
-          "text": "незабезпечена позика",
-          "plural": "незабезпечені позики",
-          "example": "Незабезпечена позика видається без майнової застави."
-        },
-        "en": {
-          "text": "unsecured loan",
-          "plural": "unsecured loans",
-          "example": "An unsecured loan is granted without collateral."
-        }
-      }
-    },
-    {
-      "id": "word-38",
-      "translations": {
-        "de": {
-          "text": "Darlehen",
-          "article": "das",
-          "plural": "Darlehen",
-          "example": "Die Bank hat uns ein günstiges Darlehen bewilligt."
-        },
-        "uk": {
-          "text": "позика",
-          "plural": "позики",
-          "example": "Банк схвалив нам вигідну позику."
-        },
-        "en": {
-          "text": "loan",
-          "plural": "loans",
-          "example": "The bank approved a favorable loan for us."
-        }
-      }
-    },
-    {
-      "id": "word-39",
-      "translations": {
-        "de": {
-          "text": "Darlehensgeber",
-          "article": "der",
-          "plural": "Darlehensgeber",
-          "example": "Die Bank tritt hier als Darlehensgeber auf."
-        },
-        "uk": {
-          "text": "кредитор, позикодавець",
-          "plural": "кредитори",
-          "example": "Банк виступає тут як кредитор."
-        },
-        "en": {
-          "text": "lender",
-          "plural": "lenders",
-          "example": "The bank acts as the lender here."
-        }
-      }
-    },
-    {
-      "id": "word-40",
-      "translations": {
-        "de": {
-          "text": "Darlehensnehmer",
-          "article": "der",
-          "plural": "Darlehensnehmer",
-          "example": "Der Darlehensnehmer muss den Kredit mit Zinsen zurückzahlen."
-        },
-        "uk": {
-          "text": "позичальник",
-          "plural": "позичальники",
-          "example": "Позичальник повинен повернути кредит із відсотками."
-        },
-        "en": {
-          "text": "borrower",
-          "plural": "borrowers",
-          "example": "The borrower must repay the loan with interest."
-        }
-      }
-    },
-    {
-      "id": "word-41",
-      "translations": {
-        "de": {
-          "text": "Kreditnehmer",
-          "article": "der",
-          "plural": "Kreditnehmer",
-          "example": "Der Kreditnehmer muss ein regelmäßiges Einkommen nachweisen."
-        },
-        "uk": {
-          "text": "позичальник",
-          "plural": "позичальники",
-          "example": "Позичальник повинен підтвердити регулярний дохід."
-        },
-        "en": {
-          "text": "borrower",
-          "plural": "borrowers",
-          "example": "The borrower must prove a regular income."
-        }
-      }
-    },
-    {
       "id": "word-42",
       "translations": {
         "de": {
-          "text": "Kreditgeber",
-          "article": "der",
-          "plural": "Kreditgeber",
-          "example": "Der Kreditgeber prüft vor der Zusage alle Unterlagen."
+          "text": "Spekulation",
+          "article": "die",
+          "plural": "Spekulationen",
+          "example": "Die Spekulation mit Rohstoffen birgt hohe Risiken."
         },
         "uk": {
-          "text": "кредитор",
-          "plural": "кредитори",
-          "example": "Кредитор перевіряє всі документи перед схваленням."
+          "text": "спекуляція",
+          "plural": "спекуляції",
+          "example": "Спекуляція із сировиною несе високі ризики."
         },
         "en": {
-          "text": "lender, creditor",
-          "plural": "lenders, creditors",
-          "example": "The lender checks all documents before approval."
+          "text": "speculation",
+          "plural": "speculations",
+          "example": "Speculation in commodities carries high risks."
         }
       }
     },
@@ -875,20 +883,21 @@
       "id": "word-43",
       "translations": {
         "de": {
-          "text": "Kreditrate",
-          "article": "die",
-          "plural": "Kreditraten",
-          "example": "Wir zahlen die Kreditrate immer am Monatsanfang."
+          "text": "Verschwender",
+          "article": "der",
+          "plural": "Verschwender",
+          "example": "Er ist ein großer Verschwender beim Einkaufen.",
+          "notes": "Also Ausgeber (neutral)."
         },
         "uk": {
-          "text": "кредитний платіж, внесок за кредитом",
-          "plural": "кредитні платежі",
-          "example": "Ми завжди сплачуємо кредитний платіж на початку місяця."
+          "text": "витратник",
+          "plural": "витратники",
+          "example": "Він активний витратник під час розпродажів."
         },
         "en": {
-          "text": "loan installment",
-          "plural": "loan installments",
-          "example": "We always pay the loan installment at the beginning of the month."
+          "text": "spender",
+          "plural": "spenders",
+          "example": "He is a big spender during sales."
         }
       }
     },
@@ -896,20 +905,18 @@
       "id": "word-44",
       "translations": {
         "de": {
-          "text": "Rate",
+          "text": "Ausgaben",
           "article": "die",
-          "plural": "Raten",
-          "example": "Wir zahlen den Kredit in monatlichen Raten zurück."
+          "example": "Die Ausgaben müssen im Budget bleiben.",
+          "notes": "Usually plural in German (die Ausgaben) or das Ausgeben (spending as an action)."
         },
         "uk": {
-          "text": "внесок, частковий платіж",
-          "plural": "внески, платежі",
-          "example": "Ми виплачуємо кредит щомісячними платежами."
+          "text": "витрачання",
+          "example": "Надмірне витрачання коштів шкодить бюджету."
         },
         "en": {
-          "text": "installment, rate",
-          "plural": "installments, rates",
-          "example": "We pay back the loan in monthly installments."
+          "text": "spending",
+          "example": "Careful spending helps save money."
         }
       }
     },
@@ -917,20 +924,17 @@
       "id": "word-45",
       "translations": {
         "de": {
-          "text": "Pauschale",
-          "article": "die",
-          "plural": "Pauschalen",
-          "example": "Für die Reisekosten erhalten Sie eine feste Pauschale."
+          "text": "Gründungskapital",
+          "article": "das",
+          "example": "Für die GmbH ist ein festes Gründungskapital nötig."
         },
         "uk": {
-          "text": "фіксована ставка, паушальна сума",
-          "plural": "фіксовані ставки",
-          "example": "На витрати на відрядження ви отримуєте фіксовану ставку."
+          "text": "стартовий капітал, установчий капітал",
+          "example": "Для ТОВ потрібен фіксований установчий капітал."
         },
         "en": {
-          "text": "flat rate, lump sum",
-          "plural": "flat rates",
-          "example": "You receive a fixed flat rate for travel expenses."
+          "text": "start-up capital, initial capital",
+          "example": "A fixed initial capital is required for the GmbH."
         }
       }
     },
@@ -938,17 +942,21 @@
       "id": "word-46",
       "translations": {
         "de": {
-          "text": "pauschal",
-          "example": "Die Kosten werden pauschal berechnet.",
-          "notes": "Can mean 'flat-rate' (finance) or 'generalized/blanket' (statements)."
+          "text": "Bestand",
+          "article": "der",
+          "plural": "Bestände",
+          "example": "Der aktuelle Bestand im Lager ist ausreichend.",
+          "notes": "EN: inventory | Also means 'stocktaking / inventory count' (Inventur); variants include 'товарні запаси' and 'інвентаризація'."
         },
         "uk": {
-          "text": "фіксований, узагальнений",
-          "example": "Витрати розраховуються за фіксованим тарифом."
+          "text": "залишок; запас",
+          "plural": "залишки; запаси",
+          "example": "Поточний залишок на складі достатній."
         },
         "en": {
-          "text": "flat-rate, generalized",
-          "example": "The costs are calculated at a flat rate."
+          "text": "stock; inventory; balance",
+          "plural": "stocks; balances",
+          "example": "The current stock in the warehouse is sufficient."
         }
       }
     },
@@ -956,20 +964,20 @@
       "id": "word-47",
       "translations": {
         "de": {
-          "text": "Sollzins",
-          "article": "der",
-          "plural": "Sollzinssätze",
-          "example": "Der Sollzins ist niedriger als der effektive Jahreszins."
+          "text": "Börse",
+          "article": "die",
+          "plural": "Börsen",
+          "example": "Die Aktienkurse an der Börse sind heute gestiegen."
         },
         "uk": {
-          "text": "номінальна процентна ставка",
-          "plural": "номінальні процентні ставки",
-          "example": "Номінальна процентна ставка нижча за ефективну річну ставку."
+          "text": "біржа",
+          "plural": "біржі",
+          "example": "Курси акцій на біржі сьогодні зросли."
         },
         "en": {
-          "text": "nominal interest rate, borrowing rate",
-          "plural": "nominal interest rates",
-          "example": "The nominal interest rate is lower than the effective annual rate."
+          "text": "stock exchange",
+          "plural": "stock exchanges",
+          "example": "Share prices on the stock exchange rose today."
         }
       }
     },
@@ -977,20 +985,20 @@
       "id": "word-48",
       "translations": {
         "de": {
-          "text": "Zinssatz",
-          "article": "der",
-          "plural": "Zinssätze",
-          "example": "Der Zinssatz für den Kredit ist festgeschrieben."
+          "text": "Börsennotierung",
+          "article": "die",
+          "plural": "Börsennotierungen",
+          "example": "Das Unternehmen plant eine Börsennotierung im nächsten Jahr."
         },
         "uk": {
-          "text": "відсоткова ставка",
-          "plural": "відсоткові ставки",
-          "example": "Відсоткова ставка за кредитом зафіксована."
+          "text": "біржовий лістинг",
+          "plural": "біржові лістинги",
+          "example": "Компанія планує біржовий лістинг наступного року."
         },
         "en": {
-          "text": "interest rate",
-          "plural": "interest rates",
-          "example": "The interest rate for the loan is fixed."
+          "text": "stock exchange listing",
+          "plural": "stock exchange listings",
+          "example": "The company is planning a stock exchange listing next year."
         }
       }
     },
@@ -998,1257 +1006,23 @@
       "id": "word-49",
       "translations": {
         "de": {
-          "text": "Stundensatz",
-          "article": "der",
-          "plural": "Stundensätze",
-          "example": "Der Berater berechnet einen Stundensatz von neunzig Euro."
+          "text": "Fördermittel",
+          "article": "die",
+          "example": "Für das Forschungsprojekt wurden staatliche Fördermittel beantragt.",
+          "notes": "Usually used in plural (die Fördermittel)."
         },
         "uk": {
-          "text": "погодинна ставка",
-          "plural": "погодинні ставки",
-          "example": "Консультант нараховує погодинну ставку дев’яносто євро."
+          "text": "фінансова підтримка, субсидії",
+          "example": "На дослідницький проєкт було подано заявку на державні субсидії."
         },
         "en": {
-          "text": "hourly rate",
-          "plural": "hourly rates",
-          "example": "The consultant charges an hourly rate of ninety euros."
+          "text": "subsidies, grant funds",
+          "example": "Government subsidies were applied for the research project."
         }
       }
     },
     {
       "id": "word-50",
-      "translations": {
-        "de": {
-          "text": "Leistungsunterbrechung",
-          "article": "die",
-          "plural": "Leistungsunterbrechungen",
-          "example": "Bei fehlenden Unterlagen droht eine Leistungsunterbrechung."
-        },
-        "uk": {
-          "text": "призупинення виплат",
-          "plural": "призупинення виплат",
-          "example": "У разі відсутності документів загрожує призупинення виплат."
-        },
-        "en": {
-          "text": "interruption of benefits",
-          "plural": "interruptions of benefits",
-          "example": "Missing documents can result in an interruption of benefits."
-        }
-      }
-    },
-    {
-      "id": "word-51",
-      "translations": {
-        "de": {
-          "text": "Währungsunion",
-          "article": "die",
-          "plural": "die Währungsunionen",
-          "example": "Die Europäische Währungsunion führte den Euro ein."
-        },
-        "uk": {
-          "text": "валютний союз",
-          "plural": "валютні союзи",
-          "example": "Європейський валютний союз запровадив євро."
-        },
-        "en": {
-          "text": "monetary union",
-          "plural": "monetary unions",
-          "example": "The European Monetary Union introduced the euro."
-        }
-      }
-    },
-    {
-      "id": "word-52",
-      "translations": {
-        "de": {
-          "text": "Währung",
-          "article": "die",
-          "plural": "die Währungen",
-          "example": "Der Euro ist die gemeinsame Währung vieler EU-Länder."
-        },
-        "uk": {
-          "text": "валюта",
-          "plural": "валюти",
-          "example": "Євро є спільною валютою багатьох країн ЄС."
-        },
-        "en": {
-          "text": "currency",
-          "plural": "currencies",
-          "example": "The euro is the common currency of many EU countries."
-        }
-      }
-    },
-    {
-      "id": "word-53",
-      "translations": {
-        "de": {
-          "text": "Preisänderung",
-          "article": "die",
-          "plural": "Preisänderungen",
-          "example": "Über jede Preisänderung informieren wir rechtzeitig."
-        },
-        "uk": {
-          "text": "зміна ціни",
-          "plural": "зміни ціни",
-          "example": "Про кожну зміну ціни ми повідомляємо завчасно."
-        },
-        "en": {
-          "text": "price change",
-          "plural": "price changes",
-          "example": "We inform you in good time about every price change."
-        }
-      }
-    },
-    {
-      "id": "word-54",
-      "translations": {
-        "de": {
-          "text": "Preisverfall",
-          "article": "der",
-          "example": "Bei Elektronikgeräten gibt es oft einen schnellen Preisverfall."
-        },
-        "uk": {
-          "text": "падіння цін",
-          "example": "На електронні прилади часто спостерігається швидке падіння цін."
-        },
-        "en": {
-          "text": "price decline, price drop",
-          "example": "There is often a rapid price decline for electronic devices."
-        }
-      }
-    },
-    {
-      "id": "word-55",
-      "translations": {
-        "de": {
-          "text": "Bezieherkreis",
-          "article": "der",
-          "plural": "Bezieherkreise",
-          "example": "Der Bezieherkreis dieser Förderung wurde erweitert."
-        },
-        "uk": {
-          "text": "коло отримувачів",
-          "plural": "кола отримувачів",
-          "example": "Коло отримувачів цієї фінансової підтримки розширили."
-        },
-        "en": {
-          "text": "group of recipients",
-          "plural": "groups of recipients",
-          "example": "The group of recipients for this subsidy was expanded."
-        }
-      }
-    },
-    {
-      "id": "word-56",
-      "translations": {
-        "de": {
-          "text": "abziehen",
-          "example": "Der Arbeitgeber zieht die Lohnsteuer direkt ab.",
-          "notes": "Separable verb: ich ziehe ab."
-        },
-        "uk": {
-          "text": "віднімати, утримувати",
-          "example": "Роботодавець утримує податок на зарплату безпосередньо."
-        },
-        "en": {
-          "text": "to deduct, to subtract",
-          "example": "The employer deducts the income tax directly."
-        }
-      }
-    },
-    {
-      "id": "word-57",
-      "translations": {
-        "de": {
-          "text": "einziehen",
-          "example": "Die Bank wird den Betrag per Lastschrift einziehen."
-        },
-        "uk": {
-          "text": "стягувати; втягувати",
-          "example": "Банк стягне суму за прямим дебетом."
-        },
-        "en": {
-          "text": "to collect (payment); to pull in",
-          "example": "The bank will collect the amount by direct debit."
-        }
-      }
-    },
-    {
-      "id": "word-58",
-      "translations": {
-        "de": {
-          "text": "Giroverkehr",
-          "article": "der",
-          "example": "Überweisungen laufen über den bargeldlosen Giroverkehr."
-        },
-        "uk": {
-          "text": "безготівковий платіжний обіг",
-          "example": "Перекази здійснюються через безготівковий платіжний обіг."
-        },
-        "en": {
-          "text": "cashless payment transactions",
-          "example": "Transfers run through cashless payment transactions."
-        }
-      }
-    },
-    {
-      "id": "word-59",
-      "translations": {
-        "de": {
-          "text": "Mahnung",
-          "article": "die",
-          "plural": "Mahnungen",
-          "example": "Nach der zweiten Mahnung müssen wir rechtliche Schritte einleiten."
-        },
-        "uk": {
-          "text": "нагадування про оплату",
-          "plural": "нагадування",
-          "example": "Після другого нагадування ми мусимо вжити юридичних заходів."
-        },
-        "en": {
-          "text": "payment reminder, dunning letter",
-          "plural": "payment reminders",
-          "example": "After the second reminder, we have to take legal action."
-        }
-      }
-    },
-    {
-      "id": "word-60",
-      "translations": {
-        "de": {
-          "text": "Verzugszinsen",
-          "article": "die",
-          "example": "Bei verspäteter Zahlung werden Verzugszinsen berechnet.",
-          "notes": "Usually used in plural (die Verzugszinsen)."
-        },
-        "uk": {
-          "text": "пеня, відсотки за прострочення",
-          "example": "У разі затримки оплати нараховується пеня."
-        },
-        "en": {
-          "text": "default interest, late-payment interest",
-          "example": "In case of late payment, default interest is charged."
-        }
-      }
-    },
-    {
-      "id": "word-61",
-      "translations": {
-        "de": {
-          "text": "Zins",
-          "article": "der",
-          "plural": "Zinsen",
-          "example": "Der Zins sinkt, je mehr vom Kredit getilgt wird."
-        },
-        "uk": {
-          "text": "відсоток (за кредитом/вкладом)",
-          "plural": "відсотки",
-          "example": "Відсоток зменшується, що більше кредиту погашено."
-        },
-        "en": {
-          "text": "interest",
-          "plural": "interests",
-          "example": "The interest decreases as more of the loan is repaid."
-        }
-      }
-    },
-    {
-      "id": "word-62",
-      "translations": {
-        "de": {
-          "text": "Ausgabe",
-          "article": "die",
-          "plural": "Ausgaben",
-          "example": "Wir müssen jede größere Ausgabe im Voraus genehmigen lassen.",
-          "notes": "Means 'expense' (often plural), 'output' (IT), or 'edition' (publishing)."
-        },
-        "uk": {
-          "text": "витрата, вивід, видання",
-          "plural": "витрати, видання",
-          "example": "Ми повинні заздалегідь затвердити кожну велику витрату."
-        },
-        "en": {
-          "text": "expense, output, edition",
-          "plural": "expenses, outputs, editions",
-          "example": "We have to get every major expense approved in advance."
-        }
-      }
-    },
-    {
-      "id": "word-63",
-      "translations": {
-        "de": {
-          "text": "Auslage",
-          "article": "die",
-          "plural": "Auslagen",
-          "example": "Die beruflichen Auslagen werden monatlich erstattet.",
-          "notes": "Usually used in plural 'die Auslagen' (expenses/disbursements)."
-        },
-        "uk": {
-          "text": "видатки; витрати",
-          "plural": "видатки",
-          "example": "Службові видатки відшкодовуються щомісяця."
-        },
-        "en": {
-          "text": "expense; disbursement",
-          "plural": "expenses; disbursements",
-          "example": "Work-related expenses are reimbursed monthly."
-        }
-      }
-    },
-    {
-      "id": "word-64",
-      "translations": {
-        "de": {
-          "text": "Bankeinlage",
-          "article": "die",
-          "plural": "Bankeinlagen",
-          "example": "Bankeinlagen sind in der EU bis 100.000 Euro gesetzlich geschützt."
-        },
-        "uk": {
-          "text": "банківський депозит / банківський вклад",
-          "plural": "банківські депозити",
-          "example": "Банківські вклади в ЄС захищені законом до 100 000 євро."
-        },
-        "en": {
-          "text": "bank deposit",
-          "plural": "bank deposits",
-          "example": "Bank deposits are legally protected in the EU up to 100,000 euros."
-        }
-      }
-    },
-    {
-      "id": "word-65",
-      "translations": {
-        "de": {
-          "text": "Hinterlegung",
-          "article": "die",
-          "plural": "Hinterlegungen",
-          "example": "Für die Miete ist die Hinterlegung einer Kaution erforderlich."
-        },
-        "uk": {
-          "text": "депонування, внесення застави",
-          "plural": "депонування",
-          "example": "Для оренди потрібне внесення застави."
-        },
-        "en": {
-          "text": "deposit, safekeeping",
-          "plural": "deposits",
-          "example": "A security deposit is required for the rent."
-        }
-      }
-    },
-    {
-      "id": "word-66",
-      "translations": {
-        "de": {
-          "text": "Pfand",
-          "article": "das",
-          "plural": "Pfänder",
-          "example": "Auf Plastikflaschen zahlt man in Deutschland Pfand."
-        },
-        "uk": {
-          "text": "застава",
-          "plural": "застави",
-          "example": "За пластикові пляшки в Німеччині сплачується застава."
-        },
-        "en": {
-          "text": "deposit, pledge",
-          "plural": "deposits, pledges",
-          "example": "In Germany, you pay a deposit on plastic bottles."
-        }
-      }
-    },
-    {
-      "id": "word-67",
-      "translations": {
-        "de": {
-          "text": "Ausgleich",
-          "article": "der",
-          "plural": "Ausgleiche",
-          "example": "Als Ausgleich für die Überstunden bekommt er freie Tage."
-        },
-        "uk": {
-          "text": "компенсація, вирівнювання",
-          "plural": "компенсації",
-          "example": "Як компенсацію за понаднормові години він отримує вихідні дні."
-        },
-        "en": {
-          "text": "compensation, balance",
-          "plural": "compensations",
-          "example": "As compensation for overtime, he gets days off."
-        }
-      }
-    },
-    {
-      "id": "word-68",
-      "translations": {
-        "de": {
-          "text": "begleichen",
-          "example": "Wir werden die offene Rechnung sofort begleichen."
-        },
-        "uk": {
-          "text": "оплачувати, погашати",
-          "example": "Ми негайно оплатимо відкритий рахунок."
-        },
-        "en": {
-          "text": "to settle, to pay off",
-          "example": "We will settle the open invoice immediately."
-        }
-      }
-    },
-    {
-      "id": "word-69",
-      "translations": {
-        "de": {
-          "text": "bezahlen",
-          "example": "Kann man hier auch mit Karte bezahlen?",
-          "notes": "Inseparable verb (bezahlt, bezahlte, hat bezahlt)."
-        },
-        "uk": {
-          "text": "платити, оплачувати",
-          "example": "Чи можна тут також оплатити карткою?"
-        },
-        "en": {
-          "text": "to pay",
-          "example": "Can you also pay by card here?"
-        }
-      }
-    },
-    {
-      "id": "word-70",
-      "translations": {
-        "de": {
-          "text": "abbuchen",
-          "example": "Der Monatsbeitrag wird automatisch vom Konto abgebucht.",
-          "notes": "Separable verb."
-        },
-        "uk": {
-          "text": "списувати з рахунку",
-          "example": "Щомісячний внесок автоматично списується з рахунку."
-        },
-        "en": {
-          "text": "to debit, to deduct",
-          "example": "The monthly fee is automatically debited from the account."
-        }
-      }
-    },
-    {
-      "id": "word-71",
-      "translations": {
-        "de": {
-          "text": "abschlagen",
-          "example": "Man kann drei Prozent Skonto vom Rechnungsbetrag abschlagen."
-        },
-        "uk": {
-          "text": "віднімати, знижувати",
-          "example": "Від суми рахунку можна відняти три відсотки знижки."
-        },
-        "en": {
-          "text": "to deduct, to knock off",
-          "example": "You can deduct a three percent discount from the invoice amount."
-        }
-      }
-    },
-    {
-      "id": "word-72",
-      "translations": {
-        "de": {
-          "text": "Steuern absetzen",
-          "example": "Man kann Arbeitsmittel von der Steuer absetzen."
-        },
-        "uk": {
-          "text": "списувати з податків",
-          "example": "Робочі інструменти можна списати з податків."
-        },
-        "en": {
-          "text": "to deduct from taxes",
-          "example": "You can deduct work equipment from your taxes."
-        }
-      }
-    },
-    {
-      "id": "word-73",
-      "translations": {
-        "de": {
-          "text": "vorwiegend ansetzen",
-          "example": "Für solche Ausgaben sollte man einen Puffer vorwiegend ansetzen."
-        },
-        "uk": {
-          "text": "переважно закладати, визначати",
-          "example": "Для таких витрат варто переважно закладати резерв."
-        },
-        "en": {
-          "text": "to primarily estimate / set",
-          "example": "For such expenses, one should primarily set a buffer."
-        }
-      }
-    },
-    {
-      "id": "word-74",
-      "translations": {
-        "de": {
-          "text": "Bilanzen stärken",
-          "example": "Höhere Rücklagen helfen, die Bilanzen zu stärken."
-        },
-        "uk": {
-          "text": "зміцнювати фінансові показники",
-          "example": "Більші резерви допомагають зміцнювати фінансові показники."
-        },
-        "en": {
-          "text": "to strengthen balance sheets",
-          "example": "Higher reserves help strengthen balance sheets."
-        }
-      }
-    },
-    {
-      "id": "word-75",
-      "translations": {
-        "de": {
-          "text": "Bilanzanalyse",
-          "article": "die",
-          "plural": "Bilanzanalysen",
-          "example": "Die Bilanzanalyse zeigt die finanzielle Lage des Unternehmens."
-        },
-        "uk": {
-          "text": "аналіз балансу",
-          "plural": "аналізи балансу",
-          "example": "Аналіз балансу показує фінансовий стан підприємства."
-        },
-        "en": {
-          "text": "balance sheet analysis",
-          "plural": "balance sheet analyses",
-          "example": "The balance sheet analysis shows the company's financial position."
-        }
-      }
-    },
-    {
-      "id": "word-76",
-      "translations": {
-        "de": {
-          "text": "Lizenzankauf",
-          "article": "der",
-          "plural": "Lizenzankäufe",
-          "example": "Der Lizenzankauf wurde im Budget genehmigt."
-        },
-        "uk": {
-          "text": "купівля ліцензії",
-          "plural": "купівлі ліцензій",
-          "example": "Купівлю ліцензії було затверджено в бюджеті."
-        },
-        "en": {
-          "text": "license purchase",
-          "plural": "license purchases",
-          "example": "The license purchase was approved in the budget."
-        }
-      }
-    },
-    {
-      "id": "word-77",
-      "translations": {
-        "de": {
-          "text": "Kaufkraft",
-          "article": "die",
-          "example": "Bei hoher Inflation sinkt die Kaufkraft der Bevölkerung."
-        },
-        "uk": {
-          "text": "купівельна спроможність",
-          "example": "За високої інфляції купівельна спроможність населення знижується."
-        },
-        "en": {
-          "text": "purchasing power",
-          "example": "During high inflation, the purchasing power of the population falls."
-        }
-      }
-    },
-    {
-      "id": "word-78",
-      "translations": {
-        "de": {
-          "text": "Betrag",
-          "article": "der",
-          "plural": "Beträge",
-          "example": "Bitte überweisen Sie den offenen Betrag bis Freitag."
-        },
-        "uk": {
-          "text": "сума",
-          "plural": "суми",
-          "example": "Будь ласка, перекажіть відкриту суму до п'ятниці."
-        },
-        "en": {
-          "text": "amount, sum",
-          "plural": "amounts",
-          "example": "Please transfer the outstanding amount by Friday."
-        }
-      }
-    },
-    {
-      "id": "word-79",
-      "translations": {
-        "de": {
-          "text": "Fehlbetrag",
-          "article": "der",
-          "plural": "Fehlbeträge",
-          "example": "In der Kasse gab es einen kleinen Fehlbetrag."
-        },
-        "uk": {
-          "text": "дефіцит, нестача",
-          "plural": "нестачі",
-          "example": "У касі виявили невелику нестачу."
-        },
-        "en": {
-          "text": "deficit, shortfall",
-          "plural": "shortfalls",
-          "example": "There was a small shortfall in the cash register."
-        }
-      }
-    },
-    {
-      "id": "word-80",
-      "translations": {
-        "de": {
-          "text": "Break-even",
-          "article": "der",
-          "example": "Ab einer Verkaufszahl von tausend Stück erreichen wir den Break-even."
-        },
-        "uk": {
-          "text": "точка беззбитковості, рівень окупності",
-          "example": "Після продажу тисячі одиниць ми досягаємо точки беззбитковості."
-        },
-        "en": {
-          "text": "break-even point",
-          "example": "From a sales volume of one thousand units, we reach the break-even point."
-        }
-      }
-    },
-    {
-      "id": "word-81",
-      "translations": {
-        "de": {
-          "text": "Controlling",
-          "article": "das",
-          "example": "Das Controlling erstellt monatliche Abweichungsanalysen."
-        },
-        "uk": {
-          "text": "контролінг",
-          "example": "Контролінг готує щомісячний аналіз відхилень."
-        },
-        "en": {
-          "text": "controlling",
-          "example": "Controlling prepares monthly variance analyses."
-        }
-      }
-    },
-    {
-      "id": "word-82",
-      "translations": {
-        "de": {
-          "text": "Deckung",
-          "article": "die",
-          "plural": "Deckungen",
-          "example": "Die Deckung der Kosten ist durch den Kredit gesichert."
-        },
-        "uk": {
-          "text": "покриття, забезпечення",
-          "plural": "покриття",
-          "example": "Покриття витрат забезпечене кредитом."
-        },
-        "en": {
-          "text": "coverage",
-          "plural": "coverages",
-          "example": "Coverage of the costs is secured by the loan."
-        }
-      }
-    },
-    {
-      "id": "word-83",
-      "translations": {
-        "de": {
-          "text": "Dividende",
-          "article": "die",
-          "plural": "Dividenden",
-          "example": "Das Unternehmen zahlt seinen Aktionären eine hohe Dividende."
-        },
-        "uk": {
-          "text": "дивіденд",
-          "plural": "дивіденди",
-          "example": "Компанія виплачує своїм акціонерам високі дивіденди."
-        },
-        "en": {
-          "text": "dividend",
-          "plural": "dividends",
-          "example": "The company pays its shareholders a high dividend."
-        }
-      }
-    },
-    {
-      "id": "word-84",
-      "translations": {
-        "de": {
-          "text": "Durchschnittsgehalt",
-          "article": "das",
-          "plural": "Durchschnittsgehälter",
-          "example": "Das Durchschnittsgehalt in dieser Branche ist gestiegen."
-        },
-        "uk": {
-          "text": "середня заробітна плата",
-          "plural": "середні зарплати",
-          "example": "Середня заробітна плата в цій галузі зросла."
-        },
-        "en": {
-          "text": "average salary",
-          "plural": "average salaries",
-          "example": "The average salary in this industry has risen."
-        }
-      }
-    },
-    {
-      "id": "word-85",
-      "translations": {
-        "de": {
-          "text": "Einzug",
-          "article": "der",
-          "plural": "Einzüge",
-          "example": "Die Miete wird per Einzug vom Konto abgebucht."
-        },
-        "uk": {
-          "text": "списання коштів (інкасо)",
-          "plural": "списання",
-          "example": "Орендна плата списується з рахунку автоматично."
-        },
-        "en": {
-          "text": "direct debit, collection",
-          "plural": "direct debits",
-          "example": "The rent is collected from the account by direct debit."
-        }
-      }
-    },
-    {
-      "id": "word-86",
-      "translations": {
-        "de": {
-          "text": "hinzurechnen",
-          "example": "Man muss die Versandkosten noch hinzurechnen.",
-          "notes": "Separable verb."
-        },
-        "uk": {
-          "text": "додавати до розрахунку",
-          "example": "Потрібно ще додати до розрахунку вартість доставки."
-        },
-        "en": {
-          "text": "to add to the calculation",
-          "example": "You still have to add the shipping costs to the calculation."
-        }
-      }
-    },
-    {
-      "id": "word-87",
-      "translations": {
-        "de": {
-          "text": "draufrechnen",
-          "example": "Auf den Nettopreis muss man noch die Steuer draufrechnen."
-        },
-        "uk": {
-          "text": "додавати до розрахунку, накидати зверху",
-          "example": "До чистої ціни ще потрібно додати податок."
-        },
-        "en": {
-          "text": "to add on top (in calculation)",
-          "example": "You still have to add the tax on top of the net price."
-        }
-      }
-    },
-    {
-      "id": "word-88",
-      "translations": {
-        "de": {
-          "text": "errechnen",
-          "example": "Wir müssen den genauen Preis errechnen."
-        },
-        "uk": {
-          "text": "обчислювати",
-          "example": "Нам потрібно обчислити точну ціну."
-        },
-        "en": {
-          "text": "to calculate, to compute",
-          "example": "We need to calculate the exact price."
-        }
-      }
-    },
-    {
-      "id": "word-89",
-      "translations": {
-        "de": {
-          "text": "rechnen",
-          "example": "Wir rechnen mit höheren Kosten."
-        },
-        "uk": {
-          "text": "рахувати, розраховувати",
-          "example": "Ми розраховуємо на вищі витрати."
-        },
-        "en": {
-          "text": "to calculate, to expect",
-          "example": "We expect higher costs."
-        }
-      }
-    },
-    {
-      "id": "word-90",
-      "translations": {
-        "de": {
-          "text": "ausgeben",
-          "example": "Wir sollten nicht zu viel Geld für Werbung ausgeben."
-        },
-        "uk": {
-          "text": "витрачати, видавати",
-          "example": "Нам не варто витрачати надто багато грошей на рекламу."
-        },
-        "en": {
-          "text": "to spend, to issue",
-          "example": "We shouldn't spend too much money on advertising."
-        }
-      }
-    },
-    {
-      "id": "word-91",
-      "translations": {
-        "de": {
-          "text": "Leasinggeber",
-          "article": "der",
-          "plural": "Leasinggeber",
-          "example": "Der Leasinggeber bleibt Eigentümer des Fahrzeugs."
-        },
-        "uk": {
-          "text": "лізингодавець",
-          "plural": "лізингодавці",
-          "example": "Лізингодавець залишається власником автомобіля."
-        },
-        "en": {
-          "text": "lessor (leasing)",
-          "plural": "lessors",
-          "example": "The lessor remains the owner of the vehicle."
-        }
-      }
-    },
-    {
-      "id": "word-92",
-      "translations": {
-        "de": {
-          "text": "Leasingnehmer",
-          "article": "der",
-          "plural": "Leasingnehmer",
-          "example": "Der Leasingnehmer zahlt eine monatliche Rate."
-        },
-        "uk": {
-          "text": "лізингоодержувач",
-          "plural": "лізингоодержувачі",
-          "example": "Лізингоодержувач сплачує щомісячний платіж."
-        },
-        "en": {
-          "text": "lessee (leasing)",
-          "plural": "lessees",
-          "example": "The lessee pays a monthly installment."
-        }
-      }
-    },
-    {
-      "id": "word-93",
-      "translations": {
-        "de": {
-          "text": "Erlös",
-          "article": "der",
-          "plural": "Erlöse",
-          "example": "Der gesamte Erlös des Konzerts wird gespendet."
-        },
-        "uk": {
-          "text": "виручка / дохід від продажів",
-          "plural": "виручки / доходи",
-          "example": "Усю виручку від концерту буде передано на благодійність."
-        },
-        "en": {
-          "text": "revenue / proceeds",
-          "plural": "revenues",
-          "example": "All proceeds from the concert will be donated."
-        }
-      }
-    },
-    {
-      "id": "word-94",
-      "translations": {
-        "de": {
-          "text": "Umsatz",
-          "article": "der",
-          "plural": "Umsätze",
-          "example": "Der Umsatz ist im Vergleich zum Vorjahr um zehn Prozent gestiegen."
-        },
-        "uk": {
-          "text": "оборот, виручка",
-          "plural": "обороти",
-          "example": "Виручка зросла на десять відсотків порівняно з минулим роком."
-        },
-        "en": {
-          "text": "turnover, revenue",
-          "plural": "turnovers, revenues",
-          "example": "Revenue increased by ten percent compared to the previous year."
-        }
-      }
-    },
-    {
-      "id": "word-95",
-      "translations": {
-        "de": {
-          "text": "Finanzen",
-          "article": "die",
-          "example": "Sie ist in der Abteilung für Finanzen tätig.",
-          "notes": "Plural-only noun (die Finanzen)."
-        },
-        "uk": {
-          "text": "фінанси",
-          "example": "Вона працює у відділі фінансів."
-        },
-        "en": {
-          "text": "finances",
-          "example": "She works in the finance department."
-        }
-      }
-    },
-    {
-      "id": "word-96",
-      "translations": {
-        "de": {
-          "text": "Geförderte",
-          "article": "der",
-          "plural": "Geförderten",
-          "example": "Jeder Geförderte muss einen kurzen Bericht abgeben.",
-          "notes": "Removed leading article 'der'; feminine form is 'die Geförderte'. | Merged duplicates: recipient of funding, beneficiary (особа, яка отримує підтримку)"
-        },
-        "uk": {
-          "text": "отримувач фінансової підтримки",
-          "plural": "отримувачі підтримки",
-          "example": "Кожен отримувач фінансової підтримки має подати короткий звіт."
-        },
-        "en": {
-          "text": "beneficiary, grant recipient",
-          "plural": "beneficiaries",
-          "example": "Every grant recipient must submit a short report."
-        }
-      }
-    },
-    {
-      "id": "word-97",
-      "translations": {
-        "de": {
-          "text": "Geldmarkt",
-          "article": "der",
-          "plural": "Geldmärkte",
-          "example": "Banken leihen sich auf dem Geldmarkt kurzfristig Kapital."
-        },
-        "uk": {
-          "text": "грошовий ринок",
-          "plural": "грошові ринки",
-          "example": "Банки позичають короткостроковий капітал на грошовому ринку."
-        },
-        "en": {
-          "text": "money market",
-          "plural": "money markets",
-          "example": "Banks borrow short-term capital on the money market."
-        }
-      }
-    },
-    {
-      "id": "word-98",
-      "translations": {
-        "de": {
-          "text": "Geldmenge",
-          "article": "die",
-          "plural": "Geldmengen",
-          "example": "Die Zentralbank steuert die Geldmenge im Umlauf."
-        },
-        "uk": {
-          "text": "грошова маса",
-          "plural": "грошові маси",
-          "example": "Центральний банк регулює грошову масу в обігу."
-        },
-        "en": {
-          "text": "money supply",
-          "plural": "money supplies",
-          "example": "The central bank controls the money supply in circulation."
-        }
-      }
-    },
-    {
-      "id": "word-99",
-      "translations": {
-        "de": {
-          "text": "Wohngeld",
-          "article": "das",
-          "example": "Familien mit niedrigem Einkommen können Wohngeld beantragen.",
-          "notes": "Usually uncountable."
-        },
-        "uk": {
-          "text": "житлова допомога",
-          "example": "Сім'ї з низьким доходом можуть подати заяву на житлову допомогу."
-        },
-        "en": {
-          "text": "housing benefit",
-          "example": "Families with low income can apply for housing benefit."
-        }
-      }
-    },
-    {
-      "id": "word-100",
-      "translations": {
-        "de": {
-          "text": "Geschäftsjahr",
-          "article": "das",
-          "plural": "Geschäftsjahre",
-          "example": "Unser Geschäftsjahr beginnt am ersten Januar."
-        },
-        "uk": {
-          "text": "фінансовий рік",
-          "plural": "фінансові роки",
-          "example": "Наш фінансовий рік починається першого січня."
-        },
-        "en": {
-          "text": "fiscal year; financial year",
-          "plural": "fiscal years",
-          "example": "Our fiscal year begins on January first."
-        }
-      }
-    },
-    {
-      "id": "word-101",
-      "translations": {
-        "de": {
-          "text": "Gläubiger",
-          "article": "der",
-          "plural": "Gläubiger",
-          "example": "Der Gläubiger hat Anspruch auf pünktliche Rückzahlung."
-        },
-        "uk": {
-          "text": "кредитор",
-          "plural": "кредитори",
-          "example": "Кредитор має право на вчасне повернення боргу."
-        },
-        "en": {
-          "text": "creditor",
-          "plural": "creditors",
-          "example": "The creditor is entitled to timely repayment."
-        }
-      }
-    },
-    {
-      "id": "word-102",
-      "translations": {
-        "de": {
-          "text": "Hypothek",
-          "article": "die",
-          "plural": "Hypotheken",
-          "example": "Auf dem Haus liegt noch eine hohe Hypothek."
-        },
-        "uk": {
-          "text": "іпотека",
-          "plural": "іпотеки",
-          "example": "На будинку ще є велика іпотека."
-        },
-        "en": {
-          "text": "mortgage",
-          "plural": "mortgages",
-          "example": "There is still a large mortgage on the house."
-        }
-      }
-    },
-    {
-      "id": "word-103",
-      "translations": {
-        "de": {
-          "text": "Liquidität",
-          "article": "die",
-          "plural": "Liquiditäten",
-          "example": "Eine ausreichende Liquidität schützt vor Zahlungsengpässen."
-        },
-        "uk": {
-          "text": "ліквідність",
-          "plural": "ліквідності",
-          "example": "Достатня ліквідність захищає від затримок платежів."
-        },
-        "en": {
-          "text": "liquidity",
-          "plural": "liquidities",
-          "example": "Sufficient liquidity protects against payment bottlenecks."
-        }
-      }
-    },
-    {
-      "id": "word-104",
-      "translations": {
-        "de": {
-          "text": "Liquiditätsengpass",
-          "article": "der",
-          "plural": "Liquiditätsengpässe",
-          "example": "Späte Kundenzahlungen können einen Liquiditätsengpass auslösen."
-        },
-        "uk": {
-          "text": "нестача ліквідності, касовий розрив",
-          "plural": "нестачі ліквідності",
-          "example": "Затримка оплат від клієнтів може спричинити нестачу ліквідності."
-        },
-        "en": {
-          "text": "liquidity bottleneck, cash crunch",
-          "plural": "liquidity bottlenecks",
-          "example": "Late customer payments can trigger a liquidity bottleneck."
-        }
-      }
-    },
-    {
-      "id": "word-105",
-      "translations": {
-        "de": {
-          "text": "Nutzungsdauer",
-          "article": "die",
-          "plural": "Nutzungsdauern",
-          "example": "Die durchschnittliche Nutzungsdauer eines Laptops beträgt vier Jahre."
-        },
-        "uk": {
-          "text": "строк використання, строк експлуатації",
-          "plural": "строки використання",
-          "example": "Середній строк експлуатації ноутбука становить чотири роки."
-        },
-        "en": {
-          "text": "useful life, service life",
-          "plural": "service lives",
-          "example": "The average service life of a laptop is four years."
-        }
-      }
-    },
-    {
-      "id": "word-106",
-      "translations": {
-        "de": {
-          "text": "Provision",
-          "article": "die",
-          "plural": "Provisionen",
-          "example": "Der Makler erhält eine Provision von drei Prozent."
-        },
-        "uk": {
-          "text": "комісія, комісійна винагорода",
-          "plural": "комісії",
-          "example": "Маклер отримує комісійну винагороду в розмірі трьох відсотків."
-        },
-        "en": {
-          "text": "commission",
-          "plural": "commissions",
-          "example": "The broker receives a commission of three percent."
-        }
-      }
-    },
-    {
-      "id": "word-107",
-      "translations": {
-        "de": {
-          "text": "Vertreterprovision",
-          "article": "die",
-          "plural": "Vertreterprovisionen",
-          "example": "Die Vertreterprovision wird monatlich ausgezahlt."
-        },
-        "uk": {
-          "text": "комісія торгового представника",
-          "plural": "комісії торгового представника",
-          "example": "Комісія торгового представника виплачується щомісяця."
-        },
-        "en": {
-          "text": "sales representative commission",
-          "plural": "sales representative commissions",
-          "example": "The sales representative commission is paid out monthly."
-        }
-      }
-    },
-    {
-      "id": "word-108",
-      "translations": {
-        "de": {
-          "text": "Reichtum",
-          "article": "der",
-          "plural": "Reichtümer",
-          "example": "Wahrer Reichtum besteht nicht nur aus Geld."
-        },
-        "uk": {
-          "text": "багатство",
-          "plural": "багатства",
-          "example": "Справжнє багатство полягає не лише в грошах."
-        },
-        "en": {
-          "text": "wealth, richness",
-          "plural": "riches",
-          "example": "True wealth does not consist only of money."
-        }
-      }
-    },
-    {
-      "id": "word-109",
-      "translations": {
-        "de": {
-          "text": "Rente",
-          "article": "die",
-          "plural": "Renten",
-          "example": "Nach vierzig Arbeitsjahren geht er in Rente."
-        },
-        "uk": {
-          "text": "пенсія",
-          "plural": "пенсії",
-          "example": "Після сорока років роботи він виходить на пенсію."
-        },
-        "en": {
-          "text": "pension, retirement",
-          "plural": "pensions",
-          "example": "After forty years of work, he is retiring."
-        }
-      }
-    },
-    {
-      "id": "word-110",
-      "translations": {
-        "de": {
-          "text": "Reserve",
-          "article": "die",
-          "plural": "Reserven",
-          "example": "Das Unternehmen hält eine finanzielle Reserve bereit."
-        },
-        "uk": {
-          "text": "резерв; запас",
-          "plural": "резерви; запаси",
-          "example": "Підприємство тримає фінансовий резерв."
-        },
-        "en": {
-          "text": "reserve; backup",
-          "plural": "reserves",
-          "example": "The company keeps a financial reserve ready."
-        }
-      }
-    },
-    {
-      "id": "word-111",
-      "translations": {
-        "de": {
-          "text": "Rücklage",
-          "article": "die",
-          "plural": "Rücklagen",
-          "example": "Für unerwartete Ausgaben bildet die Firma eine Rücklage."
-        },
-        "uk": {
-          "text": "резерв, резервний фонд",
-          "plural": "резерви",
-          "example": "На випадок непередбачуваних витрат фірма формує резерв."
-        },
-        "en": {
-          "text": "reserve, reserve fund",
-          "plural": "reserves",
-          "example": "The company builds a reserve for unexpected expenses."
-        }
-      }
-    },
-    {
-      "id": "word-112",
       "translations": {
         "de": {
           "text": "Subvention",
@@ -2270,35 +1044,657 @@
       }
     },
     {
-      "id": "word-113",
+      "id": "word-51",
       "translations": {
         "de": {
-          "text": "Umlauf",
+          "text": "Aufschlag",
           "article": "der",
-          "plural": "Umläufe",
-          "example": "Seit diesem Jahr sind neue Münzen im Umlauf."
+          "plural": "Aufschläge",
+          "example": "Auf den Grundpreis kommt ein kleiner Aufschlag."
         },
         "uk": {
-          "text": "обіг, оборот",
-          "plural": "обіги",
-          "example": "Із цього року в обігу перебувають нові монети."
+          "text": "надбавка, націнка",
+          "plural": "надбавки",
+          "example": "До базової ціни додається невелика націнка."
         },
         "en": {
-          "text": "circulation",
-          "plural": "circulations",
-          "example": "New coins have been in circulation since this year."
+          "text": "surcharge, markup",
+          "plural": "surcharges",
+          "example": "A small surcharge is added to the base price."
         }
       }
     },
     {
-      "id": "word-114",
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Zuschlag",
+          "article": "der",
+          "plural": "Zuschläge",
+          "example": "Für Nachtarbeit gibt es einen gesetzlichen Zuschlag."
+        },
+        "uk": {
+          "text": "надбавка, націнка",
+          "plural": "надбавки, націнки",
+          "example": "За нічну роботу передбачена законодавча надбавка."
+        },
+        "en": {
+          "text": "surcharge, supplement",
+          "plural": "surcharges, supplements",
+          "example": "There is a statutory surcharge for night work."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Zuschlagsatz",
+          "article": "der",
+          "plural": "Zuschlagsätze",
+          "example": "Der Zuschlagsatz für Gemeinkosten liegt bei zwanzig Prozent."
+        },
+        "uk": {
+          "text": "ставка націнки",
+          "plural": "ставки націнки",
+          "example": "Ставка націнки на накладні витрати становить двадцять відсотків."
+        },
+        "en": {
+          "text": "surcharge rate, markup rate",
+          "plural": "surcharge rates",
+          "example": "The overhead surcharge rate is twenty percent."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Überschuss",
+          "article": "der",
+          "plural": "Überschüsse",
+          "example": "Am Jahresende erzielte der Verein einen kleinen Überschuss.",
+          "notes": "EN: surplus"
+        },
+        "uk": {
+          "text": "надлишок, профіцит",
+          "plural": "надлишки",
+          "example": "Наприкінці року організація отримала невеликий профіцит."
+        },
+        "en": {
+          "text": "surplus, excess",
+          "plural": "surpluses",
+          "example": "At the end of the year, the association achieved a small surplus."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Abgabe",
+          "article": "die",
+          "plural": "Abgaben",
+          "example": "Steuern und soziale Abgaben werden automatisch abgezogen.",
+          "notes": "EN: levy"
+        },
+        "uk": {
+          "text": "податок, збір, подання",
+          "plural": "податки, збори",
+          "example": "Податки та соціальні збори стягуються автоматично."
+        },
+        "en": {
+          "text": "tax, levy, submission",
+          "plural": "taxes, levies",
+          "example": "Taxes and social contributions are deducted automatically."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Steuer",
+          "article": "die",
+          "plural": "Steuern",
+          "example": "Alle Bürgerinnen und Bürger müssen Steuern zahlen.",
+          "notes": "Note: 'das Steuer' means steering wheel."
+        },
+        "uk": {
+          "text": "податок",
+          "plural": "податки",
+          "example": "Усі громадяни повинні сплачувати податки."
+        },
+        "en": {
+          "text": "tax",
+          "plural": "taxes",
+          "example": "All citizens have to pay taxes."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Steuerbescheid",
+          "article": "der",
+          "plural": "die Steuerbescheide",
+          "example": "Gestern kam mein neuer Steuerbescheid per Post."
+        },
+        "uk": {
+          "text": "податкове повідомлення",
+          "plural": "податкові повідомлення",
+          "example": "Учора поштою надійшло моє нове податкове повідомлення."
+        },
+        "en": {
+          "text": "tax assessment notice",
+          "plural": "tax assessment notices",
+          "example": "My new tax assessment notice arrived by mail yesterday."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Steuerlast",
+          "article": "die",
+          "plural": "Steuerlasten",
+          "example": "Viele Unternehmen klagen über eine zu hohe Steuerlast."
+        },
+        "uk": {
+          "text": "податкове навантаження",
+          "plural": "податкові навантаження",
+          "example": "Багато компаній скаржаться на надто високе податкове навантаження."
+        },
+        "en": {
+          "text": "tax burden",
+          "plural": "tax burdens",
+          "example": "Many companies complain about an excessively high tax burden."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Steuererhöhung",
+          "article": "die",
+          "plural": "Steuererhöhungen",
+          "example": "Eine Steuererhöhung stößt oft auf Kritik."
+        },
+        "uk": {
+          "text": "підвищення податків",
+          "plural": "підвищення податків",
+          "example": "Підвищення податків часто викликає критику."
+        },
+        "en": {
+          "text": "tax increase",
+          "plural": "tax increases",
+          "example": "A tax increase often meets with criticism."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Steuerrecht",
+          "article": "das",
+          "example": "Eine Steuerberaterin kennt sich gut im Steuerrecht aus.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "податкове право",
+          "example": "Податкова консультантка добре розуміється на податковому праві."
+        },
+        "en": {
+          "text": "tax law",
+          "example": "A tax advisor knows tax law well."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Steuerrabatt",
+          "article": "der",
+          "plural": "Steuerrabatte",
+          "example": "Für umweltfreundliche Investitionen gibt es oft einen Steuerrabatt."
+        },
+        "uk": {
+          "text": "податкова знижка",
+          "plural": "податкові знижки",
+          "example": "Для екологічних інвестицій часто надається податкова знижка."
+        },
+        "en": {
+          "text": "tax rebate, tax discount",
+          "plural": "tax rebates",
+          "example": "There is often a tax rebate for eco-friendly investments."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Steuererklärung",
+          "article": "die",
+          "plural": "die Steuererklärungen",
+          "example": "Ich muss meine Steuererklärung bis Ende Juli abgeben."
+        },
+        "uk": {
+          "text": "податкова декларація",
+          "plural": "податкові декларації",
+          "example": "Я маю подати свою податкову декларацію до кінця липня."
+        },
+        "en": {
+          "text": "tax return",
+          "plural": "tax returns",
+          "example": "I have to submit my tax return by the end of July."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Besteuerung",
+          "article": "die",
+          "plural": "Besteuerungen",
+          "example": "Die Besteuerung von Kapitalerträgen wurde angepasst."
+        },
+        "uk": {
+          "text": "оподаткування",
+          "example": "Оподаткування доходів від капіталу було скориговано."
+        },
+        "en": {
+          "text": "taxation",
+          "example": "The taxation of capital gains has been adjusted."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Steuerzahler",
+          "article": "der",
+          "plural": "Steuerzahler",
+          "example": "Jeder Steuerzahler muss eine Erklärung abgeben."
+        },
+        "uk": {
+          "text": "платник податків",
+          "plural": "платники податків",
+          "example": "Кожен платник податків має подати декларацію."
+        },
+        "en": {
+          "text": "taxpayer",
+          "plural": "taxpayers",
+          "example": "Every taxpayer must file a tax return."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Kassierer",
+          "article": "der",
+          "plural": "Kassierer",
+          "example": "Der Kassierer zählt das Bargeld am Schalter.",
+          "notes": "Bank teller: Bankkaufmann / Kassierer."
+        },
+        "uk": {
+          "text": "касир",
+          "plural": "касири",
+          "example": "Касир перераховує готівку біля віконця."
+        },
+        "en": {
+          "text": "teller",
+          "plural": "tellers",
+          "example": "The bank teller counts the cash."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Tertiärsektor",
+          "article": "der",
+          "plural": "Tertiärsektoren",
+          "example": "Handel und IT gehören zum Tertiärsektor."
+        },
+        "uk": {
+          "text": "третинний сектор (сфера послуг)",
+          "plural": "третинні сектори",
+          "example": "Торгівля та ІТ належать до третинного сектору."
+        },
+        "en": {
+          "text": "tertiary sector",
+          "plural": "tertiary sectors",
+          "example": "Trade and IT belong to the tertiary sector."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Sparsamkeit",
+          "article": "die",
+          "example": "Sparsamkeit hilft dabei, Geld für größere Ziele zu sparen."
+        },
+        "uk": {
+          "text": "ощадливість",
+          "example": "Ощадливість допомагає заощаджувати гроші на великі цілі."
+        },
+        "en": {
+          "text": "thrift",
+          "example": "Thrift helps save money for bigger goals."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Gesamtkosten",
+          "article": "die",
+          "plural": "Gesamtkosten",
+          "example": "Die Gesamtkosten liegen deutlich unter dem Budget.",
+          "notes": "Plural-only noun (Pluraletantum)."
+        },
+        "uk": {
+          "text": "загальні витрати",
+          "example": "Загальні витрати значно нижчі за бюджет."
+        },
+        "en": {
+          "text": "total costs",
+          "example": "The total costs are well below the budget."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Handelskostenzuschlag",
+          "article": "der",
+          "plural": "Handelskostenzuschläge",
+          "example": "Auf den Einstandspreis kommt der Handelskostenzuschlag."
+        },
+        "uk": {
+          "text": "торговельна надбавка на витрати",
+          "plural": "торговельні надбавки на витрати",
+          "example": "До собівартості додається торговельна надбавка на витрати."
+        },
+        "en": {
+          "text": "trading cost surcharge, overhead markup",
+          "plural": "trading cost surcharges",
+          "example": "The overhead markup is added to the cost price."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Handelskosten",
+          "article": "die",
+          "example": "Durch direkte Verträge können wir die Handelskosten senken."
+        },
+        "uk": {
+          "text": "торговельні витрати",
+          "example": "Завдяки прямим договорам ми можемо знизити торговельні витрати."
+        },
+        "en": {
+          "text": "trading costs, commercial expenses",
+          "example": "Plural-only noun (Pluraletantum)."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Schatzamt",
+          "article": "das",
+          "plural": "Schatzämter",
+          "example": "Das Schatzamt verwaltet die staatlichen Finanzen."
+        },
+        "uk": {
+          "text": "казначейство",
+          "plural": "казначейства",
+          "example": "Казначейство управляє державними фінансами."
+        },
+        "en": {
+          "text": "treasury",
+          "plural": "treasuries",
+          "example": "The treasury manages public funds."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Umsatz",
+          "article": "der",
+          "plural": "Umsätze",
+          "example": "Der Umsatz ist im Vergleich zum Vorjahr um zehn Prozent gestiegen.",
+          "notes": "EN: turnover | Can also refer to staff turnover (Personalfluktuation)."
+        },
+        "uk": {
+          "text": "оборот, виручка",
+          "plural": "обороти",
+          "example": "Виручка зросла на десять відсотків порівняно з минулим роком."
+        },
+        "en": {
+          "text": "turnover, revenue",
+          "plural": "turnovers, revenues",
+          "example": "Revenue increased by ten percent compared to the previous year."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Stückkosten",
+          "article": "die",
+          "example": "Bei höherer Produktion sinken die Stückkosten.",
+          "notes": "Plural-only noun (die Stückkosten)."
+        },
+        "uk": {
+          "text": "собівартість одиниці",
+          "example": "За більших обсягів виробництва собівартість одиниці знижується."
+        },
+        "en": {
+          "text": "unit cost",
+          "example": "With higher production, unit costs decrease."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Einheitspreis",
+          "article": "der",
+          "plural": "Einheitspreise",
+          "example": "Der Einheitspreis pro Stück sinkt bei größeren Bestellungen."
+        },
+        "uk": {
+          "text": "ціна за одиницю",
+          "plural": "ціни за одиницю",
+          "example": "Ціна за одиницю знижується при більших замовленнях."
+        },
+        "en": {
+          "text": "unit price",
+          "plural": "unit prices",
+          "example": "The unit price per piece drops for larger orders."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Einzelpreis",
+          "article": "der",
+          "plural": "Einzelpreise",
+          "example": "Der Einzelpreis pro Stück beträgt zehn Euro."
+        },
+        "uk": {
+          "text": "ціна за одиницю",
+          "plural": "ціни за одиницю",
+          "example": "Ціна за одиницю становить десять євро."
+        },
+        "en": {
+          "text": "unit price",
+          "plural": "unit prices",
+          "example": "The unit price per piece is ten euros."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Leistungsabschreibung",
+          "article": "die",
+          "plural": "Leistungsabschreibungen",
+          "example": "Die Leistungsabschreibung richtet sich nach der tatsächlichen Nutzung."
+        },
+        "uk": {
+          "text": "виробнича амортизація",
+          "plural": "виробничі амортизації",
+          "example": "Виробнича амортизація залежить від фактичного використання."
+        },
+        "en": {
+          "text": "units-of-production depreciation",
+          "plural": "depreciation methods",
+          "example": "Units-of-production depreciation is based on actual usage."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Blankodarlehen",
+          "article": "das",
+          "plural": "Blankodarlehen",
+          "example": "Ein Blankodarlehen wird ohne dingliche Sicherheiten vergeben."
+        },
+        "uk": {
+          "text": "незабезпечена позика",
+          "plural": "незабезпечені позики",
+          "example": "Незабезпечена позика видається без майнової застави."
+        },
+        "en": {
+          "text": "unsecured loan",
+          "plural": "unsecured loans",
+          "example": "An unsecured loan is granted without collateral."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Nutzungsdauer",
+          "article": "die",
+          "plural": "Nutzungsdauern",
+          "example": "Die durchschnittliche Nutzungsdauer eines Laptops beträgt vier Jahre."
+        },
+        "uk": {
+          "text": "строк використання, строк експлуатації",
+          "plural": "строки використання",
+          "example": "Середній строк експлуатації ноутбука становить чотири роки."
+        },
+        "en": {
+          "text": "useful life, service life",
+          "plural": "service lives",
+          "example": "The average service life of a laptop is four years."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Nutzwert",
+          "article": "der",
+          "plural": "Nutzwert",
+          "example": "Der Nutzwert dieser Maschine ist für unseren Betrieb sehr hoch."
+        },
+        "uk": {
+          "text": "корисна вартість, корисна цінність",
+          "plural": "корисні вартості",
+          "example": "Корисна цінність цієї машини є дуже високою для нашого підприємства."
+        },
+        "en": {
+          "text": "utility value, practical value",
+          "plural": "utility values",
+          "example": "The utility value of this machine is very high for our operation."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Bewertungsgrundlage",
+          "article": "die",
+          "plural": "Bewertungsgrundlagen",
+          "example": "Der Marktwert dient als Bewertungsgrundlage für die Steuer."
+        },
+        "uk": {
+          "text": "база оцінки",
+          "plural": "бази оцінки",
+          "example": "Ринкова вартість служить базою оцінки для оподаткування."
+        },
+        "en": {
+          "text": "valuation basis",
+          "plural": "valuation bases",
+          "example": "Market value serves as the valuation basis for tax purposes."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Bewertungseinheit",
+          "article": "die",
+          "plural": "Bewertungseinheiten",
+          "example": "In der Bilanz werden Grundgeschäft und Sicherung als Bewertungseinheit geführt."
+        },
+        "uk": {
+          "text": "одиниця оцінки",
+          "plural": "одиниці оцінки",
+          "example": "У балансі основна операція та хеджування обліковуються як одиниця оцінки."
+        },
+        "en": {
+          "text": "valuation unit",
+          "plural": "valuation units",
+          "example": "In the balance sheet, the underlying transaction and hedge are recorded as a valuation unit."
+        }
+      }
+    },
+    {
+      "id": "word-82",
       "translations": {
         "de": {
           "text": "Wert",
           "article": "der",
           "plural": "Werte",
           "example": "Der Wert der Immobilie ist gestiegen.",
-          "notes": "Noun meaning value or worth."
+          "notes": "Noun meaning value or worth. | EN: value | Also used as a verb: 'to value' (schätzen)."
         },
         "uk": {
           "text": "цінність; вартість",
@@ -2313,28 +1709,1097 @@
       }
     },
     {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Wertschöpfung",
+          "article": "die",
+          "plural": "Wertschöpfungen",
+          "example": "Qualifizierte Mitarbeitende tragen wesentlich zur Wertschöpfung bei.",
+          "notes": "Merged duplicates: value creation, value added (додана вартість, створення вартості)"
+        },
+        "uk": {
+          "text": "створення вартості",
+          "plural": "створення вартості",
+          "example": "Кваліфіковані працівники суттєво сприяють створенню вартості."
+        },
+        "en": {
+          "text": "value creation",
+          "plural": "value creations",
+          "example": "Qualified employees contribute significantly to value creation."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Warenwert",
+          "article": "der",
+          "plural": "Warenwerte",
+          "example": "Der gesamte Warenwert der Lieferung beträgt 500 Euro."
+        },
+        "uk": {
+          "text": "вартість товару",
+          "plural": "вартості товарів",
+          "example": "Загальна вартість товару в поставці становить 500 євро."
+        },
+        "en": {
+          "text": "value of goods",
+          "plural": "values of goods",
+          "example": "The total value of goods in the delivery is 500 euros."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Umsatzsteuer",
+          "article": "die",
+          "plural": "Umsatzsteuern",
+          "example": "Die Umsatzsteuer beträgt in Deutschland meistens neunzehn Prozent.",
+          "notes": "Merged duplicates: value-added tax (VAT), sales tax (податок з обороту, ПДВ)"
+        },
+        "uk": {
+          "text": "податок на додану вартість (ПДВ)",
+          "plural": "податки на додану вартість",
+          "example": "ПДВ у Німеччині зазвичай становить дев’ятнадцять відсотків."
+        },
+        "en": {
+          "text": "value-added tax (VAT)",
+          "plural": "value-added taxes",
+          "example": "VAT in Germany is usually nineteen percent."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Umsatzsteuerersatz",
+          "article": "der",
+          "plural": "Umsatzsteuerersätze",
+          "example": "Der Umsatzsteuerersatz wird gesondert verbucht."
+        },
+        "uk": {
+          "text": "відшкодування ПДВ",
+          "plural": "відшкодування ПДВ",
+          "example": "Відшкодування ПДВ обліковується окремо."
+        },
+        "en": {
+          "text": "VAT reimbursement",
+          "plural": "VAT reimbursements",
+          "example": "The VAT reimbursement is booked separately."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Tresor",
+          "article": "der",
+          "example": "Die Goldreserven lagern in einem gesicherten Tresor.",
+          "plural": "Tresore",
+          "notes": "Variants include 'сховище' and 'банківське сховище'."
+        },
+        "uk": {
+          "text": "сховище",
+          "example": "Золоті резерви зберігаються в захищеному сховищі.",
+          "plural": "сховища"
+        },
+        "en": {
+          "text": "vault",
+          "example": "The gold reserves are stored in a secured vault.",
+          "plural": "vaults"
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Lohn",
+          "article": "der",
+          "example": "Der Lohn wird am Ende des Monats überwiesen.",
+          "plural": "Löhne",
+          "notes": "Variants include 'заробіток' and 'заробітна плата'."
+        },
+        "uk": {
+          "text": "заробіток",
+          "example": "Заробіток перераховують наприкінці місяця.",
+          "plural": "заробітки"
+        },
+        "en": {
+          "text": "wage",
+          "example": "The wage is transferred at the end of the month.",
+          "plural": "wages"
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Reichtum",
+          "article": "der",
+          "plural": "Reichtümer",
+          "example": "Wahrer Reichtum besteht nicht nur aus Geld.",
+          "notes": "EN: riches | EN: richness"
+        },
+        "uk": {
+          "text": "багатство",
+          "plural": "багатства",
+          "example": "Справжнє багатство полягає не лише в грошах."
+        },
+        "en": {
+          "text": "wealth, richness",
+          "plural": "riches",
+          "example": "True wealth does not consist only of money."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Reichtum, Wohlstand",
+          "article": "der",
+          "example": "Gesundheit ist wichtiger als materieller Reichtum."
+        },
+        "uk": {
+          "text": "багатство",
+          "example": "Здоров'я важливіше за матеріальне багатство."
+        },
+        "en": {
+          "text": "wealth",
+          "example": "Health is more important than material wealth."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Abhebung, Rückzug",
+          "article": "die",
+          "plural": "Abhebungen",
+          "example": "Jede Abhebung wird auf dem Kontoauszug angezeigt."
+        },
+        "uk": {
+          "text": "зняття, відкликання",
+          "plural": "зняття",
+          "example": "Кожне зняття коштів відображається у виписці."
+        },
+        "en": {
+          "text": "withdrawal",
+          "plural": "withdrawals",
+          "example": "Every withdrawal is shown on the bank statement."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Wert, wert",
+          "article": "der",
+          "example": "Dieses Museum ist auf jeden Fall einen Besuch wert.",
+          "notes": "Variants include noun 'вартість / цінність' (der Wert) and adjective 'вартий' (wert)."
+        },
+        "uk": {
+          "text": "вартість, вартий",
+          "example": "Цей музей точно вартий того, щоб його відвідати."
+        },
+        "en": {
+          "text": "worth",
+          "example": "This museum is definitely worth a visit."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Ertrag",
+          "article": "der",
+          "plural": "Erträge",
+          "example": "Der Ertrag aus dem Geschäft war höher als erwartet."
+        },
+        "uk": {
+          "text": "дохід, прибуток",
+          "plural": "доходи",
+          "example": "Дохід від бізнесу був вищим, ніж очікувалося."
+        },
+        "en": {
+          "text": "yield, revenue",
+          "plural": "yields, revenues",
+          "example": "The revenue from the business was higher than expected."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "ansammeln",
+          "example": "Über die Jahre kann man viel Kapital ansammeln.",
+          "notes": "From input 'accumulate / accumulates'."
+        },
+        "uk": {
+          "text": "накопичувати",
+          "example": "За роки можна накопичити значний капітал."
+        },
+        "en": {
+          "text": "accumulate",
+          "example": "You can accumulate savings over the years."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "sich leisten",
+          "example": "Ich kann mir dieses teure Auto nicht leisten."
+        },
+        "uk": {
+          "text": "дозволити собі",
+          "example": "Я не можу дозволити собі таке дороге авто."
+        },
+        "en": {
+          "text": "afford",
+          "example": "I cannot afford this expensive car."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "sich leihen / ausleihen",
+          "example": "Kann ich mir dein Buch bis morgen ausleihen?",
+          "notes": "Also: leihen | From input 'borrow / borrows'. Often 'sich etwas leihen'."
+        },
+        "uk": {
+          "text": "позичати",
+          "example": "Чи можу я позичити твою книгу до завтра?"
+        },
+        "en": {
+          "text": "borrow",
+          "example": "Can I borrow your book until tomorrow?"
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "aufladen / berechnen",
+          "example": "Ich muss mein Handy aufladen.",
+          "notes": "Also a noun meaning 'charge / fee / load' (die Gebühr / die Ladung)."
+        },
+        "uk": {
+          "text": "заряджати / плата",
+          "example": "Мені потрібно зарядити телефон."
+        },
+        "en": {
+          "text": "charge",
+          "example": "I need to charge my phone."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "ausgleichen, entschädigen",
+          "example": "Die Versicherung wird den Schaden vollständig ausgleichen.",
+          "notes": "From input 'compensate / compensates'."
+        },
+        "uk": {
+          "text": "компенсувати",
+          "example": "Страхова компанія повністю компенсує збитки."
+        },
+        "en": {
+          "text": "compensate",
+          "example": "The insurance will fully compensate for the damage."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Kosten",
+          "example": "Die monatlichen Kosten bleiben im geplanten Rahmen.",
+          "notes": "Plural-only noun (die Kosten). | EN: cost | From input 'cost (cost / costs)'."
+        },
+        "uk": {
+          "text": "витрати, вартість",
+          "example": "Щомісячні витрати залишаються в запланованих межах."
+        },
+        "en": {
+          "text": "costs",
+          "example": "The monthly costs remain within the planned budget."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "verdienen",
+          "example": "Sie verdient ein gutes Gehalt.",
+          "notes": "From input 'earn / earns'."
+        },
+        "uk": {
+          "text": "заробляти",
+          "example": "Вона заробляє хорошу зарплату."
+        },
+        "en": {
+          "text": "earn",
+          "example": "She earns a good salary."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "finanzieren",
+          "example": "Das Unternehmen wird das Projekt selbst finanzieren.",
+          "notes": "Also noun 'der Fonds' / 'фонд'."
+        },
+        "uk": {
+          "text": "фінансувати, фонд",
+          "example": "Інвестори готові фінансувати цей стартап."
+        },
+        "en": {
+          "text": "fund",
+          "example": "The organization will fund the research."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "versichern",
+          "example": "Wir möchten unser Auto gegen Diebstahl versichern.",
+          "notes": "From input 'insure / insures'."
+        },
+        "uk": {
+          "text": "страхувати",
+          "example": "Ми хочемо застрахувати авто від викрадення."
+        },
+        "en": {
+          "text": "insure",
+          "example": "We want to insure our car against theft."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "investieren",
+          "example": "Sie wollen in erneuerbare Energie investieren."
+        },
+        "uk": {
+          "text": "інвестувати",
+          "example": "Вони хочуть інвестувати у відновлювану енергетику."
+        },
+        "en": {
+          "text": "invest",
+          "example": "They want to invest in renewable energy."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "verleihen",
+          "example": "Die Bank verleiht Geld zu fairen Zinsen.",
+          "notes": "From input 'lend / lends'."
+        },
+        "uk": {
+          "text": "надавати в борг",
+          "example": "Банк надає кошти в борг під помірні відсотки."
+        },
+        "en": {
+          "text": "lend",
+          "example": "The bank lends money at fair interest rates."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Gemeinkosten",
+          "example": "Die Gemeinkosten werden anteilig auf die Abteilungen verteilt.",
+          "notes": "Usually plural in German ('die Gemeinkosten')."
+        },
+        "uk": {
+          "text": "накладні витрати",
+          "example": "Накладні витрати пропорційно розподіляються між відділами."
+        },
+        "en": {
+          "text": "overhead",
+          "example": "Overhead is allocated proportionally across departments."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "schulden",
+          "example": "Er schuldet mir noch zwanzig Euro.",
+          "notes": "From input 'owe / owes'."
+        },
+        "uk": {
+          "text": "бути винним",
+          "example": "Він досі винен мені двадцять євро."
+        },
+        "en": {
+          "text": "owe",
+          "example": "He still owes me twenty euros."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "bezahlen / zahlen",
+          "example": "Ich bezahle mit Karte."
+        },
+        "uk": {
+          "text": "платити / оплачувати",
+          "example": "Я плачу карткою."
+        },
+        "en": {
+          "text": "pay",
+          "example": "I pay by card."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "ausgeben / verbringen",
+          "example": "Wir verbringen den Sommer am Meer.",
+          "notes": "From input 'spend (spend / spends)'. 'ausgeben' = spend money; 'verbringen' = spend time."
+        },
+        "uk": {
+          "text": "витрачати / проводити",
+          "example": "Ми проводимо літо на морі."
+        },
+        "en": {
+          "text": "spend",
+          "example": "We spend the summer by the sea."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "zurückziehen, abheben",
+          "example": "Ich muss am Automaten Bargeld abheben.",
+          "notes": "'abheben' (withdraw money) vs 'zurückziehen' (withdraw an application/troops). | Also: abheben | From input 'withdraw / withdraws' (money from bank)."
+        },
+        "uk": {
+          "text": "відкликати, знімати",
+          "example": "Мені потрібно зняти готівку в банкоматі."
+        },
+        "en": {
+          "text": "withdraw",
+          "example": "I need to withdraw cash from the ATM."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "kostspielig",
+          "example": "Die Reparatur war ziemlich kostspielig."
+        },
+        "uk": {
+          "text": "дорогий",
+          "example": "Ремонт був доволі дорогим."
+        },
+        "en": {
+          "text": "costly",
+          "example": "The repair was quite costly."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "sparsam, wirtschaftlich",
+          "example": "Dieses Auto verbraucht sehr wenig und ist sparsam."
+        },
+        "uk": {
+          "text": "економний",
+          "example": "Цей автомобіль споживає мало пального і є дуже економним."
+        },
+        "en": {
+          "text": "economical",
+          "example": "This car uses very little fuel and is economical."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "teuer",
+          "example": "Dieses Restaurant ist ziemlich teuer.",
+          "notes": "EN: expensively"
+        },
+        "uk": {
+          "text": "дорогий",
+          "example": "Цей ресторан досить дорогий."
+        },
+        "en": {
+          "text": "expensive",
+          "example": "This restaurant is quite expensive."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "finanziell",
+          "example": "Die Firma bietet finanzielle Unterstützung an.",
+          "notes": "EN: financially"
+        },
+        "uk": {
+          "text": "фінансовий",
+          "example": "Компанія пропонує фінансову підтримку."
+        },
+        "en": {
+          "text": "financial",
+          "example": "The company offers financial support."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "fiskalisch / steuerlich",
+          "example": "Das neue Geschäftsjahr beginnt im April."
+        },
+        "uk": {
+          "text": "фіскальний / податковий",
+          "example": "Фіскальний рік закінчується у грудні."
+        },
+        "en": {
+          "text": "fiscal",
+          "example": "The fiscal year ends in December."
+        }
+      }
+    },
+    {
       "id": "word-115",
       "translations": {
         "de": {
-          "text": "Überweisung",
-          "article": "die",
-          "plural": "Überweisungen",
-          "example": "Die Überweisung ist heute auf meinem Konto eingegangen."
+          "text": "lukrativ",
+          "example": "Das ist ein sehr lukratives Angebot."
         },
         "uk": {
-          "text": "переказ (банківський)",
-          "plural": "перекази",
-          "example": "Банківський переказ сьогодні надійшов на мій рахунок."
+          "text": "прибутковий",
+          "example": "Це дуже прибуткова пропозиція."
         },
         "en": {
-          "text": "bank transfer",
-          "plural": "bank transfers",
-          "example": "The bank transfer arrived in my account today."
+          "text": "lucrative",
+          "example": "This is a very lucrative offer."
         }
       }
     },
     {
       "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "nicht preislich",
+          "example": "Neben dem Preis spielen auch nicht preisliche Faktoren eine Rolle.",
+          "notes": "Source had inflected form 'nicht preisliche'. | Merged duplicates: non-price (не пов'язаний із ціною, неціновий)"
+        },
+        "uk": {
+          "text": "неціновий",
+          "example": "Окрім ціни, роль відіграють також нецінові фактори."
+        },
+        "en": {
+          "text": "non-price",
+          "example": "In addition to price, non-price factors also play a role."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "arm",
+          "example": "Die Organisation hilft armen Familien."
+        },
+        "uk": {
+          "text": "бідний",
+          "example": "Організація допомагає бідним родинам."
+        },
+        "en": {
+          "text": "poor",
+          "example": "The organization helps poor families."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "profitabel",
+          "example": "Das neue Geschäftsmodell ist sehr profitabel.",
+          "notes": "Also: rentabel / profitabel"
+        },
+        "uk": {
+          "text": "прибутковий, вигідний",
+          "example": "Нова бізнес-модель є дуже прибутковою."
+        },
+        "en": {
+          "text": "profitable",
+          "example": "The new business model is very profitable."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "reich",
+          "example": "Das Land ist reich an Kultur."
+        },
+        "uk": {
+          "text": "багатий",
+          "example": "Країна багата на культуру."
+        },
+        "en": {
+          "text": "rich",
+          "example": "The country is rich in culture."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "unterbewertet",
+          "example": "Viele Experten halten diese Aktie für unterbewertet."
+        },
+        "uk": {
+          "text": "недооцінений",
+          "example": "Багато експертів вважають цю акцію недооціненою."
+        },
+        "en": {
+          "text": "undervalued",
+          "example": "Many experts consider this stock undervalued."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "unrentabel",
+          "example": "Diese Filiale war über Jahre hinweg unrentabel."
+        },
+        "uk": {
+          "text": "неприбутковий",
+          "example": "Ця філія роками була неприбутковою."
+        },
+        "en": {
+          "text": "unprofitable",
+          "example": "This branch was unprofitable for years."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "draufrechnen",
+          "example": "Auf den Nettopreis muss man noch die Steuer draufrechnen."
+        },
+        "uk": {
+          "text": "додавати до розрахунку, накидати зверху",
+          "example": "До чистої ціни ще потрібно додати податок."
+        },
+        "en": {
+          "text": "to add on top (in calculation)",
+          "example": "You still have to add the tax on top of the net price."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "hinzurechnen",
+          "example": "Man muss die Versandkosten noch hinzurechnen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "додавати до розрахунку",
+          "example": "Потрібно ще додати до розрахунку вартість доставки."
+        },
+        "en": {
+          "text": "to add to the calculation",
+          "example": "You still have to add the shipping costs to the calculation."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "errechnen",
+          "example": "Wir müssen den genauen Preis errechnen."
+        },
+        "uk": {
+          "text": "обчислювати",
+          "example": "Нам потрібно обчислити точну ціну."
+        },
+        "en": {
+          "text": "to calculate, to compute",
+          "example": "We need to calculate the exact price."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "rechnen",
+          "example": "Wir rechnen mit höheren Kosten."
+        },
+        "uk": {
+          "text": "рахувати, розраховувати",
+          "example": "Ми розраховуємо на вищі витрати."
+        },
+        "en": {
+          "text": "to calculate, to expect",
+          "example": "We expect higher costs."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Kalkulation und Zuschlag",
+          "example": "Im Unterricht behandeln wir heute Kalkulation und Zuschlag."
+        },
+        "uk": {
+          "text": "калькуляція і націнка",
+          "example": "На занятті ми сьогодні розглядаємо калькуляцію і націнку."
+        },
+        "en": {
+          "text": "calculation and markup",
+          "example": "In class today we are covering calculation and markup."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "barer Verkaufspreis",
+          "example": "Der bare Verkaufspreis gilt bei sofortiger Zahlung ohne Abzüge."
+        },
+        "uk": {
+          "text": "ціна продажу за готівку",
+          "example": "Ціна продажу за готівку діє при негайній оплаті без відрахувань."
+        },
+        "en": {
+          "text": "cash selling price",
+          "example": "The cash selling price applies to immediate payment without deductions."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "einziehen",
+          "example": "Die Bank wird den Betrag per Lastschrift einziehen.",
+          "notes": "EN: move in | From input 'move in / moves in'."
+        },
+        "uk": {
+          "text": "стягувати; втягувати",
+          "example": "Банк стягне суму за прямим дебетом."
+        },
+        "en": {
+          "text": "to collect (payment); to pull in",
+          "example": "The bank will collect the amount by direct debit."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "kompensieren",
+          "example": "Die höheren Einnahmen konnten die gestiegenen Kosten kompensieren."
+        },
+        "uk": {
+          "text": "компенсувати",
+          "example": "Вищі доходи змогли компенсувати зростання витрат."
+        },
+        "en": {
+          "text": "to compensate, to offset",
+          "example": "The higher revenues were able to offset the increased costs."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "abbuchen",
+          "example": "Der Monatsbeitrag wird automatisch vom Konto abgebucht.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "списувати з рахунку",
+          "example": "Щомісячний внесок автоматично списується з рахунку."
+        },
+        "en": {
+          "text": "to debit, to deduct",
+          "example": "The monthly fee is automatically debited from the account."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "abschlagen",
+          "example": "Man kann drei Prozent Skonto vom Rechnungsbetrag abschlagen."
+        },
+        "uk": {
+          "text": "віднімати, знижувати",
+          "example": "Від суми рахунку можна відняти три відсотки знижки."
+        },
+        "en": {
+          "text": "to deduct, to knock off",
+          "example": "You can deduct a three percent discount from the invoice amount."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "abziehen",
+          "example": "Der Arbeitgeber zieht die Lohnsteuer direkt ab.",
+          "notes": "Separable verb: ich ziehe ab."
+        },
+        "uk": {
+          "text": "віднімати, утримувати",
+          "example": "Роботодавець утримує податок на зарплату безпосередньо."
+        },
+        "en": {
+          "text": "to deduct, to subtract",
+          "example": "The employer deducts the income tax directly."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "Steuern absetzen",
+          "example": "Man kann Arbeitsmittel von der Steuer absetzen."
+        },
+        "uk": {
+          "text": "списувати з податків",
+          "example": "Робочі інструменти можна списати з податків."
+        },
+        "en": {
+          "text": "to deduct from taxes",
+          "example": "You can deduct work equipment from your taxes."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "degressiv",
+          "example": "Bei der degressiven Abschreibung sinken die Beträge jedes Jahr.",
+          "notes": "Normalized casing from 'Degressiv'."
+        },
+        "uk": {
+          "text": "дегресивний, зі зменшенням",
+          "example": "За дегресивної амортизації суми щороку зменшуються."
+        },
+        "en": {
+          "text": "degressive, declining",
+          "example": "With degressive depreciation, the amounts decrease every year."
+        }
+      }
+    },
+    {
+      "id": "word-135",
+      "translations": {
+        "de": {
+          "text": "Rabatt, Zieleinkaufspreis",
+          "example": "Nach Abzug vom Rabatt erhält man den Zieleinkaufspreis.",
+          "notes": "Accounting glossary pair: der Rabatt (discount) and der Zieleinkaufspreis (list price minus trade discount)."
+        },
+        "uk": {
+          "text": "знижка, ціна закупівлі з відстрочкою платежу",
+          "example": "Після вирахування знижки отримують ціну закупівлі з відстрочкою платежу."
+        },
+        "en": {
+          "text": "discount, credit purchase price",
+          "example": "After deducting the discount, you get the credit purchase price."
+        }
+      }
+    },
+    {
+      "id": "word-136",
+      "translations": {
+        "de": {
+          "text": "wirtschaftlich",
+          "example": "Diese Lösung ist technisch und wirtschaftlich sinnvoll."
+        },
+        "uk": {
+          "text": "економічний, економічно доцільний",
+          "example": "Це рішення є технічно та економічно доцільним."
+        },
+        "en": {
+          "text": "economic, economical",
+          "example": "This solution makes sense technically and economically."
+        }
+      }
+    },
+    {
+      "id": "word-137",
+      "translations": {
+        "de": {
+          "text": "pauschal",
+          "example": "Die Kosten werden pauschal berechnet.",
+          "notes": "Can mean 'flat-rate' (finance) or 'generalized/blanket' (statements)."
+        },
+        "uk": {
+          "text": "фіксований, узагальнений",
+          "example": "Витрати розраховуються за фіксованим тарифом."
+        },
+        "en": {
+          "text": "flat-rate, generalized",
+          "example": "The costs are calculated at a flat rate."
+        }
+      }
+    },
+    {
+      "id": "word-138",
+      "translations": {
+        "de": {
+          "text": "preislich",
+          "example": "Preislich ist das Angebot sehr attraktiv."
+        },
+        "uk": {
+          "text": "ціновий, щодо ціни",
+          "example": "Щодо ціни ця пропозиція дуже приваблива."
+        },
+        "en": {
+          "text": "in terms of price, pricing",
+          "example": "In terms of price, the offer is very attractive."
+        }
+      }
+    },
+    {
+      "id": "word-139",
+      "translations": {
+        "de": {
+          "text": "insolvent",
+          "example": "Nach monatelangen Verlusten wurde die Firma insolvent."
+        },
+        "uk": {
+          "text": "неплатоспроможний, банкрут",
+          "example": "Після місяців збитків фірма стала неплатоспроможною."
+        },
+        "en": {
+          "text": "insolvent, bankrupt",
+          "example": "After months of losses, the company became insolvent."
+        }
+      }
+    },
+    {
+      "id": "word-140",
+      "translations": {
+        "de": {
+          "text": "bezahlen",
+          "example": "Kann man hier auch mit Karte bezahlen?",
+          "notes": "Inseparable verb (bezahlt, bezahlte, hat bezahlt)."
+        },
+        "uk": {
+          "text": "платити, оплачувати",
+          "example": "Чи можна тут також оплатити карткою?"
+        },
+        "en": {
+          "text": "to pay",
+          "example": "Can you also pay by card here?"
+        }
+      }
+    },
+    {
+      "id": "word-141",
+      "translations": {
+        "de": {
+          "text": "vorwiegend ansetzen",
+          "example": "Für solche Ausgaben sollte man einen Puffer vorwiegend ansetzen."
+        },
+        "uk": {
+          "text": "переважно закладати, визначати",
+          "example": "Для таких витрат варто переважно закладати резерв."
+        },
+        "en": {
+          "text": "to primarily estimate / set",
+          "example": "For such expenses, one should primarily set a buffer."
+        }
+      }
+    },
+    {
+      "id": "word-142",
+      "translations": {
+        "de": {
+          "text": "profitieren",
+          "example": "Alle Kunden profitieren von den niedrigeren Preisen.",
+          "notes": "Regular verb ending in '-ieren' (no 'ge-' in participle: hat profitiert); takes 'von + Dativ'."
+        },
+        "uk": {
+          "text": "отримувати вигоду",
+          "example": "Усі клієнти отримують вигоду від нижчих цін."
+        },
+        "en": {
+          "text": "to profit, to benefit",
+          "example": "All customers benefit from the lower prices."
+        }
+      }
+    },
+    {
+      "id": "word-143",
       "translations": {
         "de": {
           "text": "erstatten",
@@ -2352,19 +2817,90 @@
       }
     },
     {
-      "id": "word-117",
+      "id": "word-144",
       "translations": {
         "de": {
-          "text": "kompensieren",
-          "example": "Die höheren Einnahmen konnten die gestiegenen Kosten kompensieren."
+          "text": "tilgungsfrei",
+          "example": "In den ersten zwei Jahren ist das Darlehen tilgungsfrei.",
+          "notes": "Normalized casing from 'Tilgungsfrei'."
         },
         "uk": {
-          "text": "компенсувати",
-          "example": "Вищі доходи змогли компенсувати зростання витрат."
+          "text": "без погашення основної суми боргу",
+          "example": "У перші два роки позика надається без погашення основної суми боргу."
         },
         "en": {
-          "text": "to compensate, to offset",
-          "example": "The higher revenues were able to offset the increased costs."
+          "text": "repayment-free, grace-period",
+          "example": "In the first two years, the loan is repayment-free."
+        }
+      }
+    },
+    {
+      "id": "word-145",
+      "translations": {
+        "de": {
+          "text": "begleichen",
+          "example": "Wir werden die offene Rechnung sofort begleichen."
+        },
+        "uk": {
+          "text": "оплачувати, погашати",
+          "example": "Ми негайно оплатимо відкритий рахунок."
+        },
+        "en": {
+          "text": "to settle, to pay off",
+          "example": "We will settle the open invoice immediately."
+        }
+      }
+    },
+    {
+      "id": "word-146",
+      "translations": {
+        "de": {
+          "text": "ausgeben",
+          "example": "Wir sollten nicht zu viel Geld für Werbung ausgeben.",
+          "notes": "EN: spend | Also verbringen (spend time)."
+        },
+        "uk": {
+          "text": "витрачати, видавати",
+          "example": "Нам не варто витрачати надто багато грошей на рекламу."
+        },
+        "en": {
+          "text": "to spend, to issue",
+          "example": "We shouldn't spend too much money on advertising."
+        }
+      }
+    },
+    {
+      "id": "word-147",
+      "translations": {
+        "de": {
+          "text": "Bilanzen stärken",
+          "example": "Höhere Rücklagen helfen, die Bilanzen zu stärken."
+        },
+        "uk": {
+          "text": "зміцнювати фінансові показники",
+          "example": "Більші резерви допомагають зміцнювати фінансові показники."
+        },
+        "en": {
+          "text": "to strengthen balance sheets",
+          "example": "Higher reserves help strengthen balance sheets."
+        }
+      }
+    },
+    {
+      "id": "word-148",
+      "translations": {
+        "de": {
+          "text": "variable Kosten",
+          "example": "Materialverbrauch zählt zu den variablen Kosten.",
+          "notes": "Fixed plural noun phrase."
+        },
+        "uk": {
+          "text": "змінні витрати",
+          "example": "Витрати на матеріали належать до змінних витрат."
+        },
+        "en": {
+          "text": "variable costs",
+          "example": "Material consumption counts as variable costs."
         }
       }
     }

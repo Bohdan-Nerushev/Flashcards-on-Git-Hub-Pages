@@ -1,0 +1,2319 @@
+{
+  "schemaVersion": 1,
+  "id": "time-frequency-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "folgend",
+          "example": "Bitte beachten Sie die folgenden Hinweise zur Installation."
+        },
+        "uk": {
+          "text": "наступний",
+          "example": "Будь ласка, зверніть увагу на наступні вказівки щодо встановлення."
+        },
+        "en": {
+          "text": "following",
+          "example": "Please note the following instructions for installation."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "für immer",
+          "example": "Nichts bleibt für immer gleich."
+        },
+        "uk": {
+          "text": "назавжди",
+          "example": "Ніщо не залишається незмінним назавжди."
+        },
+        "en": {
+          "text": "forever",
+          "example": "Nothing stays the same forever."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "ehemalig",
+          "example": "Er traf zufällig seinen ehemaligen Kollegen.",
+          "notes": "Also: ehemalig / früher"
+        },
+        "uk": {
+          "text": "колишній",
+          "example": "Він випадково зустрів свого колишнього колегу."
+        },
+        "en": {
+          "text": "former",
+          "example": "He accidentally met his former colleague."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "früher",
+          "example": "Dieses Gebäude war früher eine alte Fabrik."
+        },
+        "uk": {
+          "text": "раніше",
+          "example": "Ця будівля раніше була старою фабрикою."
+        },
+        "en": {
+          "text": "formerly",
+          "example": "This building was formerly an old factory."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "häufig, oft",
+          "example": "Wir treffen uns häufig nach der Arbeit."
+        },
+        "uk": {
+          "text": "часто",
+          "example": "Ми часто зустрічаємося після роботи."
+        },
+        "en": {
+          "text": "frequently",
+          "example": "We frequently meet after work."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "schrittweise",
+          "example": "Die Belastung wird schrittweise reduziert."
+        },
+        "uk": {
+          "text": "поступово",
+          "example": "Навантаження зменшується поступово."
+        },
+        "en": {
+          "text": "gradually",
+          "example": "The load is gradually reduced."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "geschichtlich",
+          "example": "Dieses Gebäude hat eine große geschichtliche Bedeutung.",
+          "notes": "Also: historisch"
+        },
+        "uk": {
+          "text": "історичний",
+          "example": "Ця будівля має велике історичне значення."
+        },
+        "en": {
+          "text": "historical",
+          "example": "This building has great historical significance."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "sofortig, unmittelbar",
+          "example": "Dieses Problem erfordert eine sofortige Lösung."
+        },
+        "uk": {
+          "text": "негайний",
+          "example": "Ця проблема вимагає негайного вирішення."
+        },
+        "en": {
+          "text": "immediate",
+          "example": "This problem requires an immediate solution."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "sofort",
+          "example": "Ich kümmere mich sofort darum.",
+          "notes": "EN: instantly"
+        },
+        "uk": {
+          "text": "негайно",
+          "example": "Я негайно цим займуся."
+        },
+        "en": {
+          "text": "immediately",
+          "example": "I will take care of it immediately."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "anfänglich",
+          "example": "Nach anfänglichen Schwierigkeiten lief alles glatt."
+        },
+        "uk": {
+          "text": "початковий",
+          "example": "Після початкових труднощів усе пішло гладко."
+        },
+        "en": {
+          "text": "initial",
+          "example": "After initial difficulties, everything went smoothly."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "einfach / gerade",
+          "example": "Ich bin gerade nach Hause gekommen.",
+          "notes": "Variants also mean 'just now' (щойно)."
+        },
+        "uk": {
+          "text": "просто / щойно",
+          "example": "Я щойно повернувся додому."
+        },
+        "en": {
+          "text": "just",
+          "example": "I just got home."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "letzter",
+          "example": "Das war der letzte Test vor dem Release.",
+          "notes": "Adjective 'last' (letzter); also verb 'dauern' (тривати)."
+        },
+        "uk": {
+          "text": "останній",
+          "example": "Це був останній крок перед запуском."
+        },
+        "en": {
+          "text": "last",
+          "example": "This was the last check before the launch."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "spät",
+          "example": "Es ist schon ziemlich spät."
+        },
+        "uk": {
+          "text": "пізній / пізно",
+          "example": "Потяг прибув із запізненням, було вже пізно."
+        },
+        "en": {
+          "text": "late",
+          "example": "Sorry I am late for the call."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "in letzter Zeit",
+          "example": "Ich habe ihn in letzter Zeit nicht gesehen."
+        },
+        "uk": {
+          "text": "останнім часом",
+          "example": "Останнім часом я його не бачив."
+        },
+        "en": {
+          "text": "lately",
+          "example": "I have not seen him lately."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "später",
+          "example": "Wir sehen uns später."
+        },
+        "uk": {
+          "text": "пізніше",
+          "example": "Побачимося пізніше."
+        },
+        "en": {
+          "text": "later",
+          "example": "See you later."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "lebenslang",
+          "example": "Lebenslanges Lernen wird immer wichtiger."
+        },
+        "uk": {
+          "text": "довічний, протягом усього життя",
+          "example": "Навчання протягом усього життя стає дедалі важливішим."
+        },
+        "en": {
+          "text": "lifelong",
+          "example": "Lifelong learning is becoming increasingly important."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "langfristig",
+          "example": "Wir planen eine langfristige Zusammenarbeit."
+        },
+        "uk": {
+          "text": "довгостроковий, довгостроково",
+          "example": "Ми плануємо довгострокову співпрацю."
+        },
+        "en": {
+          "text": "long-term",
+          "example": "We are planning a long-term cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "monatlich",
+          "example": "Wir erhalten eine monatliche Abrechnung.",
+          "notes": "Variants include both adverb 'щомісячно' and adjective 'щомісячний'."
+        },
+        "uk": {
+          "text": "щомісячно, щомісячний",
+          "example": "Ми отримуємо щомісячний звіт."
+        },
+        "en": {
+          "text": "monthly",
+          "example": "We receive a monthly statement."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "niemals / nie",
+          "example": "Ich habe so etwas noch nie gesehen."
+        },
+        "uk": {
+          "text": "ніколи",
+          "example": "Я ніколи не бачив нічого подібного."
+        },
+        "en": {
+          "text": "never",
+          "example": "I have never seen anything like that."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "neu / kürzlich",
+          "example": "Das System wurde kürzlich installiert."
+        },
+        "uk": {
+          "text": "нещодавно",
+          "example": "Система була нещодавно встановлена."
+        },
+        "en": {
+          "text": "newly",
+          "example": "The system was newly installed."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "nächster",
+          "example": "Der nächste Zug fährt um zehn Uhr."
+        },
+        "uk": {
+          "text": "наступний",
+          "example": "Наступний поїзд відправляється о десятій."
+        },
+        "en": {
+          "text": "next",
+          "example": "The next train leaves at ten o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "jetzt",
+          "example": "Wir müssen jetzt losgehen."
+        },
+        "uk": {
+          "text": "зараз",
+          "example": "Нам потрібно виходити зараз."
+        },
+        "en": {
+          "text": "now",
+          "example": "We have to leave now."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "heutzutage",
+          "example": "Heutzutage arbeiten viele Menschen im Homeoffice.",
+          "notes": "Temporal adverb."
+        },
+        "uk": {
+          "text": "у наш час, нині",
+          "example": "У наш час багато людей працює з дому."
+        },
+        "en": {
+          "text": "nowadays",
+          "example": "Nowadays, many people work from home."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Uhr",
+          "example": "Es ist genau drei Uhr.",
+          "notes": "Used for telling time on the hour."
+        },
+        "uk": {
+          "text": "година (о ... годині)",
+          "example": "Зараз рівно третя година."
+        },
+        "en": {
+          "text": "o'clock",
+          "example": "It is three o'clock sharp."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "gelegentlich, ab und zu",
+          "example": "Wir treffen uns gelegentlich zum Kaffee."
+        },
+        "uk": {
+          "text": "іноді, час від часу",
+          "example": "Ми час від часу зустрічаємося на каву."
+        },
+        "en": {
+          "text": "occasionally",
+          "example": "We occasionally meet for coffee."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "oft",
+          "example": "Wir treffen uns oft im Café."
+        },
+        "uk": {
+          "text": "часто",
+          "example": "Ми часто зустрічаємося в кафе."
+        },
+        "en": {
+          "text": "often",
+          "example": "We often meet at the café."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "alt",
+          "example": "Dieses Gebäude ist sehr alt."
+        },
+        "uk": {
+          "text": "старий",
+          "example": "Ця будівля дуже стара."
+        },
+        "en": {
+          "text": "old",
+          "example": "This building is very old."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "nach alter Art / altmodisch",
+          "example": "Das Zimmer war nach alter Art eingerichtet.",
+          "notes": "Rare adverb form of 'old'."
+        },
+        "uk": {
+          "text": "по-старому",
+          "example": "Кімната була облаштована по-старому."
+        },
+        "en": {
+          "text": "oldly",
+          "example": "The room was furnished oldly."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "einmal, einst",
+          "example": "Wir treffen uns einmal pro Woche."
+        },
+        "uk": {
+          "text": "один раз, колись",
+          "example": "Ми зустрічаємося один раз на тиждень."
+        },
+        "en": {
+          "text": "once",
+          "example": "We meet once a week."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "überfällig",
+          "example": "Diese Zahlung ist seit drei Tagen überfällig."
+        },
+        "uk": {
+          "text": "прострочений",
+          "example": "Цей платіж прострочений уже на три дні."
+        },
+        "en": {
+          "text": "overdue",
+          "example": "This payment is three days overdue."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "über Nacht",
+          "example": "Die Temperaturen sind über Nacht stark gefallen.",
+          "notes": "Variants include 'за ніч' and adjective 'нічний'."
+        },
+        "uk": {
+          "text": "за ніч, нічний",
+          "example": "Температура різко впала за ніч."
+        },
+        "en": {
+          "text": "overnight",
+          "example": "Temperatures dropped sharply overnight."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "ausstehend",
+          "example": "Die Genehmigung ist noch ausstehend."
+        },
+        "uk": {
+          "text": "в очікуванні",
+          "example": "Затвердження все ще в очікуванні."
+        },
+        "en": {
+          "text": "pending",
+          "example": "The approval is still pending."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "dauerhaft / ständig",
+          "example": "Sie sucht eine dauerhafte Lösung für das Problem."
+        },
+        "uk": {
+          "text": "постійний",
+          "example": "Вона шукає постійне рішення для цієї проблеми."
+        },
+        "en": {
+          "text": "permanent",
+          "example": "She is looking for a permanent solution to the problem."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "vorindustriell",
+          "example": "Die Temperaturen liegen über dem vorindustriellen Niveau."
+        },
+        "uk": {
+          "text": "доіндустріальний",
+          "example": "Температури перевищують доіндустріальний рівень."
+        },
+        "en": {
+          "text": "pre-industrial",
+          "example": "Temperatures are above the pre-industrial level."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "vorherig",
+          "example": "Die vorherige Version hatte noch einen Fehler.",
+          "notes": "EN: prior"
+        },
+        "uk": {
+          "text": "попередній",
+          "example": "Попередня версія ще містила помилку."
+        },
+        "en": {
+          "text": "previous",
+          "example": "The previous version still had a bug."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "zuvor",
+          "example": "Ich habe diesen Film zuvor noch nie gesehen."
+        },
+        "uk": {
+          "text": "раніше",
+          "example": "Я раніше не працював із цією технологією."
+        },
+        "en": {
+          "text": "previously",
+          "example": "She had previously worked in Berlin."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "umgehend",
+          "example": "Wir werden Ihre Anfrage umgehend bearbeiten."
+        },
+        "uk": {
+          "text": "оперативно",
+          "example": "Ми оперативно опрацюємо ваш запит."
+        },
+        "en": {
+          "text": "promptly",
+          "example": "We will handle your request promptly."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "pünktlich",
+          "example": "Sie ist immer pünktlich bei der Arbeit."
+        },
+        "uk": {
+          "text": "пунктуальний",
+          "example": "Вона завжди пунктуальна на роботі."
+        },
+        "en": {
+          "text": "punctual",
+          "example": "She is always punctual at work."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "vierteljährlich",
+          "example": "Der Finanzbericht erscheint vierteljährlich."
+        },
+        "uk": {
+          "text": "щоквартальний",
+          "example": "Щоквартальний звіт публікується в кінці березня."
+        },
+        "en": {
+          "text": "quarterly",
+          "example": "The quarterly financial report is published on Friday."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "schnell",
+          "example": "Das Problem konnte schnell gelöst werden.",
+          "notes": "EN: fast | EN: quick"
+        },
+        "uk": {
+          "text": "швидко",
+          "example": "Він швидко впорався з новим завданням."
+        },
+        "en": {
+          "text": "quickly",
+          "example": "She typed the reply very quickly."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "kürzlich, aktuell",
+          "example": "Die aktuelle Studie zeigt neue Ergebnisse.",
+          "notes": "Variants also include 'нещодавній'."
+        },
+        "uk": {
+          "text": "недавній, нещодавній",
+          "example": "Нещодавнє дослідження показало нові результати."
+        },
+        "en": {
+          "text": "recent",
+          "example": "The recent study shows new results."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "kürzlich",
+          "example": "Ich habe kürzlich ein interessantes Buch gelesen.",
+          "notes": "Temporal adverb."
+        },
+        "uk": {
+          "text": "нещодавно",
+          "example": "Нещодавно я прочитав цікаву книгу."
+        },
+        "en": {
+          "text": "recently",
+          "example": "I recently read an interesting book."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "regelmäßig / normal",
+          "example": "Das ist unser regulärer Zeitplan.",
+          "notes": "Variants list 'звичайний' and 'регулярний'."
+        },
+        "uk": {
+          "text": "регулярний / звичайний",
+          "example": "Це наш звичайний розклад."
+        },
+        "en": {
+          "text": "regular",
+          "example": "This is our regular schedule."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "regelmäßig",
+          "example": "Sie treibt regelmäßig Sport.",
+          "notes": "EN: periodically | Also periodisch."
+        },
+        "uk": {
+          "text": "регулярно",
+          "example": "Вона регулярно займається спортом."
+        },
+        "en": {
+          "text": "regularly",
+          "example": "She exercises regularly."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "wiederholt",
+          "example": "Ich habe ihn wiederholt darum gebeten.",
+          "notes": "Variant translation: 'повторно'."
+        },
+        "uk": {
+          "text": "неодноразово",
+          "example": "Я неодноразово просив його про це."
+        },
+        "en": {
+          "text": "repeatedly",
+          "example": "I have asked him repeatedly."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "saisonal",
+          "example": "Wir bieten saisonale Rabatte im Winter an."
+        },
+        "uk": {
+          "text": "сезонний",
+          "example": "Ми пропонуємо сезонні знижки взимку."
+        },
+        "en": {
+          "text": "seasonal",
+          "example": "We offer seasonal discounts in winter."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "in Kürze / bald",
+          "example": "Der Bericht wird in Kürze veröffentlicht."
+        },
+        "uk": {
+          "text": "незабаром / коротко",
+          "example": "Оновлення стане доступним незабаром."
+        },
+        "en": {
+          "text": "shortly",
+          "example": "The build will finish shortly."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "eines Tages",
+          "example": "Eines Tages möchte ich nach Japan reisen."
+        },
+        "uk": {
+          "text": "колись",
+          "example": "Колись я хочу поїхати до Японії."
+        },
+        "en": {
+          "text": "someday",
+          "example": "Someday I want to travel to Japan."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "manchmal",
+          "example": "Manchmal arbeite ich von zu Hause."
+        },
+        "uk": {
+          "text": "іноді",
+          "example": "Іноді я працюю з дому."
+        },
+        "en": {
+          "text": "sometimes",
+          "example": "Sometimes I work from home."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "bald",
+          "example": "Der neue Bericht wird bald veröffentlicht.",
+          "notes": "Alternative Ukrainian variant: 'скоро'."
+        },
+        "uk": {
+          "text": "незабаром, скоро",
+          "example": "Ми незабаром повернемося до цього питання."
+        },
+        "en": {
+          "text": "soon",
+          "example": "See you again very soon!"
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "früher / eher",
+          "example": "Je früher wir anfangen, desto besser.",
+          "notes": "Comparative form of 'soon'; from input 'sooner (soon)'."
+        },
+        "uk": {
+          "text": "раніше",
+          "example": "Чим раніше ми почнемо, тим краще."
+        },
+        "en": {
+          "text": "sooner",
+          "example": "The sooner we start, the better."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "schnell, zügig",
+          "example": "Vielen Dank für die zügige Bearbeitung."
+        },
+        "uk": {
+          "text": "швидкий, оперативний",
+          "example": "Дякую за швидкий розгляд."
+        },
+        "en": {
+          "text": "speedy",
+          "example": "Thank you for the speedy processing."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "spontan",
+          "example": "Wir haben uns spontan für einen Ausflug entschieden."
+        },
+        "uk": {
+          "text": "спонтанно",
+          "example": "Ми спонтанно вирішили поїхати на прогулянку."
+        },
+        "en": {
+          "text": "spontaneously",
+          "example": "We spontaneously decided to go on a trip."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "stetig / beständig",
+          "example": "Die Temperaturen steigen stetig."
+        },
+        "uk": {
+          "text": "стабільно",
+          "example": "Температура стабільно зростає."
+        },
+        "en": {
+          "text": "steadily",
+          "example": "Temperatures are rising steadily."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "immer noch, noch",
+          "example": "Regnet es draußen immer noch?"
+        },
+        "uk": {
+          "text": "все ще, досі",
+          "example": "Надворі все ще йде дощ?"
+        },
+        "en": {
+          "text": "still",
+          "example": "Is it still raining outside?"
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "plötzlich",
+          "example": "Plötzlich begann es zu regnen.",
+          "notes": "EN: sudden"
+        },
+        "uk": {
+          "text": "раптово",
+          "example": "Раптово почався дощ."
+        },
+        "en": {
+          "text": "suddenly",
+          "example": "Suddenly it started to rain."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "vorübergehend, zeitweise",
+          "example": "Das Büro ist vorübergehend geschlossen."
+        },
+        "uk": {
+          "text": "тимчасово",
+          "example": "Офіс тимчасово зачинений."
+        },
+        "en": {
+          "text": "temporarily",
+          "example": "The office is temporarily closed."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "vorübergehend",
+          "example": "Das ist nur eine vorübergehende Lösung."
+        },
+        "uk": {
+          "text": "тимчасовий",
+          "example": "Це лише тимчасове рішення."
+        },
+        "en": {
+          "text": "temporary",
+          "example": "This is only a temporary solution."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "dann",
+          "example": "Wir essen zuerst und gehen dann spazieren."
+        },
+        "uk": {
+          "text": "тоді / потім",
+          "example": "Спочатку ми поїмо, а потім підемо гуляти."
+        },
+        "en": {
+          "text": "then",
+          "example": "We will eat first and then go for a walk."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "bis",
+          "example": "Wir warten bis fünf Uhr.",
+          "notes": "EN: until | EN: by the time"
+        },
+        "uk": {
+          "text": "до",
+          "example": "Ми чекаємо до п’ятої години."
+        },
+        "en": {
+          "text": "till",
+          "example": "We are waiting till five o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "zeitlos",
+          "example": "Dieses Design ist klassisch und zeitlos."
+        },
+        "uk": {
+          "text": "позачасовий",
+          "example": "Цей дизайн є класичним і позачасовим."
+        },
+        "en": {
+          "text": "timeless",
+          "example": "This design is classic and timeless."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "heute",
+          "example": "Heute haben wir viel Arbeit."
+        },
+        "uk": {
+          "text": "сьогодні",
+          "example": "Сьогодні у нас багато роботи."
+        },
+        "en": {
+          "text": "today",
+          "example": "Today we have a lot of work."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "heute Abend",
+          "example": "Was machst du heute Abend?"
+        },
+        "uk": {
+          "text": "сьогодні ввечері",
+          "example": "Сьогодні ввечері ми плануємо подивитися фільм."
+        },
+        "en": {
+          "text": "tonight",
+          "example": "Let us meet for dinner tonight."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "zweimal",
+          "example": "Ich gehe zweimal pro Woche ins Fitnessstudio."
+        },
+        "uk": {
+          "text": "двічі",
+          "example": "Я ходжу до спортзалу двічі на тиждень."
+        },
+        "en": {
+          "text": "twice",
+          "example": "I go to the gym twice a week."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "normalerweise / typischerweise",
+          "example": "Typischerweise dauert der Prozess zwei Tage."
+        },
+        "uk": {
+          "text": "зазвичай",
+          "example": "Зазвичай цей процес триває два дні."
+        },
+        "en": {
+          "text": "typically",
+          "example": "Typically, the process takes two days."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "letztendlich / schließlich",
+          "example": "Letztendlich trägt jeder die Verantwortung für seine Entscheidungen."
+        },
+        "uk": {
+          "text": "зрештою",
+          "example": "Зрештою, кожен несе відповідальність за свої рішення."
+        },
+        "en": {
+          "text": "ultimately",
+          "example": "Ultimately, everyone is responsible for their own decisions."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "bevorstehend, kommend",
+          "example": "Wir bereiten uns auf die kommende Konferenz vor."
+        },
+        "uk": {
+          "text": "майбутній, прийдешній",
+          "example": "Ми готуємося до майбутньої конференції."
+        },
+        "en": {
+          "text": "upcoming",
+          "example": "We are preparing for the upcoming conference."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "dringend",
+          "example": "Ich brauche heute noch eine dringende Rückmeldung.",
+          "notes": "EN: urgently"
+        },
+        "uk": {
+          "text": "терміновий",
+          "example": "Мені ще сьогодні потрібна термінова відповідь."
+        },
+        "en": {
+          "text": "urgent",
+          "example": "I still need urgent feedback today."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "gewöhnlich, üblich",
+          "example": "Wir treffen uns zur üblichen Zeit.",
+          "notes": "Variant also lists 'звичний' (customary)."
+        },
+        "uk": {
+          "text": "звичайний, звичний",
+          "example": "Ми зустрічаємося у звичний час."
+        },
+        "en": {
+          "text": "usual",
+          "example": "We are meeting at the usual time."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "normalerweise / gewöhnlich",
+          "example": "Normalerweise stehe ich um sieben Uhr auf."
+        },
+        "uk": {
+          "text": "зазвичай",
+          "example": "Зазвичай я прокидаюся о сьомій."
+        },
+        "en": {
+          "text": "usually",
+          "example": "Usually I wake up at seven o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "wöchentlich",
+          "example": "Wir halten ein wöchentliches Teammeeting ab."
+        },
+        "uk": {
+          "text": "щотижневий",
+          "example": "Ми проводимо щотижневий огляд результатів."
+        },
+        "en": {
+          "text": "weekly",
+          "example": "We hold a weekly team meeting."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "wann / wenn",
+          "example": "Wann beginnt der Film?",
+          "notes": "'wann' = when (question); 'wenn' = when/if (conjunction); 'als' = when (past single event)."
+        },
+        "uk": {
+          "text": "коли",
+          "example": "Коли починається фільм?"
+        },
+        "en": {
+          "text": "when",
+          "example": "When does the movie start?"
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "wann immer",
+          "example": "Du kannst vorbeikommen, wann immer du Zeit hast."
+        },
+        "uk": {
+          "text": "щоразу коли",
+          "example": "Ти можеш заходити щоразу, коли матимеш час."
+        },
+        "en": {
+          "text": "whenever",
+          "example": "You can drop by whenever you have time."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "jährlich",
+          "example": "Die Gebühr wird jährlich abgebucht.",
+          "notes": "Variants include adverb 'щорічно' and adjective 'щорічний'. | EN: annual | EN: annually | Variants also list 'щорічно'."
+        },
+        "uk": {
+          "text": "щорічно, щорічний",
+          "example": "Плата стягується щорічно."
+        },
+        "en": {
+          "text": "yearly",
+          "example": "The fee is charged yearly."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "noch",
+          "example": "Der Zug ist noch nicht angekommen.",
+          "notes": "EN: nor"
+        },
+        "uk": {
+          "text": "ще",
+          "example": "Потяг ще не прибув."
+        },
+        "en": {
+          "text": "yet",
+          "example": "The train has not arrived yet."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "jung",
+          "example": "Er ist noch sehr jung."
+        },
+        "uk": {
+          "text": "молодий",
+          "example": "Він ще дуже молодий."
+        },
+        "en": {
+          "text": "young",
+          "example": "He is still very young."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "anschließend",
+          "example": "Zuerst essen wir, anschließend gehen wir spazieren."
+        },
+        "uk": {
+          "text": "після цього, згодом",
+          "example": "Спочатку ми поїмо, а після цього підемо гуляти."
+        },
+        "en": {
+          "text": "afterwards, subsequently",
+          "example": "First we eat, afterwards we go for a walk."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "schnellstmöglich",
+          "example": "Wir bearbeiten Ihre Anfrage schnellstmöglich.",
+          "notes": "Superlative adverb/adjective."
+        },
+        "uk": {
+          "text": "якомога швидше",
+          "example": "Ми опрацюємо ваш запит якомога швидше."
+        },
+        "en": {
+          "text": "as soon as possible",
+          "example": "We will process your request as soon as possible."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "vor der Arbeit",
+          "example": "Vor der Arbeit prüfen wir immer das Werkzeug.",
+          "notes": "Added missing article from 'vor Arbeit'."
+        },
+        "uk": {
+          "text": "перед роботою",
+          "example": "Перед роботою ми завжди перевіряємо інструмент."
+        },
+        "en": {
+          "text": "before work",
+          "example": "Before work, we always check the tools."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "bis Ende der Woche",
+          "example": "Wir werden das Problem bis Ende der Woche lösen."
+        },
+        "uk": {
+          "text": "до кінця тижня",
+          "example": "Ми завершимо тестування до кінця тижня."
+        },
+        "en": {
+          "text": "by the end of the week",
+          "example": "I will send the invoice by the end of the week."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "bis morgen",
+          "example": "Der Bericht muss bis morgen fertig sein."
+        },
+        "uk": {
+          "text": "до завтра",
+          "example": "Надішліть, будь ласка, правки до завтра."
+        },
+        "en": {
+          "text": "by tomorrow",
+          "example": "Please finish this task by tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "ständig",
+          "example": "Die Software wird durch regelmäßige Updates ständig verbessert."
+        },
+        "uk": {
+          "text": "постійний, постійно",
+          "example": "Програмне забезпечення постійно вдосконалюється завдяки регулярним оновленням."
+        },
+        "en": {
+          "text": "constant, constantly",
+          "example": "The software is constantly improved through regular updates."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "durchgehend",
+          "example": "Der Support ist durchgehend erreichbar."
+        },
+        "uk": {
+          "text": "безперервний, постійний",
+          "example": "Служба підтримки доступна безперервно."
+        },
+        "en": {
+          "text": "continuous, uninterrupted",
+          "example": "Support is available continuously."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "fortgesetzt",
+          "example": "Der Prozess wird ohne Unterbrechung fortgesetzt."
+        },
+        "uk": {
+          "text": "безперервний, тривалий",
+          "example": "Процес триває безперервно."
+        },
+        "en": {
+          "text": "continuous, ongoing",
+          "example": "The process is continued without interruption."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "fortlaufend",
+          "example": "Die Rechnungen erhalten eine fortlaufende Nummer."
+        },
+        "uk": {
+          "text": "безперервний, поточний, послідовний",
+          "example": "Рахунки отримують послідовну нумерацію."
+        },
+        "en": {
+          "text": "continuous, consecutive",
+          "example": "The invoices receive a consecutive number."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "kontinuierlich",
+          "example": "Unser Team verbessert das Produkt kontinuierlich.",
+          "notes": "EN: continuous"
+        },
+        "uk": {
+          "text": "безперервний",
+          "example": "Наша команда безперервно вдосконалює продукт."
+        },
+        "en": {
+          "text": "continuous, continuously",
+          "example": "Our team continuously improves the product."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "jetzig",
+          "example": "In meiner jetzigen Position bin ich sehr zufrieden.",
+          "notes": "Attributive adjective derived from 'jetzt'."
+        },
+        "uk": {
+          "text": "теперішній, нинішній",
+          "example": "На моїй теперішній посаді я дуже задоволений."
+        },
+        "en": {
+          "text": "current, present",
+          "example": "I am very satisfied in my current position."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "derzeit",
+          "example": "Derzeit arbeiten wir an einer neuen Version."
+        },
+        "uk": {
+          "text": "наразі, тепер",
+          "example": "Наразі ми працюємо над новою версією."
+        },
+        "en": {
+          "text": "currently, at the moment",
+          "example": "Currently we are working on a new version."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Frist eingehalten",
+          "example": "Die Frist wurde erfolgreich eingehalten."
+        },
+        "uk": {
+          "text": "дотриманий термін",
+          "example": "Установлений термін було успішно дотримано."
+        },
+        "en": {
+          "text": "deadline met",
+          "example": "The deadline was met successfully."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "darauffolgend",
+          "example": "Am darauffolgenden Tag begann die Konferenz."
+        },
+        "uk": {
+          "text": "наступний",
+          "example": "Наступного дня розпочалася конференція."
+        },
+        "en": {
+          "text": "following, subsequent",
+          "example": "The conference began on the following day."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "nachfolgend",
+          "example": "Beachten Sie bitte die nachfolgenden Hinweise.",
+          "notes": "Merged duplicates: subsequent, following (наступний, подальший)"
+        },
+        "uk": {
+          "text": "наступний, подальший",
+          "example": "Зверніть увагу на наведені нижче вказівки."
+        },
+        "en": {
+          "text": "following, subsequent",
+          "example": "Please note the following instructions."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "lange Zeit",
+          "example": "Er hat lange Zeit im Ausland gelebt."
+        },
+        "uk": {
+          "text": "протягом тривалого часу",
+          "example": "Система працювала без збоїв протягом тривалого часу."
+        },
+        "en": {
+          "text": "for a long time",
+          "example": "We have been waiting for a long time."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "gehäuft",
+          "example": "In letzter Zeit treten diese Fehler gehäuft auf."
+        },
+        "uk": {
+          "text": "частий, накопичений",
+          "example": "Останнім часом ці помилки трапляються часто."
+        },
+        "en": {
+          "text": "frequent, clustered",
+          "example": "Recently, these errors have been occurring frequently."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "weiterhin",
+          "example": "Wir wünschen Ihnen weiterhin viel Erfolg."
+        },
+        "uk": {
+          "text": "надалі, і надалі",
+          "example": "Бажаємо вам і надалі великих успіхів."
+        },
+        "en": {
+          "text": "furthermore, still",
+          "example": "We wish you continued success."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "unverzüglich",
+          "example": "Bitte melden Sie den Schaden unverzüglich der Versicherung.",
+          "notes": "Legal/formal word meaning 'without undue delay'."
+        },
+        "uk": {
+          "text": "негайно, невідкладно",
+          "example": "Будь ласка, негайно повідомте про пошкодження страхову компанію."
+        },
+        "en": {
+          "text": "immediately, without delay",
+          "example": "Please report the damage to the insurance company immediately."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "in ein paar Tagen",
+          "example": "Das Paket sollte in ein paar Tagen ankommen."
+        },
+        "uk": {
+          "text": "через декілька днів",
+          "example": "Нова функція стане доступною через декілька днів."
+        },
+        "en": {
+          "text": "in a few days",
+          "example": "I will be back in a few days."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "rückblickend",
+          "example": "Rückblickend war diese Entscheidung genau richtig."
+        },
+        "uk": {
+          "text": "озираючись назад, ретроспективно",
+          "example": "Озираючись назад, це рішення було абсолютно правильним."
+        },
+        "en": {
+          "text": "in retrospect, looking back",
+          "example": "Looking back, that decision was completely right."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "in zwei Wochen",
+          "example": "Unser Urlaub beginnt genau in zwei Wochen."
+        },
+        "uk": {
+          "text": "через два тижні",
+          "example": "Презентація відбудеться через два тижні."
+        },
+        "en": {
+          "text": "in two weeks",
+          "example": "The conference starts in two weeks."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "lange Beschränkung",
+          "example": "Nach einer langen Beschränkung wurde der Zugang wieder geöffnet.",
+          "notes": "Noun phrase without article."
+        },
+        "uk": {
+          "text": "тривале обмеження",
+          "example": "Після тривалого обмеження доступ знову відкрили."
+        },
+        "en": {
+          "text": "long restriction",
+          "example": "After a long restriction, access was opened again."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "meist",
+          "example": "Morgens trinke ich meist einen Kaffee."
+        },
+        "uk": {
+          "text": "переважно, здебільшого",
+          "example": "Вранці я здебільшого п’ю каву."
+        },
+        "en": {
+          "text": "mostly, usually",
+          "example": "In the morning I usually drink a coffee."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "normalerweise",
+          "example": "Normalerweise stehe ich um sieben Uhr auf."
+        },
+        "uk": {
+          "text": "зазвичай",
+          "example": "Зазвичай я прокидаюся о сьомій годині."
+        },
+        "en": {
+          "text": "normally, usually",
+          "example": "Normally I get up at seven o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "häufig",
+          "example": "Dieser Fehler passiert leider sehr häufig.",
+          "notes": "EN: frequent"
+        },
+        "uk": {
+          "text": "часто, частий",
+          "example": "Ця помилка, на жаль, трапляється дуже часто."
+        },
+        "en": {
+          "text": "often, frequent",
+          "example": "This mistake happens very often, unfortunately."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "laufend",
+          "example": "Wir prüfen die laufenden Kosten jeden Monat.",
+          "notes": "EN: ongoing | Variants include 'поточний / що триває' and 'поточний'."
+        },
+        "uk": {
+          "text": "поточний",
+          "example": "Ми щомісяця перевіряємо поточні витрати."
+        },
+        "en": {
+          "text": "ongoing, current",
+          "example": "We review the ongoing costs every month."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "ursprünglich",
+          "example": "Das Gebäude wurde ursprünglich als Schule genutzt.",
+          "notes": "Adverb/adjective; also means 'original' or 'initial'. | EN: originally"
+        },
+        "uk": {
+          "text": "спочатку, первісно",
+          "example": "Будівля спочатку використовувалася як школа."
+        },
+        "en": {
+          "text": "originally, initially",
+          "example": "The building was originally used as a school."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "außerhalb der Betriebszeit",
+          "example": "Die Wartung findet außerhalb der Betriebszeit statt."
+        },
+        "uk": {
+          "text": "поза робочим часом",
+          "example": "Технічне обслуговування відбувається поза робочим часом."
+        },
+        "en": {
+          "text": "outside operating hours",
+          "example": "Maintenance takes place outside operating hours."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "in den nächsten Tagen",
+          "example": "In den nächsten Tagen erwarten wir weitere Rückmeldungen."
+        },
+        "uk": {
+          "text": "протягом наступних кількох днів",
+          "example": "Ми оновимо документацію протягом наступних кількох днів."
+        },
+        "en": {
+          "text": "over the next few days",
+          "example": "The weather will improve over the next few days."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "verschlafen",
+          "example": "Heute Morgen habe ich leider meinen Wecker verschlafen.",
+          "notes": "Inseparable irregular verb (verschläft, verschlief, hat verschlafen). | EN: oversleep"
+        },
+        "uk": {
+          "text": "проспати",
+          "example": "Сьогодні вранці я, на жаль, проспав будильник."
+        },
+        "en": {
+          "text": "to oversleep",
+          "example": "This morning I unfortunately overslept my alarm."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "vergehen",
+          "example": "Die Zeit im Urlaub vergeht immer viel zu schnell."
+        },
+        "uk": {
+          "text": "минати (про час)",
+          "example": "Час у відпустці завжди минає надто швидко."
+        },
+        "en": {
+          "text": "to pass (time)",
+          "example": "Time on vacation always passes much too quickly."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "vergangen",
+          "example": "Im vergangenen Jahr haben wir viel erreicht."
+        },
+        "uk": {
+          "text": "минулий",
+          "example": "Минулого року ми багато чого досягли."
+        },
+        "en": {
+          "text": "past, last",
+          "example": "In the past year we achieved a lot."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Aktivität pausieren",
+          "example": "Sie können diese Aktivität jederzeit pausieren."
+        },
+        "uk": {
+          "text": "тимчасова пауза",
+          "example": "Ви можете зробити тимчасову паузу в цій активності будь-коли."
+        },
+        "en": {
+          "text": "pause activity",
+          "example": "You can pause this activity at any time."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "dauerhaft",
+          "example": "Wir suchen eine dauerhafte Lösung für das Speicherproblem.",
+          "notes": "EN: permanently"
+        },
+        "uk": {
+          "text": "тривалий, постійний",
+          "example": "Ми шукаємо постійне рішення для проблеми зі сховищем."
+        },
+        "en": {
+          "text": "permanent, lasting",
+          "example": "We are looking for a permanent solution to the storage problem."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "vorausplanen",
+          "example": "Wir sollten für den nächsten Monat frühzeitig vorausplanen.",
+          "notes": "From input 'plan ahead / plans ahead'. Separable verb: plant voraus."
+        },
+        "uk": {
+          "text": "планувати заздалегідь",
+          "example": "Нам варто заздалегідь планувати на наступний місяць."
+        },
+        "en": {
+          "text": "plan ahead",
+          "example": "We should plan ahead for next month."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "verschieben",
+          "example": "Können wir das Treffen auf morgen verschieben?",
+          "notes": "EN: postpone | EN: reschedule | From input 'reschedule / reschedules'; also 'neu planen'. | EN: postpone | From input 'postpone / postpones'."
+        },
+        "uk": {
+          "text": "переносити, відкладати",
+          "example": "Чи можемо ми перенести зустріч на завтра?"
+        },
+        "en": {
+          "text": "to postpone, to move",
+          "example": "Can we postpone the meeting until tomorrow?"
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "bisherig",
+          "example": "Die bisherigen Ergebnisse sind sehr positiv.",
+          "notes": "Merged duplicates: previous, so far (попередній, дотеперішній)"
+        },
+        "uk": {
+          "text": "попередній, дотеперішній",
+          "example": "Дотеперішні результати є дуже позитивними."
+        },
+        "en": {
+          "text": "previous, hitherto",
+          "example": "The previous results are very positive."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "selten",
+          "example": "Dieser Fehler tritt nur sehr selten auf.",
+          "notes": "EN: rarely | EN: seldom | EN: rare"
+        },
+        "uk": {
+          "text": "рідко, рідкісний",
+          "example": "Ця помилка виникає дуже рідко."
+        },
+        "en": {
+          "text": "rarely, rare",
+          "example": "This error occurs very rarely."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "neulich",
+          "example": "Neulich habe ich einen alten Schulfreund getroffen."
+        },
+        "uk": {
+          "text": "нещодавно",
+          "example": "Нещодавно я зустрів старого шкільного друга."
+        },
+        "en": {
+          "text": "recently, the other day",
+          "example": "Recently I met an old school friend."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "aufgenommene Zeit",
+          "example": "Die aufgenommene Zeit wird automatisch im System gespeichert.",
+          "notes": "Noun phrase (feminine: die aufgenommene Zeit)."
+        },
+        "uk": {
+          "text": "зафіксований час",
+          "example": "Зафіксований час автоматично зберігається в системі."
+        },
+        "en": {
+          "text": "recorded time",
+          "example": "The recorded time is automatically saved in the system."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "terminieren",
+          "example": "Wir müssen das nächste Treffen noch genau terminieren."
+        },
+        "uk": {
+          "text": "призначати термін",
+          "example": "Нам ще потрібно точно призначити час наступної зустрічі."
+        },
+        "en": {
+          "text": "to schedule, to set a date",
+          "example": "We still need to schedule the next meeting precisely."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "terminiert",
+          "example": "Die Besprechung ist für Montag zehn Uhr terminiert.",
+          "notes": "Past participle / adjective from 'terminieren'."
+        },
+        "uk": {
+          "text": "запланований із визначеним терміном",
+          "example": "Зустріч запланована на понеділок о десятій годині."
+        },
+        "en": {
+          "text": "scheduled; dated",
+          "example": "The meeting is scheduled for Monday at ten o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "mehrmals",
+          "example": "Ich habe heute schon mehrmals versucht anzurufen."
+        },
+        "uk": {
+          "text": "кілька разів, неодноразово",
+          "example": "Сьогодні я вже кілька разів намагався зателефонувати."
+        },
+        "en": {
+          "text": "several times, repeatedly",
+          "example": "I have already tried to call several times today."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "kurzfristig",
+          "example": "Der Termin wurde leider sehr kurzfristig abgesagt.",
+          "notes": "Adjective/adverb; means 'short-term' or 'at short notice'."
+        },
+        "uk": {
+          "text": "короткостроковий, терміново",
+          "example": "Зустріч, на жаль, скасували в останній момент."
+        },
+        "en": {
+          "text": "short-term, at short notice",
+          "example": "The appointment was unfortunately canceled at very short notice."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "gleichzeitig",
+          "example": "Beide Programme laufen gleichzeitig.",
+          "notes": "EN: simultaneously"
+        },
+        "uk": {
+          "text": "одночасно",
+          "example": "Обидві програми працюють одночасно."
+        },
+        "en": {
+          "text": "simultaneously, at the same time",
+          "example": "Both programs run simultaneously."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "seit",
+          "example": "Ich lerne seit zwei Jahren Deutsch.",
+          "notes": "EN: since"
+        },
+        "uk": {
+          "text": "з, від",
+          "example": "Я вивчаю німецьку мову вже два роки."
+        },
+        "en": {
+          "text": "since, for",
+          "example": "I have been learning German for two years."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "langsam",
+          "example": "Bitte sprechen Sie etwas langsamer.",
+          "notes": "EN: slow | From input 'slower' (comparative of 'slow'). | EN: slowly | EN: slow"
+        },
+        "uk": {
+          "text": "повільний, повільно",
+          "example": "Будь ласка, говоріть трохи повільніше."
+        },
+        "en": {
+          "text": "slow, slowly",
+          "example": "Please speak a little more slowly."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "verlangsamt",
+          "example": "Durch das Update arbeitet das System etwas verlangsamt."
+        },
+        "uk": {
+          "text": "уповільнений",
+          "example": "Через оновлення система працює дещо уповільнено."
+        },
+        "en": {
+          "text": "slowed down",
+          "example": "Due to the update, the system is running somewhat slowed down."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "verbringen",
+          "example": "Wir verbringen den Sommer am Meer."
+        },
+        "uk": {
+          "text": "проводити (час)",
+          "example": "Ми проводимо літо на морі."
+        },
+        "en": {
+          "text": "to spend (time)",
+          "example": "We are spending the summer by the sea."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "nachträglich",
+          "example": "Die Rechnung wurde nachträglich noch einmal korrigiert."
+        },
+        "uk": {
+          "text": "згодом, постфактум",
+          "example": "Рахунок було згодом ще раз скориговано."
+        },
+        "en": {
+          "text": "subsequently, retroactively",
+          "example": "The invoice was subsequently corrected once more."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "stattfinden",
+          "example": "Die Konferenz findet dieses Jahr in Berlin statt.",
+          "notes": "Separable irregular verb (findet statt, fand statt, hat stattgefunden). | Merged duplicates: to take place (відбуватися)"
+        },
+        "uk": {
+          "text": "відбуватися, проходити",
+          "example": "Конференція цього року відбудеться в Берліні."
+        },
+        "en": {
+          "text": "to take place",
+          "example": "The conference is taking place in Berlin this year."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "zeitlich",
+          "example": "Der zeitliche Ablauf des Projekts ist sehr straff geplant.",
+          "notes": "EN: temporally | Input lists 'тимчасово' (temporarily), though 'temporally' strictly means 'with respect to time'."
+        },
+        "uk": {
+          "text": "часовий, у часі",
+          "example": "Часовий графік проєкту сплановано дуже щільно."
+        },
+        "en": {
+          "text": "temporal, in terms of time",
+          "example": "The timeline of the project is planned very tightly."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "heutig",
+          "example": "Die heutige Gesellschaft ist sehr vielfältig.",
+          "notes": "Normalized from inflected 'heutiges' to base adjective 'heutig'."
+        },
+        "uk": {
+          "text": "сучасний, сьогоднішній",
+          "example": "Сучасне суспільство дуже різноманітне."
+        },
+        "en": {
+          "text": "today's, modern",
+          "example": "Today's society is very diverse."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "bis Freitag",
+          "example": "Das Angebot gilt noch bis Freitag."
+        },
+        "uk": {
+          "text": "до п'ятниці",
+          "example": "Заявки приймаються до п'ятниці включно."
+        },
+        "en": {
+          "text": "until Friday",
+          "example": "You can submit the form until Friday."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "üblich",
+          "example": "Wie hoch ist das übliche Gehalt in dieser Branche?"
+        },
+        "uk": {
+          "text": "звичайний, типовий",
+          "example": "Яка звичайна зарплата в цій галузі?"
+        },
+        "en": {
+          "text": "usual, common",
+          "example": "What is the usual salary in this industry?"
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "Ihre Zeit",
+          "example": "Vielen Dank für Ihre Zeit und Ihre Aufmerksamkeit.",
+          "notes": "Formal possessive phrase (feminine: Ihre Zeit)."
+        },
+        "uk": {
+          "text": "Ваш час",
+          "example": "Щиро дякуємо за Ваш час і Вашу увагу."
+        },
+        "en": {
+          "text": "your time",
+          "example": "Thank you very much for your time and attention."
+        }
+      }
+    }
+  ]
+}

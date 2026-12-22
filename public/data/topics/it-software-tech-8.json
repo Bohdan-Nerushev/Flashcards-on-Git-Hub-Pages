@@ -1,0 +1,2358 @@
+{
+  "schemaVersion": 1,
+  "id": "it-software-tech-8",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "circuit refresh",
+          "example": "Beim DRAM ist ein regelmäßiger circuit refresh erforderlich.",
+          "notes": "English technical term used in German IT/electronics contexts."
+        },
+        "uk": {
+          "text": "оновлення схеми, оновлення циклу",
+          "example": "Для DRAM потрібне регулярне оновлення циклу."
+        },
+        "en": {
+          "text": "circuit refresh",
+          "example": "A regular circuit refresh is required for DRAM."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "den Stromkreis schließen",
+          "example": "Erst nach der Prüfung darf man den Stromkreis schließen.",
+          "notes": "Corrected case from 'der Stromkreis schließen' to accusative 'den Stromkreis schließen'."
+        },
+        "uk": {
+          "text": "замикати електричне коло",
+          "example": "Лише після перевірки можна замикати електричне коло."
+        },
+        "en": {
+          "text": "to close the circuit",
+          "example": "Only after the check may you close the circuit."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Inkonsistenz im Code",
+          "example": "Der Linter hat eine Inkonsistenz im Code gefunden."
+        },
+        "uk": {
+          "text": "непослідовність у коді",
+          "example": "Лінтер виявив непослідовність у коді."
+        },
+        "en": {
+          "text": "coding inconsistency",
+          "example": "The linter found a coding inconsistency."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "vertrauliche Daten",
+          "example": "Vertrauliche Daten dürfen nicht unverschlüsselt gesendet werden."
+        },
+        "uk": {
+          "text": "конфіденційні дані",
+          "example": "Ми надійно захищаємо конфіденційні дані клієнтів."
+        },
+        "en": {
+          "text": "confidential data",
+          "example": "Never share confidential data in public chats."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "konfigurieren",
+          "example": "Wir müssen die Firewall neu konfigurieren.",
+          "notes": "EN: configure"
+        },
+        "uk": {
+          "text": "налаштовувати, конфігурувати",
+          "example": "Нам потрібно заново налаштувати брандмауер."
+        },
+        "en": {
+          "text": "to configure",
+          "example": "We need to reconfigure the firewall."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "anbinden",
+          "example": "Wir müssen das neue System an die Datenbank anbinden."
+        },
+        "uk": {
+          "text": "підключати, інтегрувати",
+          "example": "Нам потрібно інтегрувати нову систему з базою даних."
+        },
+        "en": {
+          "text": "to connect, to integrate",
+          "example": "We need to connect the new system to the database."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "anschließen",
+          "example": "Bitte das Netzwerkkabel fest anschließen.",
+          "notes": "EN: plug in | From input 'plug in / plugs in'. Separable verb: schließe an."
+        },
+        "uk": {
+          "text": "підключати, приєднувати",
+          "example": "Будь ласка, надійно підключіть мережевий кабель."
+        },
+        "en": {
+          "text": "to connect, to plug in",
+          "example": "Please plug in the network cable firmly."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Vernetzung mit Datenquellen",
+          "example": "Die Vernetzung mit Datenquellen erfolgt über sichere Schnittstellen."
+        },
+        "uk": {
+          "text": "підключення до джерел даних",
+          "example": "Підключення до джерел даних відбувається через безпечні інтерфейси."
+        },
+        "en": {
+          "text": "connecting to data sources",
+          "example": "Connecting to data sources takes place via secure interfaces."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "kontinuierliche Integration",
+          "example": "Kontinuierliche Integration prüft jeden neuen Code sofort."
+        },
+        "uk": {
+          "text": "безперервна інтеграція",
+          "example": "Безперервна інтеграція одразу перевіряє кожен новий фрагмент коду."
+        },
+        "en": {
+          "text": "continuous integration",
+          "example": "Continuous integration checks every new code change immediately."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "kopieren",
+          "example": "Ich kopiere den Text in die Zwischenablage."
+        },
+        "uk": {
+          "text": "копіювати",
+          "example": "Я копіюю текст у буфер обміну."
+        },
+        "en": {
+          "text": "to copy",
+          "example": "I copy the text to the clipboard."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "abstürzen",
+          "example": "Das Programm ist mitten in der Arbeit abgestürzt.",
+          "notes": "Separable verb (stürzt ab, stürzte ab, ist abgestürzt). Used for software crashes and physical falls."
+        },
+        "uk": {
+          "text": "зависати, аварійно завершуватися",
+          "example": "Програма аварійно завершила роботу посеред процесу."
+        },
+        "en": {
+          "text": "to crash",
+          "example": "The program crashed in the middle of the work."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Passwortrichtlinien erstellen",
+          "example": "Die IT-Abteilung muss sichere Passwortrichtlinien erstellen."
+        },
+        "uk": {
+          "text": "створювати політики паролів",
+          "example": "ІТ-відділ має створити надійні політики паролів."
+        },
+        "en": {
+          "text": "to create password policies",
+          "example": "The IT department must create secure password policies."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "tägliche Vorsicherung",
+          "example": "Eine tägliche Vorsicherung schützt vor Datenverlust."
+        },
+        "uk": {
+          "text": "щоденне попереднє резервне копіювання",
+          "example": "Щоденне попереднє резервне копіювання захищає від втрати даних."
+        },
+        "en": {
+          "text": "daily pre-backup",
+          "example": "A daily pre-backup protects against data loss."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Pflege von Datenbanken",
+          "example": "Die Pflege von Datenbanken erfordert regelmäßige Backups.",
+          "notes": "Fixed noun phrase; no article or plural. | Merged duplicates: database maintenance (підтримка та обслуговування баз даних)"
+        },
+        "uk": {
+          "text": "обслуговування баз даних",
+          "example": "Обслуговування баз даних потребує регулярного резервного копіювання."
+        },
+        "en": {
+          "text": "database maintenance",
+          "example": "Database maintenance requires regular backups."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "DC (Gleichstrom)",
+          "example": "Batterien liefern immer DC (Gleichstrom)."
+        },
+        "uk": {
+          "text": "постійний струм (DC)",
+          "example": "Батареї завжди дають постійний струм (DC)."
+        },
+        "en": {
+          "text": "DC (direct current)",
+          "example": "Batteries always supply DC (direct current)."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "deskriptive Analytik",
+          "example": "Deskriptive Analytik beschreibt, was in der Vergangenheit passiert ist."
+        },
+        "uk": {
+          "text": "описова аналітика",
+          "example": "Описова аналітика показує, що відбулося в минулому."
+        },
+        "en": {
+          "text": "descriptive analytics",
+          "example": "Descriptive analytics explains what happened in the past."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "diagnostische Analytik",
+          "example": "Diagnostische Analytik untersucht die Ursachen für Umsatzrückgänge."
+        },
+        "uk": {
+          "text": "діагностична аналітика",
+          "example": "Діагностична аналітика досліджує причини падіння продажів."
+        },
+        "en": {
+          "text": "diagnostic analytics",
+          "example": "Diagnostic analytics investigates why sales dropped."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "anzeigen",
+          "example": "Das Display zeigt die aktuelle Temperatur im Raum an.",
+          "notes": "Separable verb; also means 'to report' (to the police)."
+        },
+        "uk": {
+          "text": "відображати, показувати",
+          "example": "Дисплей показує поточну температуру в кімнаті."
+        },
+        "en": {
+          "text": "to display, to indicate",
+          "example": "The display shows the current temperature in the room."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Kontrollfenster anzeigen",
+          "example": "Klicken Sie hier, um das Kontrollfenster anzuzeigen."
+        },
+        "uk": {
+          "text": "показати контрольне вікно",
+          "example": "Натисніть тут, щоб показати контрольне вікно."
+        },
+        "en": {
+          "text": "to display control window",
+          "example": "Click here to display the control window."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Eingabe anzeigen",
+          "example": "Das System soll jede Eingabe direkt anzeigen."
+        },
+        "uk": {
+          "text": "відобразити введення",
+          "example": "Система повинна одразу відображати кожне введення."
+        },
+        "en": {
+          "text": "to display input",
+          "example": "The system should display every input directly."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Eingabe Erneuerung anzeigen",
+          "example": "Das Formular soll das Feld Eingabe Erneuerung anzeigen."
+        },
+        "uk": {
+          "text": "відобразити поле для введення оновлення",
+          "example": "Форма має відображати поле для введення оновлення."
+        },
+        "en": {
+          "text": "to display renewal input",
+          "example": "The form should display the renewal input field."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "elektrisch",
+          "example": "Alle elektrischen Geräte müssen regelmäßig geprüft werden.",
+          "notes": "EN: electrical"
+        },
+        "uk": {
+          "text": "електричний",
+          "example": "Усі електричні прилади мають регулярно перевірятися."
+        },
+        "en": {
+          "text": "electrical, electric",
+          "example": "All electrical devices must be checked regularly."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "elektrische Anlage",
+          "example": "Nur Fachkräfte dürfen an der elektrischen Anlage arbeiten.",
+          "notes": "Fixed noun phrase (feminine: die elektrische Anlage)."
+        },
+        "uk": {
+          "text": "електрична установка, електричний пристрій",
+          "example": "Тільки фахівці можуть працювати з електричною установкою."
+        },
+        "en": {
+          "text": "electrical installation, electrical system",
+          "example": "Only qualified personnel may work on the electrical system."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "elektrische Isolierung",
+          "example": "Die elektrische Isolierung verhindert Kriechströme.",
+          "notes": "Fixed noun phrase (feminine: die elektrische Isolierung)."
+        },
+        "uk": {
+          "text": "електрична ізоляція",
+          "example": "Електрична ізоляція запобігає витокам струму."
+        },
+        "en": {
+          "text": "electrical insulation",
+          "example": "Electrical insulation prevents leakage currents."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "elektrischer Widerstand",
+          "example": "Der elektrische Widerstand wird in Ohm gemessen.",
+          "notes": "Fixed noun phrase (masculine: der elektrische Widerstand)."
+        },
+        "uk": {
+          "text": "електричний опір",
+          "example": "Електричний опір вимірюється в омах."
+        },
+        "en": {
+          "text": "electrical resistance",
+          "example": "Electrical resistance is measured in ohms."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "elektrisch leitend",
+          "example": "Wasser ist elektrisch leitend und daher gefährlich."
+        },
+        "uk": {
+          "text": "електропровідний",
+          "example": "Вода є електропровідною, і тому небезпечною."
+        },
+        "en": {
+          "text": "electrically conductive",
+          "example": "Water is electrically conductive and therefore dangerous."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "verschlüsseln",
+          "example": "Wir müssen alle sensiblen Dateien verschlüsseln.",
+          "notes": "EN: encrypt | Normalized from input 'encrypt / encrypts'. | EN: encrypt"
+        },
+        "uk": {
+          "text": "шифрувати",
+          "example": "Ми маємо зашифрувати всі конфіденційні файли."
+        },
+        "en": {
+          "text": "to encrypt",
+          "example": "We must encrypt all sensitive files."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Leistungsfähigkeit sicherstellen",
+          "example": "Regelmäßige Updates helfen, die Leistungsfähigkeit sicherzustellen.",
+          "notes": "Verb-noun collocation."
+        },
+        "uk": {
+          "text": "забезпечувати функціональні можливості",
+          "example": "Регулярні оновлення допомагають забезпечувати продуктивність."
+        },
+        "en": {
+          "text": "to ensure performance/capability",
+          "example": "Regular updates help to ensure performance."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "eingeben",
+          "example": "Bitte geben Sie Ihr Passwort erneut ein."
+        },
+        "uk": {
+          "text": "вводити (дані)",
+          "example": "Будь ласка, введіть свій пароль ще раз."
+        },
+        "en": {
+          "text": "to enter, to input",
+          "example": "Please enter your password again."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Datensatz eintragen",
+          "example": "Bitte vergessen Sie nicht, den neuen Datensatz einzutragen.",
+          "notes": "Verb phrase."
+        },
+        "uk": {
+          "text": "внести запис даних",
+          "example": "Будь ласка, не забудьте внести новий запис даних."
+        },
+        "en": {
+          "text": "to enter a data record",
+          "example": "Please do not forget to enter the new data record."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Ausnahme ausgelöst",
+          "example": "Bei ungültiger Eingabe wird eine Ausnahme ausgelöst."
+        },
+        "uk": {
+          "text": "виняток згенеровано",
+          "example": "За некоректного введення виняток згенеровано системою."
+        },
+        "en": {
+          "text": "exception thrown",
+          "example": "An exception is thrown on invalid input."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "erwartetes Verhalten",
+          "example": "Bitte beschreiben Sie das erwartete Verhalten im Ticket."
+        },
+        "uk": {
+          "text": "очікувана поведінка",
+          "example": "Будь ласка, опишіть очікувану поведінку в тікеті."
+        },
+        "en": {
+          "text": "expected behavior",
+          "example": "Please describe the expected behavior in the ticket."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "explorativ gefundener Fehler",
+          "example": "Dieser Fehler wurde als explorativ gefundener Fehler gemeldet."
+        },
+        "uk": {
+          "text": "помилка дослідницького тестування",
+          "example": "Цю помилку виявили під час дослідницького тестування."
+        },
+        "en": {
+          "text": "exploratory bug",
+          "plural": "exploratory bugs",
+          "example": "This issue was logged as an exploratory bug."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "explorativer Test",
+          "example": "Ein explorativer Test deckt oft unerwartete Fehler auf."
+        },
+        "uk": {
+          "text": "дослідницьке тестування",
+          "example": "Дослідницьке тестування часто виявляє неочікувані помилки."
+        },
+        "en": {
+          "text": "exploratory test",
+          "plural": "exploratory tests",
+          "example": "An exploratory test often uncovers unexpected bugs."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "extrinsischer Zustand",
+          "example": "Der extrinsische Zustand wird von außen übergeben.",
+          "notes": "Design pattern term (Flyweight)."
+        },
+        "uk": {
+          "text": "зовнішній (унікальний) стан",
+          "example": "Унікальний стан передається в метод ззовні."
+        },
+        "en": {
+          "text": "extrinsic state",
+          "example": "The extrinsic state depends on the context."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Sicherheitslücken beseitigen",
+          "example": "Wir müssen bekannte Sicherheitslücken sofort beseitigen.",
+          "notes": "Fixed verb phrase."
+        },
+        "uk": {
+          "text": "усувати вразливості",
+          "example": "Ми повинні негайно усувати відомі вразливості."
+        },
+        "en": {
+          "text": "to fix security vulnerabilities; to patch vulnerabilities",
+          "example": "We must fix known security vulnerabilities immediately."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Architektur einhalten",
+          "example": "Neue Module müssen die vorgegebene Architektur einhalten."
+        },
+        "uk": {
+          "text": "дотримуватися архітектури",
+          "example": "Нові модулі мають дотримуватися заданої архітектури."
+        },
+        "en": {
+          "text": "follow architecture",
+          "example": "New modules must follow the defined architecture."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "funktionieren",
+          "example": "Die App funktioniert jetzt wieder einwandfrei."
+        },
+        "uk": {
+          "text": "функціонувати, працювати",
+          "example": "Застосунок тепер знову працює бездоганно."
+        },
+        "en": {
+          "text": "to function, to work",
+          "example": "The app is working properly again now."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Zugang erlangen",
+          "example": "Der Angreifer konnte Zugang zum System erlangen."
+        },
+        "uk": {
+          "text": "отримати доступ",
+          "example": "Користувач може отримати доступ після авторизації."
+        },
+        "en": {
+          "text": "gain access",
+          "example": "Only admins can gain access to this panel."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Daten sammeln",
+          "example": "Die App sammelt anonyme Daten zur Fehleranalyse.",
+          "notes": "From input 'gather data / gathers data'."
+        },
+        "uk": {
+          "text": "збирати дані",
+          "example": "Застосунок збирає анонімні дані для аналізу помилок."
+        },
+        "en": {
+          "text": "gather data",
+          "example": "The app gathers anonymous data for error analysis."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "ausblenden",
+          "example": "In den Einstellungen können Sie die Seitenleiste ausblenden."
+        },
+        "uk": {
+          "text": "приховувати",
+          "example": "У налаштуваннях ви можете приховати бічну панель."
+        },
+        "en": {
+          "text": "to hide, to fade out",
+          "example": "In the settings you can hide the sidebar."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "performant",
+          "example": "Die neue Datenbankabfrage ist deutlich performanter."
+        },
+        "uk": {
+          "text": "ефективний, продуктивний",
+          "example": "Новий запит до бази даних значно продуктивніший."
+        },
+        "en": {
+          "text": "high-performing, efficient",
+          "example": "The new database query is significantly more efficient."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "identifizieren",
+          "example": "Anhand der Nummer lässt sich der Nutzer eindeutig identifizieren.",
+          "notes": "EN: identify | From input 'identify / identifies'."
+        },
+        "uk": {
+          "text": "ідентифікувати",
+          "example": "За номером можна однозначно ідентифікувати користувача."
+        },
+        "en": {
+          "text": "to identify",
+          "example": "The user can be clearly identified by the number."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "unpassende Benennung",
+          "example": "Unpassende Benennung macht den Code schwer verständlich."
+        },
+        "uk": {
+          "text": "неправильне найменування",
+          "example": "Неправильне найменування ускладнює розуміння коду."
+        },
+        "en": {
+          "text": "improper naming",
+          "example": "Improper naming makes the code hard to understand."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Wartbarkeit verbessern",
+          "example": "Kleinere Module verbessern die Wartbarkeit erheblich."
+        },
+        "uk": {
+          "text": "покращувати підтримуваність",
+          "example": "Менші модулі значно покращують підтримуваність."
+        },
+        "en": {
+          "text": "improve maintainability",
+          "example": "Smaller modules significantly improve maintainability."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "eigene Entwicklung",
+          "example": "Diese Software ist eine eigene Entwicklung unseres Teams."
+        },
+        "uk": {
+          "text": "власна розробка",
+          "example": "Це програмне забезпечення є власною розробкою нашої команди."
+        },
+        "en": {
+          "text": "in-house development",
+          "example": "This software is an in-house development by our team."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "System überprüfen",
+          "example": "Ein Techniker überprüft das System auf Fehler.",
+          "notes": "From input 'inspect system / inspects system'."
+        },
+        "uk": {
+          "text": "перевіряти систему",
+          "example": "Технік перевіряє систему на наявність помилок."
+        },
+        "en": {
+          "text": "inspect system",
+          "example": "A technician inspects the system for errors."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "einbauen",
+          "example": "Der Techniker wird die neue Festplatte einbauen.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "вбудовувати, встановлювати",
+          "example": "Технік встановить новий жорсткий диск."
+        },
+        "en": {
+          "text": "to install, to integrate",
+          "example": "The technician will install the new hard drive."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "einspielen",
+          "example": "Wir spielen heute Nacht das Update ein.",
+          "notes": "Separable verb. In IT: to install/deploy a patch or update."
+        },
+        "uk": {
+          "text": "встановлювати, завантажувати",
+          "example": "Сьогодні вночі ми встановимо оновлення."
+        },
+        "en": {
+          "text": "to install, to deploy",
+          "example": "We will deploy the update tonight."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "isolieren",
+          "example": "Alle offenen Drähte müssen sorgfältig isoliert werden."
+        },
+        "uk": {
+          "text": "ізолювати",
+          "example": "Усі відкриті дроти потрібно ретельно ізолювати."
+        },
+        "en": {
+          "text": "to insulate, to isolate",
+          "example": "All exposed wires must be carefully insulated."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "die Stromleitung isolieren",
+          "example": "Man muss die beschädigte Stromleitung neu isolieren."
+        },
+        "uk": {
+          "text": "ізолювати електропровід",
+          "example": "Потрібно заново ізолювати пошкоджений електропровід."
+        },
+        "en": {
+          "text": "to insulate the power line",
+          "example": "The damaged power line must be re-insulated."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "einbinden",
+          "example": "Wir müssen die externe Bibliothek in das Projekt einbinden.",
+          "notes": "Separable verb; also means 'to involve' (people). | EN: engage | Normalized from input 'engage / engages'. Reflexive 'sich engagieren' means 'залучатися'."
+        },
+        "uk": {
+          "text": "вбудовувати, інтегрувати",
+          "example": "Ми повинні інтегрувати зовнішню бібліотеку в проєкт."
+        },
+        "en": {
+          "text": "to integrate, to embed",
+          "example": "We need to integrate the external library into the project."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "integrieren",
+          "example": "Wir möchten das Zahlungssystem direkt in den Shop integrieren."
+        },
+        "uk": {
+          "text": "інтегрувати",
+          "example": "Ми хочемо інтегрувати платіжну систему безпосередньо в магазин."
+        },
+        "en": {
+          "text": "to integrate",
+          "example": "We want to integrate the payment system directly into the shop."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Überwachungsdaten einbauen",
+          "example": "Wir können Überwachungsdaten einbauen, um Fehler schneller zu finden."
+        },
+        "uk": {
+          "text": "інтегрувати дані моніторингу",
+          "example": "Ми можемо інтегрувати дані моніторингу, щоб швидше знаходити помилки."
+        },
+        "en": {
+          "text": "to integrate monitoring data",
+          "example": "We can integrate monitoring data to find errors faster."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Werkzeuge integrieren",
+          "example": "Wir wollen unsere Werkzeuge über eine API integrieren."
+        },
+        "uk": {
+          "text": "інтегрувати інструменти",
+          "example": "Ми хочемо інтегрувати наші інструменти через API."
+        },
+        "en": {
+          "text": "integrate tools",
+          "example": "We want to integrate our tools via an API."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "zwischenschalten",
+          "example": "Für mehr Sicherheit kann man einen Proxy-Server zwischenschalten.",
+          "notes": "Separable verb (schaltet zwischen, schaltete zwischen, hat zwischengeschaltet)."
+        },
+        "uk": {
+          "text": "проміжно підключати",
+          "example": "Для більшої безпеки можна проміжно підключити проксі-сервер."
+        },
+        "en": {
+          "text": "to interpose, to connect in between",
+          "example": "For greater security, you can interpose a proxy server."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "bei Geräteausfall eingreifen",
+          "example": "Das Wartungsteam muss bei Geräteausfall sofort eingreifen."
+        },
+        "uk": {
+          "text": "втручатися при відмові обладнання",
+          "example": "Команда обслуговування має негайно втручатися при відмові обладнання."
+        },
+        "en": {
+          "text": "to intervene in case of device failure",
+          "example": "The maintenance team must intervene immediately in case of device failure."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "intrinsischer Zustand",
+          "example": "Im Flyweight-Muster wird der intrinsische Zustand geteilt.",
+          "notes": "Design pattern term (Flyweight)."
+        },
+        "uk": {
+          "text": "внутрішній (спільний) стан",
+          "example": "Спільний стан об'єкта зберігається всередині пристосуванця."
+        },
+        "en": {
+          "text": "intrinsic state",
+          "example": "The intrinsic state is shared across multiple objects."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "ungültiger Zustand",
+          "example": "Die Funktion wirft eine Ausnahme bei einem ungültigen Zustand."
+        },
+        "uk": {
+          "text": "некоректний стан",
+          "example": "Функція викидає виняток у разі некоректного стану."
+        },
+        "en": {
+          "text": "invalid state",
+          "example": "The function throws an exception on an invalid state."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "freischalten",
+          "example": "Die erste Sicherheitsregel lautet: Anlage freischalten.",
+          "notes": "Normalized capitalization from 'Freischalten' to verb infinitive 'freischalten'."
+        },
+        "uk": {
+          "text": "знеструмлювати, відключати напругу",
+          "example": "Перше правило безпеки звучить так: знеструмити установку."
+        },
+        "en": {
+          "text": "to isolate, to disconnect from power",
+          "example": "The first safety rule is: disconnect the system from power."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "die Stromquelle isolieren",
+          "example": "Vor dem Umbau muss man die Stromquelle isolieren."
+        },
+        "uk": {
+          "text": "ізолювати джерело струму",
+          "example": "Перед перебудовою потрібно ізолювати джерело струму."
+        },
+        "en": {
+          "text": "to isolate the power source",
+          "example": "Before the modification, you must isolate the power source."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "gesperrt",
+          "example": "Mein Konto wurde aus Sicherheitsgründen gesperrt.",
+          "notes": "Participle II / adjective from sperren."
+        },
+        "uk": {
+          "text": "закритий, заблокований",
+          "example": "Мій обліковий запис заблокували з міркувань безпеки."
+        },
+        "en": {
+          "text": "locked, blocked",
+          "example": "My account was blocked for security reasons."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "niederohmig",
+          "example": "Für die Erdung braucht man eine niederohmige Verbindung."
+        },
+        "uk": {
+          "text": "низькоомний",
+          "example": "Для заземлення потрібне низькоомне з’єднання."
+        },
+        "en": {
+          "text": "low-resistance, low-impedance",
+          "example": "A low-resistance connection is needed for grounding."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "manueller Test",
+          "example": "Für komplexe Oberflächen ist ein manueller Test sinnvoll."
+        },
+        "uk": {
+          "text": "ручне тестування",
+          "example": "Для складних інтерфейсів доцільне ручне тестування."
+        },
+        "en": {
+          "text": "manual test",
+          "plural": "manual tests",
+          "example": "A manual test makes sense for complex interfaces."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "abbilden",
+          "example": "Das Diagramm soll die Datenstruktur genau abbilden."
+        },
+        "uk": {
+          "text": "відображати, моделювати",
+          "example": "Діаграма має точно відображати структуру даних."
+        },
+        "en": {
+          "text": "to map, to depict",
+          "example": "The diagram should accurately map the data structure."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "falsch platzierter Code",
+          "example": "Die Geschäftslogik ist hier falsch platzierter Code in der UI-Schicht."
+        },
+        "uk": {
+          "text": "код не на своєму місці",
+          "example": "Бізнес-логіка в шарі інтерфейсу — це код не на своєму місці."
+        },
+        "en": {
+          "text": "misplaced code",
+          "example": "Business logic in the UI layer is misplaced code."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "fehlendes Return",
+          "example": "Der Compiler warnt vor einem fehlenden Return-Statement."
+        },
+        "uk": {
+          "text": "відсутній return",
+          "example": "Компілятор попереджає про відсутній оператор return."
+        },
+        "en": {
+          "text": "missing return",
+          "example": "The compiler warns about a missing return statement."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "fehlende Validierung",
+          "example": "Eine fehlende Validierung kann zu Sicherheitslücken führen."
+        },
+        "uk": {
+          "text": "відсутня валідація",
+          "example": "Відсутня валідація може призвести до вразливостей безпеки."
+        },
+        "en": {
+          "text": "missing validation",
+          "example": "Missing validation can lead to security vulnerabilities."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "fehlender Wert",
+          "example": "Wir müssen jeden fehlenden Wert vor der Analyse bereinigen."
+        },
+        "uk": {
+          "text": "відсутнє значення",
+          "plural": "відсутні значення",
+          "example": "Перед аналізом потрібно обробити кожне відсутнє значення."
+        },
+        "en": {
+          "text": "missing value",
+          "plural": "missing values",
+          "example": "We must handle every missing value before analysis."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "verschachtelt",
+          "example": "Diese verschachtelte Struktur ist schwer zu lesen.",
+          "notes": "Adjective; commonly used in programming (nested loops/objects) and syntax."
+        },
+        "uk": {
+          "text": "вкладений, багаторівневий",
+          "example": "Цю вкладену структуру важко читати."
+        },
+        "en": {
+          "text": "nested, multi-level",
+          "example": "This nested structure is hard to read."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "kleinlicher Kommentar",
+          "example": "Er hinterließ nur einen kleinlichen Kommentar zur Einrückung."
+        },
+        "uk": {
+          "text": "дріб’язковий коментар",
+          "plural": "дріб’язкові коментарі",
+          "example": "Він залишив лише дріб’язковий коментар щодо відступів."
+        },
+        "en": {
+          "text": "nitpick comment",
+          "plural": "nitpick comments",
+          "example": "He only left a nitpick comment about indentation."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "keine Probleme gefunden",
+          "example": "Der automatische Check meldet: keine Probleme gefunden."
+        },
+        "uk": {
+          "text": "проблем не виявлено",
+          "example": "Автоматична перевірка повідомляє: проблем не виявлено."
+        },
+        "en": {
+          "text": "no issues found",
+          "example": "The automated check reports: no issues found."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "veralteter Branch",
+          "example": "Bitte aktualisiere deinen veralteten Branch vor dem Merge."
+        },
+        "uk": {
+          "text": "застаріла гілка",
+          "example": "Будь ласка, оновіть свою застарілу гілку перед злиттям."
+        },
+        "en": {
+          "text": "out-of-date branch",
+          "example": "Please update your out-of-date branch before merging."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "überladen",
+          "example": "In Java kann man Methoden mit verschiedenen Parametern überladen.",
+          "notes": "Verb (infinitive, lowercase)."
+        },
+        "uk": {
+          "text": "перевантажувати",
+          "example": "У Java можна перевантажувати методи з різними параметрами."
+        },
+        "en": {
+          "text": "to overload",
+          "example": "In Java, you can overload methods with different parameters."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "überschreiben",
+          "example": "Die Unterklasse kann geerbte Methoden überschreiben.",
+          "notes": "Verb (infinitive, lowercase). | EN: override | From input 'override / overrides'. | EN: override"
+        },
+        "uk": {
+          "text": "перевизначати; перезаписувати",
+          "example": "Підклас може перевизначати успадковані методи."
+        },
+        "en": {
+          "text": "to override; to overwrite",
+          "example": "The subclass can override inherited methods."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "personenbezogen",
+          "example": "Personenbezogene Daten müssen besonders geschützt werden.",
+          "notes": "Standard GDPR/DSGVO term ('personenbezogene Daten')."
+        },
+        "uk": {
+          "text": "персональний",
+          "example": "Персональні дані мають бути особливо захищені."
+        },
+        "en": {
+          "text": "personal, personally identifiable",
+          "example": "Personal data must be specially protected."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "schlechte Lesbarkeit",
+          "example": "Tiefe Verschachtelungen verursachen eine schlechte Lesbarkeit."
+        },
+        "uk": {
+          "text": "погана читабельність",
+          "example": "Глибока вкладеність спричиняє погану читабельність."
+        },
+        "en": {
+          "text": "poor readability",
+          "example": "Deep nesting causes poor readability."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "posten",
+          "example": "Er postet jeden Tag neue Fotos im Internet."
+        },
+        "uk": {
+          "text": "публікувати, постити",
+          "example": "Він щодня публікує нові фотографії в інтернеті."
+        },
+        "en": {
+          "text": "to post",
+          "example": "He posts new photos on the internet every day."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "möglicher Fehler",
+          "example": "Die statische Analyse hat einen möglichen Fehler entdeckt."
+        },
+        "uk": {
+          "text": "потенційна помилка",
+          "example": "Статичний аналіз виявив потенційну помилку."
+        },
+        "en": {
+          "text": "potential bug",
+          "example": "Static analysis detected a potential bug."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "prädiktive Analytik",
+          "example": "Prädiktive Analytik sagt künftige Trends anhand historischer Daten voraus."
+        },
+        "uk": {
+          "text": "прогнозна аналітика",
+          "example": "Прогнозна аналітика передбачає майбутні тренди на основі історичних даних."
+        },
+        "en": {
+          "text": "predictive analytics",
+          "example": "Predictive analytics forecasts future trends from historical data."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "voreingestellt",
+          "example": "Die Sprache ist auf Deutsch voreingestellt."
+        },
+        "uk": {
+          "text": "попередньо встановлений",
+          "example": "Мова попередньо встановлена на німецьку."
+        },
+        "en": {
+          "text": "preset, preconfigured",
+          "example": "The language is preset to German."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "einen Angriff verhindern",
+          "example": "Eine Firewall hilft dabei, einen Angriff zu verhindern."
+        },
+        "uk": {
+          "text": "запобігти атаці",
+          "example": "Нове оновлення допоможе запобігти атаці."
+        },
+        "en": {
+          "text": "prevent an attack",
+          "example": "Strong passwords help prevent an attack."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "programmieren",
+          "example": "Er lernt gerade, eine Web-App zu programmieren."
+        },
+        "uk": {
+          "text": "програмувати",
+          "example": "Він зараз вчиться програмувати вебзастосунок."
+        },
+        "en": {
+          "text": "to program, to code",
+          "example": "He is currently learning to program a web app."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "bereitstellen",
+          "example": "Die IT-Abteilung wird die neuen Zugänge bis morgen bereitstellen.",
+          "notes": "Separable verb. | EN: provide | From input 'provide (provide / provides)'. Alternative Ukrainian: 'надавати'. | EN: deploy"
+        },
+        "uk": {
+          "text": "надавати, забезпечувати",
+          "example": "ІТ-відділ надасть нові доступи до завтра."
+        },
+        "en": {
+          "text": "to provide, to make available",
+          "example": "The IT department will provide the new accounts by tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "schnelle Lösung",
+          "example": "Das ist nur eine schnelle Lösung für das akute Problem.",
+          "notes": "Also 'Quick-Fix' (der) or 'Notlösung'."
+        },
+        "uk": {
+          "text": "швидке рішення",
+          "plural": "швидкі рішення",
+          "example": "Це лише швидке рішення для термінової проблеми."
+        },
+        "en": {
+          "text": "quick fix",
+          "plural": "quick fixes",
+          "example": "This is just a quick fix for the urgent issue."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "auslesen",
+          "example": "Das Skript kann die Sensordaten direkt auslesen."
+        },
+        "uk": {
+          "text": "зчитувати",
+          "example": "Скрипт може безпосередньо зчитувати дані сенсорів."
+        },
+        "en": {
+          "text": "to read out, to extract",
+          "example": "The script can read out the sensor data directly."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "bereit zum Mergen",
+          "example": "Alle Checks sind grün, der Branch ist bereit zum Mergen."
+        },
+        "uk": {
+          "text": "готовий до мерджу",
+          "example": "Усі перевірки зелені, гілка готова до мерджу."
+        },
+        "en": {
+          "text": "ready for merge",
+          "example": "All checks are green; the branch is ready for merge."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "betriebsbereit",
+          "example": "Der Drucker ist jetzt wieder betriebsbereit.",
+          "notes": "EN: operational | Also operativ (relating to operations)."
+        },
+        "uk": {
+          "text": "готовий до роботи, готовий до експлуатації",
+          "example": "Принтер тепер знову готовий до роботи."
+        },
+        "en": {
+          "text": "ready for operation",
+          "example": "The printer is now ready for operation again."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "übertragungsbereit",
+          "example": "Die Dateien sind jetzt gepackt und übertragungsbereit.",
+          "notes": "Compound adjective: Übertragung + bereit."
+        },
+        "uk": {
+          "text": "готовий до передавання",
+          "example": "Файли зараз запаковані й готові до передавання."
+        },
+        "en": {
+          "text": "ready for transmission",
+          "example": "The files are now packed and ready for transmission."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "redundantes Array",
+          "example": "Ein redundantes Array schützt vor Datenverlust bei Plattenausfall."
+        },
+        "uk": {
+          "text": "надлишковий масив",
+          "example": "Надлишковий масив захищає від втрати даних у разі відмови диска.",
+          "plural": "надлишкові масиви"
+        },
+        "en": {
+          "text": "redundant array",
+          "example": "A redundant array protects against data loss on disk failure.",
+          "plural": "redundant arrays"
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "redundante Server",
+          "example": "Redundante Server garantieren eine hohe Ausfallsicherheit.",
+          "notes": "Plural noun phrase ('redundant servers'); article/plural omitted per phrase rule."
+        },
+        "uk": {
+          "text": "резервні сервери",
+          "example": "Резервні сервери гарантують високу відмовостійкість."
+        },
+        "en": {
+          "text": "redundant servers",
+          "example": "Redundant servers guarantee high fault tolerance."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "freigeben",
+          "example": "Der Administrator muss den Ordner noch freigeben."
+        },
+        "uk": {
+          "text": "дозволяти, розблоковувати, надавати доступ",
+          "example": "Адміністратор ще має надати доступ до папки."
+        },
+        "en": {
+          "text": "to release, to share, to unlock",
+          "example": "The administrator still has to share the folder."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "erfordert Tests",
+          "example": "Jede größere Änderung erfordert gründliche Tests."
+        },
+        "uk": {
+          "text": "потребує тестування",
+          "example": "Кожна велика зміна потребує ретельного тестування."
+        },
+        "en": {
+          "text": "requires testing",
+          "example": "Every major change requires thorough testing."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Konflikt lösen",
+          "example": "Wir müssen zuerst den Merge-Konflikt lösen.",
+          "notes": "Normalized from input 'resolve conflict / resolves conflict'."
+        },
+        "uk": {
+          "text": "вирішувати конфлікт",
+          "example": "Ми маємо спочатку вирішити конфлікт злиття."
+        },
+        "en": {
+          "text": "resolve conflict",
+          "example": "We must resolve the merge conflict first."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "abspeichern",
+          "example": "Vergiss nicht, die Datei regelmäßig abzuspeichern."
+        },
+        "uk": {
+          "text": "зберігати (файл, дані)",
+          "example": "Не забудь регулярно зберігати файл."
+        },
+        "en": {
+          "text": "to save, to store",
+          "example": "Don't forget to save the file regularly."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "speichern",
+          "example": "Vergiss nicht, die Datei regelmäßig zu speichern.",
+          "notes": "Regular verb (speichert, speicherte, hat gespeichert). Also used as nominalized verb 'das Speichern' (saving/storage). | EN: save | Variant noted: 'saves'. Also 'retten' ('рятувати')."
+        },
+        "uk": {
+          "text": "зберігати",
+          "example": "Не забудь регулярно зберігати файл."
+        },
+        "en": {
+          "text": "to save, to store",
+          "example": "Don't forget to save the file regularly."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "absichern",
+          "example": "Wir müssen das System gegen Angriffe absichern.",
+          "notes": "Separable verb. | EN: secure | Normalized from input 'secure / secures'."
+        },
+        "uk": {
+          "text": "убезпечувати, захищати",
+          "example": "Ми маємо убезпечити систему від атак."
+        },
+        "en": {
+          "text": "to secure, to protect",
+          "example": "We have to secure the system against attacks."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "gesichert",
+          "example": "Alle Daten sind auf einem zweiten Server gesichert."
+        },
+        "uk": {
+          "text": "захищений, збережений",
+          "example": "Усі дані збережені на другому сервері."
+        },
+        "en": {
+          "text": "secured, backed up",
+          "example": "All data is backed up on a second server."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "aufsetzen",
+          "example": "Wir müssen den Server neu aufsetzen.",
+          "notes": "Separable verb. In IT: to set up / deploy / reinstall."
+        },
+        "uk": {
+          "text": "налаштовувати, розгортати",
+          "example": "Нам потрібно наново налаштувати сервер."
+        },
+        "en": {
+          "text": "to set up, to deploy",
+          "example": "We need to set up the server again."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "einrichten",
+          "example": "Der Administrator richtet die neuen Benutzerkonten ein.",
+          "notes": "Separable verb (richtet ein, richtete ein, hat eingerichtet). | EN: set up | Normalized from input 'set up / sets up'."
+        },
+        "uk": {
+          "text": "налаштовувати, облаштовувати",
+          "example": "Адміністратор налаштовує нові облікові записи користувачів."
+        },
+        "en": {
+          "text": "to set up, to configure",
+          "example": "The administrator sets up the new user accounts."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "bereits einstellen",
+          "example": "Sie können diese Option schon jetzt bereits einstellen.",
+          "notes": "Adverb + separable verb phrase."
+        },
+        "uk": {
+          "text": "уже налаштувати",
+          "example": "Ви можете вже зараз налаштувати цю опцію."
+        },
+        "en": {
+          "text": "to set up already",
+          "example": "You can already set up this option now."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "abschirmen",
+          "example": "Man muss empfindliche Kabel gegen Störungen abschirmen."
+        },
+        "uk": {
+          "text": "екранувати, захищати",
+          "example": "Чутливі кабелі потрібно екранувати від перешкод."
+        },
+        "en": {
+          "text": "to shield, to screen",
+          "example": "Sensitive cables must be shielded against interference."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "herunterfahren",
+          "example": "Nach dem Update sollten Sie den Computer herunterfahren.",
+          "notes": "Separable irregular verb (fährt herunter, fuhr herunter, hat/ist heruntergefahren)."
+        },
+        "uk": {
+          "text": "вимикати (комп'ютер)",
+          "example": "Після оновлення варто вимкнути комп’ютер."
+        },
+        "en": {
+          "text": "to shut down",
+          "example": "After the update, you should shut down the computer."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "runterfahren",
+          "example": "Bitte vergiss nicht, den Computer runterzufahren.",
+          "notes": "Colloquial form of 'herunterfahren'."
+        },
+        "uk": {
+          "text": "вимикати, знижувати",
+          "example": "Будь ласка, не забудь вимкнути комп’ютер."
+        },
+        "en": {
+          "text": "to shut down, to power down",
+          "example": "Please don't forget to shut down the computer."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Logik vereinfachen",
+          "example": "Durch frühe Returns können wir die Logik vereinfachen."
+        },
+        "uk": {
+          "text": "спростити логіку",
+          "example": "За допомогою ранніх повернень ми можемо спростити логіку."
+        },
+        "en": {
+          "text": "simplify logic",
+          "example": "By using early returns, we can simplify the logic."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "einzige Quelle der Wahrheit",
+          "example": "Die Dokumentation dient als einzige Quelle der Wahrheit.",
+          "notes": "Fixed idiom / architecture term."
+        },
+        "uk": {
+          "text": "єдине джерело істини",
+          "example": "Цей файл має бути єдиним джерелом істини для конфігурації."
+        },
+        "en": {
+          "text": "a single source of truth",
+          "example": "The database acts as a single source of truth."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "unübersichtlicher Branch",
+          "example": "Niemand möchte diesen unübersichtlichen Branch zusammenführen."
+        },
+        "uk": {
+          "text": "заплутана гілка",
+          "plural": "заплутані гілки",
+          "example": "Ніхто не хоче зливати цю заплутану гілку."
+        },
+        "en": {
+          "text": "spaghetti branch",
+          "plural": "spaghetti branches",
+          "example": "Nobody wants to merge this spaghetti branch."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Informationen stehlen",
+          "example": "Die Malware versucht, vertrauliche Informationen zu stehlen."
+        },
+        "uk": {
+          "text": "викрасти інформацію",
+          "example": "Зловмисники намагалися викрасти інформацію з бази."
+        },
+        "en": {
+          "text": "steal information",
+          "example": "Phishing attacks aim to steal information from users."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "hineinspringen",
+          "example": "Lass uns in diese Methode hineinspringen, um den Fehler zu finden.",
+          "notes": "Debugger action: enter the called function."
+        },
+        "uk": {
+          "text": "зайти у функцію",
+          "example": "Зайдімо у функцію, щоб знайти причину помилки."
+        },
+        "en": {
+          "text": "step into",
+          "example": "Let's step into this method to find the bug."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "gespeicherte Prozedur",
+          "example": "Die Datenbank führt eine gespeicherte Prozedur aus."
+        },
+        "uk": {
+          "text": "збережена процедура",
+          "plural": "збережені процедури",
+          "example": "База даних виконує збережену процедуру."
+        },
+        "en": {
+          "text": "stored procedure",
+          "plural": "stored procedures",
+          "example": "The database executes a stored procedure."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "geschirmtes Twisted-Pair-Kabel",
+          "example": "In Industrieumgebungen schützt ein STP-Kabel vor Störungen."
+        },
+        "uk": {
+          "text": "екранований кабель",
+          "example": "У промислових умовах екранований кабель захищає від перешкод.",
+          "plural": "екрановані кабелі"
+        },
+        "en": {
+          "text": "STP cable",
+          "example": "In industrial environments, an STP cable protects against interference.",
+          "plural": "STP cables"
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Video streamen",
+          "example": "Wir können die Konferenz live als Video streamen.",
+          "notes": "Normalized from input 'stream video / streams video'."
+        },
+        "uk": {
+          "text": "транслювати відео",
+          "example": "Ми можемо транслювати конференцію наживо."
+        },
+        "en": {
+          "text": "stream video",
+          "example": "We can stream the conference video live."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "verdächtige Anhänge",
+          "example": "Öffnen Sie niemals verdächtige Anhänge in E-Mails."
+        },
+        "uk": {
+          "text": "підозрілі вкладення",
+          "example": "Ніколи не відкривайте підозрілі вкладення в електронних листах."
+        },
+        "en": {
+          "text": "suspicious attachments",
+          "example": "Never open suspicious attachments in emails."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "abschalten",
+          "example": "Bitte schalten Sie das Gerät nach der Arbeit komplett ab.",
+          "notes": "Separable verb (schaltet ab, schaltete ab, hat abgeschaltet); also figuratively 'to switch off / relax'."
+        },
+        "uk": {
+          "text": "вимикати, відключати",
+          "example": "Будь ласка, повністю вимкніть пристрій після роботи."
+        },
+        "en": {
+          "text": "to switch off, to turn off",
+          "example": "Please switch the device off completely after work."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "anschalten",
+          "example": "Kannst du bitte das Licht im Flur anschalten?",
+          "notes": "Separable verb (schaltet an, schaltete an, hat angeschaltet)."
+        },
+        "uk": {
+          "text": "вмикати",
+          "example": "Чи можеш ти, будь ласка, увімкнути світло в коридорі?"
+        },
+        "en": {
+          "text": "to switch on, to turn on",
+          "example": "Can you please turn on the light in the hallway?"
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "einschalten",
+          "example": "Bitte schalten Sie den Monitor vor dem Start ein.",
+          "notes": "Separable verb (schaltet ein, schaltete ein, hat eingeschaltet)."
+        },
+        "uk": {
+          "text": "вмикати",
+          "example": "Будь ласка, увімкніть монітор перед початком."
+        },
+        "en": {
+          "text": "to switch on, to turn on",
+          "example": "Please turn on the monitor before starting."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "technische Sicherheit",
+          "example": "Die technische Sicherheit der Server hat höchste Priorität."
+        },
+        "uk": {
+          "text": "технічна безпека",
+          "example": "Технічна безпека серверів має найвищий пріоритет."
+        },
+        "en": {
+          "text": "technical security",
+          "example": "The technical security of the servers has the highest priority."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "technischer Service",
+          "example": "Der technische Service wartet die Anlagen vor Ort.",
+          "notes": "Normalized to lowercase adjective."
+        },
+        "uk": {
+          "text": "технічний сервіс",
+          "example": "Технічний сервіс обслуговує обладнання на місці."
+        },
+        "en": {
+          "text": "technical service",
+          "example": "Technical service maintains the equipment on site."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "testen",
+          "example": "Wir testen die neue Funktion vor dem Release gründlich."
+        },
+        "uk": {
+          "text": "тестувати",
+          "example": "Ми ретельно тестуємо нову функцію перед релізом."
+        },
+        "en": {
+          "text": "to test",
+          "example": "We test the new feature thoroughly before release."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "Daten übertragen",
+          "example": "Das System überträgt die Daten verschlüsselt.",
+          "notes": "Normalized from input 'transfer data / transfers data'."
+        },
+        "uk": {
+          "text": "передавати дані",
+          "example": "Система передає дані в зашифрованому вигляді."
+        },
+        "en": {
+          "text": "transfer data",
+          "example": "The system transfers data in encrypted form."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "zwei Gestelle",
+          "example": "Im Serverraum stehen zwei Gestelle für die Hardware."
+        },
+        "uk": {
+          "text": "дві стійки, дві рами",
+          "example": "У серверній кімнаті стоять дві стійки для обладнання."
+        },
+        "en": {
+          "text": "two racks, two frames",
+          "example": "In the server room there are two racks for the hardware."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "Ukraine (.ua)",
+          "example": "Die Domain .ua gehört zur Ukraine.",
+          "notes": "Country code and top-level domain for Ukraine."
+        },
+        "uk": {
+          "text": "Україна (домен .ua)",
+          "example": "Домен .ua належить Україні."
+        },
+        "en": {
+          "text": "UA (.ua domain)",
+          "example": "The .ua domain is the country code for Ukraine."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "unbefugter Zugriff",
+          "example": "Starke Passwörter verhindern unbefugten Zugriff auf Daten.",
+          "notes": "Normalized from accusative 'Unbefugten Zugriff' to nominative phrase."
+        },
+        "uk": {
+          "text": "несанкціонований доступ",
+          "example": "Надійні паролі запобігають несанкціонованому доступу до даних."
+        },
+        "en": {
+          "text": "unauthorized access",
+          "example": "Strong passwords prevent unauthorized access to data."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "undefiniertes Verhalten",
+          "example": "Ein Nullzeiger führt oft zu undefiniertem Verhalten."
+        },
+        "uk": {
+          "text": "невизначена поведінка",
+          "example": "Нульовий вказівник часто призводить до невизначеної поведінки."
+        },
+        "en": {
+          "text": "undefined behavior",
+          "example": "A null pointer often leads to undefined behavior."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "unerwartete Ausgabe",
+          "example": "Die Funktion lieferte eine unerwartete Ausgabe."
+        },
+        "uk": {
+          "text": "неочікуваний результат",
+          "example": "Функція повернула неочікуваний результат."
+        },
+        "en": {
+          "text": "unexpected output",
+          "example": "The function produced an unexpected output."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "unerwarteter Zustand",
+          "example": "Die Anwendung geriet in einen unerwarteten Zustand."
+        },
+        "uk": {
+          "text": "неочікуваний стан",
+          "example": "Застосунок потрапив у неочікуваний стан."
+        },
+        "en": {
+          "text": "unexpected state",
+          "example": "The application entered an unexpected state."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "unbehandelter Fall",
+          "example": "In der Switch-Anweisung gibt es noch einen unbehandelten Fall."
+        },
+        "uk": {
+          "text": "необроблений випадок",
+          "example": "У конструкції switch є ще один необроблений випадок."
+        },
+        "en": {
+          "text": "unhandled case",
+          "example": "There is still an unhandled case in the switch statement."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "ungeschirmtes Twisted-Pair-Kabel",
+          "example": "Im Büro wird meist ein UTP-Kabel verlegt."
+        },
+        "uk": {
+          "text": "неекранований кабель",
+          "example": "В офісі зазвичай прокладають неекранований кабель.",
+          "plural": "неекрановані кабелі"
+        },
+        "en": {
+          "text": "UTP cable",
+          "example": "An UTP cable is usually installed in offices.",
+          "plural": "UTP cables"
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "die Spannungsfreiheit feststellen",
+          "example": "Vor dem Berühren der Leitung muss man die Spannungsfreiheit feststellen."
+        },
+        "uk": {
+          "text": "перевірити відсутність напруги",
+          "example": "Перед дотиком до проводу потрібно перевірити відсутність напруги."
+        },
+        "en": {
+          "text": "to verify the absence of voltage",
+          "example": "Before touching the line, you must verify the absence of voltage."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "visualisieren",
+          "example": "Wir können die Messwerte mit einem Graphen visualisieren."
+        },
+        "uk": {
+          "text": "візуалізувати",
+          "example": "Ми можемо візуалізувати виміряні значення за допомогою графіка."
+        },
+        "en": {
+          "text": "to visualize",
+          "example": "We can visualize the measured values with a graph."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "welcher Teil des Codes den Fehler verursacht",
+          "example": "Wir müssen herausfinden, welcher Teil des Codes den Fehler verursacht."
+        },
+        "uk": {
+          "text": "яка частина коду спричиняє помилку",
+          "example": "Потрібно з'ясувати, яка частина коду спричиняє помилку."
+        },
+        "en": {
+          "text": "which part of the code causes the error",
+          "example": "Check the logs to see which part of the code causes the error."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "funktioniert wie erwartet",
+          "example": "Nach dem Update funktioniert alles wieder wie erwartet."
+        },
+        "uk": {
+          "text": "працює як очікувано",
+          "example": "Після оновлення все знову працює як очікувано."
+        },
+        "en": {
+          "text": "works as expected",
+          "example": "After the update, everything works as expected again."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "heranzoomen",
+          "example": "Kannst du bitte auf das Diagramm heranzoomen?",
+          "notes": "Normalized from input 'zoom in / zooms in'."
+        },
+        "uk": {
+          "text": "збільшувати",
+          "example": "Можеш, будь ласка, збільшити діаграму?"
+        },
+        "en": {
+          "text": "zoom in",
+          "example": "Can you please zoom in on the diagram?"
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "herauszoomen",
+          "example": "Wenn man herauszoomt, sieht man die gesamte Karte.",
+          "notes": "Normalized from input 'zoom out / zooms out'."
+        },
+        "uk": {
+          "text": "зменшувати",
+          "example": "Коли зменшуєш масштаб, видно всю карту."
+        },
+        "en": {
+          "text": "zoom out",
+          "example": "When you zoom out, you can see the whole map."
+        }
+      }
+    }
+  ]
+}

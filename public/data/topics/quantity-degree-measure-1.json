@@ -1,0 +1,2707 @@
+{
+  "schemaVersion": 1,
+  "id": "quantity-degree-measure-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Überfluss",
+          "article": "der",
+          "example": "In diesem Jahr gab es Obst im Überfluss."
+        },
+        "uk": {
+          "text": "достаток",
+          "example": "Цього року фруктів було в достатку."
+        },
+        "en": {
+          "text": "abundance",
+          "example": "There was an abundance of fruit this year."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Anhäufung",
+          "article": "die",
+          "plural": "Anhäufungen",
+          "example": "Eine Anhäufung von Fehlern führt zu Verzögerungen."
+        },
+        "uk": {
+          "text": "накопичення, нагромадження",
+          "plural": "накопичення",
+          "example": "Накопичення помилок призводить до затримок."
+        },
+        "en": {
+          "text": "accumulation",
+          "plural": "accumulations",
+          "example": "An accumulation of errors leads to delays."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Istwert",
+          "article": "der",
+          "plural": "Istwerte",
+          "example": "Wir vergleichen täglich den Istwert mit dem Sollwert."
+        },
+        "uk": {
+          "text": "фактичне значення",
+          "plural": "фактичні значення",
+          "example": "Ми щодня порівнюємо фактичне значення із плановим."
+        },
+        "en": {
+          "text": "actual value",
+          "plural": "actual values",
+          "example": "We compare the actual value with the target value every day."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Hinzufügung, Addition",
+          "article": "die",
+          "plural": "Additionen",
+          "example": "Die Addition dieser Zahlen ist ganz einfach."
+        },
+        "uk": {
+          "text": "додавання",
+          "example": "Додавання цих чисел дуже просте."
+        },
+        "en": {
+          "text": "addition",
+          "plural": "additions",
+          "example": "The addition of these numbers is quite simple."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Menge",
+          "example": "Wir brauchen eine große Menge Material.",
+          "article": "die",
+          "plural": "Mengen",
+          "notes": "Alternative Ukrainian variant: 'сума'. | EN: quantity"
+        },
+        "uk": {
+          "text": "кількість, сума",
+          "example": "Вкажіть точну кількість товару в замовленні.",
+          "plural": "кількості"
+        },
+        "en": {
+          "text": "amount",
+          "example": "A small amount of sugar is enough.",
+          "plural": "amounts"
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Milliarde",
+          "article": "die",
+          "plural": "Milliarden",
+          "example": "Auf der Erde leben über acht Milliarden Menschen."
+        },
+        "uk": {
+          "text": "мільярд",
+          "plural": "мільярди",
+          "example": "На Землі живе понад вісім мільярдів людей."
+        },
+        "en": {
+          "text": "billion",
+          "plural": "billions",
+          "example": "Over eight billion people live on Earth."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Menge, Gruppe",
+          "article": "die",
+          "plural": "Mengen",
+          "example": "Ich habe heute eine Menge Aufgaben zu erledigen.",
+          "notes": "Informal; also means a bunch of flowers/keys (Bund/Strauß)."
+        },
+        "uk": {
+          "text": "купа, група",
+          "plural": "купи",
+          "example": "Сьогодні мені потрібно виконати купу завдань."
+        },
+        "en": {
+          "text": "bunch",
+          "plural": "bunches",
+          "example": "I have a bunch of tasks to finish today."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Kapazität",
+          "article": "die",
+          "plural": "Kapazitäten",
+          "example": "Der Server arbeitet an der Grenze seiner Kapazität.",
+          "notes": "Merged duplicates: capacity (ємність, потужність) | Covers both ability/workload capacity ('спроможність') and volume/storage capacity ('місткість') from variants."
+        },
+        "uk": {
+          "text": "потужність, місткість",
+          "plural": "потужності",
+          "example": "Сервер працює на межі своєї потужності."
+        },
+        "en": {
+          "text": "capacity",
+          "plural": "capacities",
+          "example": "The server is operating at the limit of its capacity."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Kapazitätsgrenze",
+          "article": "die",
+          "plural": "Kapazitätsgrenzen",
+          "example": "Der Server arbeitet an seiner Kapazitätsgrenze."
+        },
+        "uk": {
+          "text": "межа потужності",
+          "plural": "межі потужності",
+          "example": "Сервер працює на межі своєї потужності."
+        },
+        "en": {
+          "text": "capacity limit",
+          "plural": "capacity limits",
+          "example": "The server is operating at its capacity limit."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Kennwert",
+          "article": "der",
+          "plural": "Kennwerte",
+          "example": "Dieser Kennwert zeigt die Effizienz der Maschine."
+        },
+        "uk": {
+          "text": "коефіцієнт, базова величина",
+          "plural": "коефіцієнти",
+          "example": "Цей показник демонструє ефективність машини."
+        },
+        "en": {
+          "text": "characteristic value, parameter",
+          "plural": "characteristic values",
+          "example": "This parameter shows the efficiency of the machine."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Verbrauchsrate",
+          "article": "die",
+          "plural": "Verbrauchsraten",
+          "example": "Die Verbrauchsrate des Materials sinkt durch moderne Technik."
+        },
+        "uk": {
+          "text": "норма споживання / рівень споживання",
+          "plural": "норми споживання",
+          "example": "Норма споживання матеріалу знижується завдяки сучасній техніці."
+        },
+        "en": {
+          "text": "consumption rate",
+          "plural": "consumption rates",
+          "example": "The material consumption rate drops thanks to modern technology."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Umrechnung",
+          "article": "die",
+          "plural": "Umrechnungen",
+          "example": "Die Umrechnung von Euro in Dollar geht schnell."
+        },
+        "uk": {
+          "text": "перерахунок, конвертація",
+          "plural": "перерахунки",
+          "example": "Конвертація євро в долари відбувається швидко."
+        },
+        "en": {
+          "text": "conversion",
+          "plural": "conversions",
+          "example": "The conversion from euros to dollars is quick."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Paar",
+          "article": "das",
+          "plural": "Paare",
+          "example": "Ein paar Minuten reichen völlig aus.",
+          "notes": "EN: pair"
+        },
+        "uk": {
+          "text": "пара / кілька",
+          "plural": "пари",
+          "example": "Кількох хвилин цілком достатньо."
+        },
+        "en": {
+          "text": "couple",
+          "plural": "couples",
+          "example": "A couple of minutes are enough."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Querschnitt",
+          "article": "der",
+          "plural": "Querschnitte",
+          "example": "Für hohe Ströme braucht das Kabel einen größeren Querschnitt."
+        },
+        "uk": {
+          "text": "поперечний переріз",
+          "plural": "поперечні перерізи",
+          "example": "Для великих струмів кабель потребує більшого поперечного перерізу."
+        },
+        "en": {
+          "text": "cross-section",
+          "plural": "cross-sections",
+          "example": "For high currents, the cable needs a larger cross-section."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Kurve",
+          "example": "Die Lernkurve ist am Anfang besonders steil.",
+          "article": "die",
+          "plural": "Kurven"
+        },
+        "uk": {
+          "text": "крива",
+          "example": "Крива навчання на початку особливо стрімка.",
+          "plural": "криві"
+        },
+        "en": {
+          "text": "curve",
+          "example": "The learning curve is especially steep at the beginning.",
+          "plural": "curves"
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Nachkommastelle",
+          "article": "die",
+          "plural": "Nachkommastellen",
+          "example": "Runden Sie das Ergebnis auf zwei Nachkommastellen.",
+          "notes": "Normalized from plural 'Nachkommastellen' in source."
+        },
+        "uk": {
+          "text": "знак після коми",
+          "plural": "знаки після коми",
+          "example": "Округліть результат до двох знаків після коми."
+        },
+        "en": {
+          "text": "decimal place",
+          "plural": "decimal places",
+          "example": "Round the result to two decimal places."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Rückgang",
+          "article": "der",
+          "plural": "Rückgänge",
+          "example": "Es gab einen deutlichen Rückgang bei den Verkäufen.",
+          "notes": "EN: decline"
+        },
+        "uk": {
+          "text": "спад, зниження, скорочення",
+          "plural": "спади",
+          "example": "Спостерігалося помітне зниження продажів."
+        },
+        "en": {
+          "text": "decline, decrease",
+          "plural": "declines",
+          "example": "There was a significant decline in sales."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Grad",
+          "article": "der",
+          "plural": "Grade",
+          "example": "Heute hat es zwanzig Grad.",
+          "notes": "Also means academic degree (der Abschluss) or extent/level."
+        },
+        "uk": {
+          "text": "ступінь, градус",
+          "plural": "ступені",
+          "example": "Сьогодні двадцять градусів."
+        },
+        "en": {
+          "text": "degree",
+          "plural": "degrees",
+          "example": "Today it is twenty degrees."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Anpassungsgrad",
+          "article": "der",
+          "plural": "Anpassungsgrade",
+          "example": "Der Anpassungsgrad an die neuen Regeln ist hoch."
+        },
+        "uk": {
+          "text": "рівень адаптації",
+          "plural": "рівні адаптації",
+          "example": "Рівень адаптації до нових правил високий."
+        },
+        "en": {
+          "text": "degree of adaptation",
+          "plural": "degrees of adaptation",
+          "example": "The degree of adaptation to the new rules is high."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Tiefe",
+          "article": "die",
+          "plural": "Tiefen",
+          "example": "Der See hat eine Tiefe von zwanzig Metern."
+        },
+        "uk": {
+          "text": "глибина",
+          "plural": "глибини",
+          "example": "Озеро має глибину двадцять метрів."
+        },
+        "en": {
+          "text": "depth",
+          "plural": "depths",
+          "example": "The lake has a depth of twenty meters."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Dimension",
+          "article": "die",
+          "plural": "Dimensionen",
+          "example": "In der Analyse betrachten wir jede Dimension einzeln."
+        },
+        "uk": {
+          "text": "вимір",
+          "plural": "виміри",
+          "example": "Під час аналізу ми розглядаємо кожен вимір окремо."
+        },
+        "en": {
+          "text": "dimension",
+          "plural": "dimensions",
+          "example": "In the analysis, we examine each dimension separately."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Schätzung",
+          "article": "die",
+          "plural": "Schätzungen",
+          "example": "Nach einer groben Schätzung dauert der Umbau drei Monate.",
+          "notes": "EN: estimate | Also verb 'schätzen' (оцінювати). | EN: estimation"
+        },
+        "uk": {
+          "text": "оцінка, приблизний розрахунок",
+          "plural": "оцінки",
+          "example": "За приблизним розрахунком реконструкція триватиме три місяці."
+        },
+        "en": {
+          "text": "estimate, valuation",
+          "plural": "estimates, valuations",
+          "example": "According to a rough estimate, the renovation will take three months."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Ausmaß, Umfang",
+          "article": "das",
+          "example": "Das volle Ausmaß des Schadens ist noch unklar."
+        },
+        "uk": {
+          "text": "ступінь, масштаб",
+          "example": "Повний масштаб збитків досі невідомий."
+        },
+        "en": {
+          "text": "extent",
+          "example": "The full extent of the damage is still unclear."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Zahl, Figur",
+          "article": "die",
+          "plural": "Zahlen",
+          "example": "Die aktuellen Verkaufszahlen sehen gut aus.",
+          "notes": "'die Zahl / Ziffer' (number/figure) vs 'die Figur' (shape/figure)."
+        },
+        "uk": {
+          "text": "фігура, число",
+          "plural": "числа",
+          "example": "Поточні показники продажів виглядають добре."
+        },
+        "en": {
+          "text": "figure",
+          "plural": "figures",
+          "example": "The current sales figures look good."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Schwankung",
+          "article": "die",
+          "plural": "Schwankungen",
+          "example": "Starke Schwankungen beim Strompreis erschweren die Planung."
+        },
+        "uk": {
+          "text": "коливання",
+          "plural": "коливання",
+          "example": "Сильні коливання ціни на електроенергію ускладнюють планування."
+        },
+        "en": {
+          "text": "fluctuation",
+          "plural": "fluctuations",
+          "example": "Strong fluctuations in electricity prices make planning difficult."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Hälfte",
+          "article": "die",
+          "plural": "Hälften",
+          "example": "Die erste Hälfte des Films war spannend."
+        },
+        "uk": {
+          "text": "половина",
+          "plural": "половини",
+          "example": "Перша половина фільму була захопливою."
+        },
+        "en": {
+          "text": "half",
+          "plural": "halves",
+          "example": "The first half of the movie was exciting."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Kopfzahl",
+          "article": "die",
+          "plural": "Kopfzahlen",
+          "example": "Die Kopfzahl im Team ist auf zwölf gestiegen."
+        },
+        "uk": {
+          "text": "кількість осіб, чисельність",
+          "plural": "чисельності",
+          "example": "Чисельність команди зросла до дванадцяти осіб."
+        },
+        "en": {
+          "text": "headcount",
+          "plural": "headcounts",
+          "example": "The headcount on the team has risen to twelve."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Höhe",
+          "article": "die",
+          "plural": "Höhen",
+          "example": "Die Höhe des Turms beträgt zweihundert Meter."
+        },
+        "uk": {
+          "text": "висота",
+          "plural": "висоти",
+          "example": "Висота вежі становить двісті метрів."
+        },
+        "en": {
+          "text": "height",
+          "plural": "heights",
+          "example": "The height of the tower is two hundred meters."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Anstieg",
+          "article": "der",
+          "plural": "die Anstiege",
+          "example": "Es gibt einen deutlichen Anstieg der Preise.",
+          "notes": "EN: surge"
+        },
+        "uk": {
+          "text": "зростання, підйом",
+          "plural": "зростання",
+          "example": "Спостерігається помітне зростання цін."
+        },
+        "en": {
+          "text": "increase, rise",
+          "plural": "increases",
+          "example": "There is a noticeable rise in prices."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Erhöhung",
+          "article": "die",
+          "plural": "Erhöhungen",
+          "example": "Eine Erhöhung der Preise ist derzeit nicht geplant."
+        },
+        "uk": {
+          "text": "збільшення, підвищення",
+          "plural": "підвищення",
+          "example": "Підвищення цін наразі не планується."
+        },
+        "en": {
+          "text": "increase, raise",
+          "plural": "increases",
+          "example": "A price increase is currently not planned."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Zunahme",
+          "article": "die",
+          "plural": "Zunahmen",
+          "example": "Wir beobachten eine starke Zunahme der Anfragen.",
+          "notes": "Removed leading article 'die' from 'die Zunahme'."
+        },
+        "uk": {
+          "text": "збільшення, зростання",
+          "plural": "збільшення",
+          "example": "Ми спостерігаємо значне зростання кількості запитів."
+        },
+        "en": {
+          "text": "increase, growth",
+          "plural": "increases",
+          "example": "We observe a strong increase in inquiries."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Bedeutungslosigkeit",
+          "article": "die",
+          "example": "Die Firma versank langsam in der Bedeutungslosigkeit."
+        },
+        "uk": {
+          "text": "незначущість",
+          "example": "Через такі дрібниці не варто перейматися їхньою незначущістю."
+        },
+        "en": {
+          "text": "insignificance",
+          "example": "The issue faded into insignificance."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Kilo",
+          "article": "das",
+          "plural": "Kilos",
+          "example": "Ich brauche ein Kilo Äpfel."
+        },
+        "uk": {
+          "text": "кілограм",
+          "plural": "кілограми",
+          "example": "Мені потрібен кілограм яблук."
+        },
+        "en": {
+          "text": "kilo",
+          "plural": "kilos",
+          "example": "I need a kilo of apples."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Länge",
+          "article": "die",
+          "plural": "Längen",
+          "example": "Die Länge des Tisches beträgt zwei Meter."
+        },
+        "uk": {
+          "text": "довжина",
+          "plural": "довжини",
+          "example": "Довжина столу становить два метри."
+        },
+        "en": {
+          "text": "length",
+          "plural": "lengths",
+          "example": "The length of the table is two meters."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Niveau / Stufe",
+          "article": "das",
+          "plural": "Niveaus",
+          "example": "Mein Deutsch ist auf dem Niveau B1."
+        },
+        "uk": {
+          "text": "рівень",
+          "plural": "рівні",
+          "example": "Моя німецька на рівні B1."
+        },
+        "en": {
+          "text": "level",
+          "plural": "levels",
+          "example": "My German is at level B1."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Limit, Grenze",
+          "article": "das",
+          "plural": "Limits",
+          "example": "Jedes Projekt hat ein klares Budgetlimit.",
+          "notes": "Variants include 'ліміт', 'межа', 'границя'."
+        },
+        "uk": {
+          "text": "ліміт, межа",
+          "plural": "ліміти",
+          "example": "Кожен проєкт має чіткий ліміт бюджету."
+        },
+        "en": {
+          "text": "limit",
+          "plural": "limits",
+          "example": "Every project has a clear budget limit."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Last",
+          "article": "die",
+          "plural": "Lasten",
+          "example": "Der Lkw transportiert eine schwere Last."
+        },
+        "uk": {
+          "text": "навантаження; вантаж",
+          "plural": "навантаження; вантажі",
+          "example": "Вантажівка перевозить важкий вантаж."
+        },
+        "en": {
+          "text": "load; burden",
+          "plural": "loads; burdens",
+          "example": "The truck is carrying a heavy load."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Belastungsniveau",
+          "article": "das",
+          "plural": "Belastungsniveaus",
+          "example": "Das Belastungsniveau liegt im normalen Bereich."
+        },
+        "uk": {
+          "text": "рівень навантаження",
+          "plural": "рівні навантаження",
+          "example": "Рівень навантаження знаходиться в межах норми."
+        },
+        "en": {
+          "text": "load level; stress level",
+          "plural": "load levels",
+          "example": "The load level is within the normal range."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Menge / viel",
+          "article": "die",
+          "example": "Wir haben eine Menge Arbeit."
+        },
+        "uk": {
+          "text": "багато",
+          "example": "У нас багато роботи."
+        },
+        "en": {
+          "text": "lot",
+          "example": "We have a lot of work."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Klumpen / Stück",
+          "article": "der",
+          "plural": "Klumpen",
+          "example": "Sie tat einen Klumpen Zucker in ihren Tee."
+        },
+        "uk": {
+          "text": "грудка",
+          "plural": "грудки",
+          "example": "Вона поклала грудку цукру в чай."
+        },
+        "en": {
+          "text": "lump",
+          "plural": "lumps",
+          "example": "She put a lump of sugar in her tea."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Mehrheit",
+          "article": "die",
+          "plural": "die Mehrheiten",
+          "example": "Die Mehrheit der Wähler stimmte für den Vorschlag."
+        },
+        "uk": {
+          "text": "більшість",
+          "plural": "більшості",
+          "example": "Більшість виборців проголосувала за пропозицію."
+        },
+        "en": {
+          "text": "majority",
+          "plural": "majorities",
+          "example": "The majority of voters voted for the proposal."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Masse",
+          "article": "die",
+          "plural": "Massen",
+          "example": "Die Masse des Objekts beträgt zwei Kilogramm."
+        },
+        "uk": {
+          "text": "маса",
+          "plural": "маси",
+          "example": "Маса цього об’єкта становить два кілограми."
+        },
+        "en": {
+          "text": "mass",
+          "plural": "masses",
+          "example": "The mass of the object is two kilograms."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Höchstwert",
+          "article": "der",
+          "plural": "Höchstwerte",
+          "example": "Im Juli erreichte die Temperatur einen neuen Höchstwert."
+        },
+        "uk": {
+          "text": "максимальне значення",
+          "plural": "максимальні значення",
+          "example": "У липні температура досягла нового максимального значення."
+        },
+        "en": {
+          "text": "maximum value, peak value",
+          "plural": "maximum values",
+          "example": "In July, the temperature reached a new peak value."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Messgröße",
+          "article": "die",
+          "plural": "Messgrößen",
+          "example": "Die Temperatur ist eine physikalische Messgröße."
+        },
+        "uk": {
+          "text": "показник; вимірювана величина",
+          "plural": "показники",
+          "example": "Температура є фізичною вимірюваною величиною."
+        },
+        "en": {
+          "text": "metric; measured variable",
+          "plural": "metrics",
+          "example": "Temperature is a physical measured variable."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Million",
+          "article": "die",
+          "plural": "Millionen",
+          "example": "Die Stadt hat über eine Million Einwohner."
+        },
+        "uk": {
+          "text": "мільйон",
+          "plural": "мільйони",
+          "example": "У місті понад мільйон жителів."
+        },
+        "en": {
+          "text": "million",
+          "plural": "millions",
+          "example": "The city has over a million inhabitants."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Mindestwert",
+          "article": "der",
+          "plural": "Mindestwerte",
+          "example": "Der gemessene Druck darf den Mindestwert nicht unterschreiten."
+        },
+        "uk": {
+          "text": "мінімальне значення",
+          "plural": "мінімальні значення",
+          "example": "Виміряний тиск не повинен опускатися нижче мінімального значення."
+        },
+        "en": {
+          "text": "minimum value",
+          "plural": "minimum values",
+          "example": "The measured pressure must not fall below the minimum value."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Zahl / Nummer",
+          "article": "die",
+          "plural": "Zahlen",
+          "example": "Bitte notieren Sie Ihre Telefonnummer."
+        },
+        "uk": {
+          "text": "число / номер",
+          "plural": "числа",
+          "example": "Будь ласка, запишіть свій номер телефону."
+        },
+        "en": {
+          "text": "number",
+          "plural": "numbers",
+          "example": "Please write down your phone number."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Größenordnung",
+          "article": "die",
+          "plural": "Größenordnungen",
+          "example": "In welcher Größenordnung liegen die Kosten?"
+        },
+        "uk": {
+          "text": "порядок величини",
+          "plural": "порядки величин",
+          "example": "У яких межах знаходяться витрати?"
+        },
+        "en": {
+          "text": "order of magnitude, scale",
+          "plural": "orders of magnitude",
+          "example": "What is the order of magnitude of the costs?"
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Außendurchmesser",
+          "article": "der",
+          "plural": "Außendurchmesser",
+          "example": "Der Außendurchmesser des Rohrs beträgt zwanzig Millimeter."
+        },
+        "uk": {
+          "text": "зовнішній діаметр",
+          "plural": "зовнішні діаметри",
+          "example": "Зовнішній діаметр труби становить двадцять міліметрів."
+        },
+        "en": {
+          "text": "outer diameter",
+          "plural": "outer diameters",
+          "example": "The outer diameter of the pipe is twenty millimeters."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Kenngröße",
+          "article": "die",
+          "plural": "Kenngrößen",
+          "example": "Der Stromverbrauch ist eine wichtige Kenngröße."
+        },
+        "uk": {
+          "text": "характеристична величина, показник",
+          "plural": "показники",
+          "example": "Споживання струму є важливим показником."
+        },
+        "en": {
+          "text": "parameter, characteristic value",
+          "plural": "parameters",
+          "example": "Power consumption is an important parameter."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Teil",
+          "article": "der",
+          "plural": "Teile",
+          "example": "Der erste Teil der Prüfung war leicht.",
+          "notes": "'der Teil' = part/section; 'das Teil' = component/piece. | EN: part"
+        },
+        "uk": {
+          "text": "частина",
+          "plural": "частини",
+          "example": "Перша частина іспиту була легкою."
+        },
+        "en": {
+          "text": "part, section",
+          "plural": "parts",
+          "example": "The first part of the exam was easy."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Belastungsspitze",
+          "article": "die",
+          "plural": "Belastungsspitzen",
+          "example": "Am Abend entstehen im Stromnetz oft Belastungsspitzen."
+        },
+        "uk": {
+          "text": "пікове навантаження",
+          "plural": "пікові навантаження",
+          "example": "Увечері в електромережі часто виникають пікові навантаження."
+        },
+        "en": {
+          "text": "peak load",
+          "plural": "peak loads",
+          "example": "Peak loads often occur in the power grid in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Prozent",
+          "article": "das",
+          "plural": "Prozente",
+          "example": "Die Preise sind um fünf Prozent gestiegen."
+        },
+        "uk": {
+          "text": "відсоток",
+          "plural": "відсотки",
+          "example": "Ціни зросли на п’ять відсотків."
+        },
+        "en": {
+          "text": "percent",
+          "example": "Prices increased by five percent."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Prozentsatz",
+          "article": "der",
+          "plural": "Prozentsätze",
+          "example": "Welcher Prozentsatz der Nutzer nutzt die mobile App?"
+        },
+        "uk": {
+          "text": "відсоток",
+          "plural": "відсотки",
+          "example": "Який відсоток користувачів користується мобільним застосунком?"
+        },
+        "en": {
+          "text": "percentage",
+          "plural": "percentages",
+          "example": "What percentage of users use the mobile app?"
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Stück, Teil",
+          "article": "das",
+          "plural": "Stücke",
+          "example": "Möchtest du noch ein Stück Kuchen?"
+        },
+        "uk": {
+          "text": "шматок, частина",
+          "plural": "шматки",
+          "example": "Хочеш ще шматок торта?"
+        },
+        "en": {
+          "text": "piece",
+          "plural": "pieces",
+          "example": "Would you like another piece of cake?"
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Haufen",
+          "article": "der",
+          "plural": "Haufen",
+          "example": "Auf dem Schreibtisch liegt ein großer Haufen Papier."
+        },
+        "uk": {
+          "text": "купа, гора",
+          "plural": "купи",
+          "example": "На письмовому столі лежить велика купа паперу."
+        },
+        "en": {
+          "text": "pile, heap",
+          "plural": "piles",
+          "example": "There is a big pile of paper on the desk."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Haufen / Stapel",
+          "article": "der",
+          "plural": "Haufen",
+          "example": "Auf seinem Schreibtisch liegt ein hoher Stapel Papier."
+        },
+        "uk": {
+          "text": "купа",
+          "plural": "купи",
+          "example": "На його столі лежить велика купа паперів."
+        },
+        "en": {
+          "text": "pile",
+          "plural": "piles",
+          "example": "There is a huge pile of papers on his desk."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Wahrscheinlichkeit",
+          "article": "die",
+          "plural": "Wahrscheinlichkeiten",
+          "example": "Die Wahrscheinlichkeit eines Fehlers ist sehr gering.",
+          "notes": "Feminine noun. | Merged duplicates: probability (ймовірність) | EN: probability | EN: likelihood"
+        },
+        "uk": {
+          "text": "ймовірність",
+          "plural": "ймовірності",
+          "example": "Ймовірність помилки дуже низька."
+        },
+        "en": {
+          "text": "probability, likelihood",
+          "plural": "probabilities, likelihoods",
+          "example": "The probability of an error is very low."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Proportion / Verhältnis",
+          "article": "die",
+          "plural": "Proportionen",
+          "example": "Die Proportionen des Layouts wirken ausgewogen."
+        },
+        "uk": {
+          "text": "пропорція",
+          "plural": "пропорції",
+          "example": "Збережіть правильні пропорції зображення."
+        },
+        "en": {
+          "text": "proportion",
+          "plural": "proportions",
+          "example": "Keep the image in the right proportion."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Viertel / Quartal",
+          "article": "das",
+          "plural": "Viertel",
+          "example": "Wir treffen uns um Viertel nach drei.",
+          "notes": "'Viertel' = one fourth (чверть); 'Quartal' = business quarter (квартал)."
+        },
+        "uk": {
+          "text": "квартал / чверть",
+          "plural": "квартали",
+          "example": "Ми зустрічаємося о чверть на четверту."
+        },
+        "en": {
+          "text": "quarter",
+          "plural": "quarters",
+          "example": "We meet at a quarter past three."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Bereich, Spannweite",
+          "article": "der",
+          "plural": "Bereiche",
+          "example": "Die Preise liegen in einem breiten Bereich.",
+          "notes": "Variants also include 'область значень' (Wertebereich)."
+        },
+        "uk": {
+          "text": "діапазон, область значень",
+          "plural": "діапазони",
+          "example": "Ціни коливаються в широкому діапазоні."
+        },
+        "en": {
+          "text": "range",
+          "plural": "ranges",
+          "example": "Prices fall within a wide range."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Reichweite",
+          "article": "die",
+          "plural": "Reichweiten",
+          "example": "Das Elektroauto hat eine Reichweite von 400 Kilometern."
+        },
+        "uk": {
+          "text": "радіус дії, охоплення, запас ходу",
+          "plural": "охоплення",
+          "example": "Електромобіль має запас ходу 400 кілометрів."
+        },
+        "en": {
+          "text": "range, reach",
+          "plural": "ranges",
+          "example": "The electric car has a range of 400 kilometers."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Schnelligkeit",
+          "article": "die",
+          "example": "Die Schnelligkeit der Reaktion hat uns gerettet."
+        },
+        "uk": {
+          "text": "швидкість",
+          "example": "Швидкість реакції врятувала нас."
+        },
+        "en": {
+          "text": "rapidity",
+          "example": "The rapidity of the response saved us."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Knappheit",
+          "article": "die",
+          "plural": "Knappheiten",
+          "example": "Die Knappheit an Halbleitern verzögerte die Produktion."
+        },
+        "uk": {
+          "text": "дефіцит / нестача",
+          "plural": "дефіцити",
+          "example": "Дефіцит напівпровідників затримав виробництво."
+        },
+        "en": {
+          "text": "scarcity / shortage",
+          "plural": "shortages",
+          "example": "The shortage of semiconductors delayed production."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Umfang",
+          "article": "der",
+          "plural": "Umfänge",
+          "example": "Der Umfang des Projekts wurde deutlich erweitert.",
+          "notes": "EN: perimeter"
+        },
+        "uk": {
+          "text": "обсяг, розмір",
+          "plural": "обсяги",
+          "example": "Обсяг проєкту було помітно розширено."
+        },
+        "en": {
+          "text": "scope, extent",
+          "plural": "scopes",
+          "example": "The scope of the project was significantly expanded."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Segment / Abschnitt",
+          "article": "das",
+          "plural": "Segmente",
+          "example": "Wir analysieren jedes Marktsegment einzeln."
+        },
+        "uk": {
+          "text": "сегмент",
+          "plural": "сегменти",
+          "example": "Ми орієнтуємося на новий сегмент ринку."
+        },
+        "en": {
+          "text": "segment",
+          "plural": "segments",
+          "example": "Each segment of the chart shows a category."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Verkürzung",
+          "article": "die",
+          "plural": "Verkürzungen",
+          "example": "Eine Verkürzung der Lieferzeit wäre für uns sehr hilfreich.",
+          "notes": "Feminine noun derived from 'verkürzen'."
+        },
+        "uk": {
+          "text": "скорочення",
+          "plural": "скорочення",
+          "example": "Скорочення терміну доставки було б для нас дуже корисним."
+        },
+        "en": {
+          "text": "shortening, reduction",
+          "plural": "shortenings, reductions",
+          "example": "A reduction in delivery time would be very helpful for us."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Größe",
+          "article": "die",
+          "plural": "Größen",
+          "example": "Welche Größe hat die Datei?",
+          "notes": "EN: greatness"
+        },
+        "uk": {
+          "text": "розмір, величина",
+          "plural": "розміри",
+          "example": "Який розмір має цей файл?"
+        },
+        "en": {
+          "text": "size",
+          "plural": "sizes",
+          "example": "What size is the file?"
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Geschwindigkeit",
+          "article": "die",
+          "plural": "Geschwindigkeiten",
+          "example": "Die Geschwindigkeit der Übertragung ist hoch.",
+          "notes": "EN: velocity | In agile context, refers to team velocity."
+        },
+        "uk": {
+          "text": "швидкість",
+          "plural": "швидкості",
+          "example": "Швидкість передачі висока."
+        },
+        "en": {
+          "text": "speed",
+          "plural": "speeds",
+          "example": "The transmission speed is high."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Statistik, Statistiken",
+          "article": "die",
+          "plural": "Statistiken",
+          "example": "Die aktuellen Statistiken zeigen ein klares Wachstum.",
+          "notes": "Informal plural/short form of 'statistics'."
+        },
+        "uk": {
+          "text": "статистика",
+          "example": "Актуальна статистика показує чітке зростання."
+        },
+        "en": {
+          "text": "stats",
+          "example": "The current stats show clear growth."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Sollwert",
+          "article": "der",
+          "plural": "Sollwerte",
+          "example": "Die Temperatur weicht leicht vom vorgegebenen Sollwert ab."
+        },
+        "uk": {
+          "text": "задане значення / планове значення",
+          "plural": "задані значення",
+          "example": "Температура трохи відхиляється від заданого значення."
+        },
+        "en": {
+          "text": "target value / setpoint",
+          "plural": "target values",
+          "example": "The temperature deviates slightly from the specified target value."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Schwelle",
+          "article": "die",
+          "plural": "Schwellen",
+          "example": "Die Kosten haben eine kritische Schwelle überschritten.",
+          "notes": "Also: Schwellenwert"
+        },
+        "uk": {
+          "text": "поріг",
+          "plural": "пороги",
+          "example": "Витрати перевищили критичний поріг."
+        },
+        "en": {
+          "text": "threshold",
+          "plural": "thresholds",
+          "example": "Costs have crossed a critical threshold."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Toleranz",
+          "example": "Die zeitliche Toleranz beträgt höchstens zwei Tage.",
+          "article": "die",
+          "plural": "Toleranzen"
+        },
+        "uk": {
+          "text": "допустиме відхилення",
+          "example": "Допустиме відхилення за часом становить щонайбільше два дні.",
+          "plural": "допустимі відхилення"
+        },
+        "en": {
+          "text": "tolerance",
+          "example": "The schedule tolerance is at most two days.",
+          "plural": "tolerances"
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Einheit",
+          "article": "die",
+          "plural": "Einheiten",
+          "example": "Meter ist die Einheit für die Länge.",
+          "notes": "Merged duplicates: unity, unit (єдність, одиниця) | EN: unity"
+        },
+        "uk": {
+          "text": "одиниця",
+          "plural": "одиниці",
+          "example": "Метр — це одиниця довжини."
+        },
+        "en": {
+          "text": "unit",
+          "plural": "units",
+          "example": "Meter is the unit of length."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Abweichung",
+          "example": "Es gibt eine geringe Abweichung zwischen Plan und Ist.",
+          "article": "die",
+          "plural": "Abweichungen",
+          "notes": "Variants also include 'дисперсія' (statistics)."
+        },
+        "uk": {
+          "text": "відхилення, дисперсія",
+          "example": "Є незначне відхилення між планом і фактом."
+        },
+        "en": {
+          "text": "variance",
+          "example": "There is a small variance between plan and actuals.",
+          "plural": "variances"
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Variation",
+          "article": "die",
+          "plural": "Variationen",
+          "example": "Es gibt eine leichte Variation im Geschmack."
+        },
+        "uk": {
+          "text": "варіація",
+          "plural": "варіації",
+          "example": "Є легка варіація у смаку."
+        },
+        "en": {
+          "text": "variation",
+          "plural": "variations",
+          "example": "There is a slight variation in taste."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Lautstärke",
+          "article": "die",
+          "plural": "Lautstärken",
+          "example": "Bitte drehen Sie die Lautstärke etwas leiser."
+        },
+        "uk": {
+          "text": "гучність",
+          "example": "Будь ласка, зробіть гучність трохи тихіше."
+        },
+        "en": {
+          "text": "volume, loudness",
+          "example": "Please turn the volume down a bit."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Volumen",
+          "article": "das",
+          "plural": "Volumen",
+          "example": "Das Volumen des Auftrags ist im Vergleich zum Vorjahr gestiegen.",
+          "notes": "Plural can also be 'Volumina' in scientific/technical contexts. | Also means sound volume (die Lautstärke)."
+        },
+        "uk": {
+          "text": "обсяг, об’єм",
+          "plural": "обсяги, об’єми",
+          "example": "Обсяг замовлення зріс порівняно з минулим роком."
+        },
+        "en": {
+          "text": "volume",
+          "plural": "volumes",
+          "example": "The volume of the order increased compared to the previous year."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Gewicht",
+          "article": "das",
+          "plural": "Gewichte",
+          "example": "Das Paket hat ein Gewicht von fünf Kilogramm."
+        },
+        "uk": {
+          "text": "вага",
+          "plural": "ваги",
+          "example": "Посилка має вагу п’ять кілограмів."
+        },
+        "en": {
+          "text": "weight",
+          "plural": "weights",
+          "example": "The package has a weight of five kilograms."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Gewichtung",
+          "article": "die",
+          "plural": "Gewichtungen",
+          "example": "Die Gewichtung der Kriterien ist transparent."
+        },
+        "uk": {
+          "text": "зважування, пріоритизація",
+          "plural": "зважування",
+          "example": "Зважування критеріїв є прозорим."
+        },
+        "en": {
+          "text": "weighting, prioritization",
+          "plural": "weightings",
+          "example": "The weighting of the criteria is transparent."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Breite",
+          "article": "die",
+          "plural": "Breiten",
+          "example": "Bitte messen Sie die Breite des Fensters."
+        },
+        "uk": {
+          "text": "ширина",
+          "example": "Будь ласка, виміряй ширину вікна."
+        },
+        "en": {
+          "text": "width",
+          "plural": "widths",
+          "example": "Please measure the width of the window."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "weitgehend / im Großen und Ganzen",
+          "example": "Die beiden Berichte stimmen weitgehend überein."
+        },
+        "uk": {
+          "text": "широко",
+          "example": "Обидва звіти широко узгоджуються між собою."
+        },
+        "en": {
+          "text": "broadly",
+          "example": "The two reports broadly agree."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "zählen",
+          "example": "Das Kind lernt bis zehn zählen."
+        },
+        "uk": {
+          "text": "рахувати",
+          "example": "Дитина вчиться рахувати до десяти."
+        },
+        "en": {
+          "text": "count",
+          "example": "The child is learning to count to ten."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "gleichermaßen",
+          "example": "Beide Vorschläge sind gleichermaßen interessant."
+        },
+        "uk": {
+          "text": "однаково",
+          "example": "Обидві пропозиції однаково цікаві."
+        },
+        "en": {
+          "text": "equally",
+          "example": "Both proposals are equally interesting."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "überschreiten, übertreffen",
+          "example": "Die Kosten dürfen das Budget nicht überschreiten."
+        },
+        "uk": {
+          "text": "перевищувати",
+          "example": "Витрати не повинні перевищувати бюджет."
+        },
+        "en": {
+          "text": "exceed",
+          "example": "The costs must not exceed the budget."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "erhöhen, steigern",
+          "example": "Wir wollen unsere Produktivität steigern."
+        },
+        "uk": {
+          "text": "збільшувати, підвищувати",
+          "example": "Ми хочемо підвищити нашу продуктивність."
+        },
+        "en": {
+          "text": "increase",
+          "example": "We want to increase our productivity."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "am wenigsten",
+          "example": "Das ist das, was ich am wenigsten brauche.",
+          "notes": "Superlative of 'little'."
+        },
+        "uk": {
+          "text": "найменше",
+          "example": "Це те, що мені потрібно найменше."
+        },
+        "en": {
+          "text": "least",
+          "example": "That is what I need the least."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "am meisten / die meisten",
+          "example": "Die meisten Leute mögen Musik."
+        },
+        "uk": {
+          "text": "найбільше / більшість",
+          "example": "Більшість людей любить музику."
+        },
+        "en": {
+          "text": "most",
+          "example": "Most people like music."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "reduzieren, verringern",
+          "example": "Wir müssen die Kosten reduzieren.",
+          "notes": "Also: reduzieren | Normalized from input 'reduce / reduces'."
+        },
+        "uk": {
+          "text": "зменшувати, скорочувати",
+          "example": "Нам потрібно зменшити витрати."
+        },
+        "en": {
+          "text": "reduce",
+          "example": "We need to reduce our costs."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "sieben",
+          "example": "Die Woche hat sieben Tage."
+        },
+        "uk": {
+          "text": "сім",
+          "example": "Тиждень має сім днів."
+        },
+        "en": {
+          "text": "seven",
+          "example": "A week has seven days."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "absolut",
+          "example": "Du hast absolut recht.",
+          "notes": "EN: absolute"
+        },
+        "uk": {
+          "text": "абсолютно",
+          "example": "Ти абсолютно правий."
+        },
+        "en": {
+          "text": "absolutely",
+          "example": "You are absolutely right."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "reichlich / zahlreich",
+          "example": "In dieser Region gibt es reichlich Wasser."
+        },
+        "uk": {
+          "text": "рясний",
+          "example": "У цьому регіоні є рясні запаси води."
+        },
+        "en": {
+          "text": "abundant",
+          "example": "There is abundant water in this region."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "reichlich",
+          "example": "Es ist noch reichlich Zeit bis zur Abfahrt."
+        },
+        "uk": {
+          "text": "рясно",
+          "example": "Навесні дерева рясно вкрилися квітами."
+        },
+        "en": {
+          "text": "abundantly",
+          "example": "The trees blossomed abundantly in spring."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "alle / alles",
+          "example": "Alles ist vorbereitet."
+        },
+        "uk": {
+          "text": "все / усі",
+          "example": "Усе готово."
+        },
+        "en": {
+          "text": "all",
+          "example": "All is ready."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "fast / beinahe",
+          "example": "Wir sind fast fertig."
+        },
+        "uk": {
+          "text": "майже",
+          "example": "Ми майже закінчили."
+        },
+        "en": {
+          "text": "almost",
+          "example": "We are almost finished."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "insgesamt / völlig",
+          "example": "Das macht insgesamt zwanzig Euro."
+        },
+        "uk": {
+          "text": "повністю",
+          "example": "Я повністю згоден із цим рішенням."
+        },
+        "en": {
+          "text": "altogether",
+          "example": "I altogether agree with this decision."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "ein anderer / noch ein",
+          "example": "Möchtest du noch eine Tasse Kaffee?"
+        },
+        "uk": {
+          "text": "інший / ще один",
+          "example": "Хочеш ще одну чашку кави?"
+        },
+        "en": {
+          "text": "another",
+          "example": "Would you like another cup of coffee?"
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "irgendein / jeder",
+          "example": "Hast du noch irgendwelche Fragen?"
+        },
+        "uk": {
+          "text": "будь-який",
+          "example": "У тебе є ще якісь запитання?"
+        },
+        "en": {
+          "text": "any",
+          "example": "Do you have any questions?"
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "ungefähr, etwa",
+          "example": "Die Fahrt dauert ungefähr dreißig Minuten.",
+          "notes": "Cleaned '+=' artifact from raw Ukrainian input."
+        },
+        "uk": {
+          "text": "приблизно",
+          "example": "Поїздка триває приблизно тридцять хвилин."
+        },
+        "en": {
+          "text": "approximately",
+          "example": "The trip takes approximately thirty minutes."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "erstaunlich",
+          "example": "Die Lösung war erstaunlich einfach.",
+          "notes": "EN: astounding | EN: amazingly"
+        },
+        "uk": {
+          "text": "приголомшливо",
+          "example": "Рішення виявилося приголомшливо простим."
+        },
+        "en": {
+          "text": "astoundingly",
+          "example": "The solution was astoundingly simple."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "durchschnittlich",
+          "example": "Die durchschnittliche Arbeitszeit beträgt acht Stunden."
+        },
+        "uk": {
+          "text": "середній",
+          "example": "Середній робочий день триває вісім годин."
+        },
+        "en": {
+          "text": "average",
+          "example": "The average working day is eight hours."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "beide",
+          "example": "Beide Lösungen funktionieren zuverlässig."
+        },
+        "uk": {
+          "text": "обидва, обидві",
+          "example": "Обидва рішення працюють надійно."
+        },
+        "en": {
+          "text": "both",
+          "example": "Both solutions work reliably."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "circa / etwa",
+          "example": "Die Fahrt dauert circa dreißig Minuten."
+        },
+        "uk": {
+          "text": "приблизно",
+          "example": "Поїздка триває приблизно тридцять хвилин."
+        },
+        "en": {
+          "text": "circa",
+          "example": "The trip takes circa thirty minutes."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "kolossal",
+          "example": "Das Bauwerk ist von kolossaler Größe."
+        },
+        "uk": {
+          "text": "колосальний",
+          "example": "Це був колосальний успіх для всієї команди."
+        },
+        "en": {
+          "text": "colossal",
+          "example": "It was a colossal success for the whole team."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "vergleichsweise",
+          "example": "Die Kosten sind vergleichsweise niedrig."
+        },
+        "uk": {
+          "text": "порівняно",
+          "example": "Витрати є порівняно низькими."
+        },
+        "en": {
+          "text": "comparatively",
+          "example": "The costs are comparatively low."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "völlig / komplett",
+          "example": "Ich bin komplett einverstanden."
+        },
+        "uk": {
+          "text": "повністю",
+          "example": "Я повністю згоден."
+        },
+        "en": {
+          "text": "completely",
+          "example": "I completely agree."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "verzehrend / zeitraubend",
+          "example": "Das ist eine sehr zeitraubende Aufgabe.",
+          "notes": "Present participle/adjective of 'consume'."
+        },
+        "uk": {
+          "text": "споживчий / поглинаючий",
+          "example": "Це завдання, що поглинає багато часу."
+        },
+        "en": {
+          "text": "consuming",
+          "example": "It is a very time-consuming task."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "zählbar",
+          "example": "Äpfel sind ein zählbares Substantiv."
+        },
+        "uk": {
+          "text": "злічуваний",
+          "example": "Яблука — це злічуваний іменник."
+        },
+        "en": {
+          "text": "countable",
+          "example": "Apples are a countable noun."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "unzählig",
+          "example": "Am Himmel leuchten unzählige Sterne.",
+          "notes": "EN: innumerable"
+        },
+        "uk": {
+          "text": "безліч",
+          "example": "На небі сяє безліч зірок."
+        },
+        "en": {
+          "text": "countless",
+          "example": "Countless stars shine in the sky."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "tief, zutiefst",
+          "example": "Ich bin zutiefst dankbar für Ihre Hilfe."
+        },
+        "uk": {
+          "text": "глибоко",
+          "example": "Я глибоко вдячний за вашу допомогу."
+        },
+        "en": {
+          "text": "deeply",
+          "example": "I am deeply grateful for your help."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "dicht",
+          "example": "Die Stadt ist sehr dicht besiedelt."
+        },
+        "uk": {
+          "text": "щільно",
+          "example": "Місто дуже щільно заселене."
+        },
+        "en": {
+          "text": "densely",
+          "example": "The city is very densely populated."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "unverhältnismäßig",
+          "example": "Die Strafe erscheint mir unverhältnismäßig hoch."
+        },
+        "uk": {
+          "text": "непропорційний",
+          "example": "Покарання здається мені непропорційно високим."
+        },
+        "en": {
+          "text": "disproportionate",
+          "example": "The penalty seems disproportionate to me."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "geteilt",
+          "example": "Die Meinungen zu diesem Thema sind geteilt."
+        },
+        "uk": {
+          "text": "поділений",
+          "example": "Думки щодо цієї теми поділені."
+        },
+        "en": {
+          "text": "divided",
+          "example": "Opinions on this topic are divided."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "doppelt",
+          "example": "Ich möchte bitte einen doppelten Espresso."
+        },
+        "uk": {
+          "text": "подвійний",
+          "example": "Я хотів би подвійний еспресо, будь ласка."
+        },
+        "en": {
+          "text": "double",
+          "example": "I would like a double espresso, please."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "dramatisch",
+          "example": "Die Preise sind dramatisch gestiegen."
+        },
+        "uk": {
+          "text": "драматично",
+          "example": "Ціни драматично зросли."
+        },
+        "en": {
+          "text": "dramatically",
+          "example": "Prices have risen dramatically."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "acht",
+          "example": "Wir arbeiten acht Stunden am Tag."
+        },
+        "uk": {
+          "text": "вісім",
+          "example": "Ми працюємо вісім годин на день."
+        },
+        "en": {
+          "text": "eight",
+          "example": "We work eight hours a day."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "achtzehn",
+          "example": "Mit achtzehn Jahren ist man volljährig."
+        },
+        "uk": {
+          "text": "вісімнадцять",
+          "example": "У вісімнадцять років людина стає повнолітньою."
+        },
+        "en": {
+          "text": "eighteen",
+          "example": "At eighteen years old you are an adult."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "elf",
+          "example": "Das Meeting beginnt um elf Uhr."
+        },
+        "uk": {
+          "text": "одинадцять",
+          "example": "Зустріч починається об одинадцятій годині."
+        },
+        "en": {
+          "text": "eleven",
+          "example": "The meeting starts at eleven o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "leer",
+          "example": "Die Flasche ist schon leer.",
+          "notes": "EN: blank"
+        },
+        "uk": {
+          "text": "порожній",
+          "example": "Пляшка вже порожня."
+        },
+        "en": {
+          "text": "empty",
+          "example": "The bottle is already empty."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "endlos",
+          "example": "Die Diskussion schien endlos zu dauern."
+        },
+        "uk": {
+          "text": "безкінечний, нескінченний",
+          "example": "Здавалося, дискусія триватиме нескінченно."
+        },
+        "en": {
+          "text": "endless",
+          "example": "The discussion seemed to last endlessly."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "enorm, riesig",
+          "example": "Das Projekt erfordert einen enormen Aufwand."
+        },
+        "uk": {
+          "text": "величезний",
+          "example": "Цей проєкт вимагає величезних зусиль."
+        },
+        "en": {
+          "text": "enormous",
+          "example": "The project requires an enormous effort."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "genug",
+          "example": "Wir haben genug Zeit für eine Pause."
+        },
+        "uk": {
+          "text": "достатньо / досить",
+          "example": "У нас достатньо часу для перерви."
+        },
+        "en": {
+          "text": "enough",
+          "example": "We have enough time for a break."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "gesamt / ganz",
+          "example": "Das gesamte Team hat an diesem Ziel gearbeitet."
+        },
+        "uk": {
+          "text": "цілий / увесь",
+          "example": "Уся команда працювала над цим релізом."
+        },
+        "en": {
+          "text": "entire",
+          "example": "The entire process takes less than a minute."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "gleich, ebenbürtig",
+          "example": "Alle Menschen haben gleiche Rechte."
+        },
+        "uk": {
+          "text": "рівний",
+          "example": "Усі люди мають рівні права."
+        },
+        "en": {
+          "text": "equal",
+          "example": "All people have equal rights."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "besonders",
+          "example": "Dieser Punkt ist besonders wichtig für die Sicherheit.",
+          "notes": "EN: particularly"
+        },
+        "uk": {
+          "text": "особливо",
+          "example": "Сьогодні на вулиці особливо холодно."
+        },
+        "en": {
+          "text": "especially",
+          "example": "I love Italian food, especially pasta."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "jeder",
+          "example": "Jeden Tag gibt es etwas Neues.",
+          "notes": "Inflects: jeder (m), jede (f), jedes (n). | EN: each"
+        },
+        "uk": {
+          "text": "кожен",
+          "example": "Кожного дня є щось нове."
+        },
+        "en": {
+          "text": "every",
+          "example": "Every day there is something new."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "alles",
+          "example": "Alles ist für die Prüfung bereit."
+        },
+        "uk": {
+          "text": "усе / все",
+          "example": "Усе готове до іспиту."
+        },
+        "en": {
+          "text": "everything",
+          "example": "Everything is ready for the exam."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "übermäßig",
+          "example": "Man sollte Zucker nicht übermäßig konsumieren.",
+          "notes": "EN: excessive"
+        },
+        "uk": {
+          "text": "надмірно",
+          "example": "Не варто надмірно споживати цукор."
+        },
+        "en": {
+          "text": "excessively",
+          "example": "One should not consume sugar excessively."
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "ausschließlich, exklusiv",
+          "example": "Dieses Angebot gilt ausschließlich für Mitglieder."
+        },
+        "uk": {
+          "text": "виключно",
+          "example": "Ця пропозиція діє виключно для учасників."
+        },
+        "en": {
+          "text": "exclusively",
+          "example": "This offer applies exclusively to members."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "zusätzlich, extra",
+          "example": "Für das Gepäck fällt eine zusätzliche Gebühr an."
+        },
+        "uk": {
+          "text": "додатковий",
+          "example": "За багаж стягується додаткова плата."
+        },
+        "en": {
+          "text": "extra",
+          "example": "There is an extra fee for luggage."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "extrem",
+          "example": "Im Sommer herrschen hier extreme Temperaturen."
+        },
+        "uk": {
+          "text": "екстремальний",
+          "example": "Влітку тут бувають екстремальні температури."
+        },
+        "en": {
+          "text": "extreme",
+          "example": "Extreme temperatures occur here in summer."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "extrem / äußerst",
+          "example": "Dieser Schritt ist extrem wichtig."
+        },
+        "uk": {
+          "text": "надзвичайно",
+          "example": "Цей крок надзвичайно важливий."
+        },
+        "en": {
+          "text": "extremely",
+          "example": "This step is extremely important."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "ziemlich / fair",
+          "example": "Die Aufgabe war ziemlich einfach."
+        },
+        "uk": {
+          "text": "досить / справедливо",
+          "example": "Налаштування системи виявилося досить простим."
+        },
+        "en": {
+          "text": "fairly",
+          "example": "The migration went fairly smoothly."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "wenige",
+          "example": "Nur wenige Leute wussten von dem Plan.",
+          "notes": "Alternative Ukrainian variant: 'кілька'."
+        },
+        "uk": {
+          "text": "мало, кілька",
+          "example": "Лише кілька людей прийшли на зустріч вчасно."
+        },
+        "en": {
+          "text": "few",
+          "example": "Very few people understood the question."
+        }
+      }
+    },
+    {
+      "id": "word-135",
+      "translations": {
+        "de": {
+          "text": "gefüllt",
+          "example": "Das Glas ist bis zum Rand mit Wasser gefüllt."
+        },
+        "uk": {
+          "text": "наповнений",
+          "example": "Склянка наповнена водою до країв."
+        },
+        "en": {
+          "text": "filled",
+          "example": "The glass is filled with water to the brim."
+        }
+      }
+    },
+    {
+      "id": "word-136",
+      "translations": {
+        "de": {
+          "text": "fünf",
+          "example": "Ich warte schon seit fünf Minuten."
+        },
+        "uk": {
+          "text": "п'ять",
+          "example": "Я чекаю вже п'ять хвилин."
+        },
+        "en": {
+          "text": "five",
+          "example": "I have been waiting for five minutes."
+        }
+      }
+    },
+    {
+      "id": "word-137",
+      "translations": {
+        "de": {
+          "text": "vier",
+          "example": "Wir haben vier neue Mitarbeiter."
+        },
+        "uk": {
+          "text": "чотири",
+          "example": "У команді працюють чотири розробники."
+        },
+        "en": {
+          "text": "four",
+          "example": "There are four items on the checklist."
+        }
+      }
+    },
+    {
+      "id": "word-138",
+      "translations": {
+        "de": {
+          "text": "voll",
+          "example": "Der Bus war heute Morgen komplett voll."
+        },
+        "uk": {
+          "text": "повний",
+          "example": "Автобус сьогодні вранці був зовсім повний."
+        },
+        "en": {
+          "text": "full",
+          "example": "The bus was completely full this morning."
+        }
+      }
+    },
+    {
+      "id": "word-139",
+      "translations": {
+        "de": {
+          "text": "vollständig, völlig",
+          "example": "Der Akku ist jetzt vollständig geladen."
+        },
+        "uk": {
+          "text": "повністю",
+          "example": "Акумулятор тепер повністю заряджений."
+        },
+        "en": {
+          "text": "fully",
+          "example": "The battery is now fully charged."
+        }
+      }
+    }
+  ]
+}

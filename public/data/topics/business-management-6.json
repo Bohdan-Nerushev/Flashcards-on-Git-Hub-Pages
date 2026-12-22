@@ -1,0 +1,2232 @@
+{
+  "schemaVersion": 1,
+  "id": "business-management-6",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Anforderung bewerten",
+          "example": "Das Produktteam bewertet jede neue Anforderung sorgfältig."
+        },
+        "uk": {
+          "text": "оцінювати вимогу",
+          "example": "Продуктова команда ретельно оцінює кожну нову вимогу."
+        },
+        "en": {
+          "text": "assess requirement",
+          "example": "The product team carefully assesses each new requirement."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Frist festlegen",
+          "example": "Bitte legen Sie für jede Aufgabe eine klare Frist fest."
+        },
+        "uk": {
+          "text": "призначати термін",
+          "example": "Будь ласка, призначте чіткий термін для кожного завдання."
+        },
+        "en": {
+          "text": "assign deadline",
+          "example": "Please assign a clear deadline for each task."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Meilenstein zuweisen",
+          "example": "Wir weisen jedem Teilteam einen eigenen Meilenstein zu."
+        },
+        "uk": {
+          "text": "призначати етап",
+          "example": "Ми призначаємо кожній підкоманді окремий етап."
+        },
+        "en": {
+          "text": "assign milestone",
+          "example": "We assign each sub-team its own milestone."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Ressource zuweisen",
+          "example": "Die Projektleitung weist dem Engpass eine zusätzliche Ressource zu."
+        },
+        "uk": {
+          "text": "призначати ресурс",
+          "example": "Керівник проєкту призначає додатковий ресурс для вузького місця."
+        },
+        "en": {
+          "text": "assign resource",
+          "example": "Project management assigns an extra resource to the bottleneck."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Verantwortung zuweisen",
+          "example": "Für jede Aufgabe müssen wir klare Verantwortung zuweisen."
+        },
+        "uk": {
+          "text": "призначати відповідальність",
+          "example": "Для кожного завдання потрібно призначати чітку відповідальність."
+        },
+        "en": {
+          "text": "assign responsibility",
+          "example": "We must assign clear responsibility for each task."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Aufgabe zuweisen",
+          "example": "Die Projektleiterin weist jedem Mitglied eine Aufgabe zu.",
+          "notes": "From input 'assign task / assigns task'."
+        },
+        "uk": {
+          "text": "призначати завдання",
+          "example": "Керівниця проєкту призначає кожному учаснику завдання."
+        },
+        "en": {
+          "text": "assign task",
+          "example": "The project manager assigns a task to each member."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "ausgelastet",
+          "example": "Unser Team ist diese Woche voll ausgelastet."
+        },
+        "uk": {
+          "text": "завантажений, зайнятий",
+          "example": "Наша команда цього тижня повністю завантажена."
+        },
+        "en": {
+          "text": "at full capacity, busy",
+          "example": "Our team is fully booked this week."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "verantworten",
+          "example": "Er muss diese Entscheidung vor dem Vorstand verantworten."
+        },
+        "uk": {
+          "text": "нести відповідальність за",
+          "example": "Він має відповідати за це рішення перед правлінням."
+        },
+        "en": {
+          "text": "to be responsible for",
+          "example": "He has to answer for this decision before the board."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Geschäfts-",
+          "example": "Wörter wie Geschäftsführung beginnen mit Geschäfts-.",
+          "notes": "Combining prefix used in compound nouns meaning 'business' or 'commercial'."
+        },
+        "uk": {
+          "text": "діловий, комерційний (префікс)",
+          "example": "Слова на кшталт «керівництво» утворюються з цим префіксом."
+        },
+        "en": {
+          "text": "business-, commercial- (prefix)",
+          "example": "Words like management start with this business prefix."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "geschäftlich",
+          "example": "Er reist nächste Woche geschäftlich nach Frankfurt."
+        },
+        "uk": {
+          "text": "діловий",
+          "example": "Наступного тижня він їде у ділову поїздку до Франкфурта."
+        },
+        "en": {
+          "text": "business-related, on business",
+          "example": "He is traveling to Frankfurt on business next week."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Rolle klären",
+          "example": "Zu Projektbeginn müssen wir jede Rolle im Team klären.",
+          "notes": "From input 'clarify role / clarifies role'."
+        },
+        "uk": {
+          "text": "уточнювати роль",
+          "example": "На початку проєкту ми маємо уточнювати кожну роль у команді."
+        },
+        "en": {
+          "text": "clarify role",
+          "example": "At the start of the project, we need to clarify every role."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "beauftragen",
+          "example": "Wir haben eine externe Firma mit der Prüfung beauftragt.",
+          "notes": "Inseparable verb (beauftragt, beauftragte, hat beauftragt); takes 'mit + Dativ'."
+        },
+        "uk": {
+          "text": "доручати, уповноважувати",
+          "example": "Ми доручили зовнішній компанії провести перевірку."
+        },
+        "en": {
+          "text": "to commission, to instruct",
+          "example": "We commissioned an external company with the audit."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "unternehmensintern",
+          "example": "Diese Information ist nur für den unternehmensinternen Gebrauch."
+        },
+        "uk": {
+          "text": "внутрішньокорпоративний",
+          "example": "Ця інформація призначена лише для внутрішньокорпоративного користування."
+        },
+        "en": {
+          "text": "company-internal, in-house",
+          "example": "This information is for company-internal use only."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Kunde bestätigen",
+          "example": "Wir müssen den neuen Kunde bestätigen.",
+          "notes": "Grammatically 'den Kunden bestätigen' when used in accusative."
+        },
+        "uk": {
+          "text": "підтверджувати клієнта",
+          "example": "Нам потрібно підтвердити нового клієнта."
+        },
+        "en": {
+          "text": "to confirm a customer",
+          "example": "We need to confirm the new customer."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "kontrollieren",
+          "example": "Wir müssen die Qualität regelmäßig kontrollieren."
+        },
+        "uk": {
+          "text": "контролювати, перевіряти",
+          "example": "Ми повинні регулярно контролювати якість."
+        },
+        "en": {
+          "text": "to control, to check",
+          "example": "We must check the quality regularly."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "partnerschaftlich",
+          "example": "Wir pflegen eine partnerschaftliche Zusammenarbeit."
+        },
+        "uk": {
+          "text": "партнерський",
+          "example": "Ми підтримуємо партнерську співпрацю."
+        },
+        "en": {
+          "text": "cooperative, in partnership",
+          "example": "We maintain a cooperative partnership."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "kritischer Pfad",
+          "example": "Jede Verzögerung auf dem kritischen Pfad verschiebt das Projektende."
+        },
+        "uk": {
+          "text": "критичний шлях",
+          "example": "Будь-яка затримка на критичному шляху зсуває дату завершення проєкту.",
+          "plural": "критичні шляхи"
+        },
+        "en": {
+          "text": "critical path",
+          "example": "Any delay on the critical path shifts the project end date.",
+          "plural": "critical paths"
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "beschließen",
+          "example": "Der Ausschuss hat neue Maßnahmen beschlossen.",
+          "notes": "Inseparable irregular verb (beschließt, beschloss, hat beschlossen). | Merged duplicates: to decide, to resolve (ухвалювати, приймати рішення) | to decide, to pass (a law) (ухвалювати, вирішувати)"
+        },
+        "uk": {
+          "text": "ухвалювати рішення",
+          "example": "Комітет ухвалив нові заходи."
+        },
+        "en": {
+          "text": "to decide, to resolve",
+          "example": "The committee decided on new measures."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "festlegen",
+          "example": "Wir legen heute die Prioritäten fest.",
+          "notes": "Separable verb. | Merged duplicates: to set, to determine (визначати, встановлювати)"
+        },
+        "uk": {
+          "text": "встановлювати, визначати",
+          "example": "Сьогодні ми визначаємо пріоритети."
+        },
+        "en": {
+          "text": "to define, to establish",
+          "example": "We are setting the priorities today."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "festgelegt",
+          "example": "Der festgelegte Termin bleibt bestehen.",
+          "notes": "Participle II of 'festlegen' (to define/set)."
+        },
+        "uk": {
+          "text": "визначений, встановлений",
+          "example": "Встановлена дата залишається чинною."
+        },
+        "en": {
+          "text": "defined, fixed",
+          "example": "The fixed date remains in place."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "liefern",
+          "example": "Der Hersteller kann die Ersatzteile innerhalb von zwei Tagen liefern.",
+          "notes": "EN: deliver | EN: supply | Also used as a noun meaning 'supply' (die Versorgung / der Vorrat). | EN: deliver | From input 'deliver / delivers'; variants also list 'виконувати'."
+        },
+        "uk": {
+          "text": "постачати",
+          "example": "Виробник може постачити запчастини протягом двох днів."
+        },
+        "en": {
+          "text": "to deliver, to supply",
+          "example": "The manufacturer can deliver the spare parts within two days."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Verschwendung beseitigen",
+          "example": "Schlanke Prozesse helfen, Verschwendung zu beseitigen."
+        },
+        "uk": {
+          "text": "усувати втрати",
+          "example": "Оптимізовані процеси допомагають усувати втрати."
+        },
+        "en": {
+          "text": "eliminate waste",
+          "example": "Lean processes help eliminate waste."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Verbesserung fördern",
+          "example": "Offene Gespräche fördern kontinuierliche Verbesserung.",
+          "notes": "From input 'encourage improvement / encourages improvement'."
+        },
+        "uk": {
+          "text": "заохочувати покращення",
+          "example": "Відкриті розмови заохочують постійне покращення."
+        },
+        "en": {
+          "text": "encourage improvement",
+          "example": "Open conversations encourage continuous improvement."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "sicherstellen",
+          "example": "Wir müssen sicherstellen, dass alle Daten gesichert sind.",
+          "notes": "Separable verb (stellt sicher, stellte sicher, hat sichergestellt). | EN: ensure | Variant also lists 'гарантувати (забезпечувати)'."
+        },
+        "uk": {
+          "text": "забезпечувати, гарантувати",
+          "example": "Ми повинні забезпечити, щоб усі дані були збережені."
+        },
+        "en": {
+          "text": "to ensure, to make sure",
+          "example": "We must ensure that all data is backed up."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "die Sicherheit gewährleisten",
+          "example": "Regelmäßige Wartung soll die Sicherheit gewährleisten."
+        },
+        "uk": {
+          "text": "забезпечувати безпеку",
+          "example": "Регулярне техобслуговування має забезпечувати безпеку."
+        },
+        "en": {
+          "text": "to ensure safety",
+          "example": "Regular maintenance is meant to ensure safety."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "etablieren",
+          "example": "Wir wollen diese Methode im Team etablieren.",
+          "notes": "EN: establish"
+        },
+        "uk": {
+          "text": "впроваджувати, закріплювати",
+          "example": "Ми хочемо впровадити цей метод у команді."
+        },
+        "en": {
+          "text": "to establish",
+          "example": "We want to establish this method in the team."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Aufwand schätzen",
+          "example": "Wir müssen den Aufwand für diese Aufgabe schätzen.",
+          "notes": "From input 'estimate effort / estimates effort'."
+        },
+        "uk": {
+          "text": "оцінювати зусилля",
+          "example": "Ми повинні оцінити зусилля для цього завдання."
+        },
+        "en": {
+          "text": "estimate effort",
+          "example": "We need to estimate effort for this task."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Zeit schätzen",
+          "example": "Es ist schwer, die benötigte Zeit genau zu schätzen."
+        },
+        "uk": {
+          "text": "оцінювати час",
+          "example": "Важко точно оцінити необхідний час."
+        },
+        "en": {
+          "text": "estimate time",
+          "example": "It is hard to estimate the required time accurately."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "ausführend",
+          "example": "Die ausführenden Organe setzen die Beschlüsse um."
+        },
+        "uk": {
+          "text": "виконавчий",
+          "example": "Виконавчі органи реалізують ухвалені рішення."
+        },
+        "en": {
+          "text": "executive, carrying out",
+          "example": "The executive bodies implement the decisions."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "expandieren",
+          "example": "Das Unternehmen möchte in neue Märkte expandieren."
+        },
+        "uk": {
+          "text": "розширюватися",
+          "example": "Компанія прагне розширюватися на нові ринки."
+        },
+        "en": {
+          "text": "to expand",
+          "example": "The company wants to expand into new markets."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Frist verlängern",
+          "example": "Können wir die Frist um zwei Tage verlängern?"
+        },
+        "uk": {
+          "text": "продовжувати термін",
+          "example": "Чи можемо ми продовжити термін на два дні?"
+        },
+        "en": {
+          "text": "extend deadline",
+          "example": "Can we extend the deadline by two days?"
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "sich auf das Ziel konzentrieren",
+          "example": "Wir konzentrieren uns voll auf das gemeinsame Ziel.",
+          "notes": "From input 'focus on goal / focuses on goal'."
+        },
+        "uk": {
+          "text": "зосереджуватися на цілі",
+          "example": "Ми повністю зосереджуємося на спільній цілі."
+        },
+        "en": {
+          "text": "focus on goal",
+          "example": "We focus fully on the shared goal."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "sich auf die Aufgabe konzentrieren",
+          "example": "Bitte konzentrieren Sie sich auf die aktuelle Aufgabe.",
+          "notes": "From input 'focus on task / focuses on task'."
+        },
+        "uk": {
+          "text": "зосереджуватися на завданні",
+          "example": "Будь ласка, зосереджуйтеся на поточному завданні."
+        },
+        "en": {
+          "text": "focus on task",
+          "example": "Please focus on the current task."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "vorausschauende Planung",
+          "example": "Vorausschauende Planung verhindert Engpässe im Herbst."
+        },
+        "uk": {
+          "text": "планування наперед",
+          "example": "Планування наперед запобігає перевантаженням восени."
+        },
+        "en": {
+          "text": "foresight planning",
+          "example": "Foresight planning prevents bottlenecks in autumn."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "gründen",
+          "example": "Sie möchte im nächsten Jahr ihr eigenes Unternehmen gründen.",
+          "notes": "Merged duplicates: to found, to establish (засновувати, створювати)"
+        },
+        "uk": {
+          "text": "засновувати",
+          "example": "Наступного року вона хоче заснувати власну компанію."
+        },
+        "en": {
+          "text": "to found, to establish",
+          "example": "She wants to found her own company next year."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "zu gründen",
+          "example": "Sie plant, im Herbst ein eigenes Start-up zu gründen.",
+          "notes": "Infinitive with 'zu' of 'gründen'."
+        },
+        "uk": {
+          "text": "засновувати",
+          "example": "Вона планує восени заснувати власний стартап."
+        },
+        "en": {
+          "text": "to found, to establish",
+          "example": "She plans to found her own startup in the autumn."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "fruchtbare Zusammenarbeit",
+          "example": "Wir danken Ihnen für die fruchtbare Zusammenarbeit."
+        },
+        "uk": {
+          "text": "плідна співпраця",
+          "example": "Дякуємо вам за плідну співпрацю."
+        },
+        "en": {
+          "text": "fruitful cooperation",
+          "example": "Thank you for the fruitful cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Kundenwünsche erfüllen",
+          "example": "Wir möchten alle Kundenwünsche schnell erfüllen."
+        },
+        "uk": {
+          "text": "виконувати побажання клієнтів",
+          "example": "Ми хочемо швидко виконувати всі побажання клієнтів."
+        },
+        "en": {
+          "text": "to fulfill customer wishes",
+          "example": "We want to fulfill all customer wishes quickly."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "gewähren",
+          "example": "Die Bank kann dem Kunden einen Kredit gewähren.",
+          "notes": "Formal verb taking Dative + Accusative. | EN: grant | Normalized from input 'grant / grants'."
+        },
+        "uk": {
+          "text": "надавати",
+          "example": "Банк може надати клієнту кредит."
+        },
+        "en": {
+          "text": "to grant, to provide",
+          "example": "The bank can grant the customer a loan."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "gewährleisten",
+          "example": "Wir können eine hohe Sicherheit der Daten gewährleisten.",
+          "notes": "Inseparable verb (gewährleistet, gewährleistete, hat gewährleistet). | Merged duplicates: to guarantee, to ensure (гарантувати, забезпечувати) | EN: ensure | Normalized from input 'ensure / ensures'."
+        },
+        "uk": {
+          "text": "забезпечувати, гарантувати",
+          "example": "Ми можемо гарантувати високу безпеку даних."
+        },
+        "en": {
+          "text": "to guarantee, to ensure",
+          "example": "We can guarantee high data security."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "verfügen",
+          "example": "Das Team verfügt über viel Erfahrung.",
+          "notes": "Often used with 'über + Akkusativ'."
+        },
+        "uk": {
+          "text": "розпоряджатися, володіти",
+          "example": "Команда має великий досвід."
+        },
+        "en": {
+          "text": "to have at one's disposal, to possess",
+          "example": "The team has a lot of experience."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "hoher Wettbewerb",
+          "example": "In dieser Branche herrscht hoher Wettbewerb.",
+          "notes": "Fixed noun phrase; normalized casing."
+        },
+        "uk": {
+          "text": "висока конкуренція",
+          "example": "У цій галузі панує висока конкуренція."
+        },
+        "en": {
+          "text": "high competition",
+          "example": "There is high competition in this industry."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "menschliche Anforderung",
+          "example": "Neben der Technik spielt auch die menschliche Anforderung eine Rolle.",
+          "notes": "Noun phrase (feminine: die menschliche Anforderung)."
+        },
+        "uk": {
+          "text": "людська вимога",
+          "example": "Окрім техніки, важливу роль відіграє також людська вимога."
+        },
+        "en": {
+          "text": "human requirement",
+          "example": "Alongside technology, the human requirement also plays a role."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Ermittlung von Bezugsquellen",
+          "example": "Die Ermittlung von Bezugsquellen ist Aufgabe des Einkaufs."
+        },
+        "uk": {
+          "text": "визначення джерел постачання",
+          "example": "Визначення джерел постачання є завданням відділу закупівель."
+        },
+        "en": {
+          "text": "identification of supply sources",
+          "example": "Identifying supply sources is the task of purchasing."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Meilenstein festlegen",
+          "example": "Zu Projektbeginn legen wir alle wichtigen Meilensteine fest."
+        },
+        "uk": {
+          "text": "визначати етап",
+          "example": "На початку проєкту ми визначаємо всі ключові етапи."
+        },
+        "en": {
+          "text": "identify milestone",
+          "example": "At project start, we identify every key milestone."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Strategie umsetzen",
+          "example": "Wir werden die neue Strategie schrittweise umsetzen."
+        },
+        "uk": {
+          "text": "впроваджувати стратегію",
+          "example": "Ми будемо поступово впроваджувати нову стратегію."
+        },
+        "en": {
+          "text": "implement strategy",
+          "example": "We will implement the new strategy step by step."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Koordination verbessern",
+          "example": "Wöchentliche Treffen verbessern die Koordination im Team."
+        },
+        "uk": {
+          "text": "покращувати координацію",
+          "example": "Щотижневі зустрічі покращують координацію в команді."
+        },
+        "en": {
+          "text": "improve coordination",
+          "example": "Weekly meetings improve coordination within the team."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Produktivität steigern",
+          "example": "Automatisierung hilft, die Produktivität zu steigern."
+        },
+        "uk": {
+          "text": "покращувати продуктивність",
+          "example": "Автоматизація допомагає покращувати продуктивність."
+        },
+        "en": {
+          "text": "improve productivity",
+          "example": "Automation helps improve productivity."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "auf fachliche Weise",
+          "example": "Das Problem wurde auf fachliche Weise gelöst.",
+          "notes": "Prepositional adverbial phrase."
+        },
+        "uk": {
+          "text": "професійним способом",
+          "example": "Проблему було вирішено професійним способом."
+        },
+        "en": {
+          "text": "in a professional manner",
+          "example": "The problem was solved in a professional manner."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "betriebseigen",
+          "example": "Das ist eine betriebseigene Softwarelösung."
+        },
+        "uk": {
+          "text": "внутрішньокорпоративний, власний",
+          "example": "Це власне корпоративне програмне рішення."
+        },
+        "en": {
+          "text": "in-house, company-owned",
+          "example": "This is an in-house software solution."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "hausintern",
+          "example": "Die Schulung wird hausintern durchgeführt."
+        },
+        "uk": {
+          "text": "внутрішній, у межах компанії",
+          "example": "Навчання проводиться всередині компанії."
+        },
+        "en": {
+          "text": "in-house, internal",
+          "example": "The training is conducted in-house."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "innerbetrieblich",
+          "example": "Die innerbetriebliche Weiterbildung findet jeden Freitag statt."
+        },
+        "uk": {
+          "text": "внутрішній, внутрішньовиробничий",
+          "example": "Внутрішньовиробниче навчання відбувається щоп'ятниці."
+        },
+        "en": {
+          "text": "in-house, internal",
+          "example": "In-house training takes place every Friday."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Effizienz steigern",
+          "example": "Klare Prozesse steigern die Effizienz deutlich.",
+          "notes": "From input 'increase efficiency / increases efficiency'."
+        },
+        "uk": {
+          "text": "підвищувати ефективність",
+          "example": "Чіткі процеси помітно підвищують ефективність."
+        },
+        "en": {
+          "text": "increase efficiency",
+          "example": "Clear processes significantly increase efficiency."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "selbstständig",
+          "example": "Sie arbeitet seit drei Jahren selbstständig als Beraterin.",
+          "notes": "Adjective/adverb."
+        },
+        "uk": {
+          "text": "самостійний, самозайнятий",
+          "example": "Вона вже три роки працює самозайнятою консультанткою."
+        },
+        "en": {
+          "text": "independent, self-employed",
+          "example": "She has been working self-employed as a consultant for three years."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Ergebnis beeinflussen",
+          "example": "Jede Entscheidung beeinflusst das spätere Ergebnis.",
+          "notes": "From input 'influence outcome / influences outcome'."
+        },
+        "uk": {
+          "text": "впливати на результат",
+          "example": "Кожне рішення впливає на подальший результат."
+        },
+        "en": {
+          "text": "influence outcome",
+          "example": "Every decision influences the eventual outcome."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "vorhalten",
+          "example": "Wir müssen genügend Ersatzteile vorhalten.",
+          "notes": "Merged duplicates: to keep in reserve, to hold ready (тримати напоготові, мати в запасі)"
+        },
+        "uk": {
+          "text": "тримати в наявності, надавати",
+          "example": "Ми маємо тримати в наявності достатньо запчастин."
+        },
+        "en": {
+          "text": "to keep available, to stock",
+          "example": "We have to keep enough spare parts in stock."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "den Überblick behalten",
+          "example": "Eine Checkliste hilft, den Überblick zu behalten."
+        },
+        "uk": {
+          "text": "відстежувати",
+          "example": "Чекліст допомагає відстежувати прогрес."
+        },
+        "en": {
+          "text": "keep track",
+          "example": "A checklist helps keep track of progress."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "zentrales Lieferobjekt",
+          "example": "Der Abschlussbericht ist das zentrale Lieferobjekt der Phase."
+        },
+        "uk": {
+          "text": "ключовий результат",
+          "example": "Підсумковий звіт є ключовим результатом цієї фази.",
+          "plural": "ключові результати"
+        },
+        "en": {
+          "text": "key deliverable",
+          "example": "The final report is the key deliverable of this phase.",
+          "plural": "key deliverables"
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "leiten",
+          "example": "Er leitet ein Team von zehn Entwicklern.",
+          "notes": "EN: lead | Normalized from input 'lead / leads'."
+        },
+        "uk": {
+          "text": "очолювати, керувати, спрямовувати",
+          "example": "Він очолює команду з десяти розробників."
+        },
+        "en": {
+          "text": "to lead, to direct",
+          "example": "He leads a team of ten developers."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "M",
+          "example": "Das M in SMART bedeutet messbar.",
+          "notes": "Second letter of the SMART goal-setting acronym (Messbar)."
+        },
+        "uk": {
+          "text": "M — вимірюваний (Messbar)",
+          "example": "Літера M у SMART означає вимірюваний."
+        },
+        "en": {
+          "text": "M — Measurable",
+          "example": "The M in SMART means measurable."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "wichtiges Lieferobjekt",
+          "example": "Der Prototyp ist unser wichtigstes Lieferobjekt im Mai."
+        },
+        "uk": {
+          "text": "основний результат",
+          "example": "Прототип — наш основний результат у травні.",
+          "plural": "основні результати"
+        },
+        "en": {
+          "text": "major deliverable",
+          "example": "The prototype is our major deliverable in May.",
+          "plural": "major deliverables"
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "verwalten",
+          "example": "Der Administrator verwaltet alle Benutzerkonten."
+        },
+        "uk": {
+          "text": "керувати, адмініструвати",
+          "example": "Адміністратор керує всіма обліковими записами."
+        },
+        "en": {
+          "text": "to manage, to administer",
+          "example": "The administrator manages all user accounts."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Frist einhalten",
+          "example": "Mit guter Planung lässt sich jede Frist einhalten."
+        },
+        "uk": {
+          "text": "контролювати термін",
+          "example": "Завдяки гарному плануванню можна вчасно контролювати термін."
+        },
+        "en": {
+          "text": "manage deadline",
+          "example": "With good planning, you can manage any deadline."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Fristen verwalten",
+          "example": "Ein Kalender hilft mir, meine Fristen zu verwalten."
+        },
+        "uk": {
+          "text": "контролювати терміни",
+          "example": "Календар допомагає мені контролювати терміни."
+        },
+        "en": {
+          "text": "manage deadlines",
+          "example": "A calendar helps me manage my deadlines."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Erwartungen steuern",
+          "example": "Es ist wichtig, die Erwartungen der Stakeholder frühzeitig zu steuern."
+        },
+        "uk": {
+          "text": "керувати очікуваннями",
+          "example": "Важливо вчасно керувати очікуваннями зацікавлених сторін."
+        },
+        "en": {
+          "text": "manage expectations",
+          "example": "It is important to manage stakeholder expectations early."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Prioritäten setzen",
+          "example": "Bei vielen Projekten muss man klare Prioritäten setzen.",
+          "notes": "From input 'manage priority / manages priority'."
+        },
+        "uk": {
+          "text": "керувати пріоритетом",
+          "example": "Коли проєктів багато, потрібно чітко керувати пріоритетами."
+        },
+        "en": {
+          "text": "manage priority",
+          "example": "With many projects, you have to manage priority clearly."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Zeit einteilen",
+          "example": "Ich muss meine Zeit diese Woche besser einteilen.",
+          "notes": "From input 'manage time / manages time'."
+        },
+        "uk": {
+          "text": "керувати часом",
+          "example": "Цього тижня мені потрібно краще керувати часом."
+        },
+        "en": {
+          "text": "manage time",
+          "example": "I need to manage my time better this week."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Arbeitsbelastung steuern",
+          "example": "Es ist wichtig, die eigene Arbeitsbelastung gut zu steuern.",
+          "notes": "From input 'manage workload / manages workload'."
+        },
+        "uk": {
+          "text": "керувати навантаженням",
+          "example": "Важливо добре керувати власним робочим навантаженням."
+        },
+        "en": {
+          "text": "manage workload",
+          "example": "It is important to manage your workload well."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Fristen einhalten",
+          "example": "Es ist wichtig, alle Fristen zuverlässig einzuhalten."
+        },
+        "uk": {
+          "text": "дотримуватися термінів",
+          "example": "Важливо надійно дотримуватися всіх термінів."
+        },
+        "en": {
+          "text": "meet deadlines",
+          "example": "It is important to meet all deadlines reliably."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "überwachen",
+          "example": "Kameras überwachen den Eingangsbereich des Gebäudes.",
+          "notes": "EN: oversee | Normalized from input 'oversee / oversees'. | EN: monitor | From input 'monitor / monitors'."
+        },
+        "uk": {
+          "text": "контролювати, наглядати",
+          "example": "Камери контролюють вхідну зону будівлі."
+        },
+        "en": {
+          "text": "to monitor, to supervise",
+          "example": "Cameras monitor the entrance area of the building."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "verhandeln",
+          "example": "Beide Seiten verhandeln noch über den Preis.",
+          "notes": "Inseparable verb (verhandelt, verhandelte, hat verhandelt). | EN: negotiate | EN: negotiate | From input 'negotiate / negotiates'; variants also include 'торгуватися' and 'обговорювати'."
+        },
+        "uk": {
+          "text": "вести переговори, домовлятися",
+          "example": "Обидві сторони ще ведуть переговори щодо ціни."
+        },
+        "en": {
+          "text": "to negotiate",
+          "example": "Both sides are still negotiating the price."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "neue Ausrichtung",
+          "example": "Die Firma plant eine neue Ausrichtung für das nächste Jahr."
+        },
+        "uk": {
+          "text": "нове спрямування, новий курс",
+          "example": "Фірма планує нове спрямування на наступний рік."
+        },
+        "en": {
+          "text": "new orientation, new direction",
+          "example": "The company is planning a new direction for next year."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Normen und Verhaltensregeln",
+          "example": "Normen und Verhaltensregeln regeln das Miteinander im Betrieb.",
+          "notes": "Fixed plural phrase."
+        },
+        "uk": {
+          "text": "норми та правила поведінки",
+          "example": "Норми та правила поведінки регулюють взаємодію на підприємстві."
+        },
+        "en": {
+          "text": "norms and rules of conduct",
+          "example": "Norms and rules of conduct govern cooperation in the company."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "anbieten",
+          "example": "Unser Geschäft kann Ihnen verschiedene Zahlungsarten anbieten.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "пропонувати",
+          "example": "Наш магазин може запропонувати вам різні способи оплати."
+        },
+        "en": {
+          "text": "to offer",
+          "example": "Our store can offer you various payment methods."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "bieten",
+          "example": "Dieses Hotel bietet seinen Gästen einen hervorragenden Service."
+        },
+        "uk": {
+          "text": "пропонувати",
+          "example": "Цей готель пропонує своїм гостям чудовий сервіс."
+        },
+        "en": {
+          "text": "to offer, to provide",
+          "example": "This hotel offers its guests excellent service."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "offene Zusammenarbeit",
+          "example": "Offene Zusammenarbeit führt zu besseren Ergebnissen."
+        },
+        "uk": {
+          "text": "відкрита співпраця",
+          "example": "Відкрита співпраця веде до кращих результатів."
+        },
+        "en": {
+          "text": "open collaboration",
+          "example": "Open collaboration leads to better results."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "betreiben",
+          "example": "Die Firma betreibt zwei Rechenzentren."
+        },
+        "uk": {
+          "text": "експлуатувати, вести",
+          "example": "Компанія експлуатує два центри обробки даних."
+        },
+        "en": {
+          "text": "to operate, to run",
+          "example": "The company operates two data centers."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "betrieblich",
+          "example": "Das ist eine rein betriebliche Entscheidung."
+        },
+        "uk": {
+          "text": "виробничий, службовий",
+          "example": "Це суто виробниче рішення."
+        },
+        "en": {
+          "text": "operational, company-internal",
+          "example": "This is a purely operational decision."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "operative Klarheit",
+          "example": "Operative Klarheit vermeidet Missverständnisse im Alltag."
+        },
+        "uk": {
+          "text": "чіткість операцій",
+          "example": "Чіткість операцій допомагає уникати непорозумінь у роботі."
+        },
+        "en": {
+          "text": "operational clarity",
+          "example": "Operational clarity prevents misunderstandings in daily work."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "gewöhnlicher Geschäftsbetrieb",
+          "example": "Das gehört zum gewöhnlichen Geschäftsbetrieb der Firma."
+        },
+        "uk": {
+          "text": "звичайна господарська діяльність",
+          "example": "Це належить до звичайної господарської діяльності фірми."
+        },
+        "en": {
+          "text": "ordinary course of business",
+          "example": "That is part of the company's ordinary course of business."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Plan skizzieren",
+          "example": "Sie skizziert den Plan für das nächste Quartal.",
+          "notes": "From input 'outline plan / outlines plan'."
+        },
+        "uk": {
+          "text": "окреслювати план",
+          "example": "Вона окреслює план на наступний квартал."
+        },
+        "en": {
+          "text": "outline plan",
+          "example": "She outlines the plan for the next quarter."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "gesamte Effizienz",
+          "example": "Die Maßnahme steigert die gesamte Effizienz des Teams."
+        },
+        "uk": {
+          "text": "загальна ефективність",
+          "example": "Цей захід підвищує загальну ефективність команди."
+        },
+        "en": {
+          "text": "overall efficiency",
+          "example": "The measure increases the overall efficiency of the team."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Verpackung der Ware",
+          "example": "Die Verpackung der Ware schützt sie beim Transport."
+        },
+        "uk": {
+          "text": "пакування товару",
+          "example": "Пакування товару захищає його під час транспортування."
+        },
+        "en": {
+          "text": "packaging of goods",
+          "example": "Packaging of goods protects them during transport."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "kollegiale Zusammenarbeit",
+          "example": "Kollegiale Zusammenarbeit macht den Arbeitsalltag angenehmer."
+        },
+        "uk": {
+          "text": "співпраця з колегами",
+          "example": "Співпраця з колегами робить робочі будні приємнішими."
+        },
+        "en": {
+          "text": "peer cooperation",
+          "example": "Peer cooperation makes everyday work more pleasant."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "ausstehende Aufgabe",
+          "example": "In meiner Liste stehen noch drei ausstehende Aufgaben."
+        },
+        "uk": {
+          "text": "завдання в очікуванні",
+          "example": "У моєму списку ще є три завдання в очікуванні."
+        },
+        "en": {
+          "text": "pending task",
+          "example": "There are still three pending tasks on my list.",
+          "plural": "pending tasks"
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Auftrag geben",
+          "example": "Wir werden einem externen Dienstleister den Auftrag geben."
+        },
+        "uk": {
+          "text": "давати замовлення, доручати",
+          "example": "Ми дамо замовлення зовнішньому постачальнику послуг."
+        },
+        "en": {
+          "text": "to place an order, to commission",
+          "example": "We will place the order with an external service provider."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Ressourcen planen",
+          "example": "Für das nächste Quartal müssen wir die Ressourcen planen.",
+          "notes": "From input 'plan resources / plans resources'."
+        },
+        "uk": {
+          "text": "планувати ресурси",
+          "example": "На наступний квартал нам потрібно планувати ресурси."
+        },
+        "en": {
+          "text": "plan resources",
+          "example": "For the next quarter, we need to plan resources."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Schritt für Schritt planen",
+          "example": "Wir planen den Umzug Schritt für Schritt.",
+          "notes": "From input 'plan step by step / plans step by step'."
+        },
+        "uk": {
+          "text": "планувати крок за кроком",
+          "example": "Ми плануємо переїзд крок за кроком."
+        },
+        "en": {
+          "text": "plan step by step",
+          "example": "We plan the move step by step."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "planbar",
+          "example": "Dank fester Verträge sind unsere Einnahmen gut planbar."
+        },
+        "uk": {
+          "text": "плановий, передбачуваний",
+          "example": "Завдяки фіксованим договорам наші доходи добре піддаються плануванню."
+        },
+        "en": {
+          "text": "plannable, predictable",
+          "example": "Thanks to fixed contracts, our revenues are easy to plan."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "vorgesehen",
+          "example": "Für das Meeting ist eine Stunde vorgesehen."
+        },
+        "uk": {
+          "text": "передбачений",
+          "example": "Для зустрічі передбачена одна година."
+        },
+        "en": {
+          "text": "planned, intended",
+          "example": "One hour is scheduled for the meeting."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Fertigungskontrolle nach Erstellung",
+          "example": "Die Fertigungskontrolle nach Erstellung deckt letzte Mängel auf."
+        },
+        "uk": {
+          "text": "контроль виробництва після виготовлення",
+          "example": "Контроль виробництва після виготовлення виявляє останні дефекти."
+        },
+        "en": {
+          "text": "post-production inspection",
+          "example": "Post-production inspection reveals final defects."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Aufgaben priorisieren",
+          "example": "Morgens priorisiere ich meine Aufgaben nach Dringlichkeit.",
+          "notes": "From input 'prioritize tasks / prioritizes tasks'."
+        },
+        "uk": {
+          "text": "визначати пріоритети завдань",
+          "example": "Зранку я визначаю пріоритети завдань за терміновістю."
+        },
+        "en": {
+          "text": "prioritize tasks",
+          "example": "In the morning, I prioritize tasks by urgency."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "abwickeln",
+          "example": "Wir wickeln den Auftrag digital ab.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "виконувати, обробляти",
+          "example": "Ми обробляємо замовлення в цифровому форматі."
+        },
+        "en": {
+          "text": "to process, to handle",
+          "example": "We process the order digitally."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "beschaffen",
+          "example": "Wir müssen die fehlenden Materialien kurzfristig beschaffen.",
+          "notes": "Inseparable verb (beschafft, beschaffte, hat beschafft); means 'to procure/obtain'."
+        },
+        "uk": {
+          "text": "закуповувати, діставати",
+          "example": "Ми повинні терміново закупити відсутні матеріали."
+        },
+        "en": {
+          "text": "to procure, to obtain",
+          "example": "We have to procure the missing materials at short notice."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "befördern",
+          "example": "Die Firma will ihn nächstes Jahr befördern."
+        },
+        "uk": {
+          "text": "сприяти, підвищувати",
+          "example": "Компанія хоче підвищити його наступного року."
+        },
+        "en": {
+          "text": "to promote, to transport",
+          "example": "The company wants to promote him next year."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "fördern",
+          "example": "Das Unternehmen möchte junge Talente gezielt fördern.",
+          "notes": "Also used in the sense of 'to fund' or 'to advance'. | EN: promote | EN: foster | Normalized from input 'foster / fosters'."
+        },
+        "uk": {
+          "text": "підтримувати, сприяти",
+          "example": "Компанія хоче цілеспрямовано підтримувати молоді таланти."
+        },
+        "en": {
+          "text": "to promote, to support",
+          "example": "The company wants to actively support young talents."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "erbringen",
+          "example": "Der Dienstleister muss die vereinbarte Leistung erbringen.",
+          "notes": "Merged duplicates: to provide, to render (надавати, виконувати)"
+        },
+        "uk": {
+          "text": "виконувати, надавати",
+          "example": "Постачальник послуг має надати узгоджену послугу."
+        },
+        "en": {
+          "text": "to provide, to render",
+          "example": "The service provider must render the agreed service."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "vorsehen",
+          "example": "Der Zeitplan sieht eine kurze Pause um Mittag vor."
+        },
+        "uk": {
+          "text": "передбачати",
+          "example": "Розклад передбачає коротку перерву опівдні."
+        },
+        "en": {
+          "text": "to provide for, to plan",
+          "example": "The schedule provides for a short break at noon."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "R",
+          "example": "Das R in SMART steht für realistisch.",
+          "notes": "Fourth letter of the SMART goal-setting acronym (Realistisch)."
+        },
+        "uk": {
+          "text": "R — реалістичний (Realistisch)",
+          "example": "Літера R у SMART означає реалістичний."
+        },
+        "en": {
+          "text": "R — Realistic",
+          "example": "The R in SMART stands for realistic."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "vorstandsbereit",
+          "example": "Nach vielen Jahren im Verein ist sie nun vorstandsbereit."
+        },
+        "uk": {
+          "text": "готовий до роботи в правлінні",
+          "example": "Після багатьох років у товаристві вона тепер готова до роботи в правлінні."
+        },
+        "en": {
+          "text": "ready to serve on the board",
+          "example": "After many years in the club, she is now ready to serve on the board."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Leistung reflektieren",
+          "example": "Im Jahresgespräch reflektieren wir die eigene Leistung.",
+          "notes": "From input 'reflect on performance / reflects on performance'."
+        },
+        "uk": {
+          "text": "аналізувати виконання",
+          "example": "Під час річної розмови ми аналізуємо власне виконання роботи."
+        },
+        "en": {
+          "text": "reflect on performance",
+          "example": "During the annual review, we reflect on performance."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "vertreten",
+          "example": "Während meines Urlaubs vertritt mich meine Kollegin.",
+          "notes": "Inseparable irregular verb (vertritt, vertrat, hat vertreten); means 'to represent' or 'to substitute for'. | Merged duplicates: to represent (представляти, заступати) | to represent, to substitute (представляти, заміняти)"
+        },
+        "uk": {
+          "text": "представляти, заміщати",
+          "example": "Під час моєї відпустки мене заміщає колега."
+        },
+        "en": {
+          "text": "to represent, to stand in for",
+          "example": "During my vacation, my colleague stands in for me."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Leistung überprüfen",
+          "example": "Alle sechs Monate überprüfen wir die Leistung im Projekt.",
+          "notes": "From input 'review performance / reviews performance'."
+        },
+        "uk": {
+          "text": "переглядати виконання",
+          "example": "Кожні шість місяців ми переглядаємо виконання проєкту."
+        },
+        "en": {
+          "text": "review performance",
+          "example": "Every six months we review performance in the project."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "regelmäßig überprüfen",
+          "example": "Wir überprüfen unsere Ziele regelmäßig.",
+          "notes": "From input 'review regularly / reviews regularly'."
+        },
+        "uk": {
+          "text": "переглядати регулярно",
+          "example": "Ми регулярно переглядаємо наші цілі."
+        },
+        "en": {
+          "text": "review regularly",
+          "example": "We review our goals regularly."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Zeitplan überprüfen",
+          "example": "Jeden Freitag überprüfen wir den aktuellen Zeitplan."
+        },
+        "uk": {
+          "text": "переглядати графік",
+          "example": "Щопонеділка та щоп’ятниці ми переглядаємо поточний графік."
+        },
+        "en": {
+          "text": "review schedule",
+          "example": "Every Friday we review the current schedule."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "S",
+          "example": "Das S in SMART steht für spezifisch.",
+          "notes": "First letter of the SMART goal-setting acronym (Spezifisch)."
+        },
+        "uk": {
+          "text": "S — конкретний (Specific)",
+          "example": "Літера S у SMART означає конкретний."
+        },
+        "en": {
+          "text": "S — Specific",
+          "example": "The S in SMART stands for specific."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Meilenstein planen",
+          "example": "Lass uns den nächsten Meilenstein für Mai planen.",
+          "notes": "EN: plan milestone"
+        },
+        "uk": {
+          "text": "запланувати етап",
+          "example": "Давайте заплануємо наступний етап на травень."
+        },
+        "en": {
+          "text": "schedule milestone",
+          "example": "Let's schedule the next milestone for May."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Ziele setzen",
+          "example": "Wir setzen uns zu Beginn des Quartals klare Ziele.",
+          "notes": "From input 'set goals / sets goals'."
+        },
+        "uk": {
+          "text": "ставити цілі",
+          "example": "На початку кварталу ми ставимо чіткі цілі."
+        },
+        "en": {
+          "text": "set goals",
+          "example": "We set clear goals at the beginning of the quarter."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Ziel festlegen",
+          "example": "Zu Beginn des Quartals legen wir jedes Ziel fest."
+        },
+        "uk": {
+          "text": "встановити мету",
+          "example": "На початку кварталу ми встановлюємо чітку мету."
+        },
+        "en": {
+          "text": "set objective",
+          "example": "At the start of the quarter, we set a clear objective."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Priorität festlegen",
+          "example": "Morgens legen wir als Erstes die Priorität fest."
+        },
+        "uk": {
+          "text": "встановлювати пріоритет",
+          "example": "Зранку ми насамперед встановлюємо пріоритет."
+        },
+        "en": {
+          "text": "set priority",
+          "example": "In the morning, we first set priority."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Arbeitsablauf festlegen",
+          "example": "Wir legen heute einen neuen Arbeitsablauf fest.",
+          "notes": "From input 'set workflow / sets workflow'."
+        },
+        "uk": {
+          "text": "встановлювати робочий процес",
+          "example": "Сьогодні ми встановлюємо новий робочий процес."
+        },
+        "en": {
+          "text": "set workflow",
+          "example": "We are setting a new workflow today."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "SMART",
+          "example": "Projektziele sollten nach der SMART-Methode formuliert werden.",
+          "notes": "Acronym for Spezifisch, Messbar, Akzeptiert, Realistisch, Terminiert."
+        },
+        "uk": {
+          "text": "SMART (методика постановки цілей)",
+          "example": "Цілі проєкту варто формулювати за методикою SMART."
+        },
+        "en": {
+          "text": "SMART (goal-setting framework)",
+          "example": "Project goals should be formulated according to the SMART method."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "vorgeben",
+          "example": "Die Leitung gibt den Zeitplan vor.",
+          "notes": "Separable verb."
+        },
+        "uk": {
+          "text": "задавати, встановлювати",
+          "example": "Керівництво задає графік."
+        },
+        "en": {
+          "text": "to specify, to set",
+          "example": "Management sets the schedule."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "stagnieren",
+          "example": "Die Verkaufszahlen stagnieren seit zwei Monaten."
+        },
+        "uk": {
+          "text": "застоюватися, не розвиватися",
+          "example": "Обсяги продажів стагнують уже два місяці."
+        },
+        "en": {
+          "text": "to stagnate",
+          "example": "Sales figures have been stagnating for two months."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "steil",
+          "example": "Eine steile Hierarchie hat viele Führungsebenen.",
+          "notes": "Normalized casing from 'Steil'; often used in 'steile Hierarchie' (крута ієрархія)."
+        },
+        "uk": {
+          "text": "крутий (про ієрархію)",
+          "example": "Крута ієрархія має багато рівнів управління."
+        },
+        "en": {
+          "text": "steep, tall",
+          "example": "A tall hierarchy has many management levels."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "strategische Ausrichtung",
+          "example": "Die strategische Ausrichtung wird einmal im Jahr überprüft."
+        },
+        "uk": {
+          "text": "стратегічна узгодженість",
+          "example": "Стратегічна узгодженість перевіряється раз на рік."
+        },
+        "en": {
+          "text": "strategic alignment",
+          "example": "Strategic alignment is reviewed once a year."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "strategische Disziplin",
+          "example": "Strategische Disziplin hilft dem Team, fokussiert zu bleiben."
+        },
+        "uk": {
+          "text": "стратегічна дисципліна",
+          "example": "Стратегічна дисципліна допомагає команді залишатися сфокусованою."
+        },
+        "en": {
+          "text": "strategic discipline",
+          "example": "Strategic discipline helps the team stay focused."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "strategische Planung",
+          "example": "Strategische Planung legt die langfristigen Ziele fest.",
+          "notes": "Normalized to lowercase adjective."
+        },
+        "uk": {
+          "text": "стратегічне планування",
+          "example": "Стратегічне планування визначає довгострокові цілі."
+        },
+        "en": {
+          "text": "strategic planning",
+          "example": "Strategic planning sets the long-term goals."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "Ergebnis einreichen",
+          "example": "Bitte reiche das fertige Ergebnis bis Freitag ein."
+        },
+        "uk": {
+          "text": "подавати результат",
+          "example": "Будь ласка, подай готовий результат до п’ятниці."
+        },
+        "en": {
+          "text": "submit deliverable",
+          "example": "Please submit the finished deliverable by Friday."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "vorgesetzt",
+          "example": "Die vorgesetzte Behörde muss diesem Antrag noch zustimmen."
+        },
+        "uk": {
+          "text": "керівний, вищий за посадою",
+          "example": "Вищестояще відомство ще має погодити цю заяву."
+        },
+        "en": {
+          "text": "superior, higher-ranking",
+          "example": "The superior authority still has to approve this application."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "nachhaltige Leistung",
+          "example": "Nachhaltige Leistung erfordert regelmäßige Pausen."
+        },
+        "uk": {
+          "text": "стабільна продуктивність",
+          "example": "Стабільна продуктивність потребує регулярних перерв."
+        },
+        "en": {
+          "text": "sustainable performance",
+          "example": "Sustainable performance requires regular breaks."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "T",
+          "example": "Das T in SMART bedeutet terminiert.",
+          "notes": "Fifth letter of the SMART goal-setting acronym (Terminiert)."
+        },
+        "uk": {
+          "text": "T — обмежений у часі (Terminiert)",
+          "example": "Літера T у SMART означає обмежений у часі."
+        },
+        "en": {
+          "text": "T — Time-bound",
+          "example": "The T in SMART means time-bound."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "sofortige Maßnahmen ergreifen",
+          "example": "Bei einem Datenleck müssen wir sofortige Maßnahmen ergreifen."
+        },
+        "uk": {
+          "text": "негайно вжити заходів",
+          "example": "Після інциденту необхідно негайно вжити заходів."
+        },
+        "en": {
+          "text": "take immediate action",
+          "example": "We must take immediate action to fix the leak."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "übernehmen",
+          "example": "Nächsten Monat wird sie die Leitung des neuen Projekts übernehmen.",
+          "notes": "Merged duplicates: to take over, to assume (переймати, брати на себе) | EN: adopt | Also 'adoptieren' (to adopt a child/pet)."
+        },
+        "uk": {
+          "text": "брати на себе, переймати",
+          "example": "Наступного місяця вона візьме на себе керівництво новим проєктом."
+        },
+        "en": {
+          "text": "to take over, to assume",
+          "example": "Next month she will take over the management of the new project."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "Abhängigkeit verfolgen",
+          "example": "Wir müssen jede Abhängigkeit zwischen den Teams verfolgen."
+        },
+        "uk": {
+          "text": "відстежувати залежність",
+          "example": "Ми маємо відстежувати кожну залежність між командами."
+        },
+        "en": {
+          "text": "track dependency",
+          "example": "We need to track each dependency across teams."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "Meilenstein verfolgen",
+          "example": "Wir verfolgen jeden Meilenstein im Projektboard."
+        },
+        "uk": {
+          "text": "відстежувати етап",
+          "example": "Ми відстежуємо кожен етап на дошці проєкту."
+        },
+        "en": {
+          "text": "track milestone",
+          "example": "We track each milestone on the project board."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "A",
+          "example": "Das A in SMART steht für akzeptiert oder attraktiv.",
+          "notes": "Third letter of the SMART goal-setting acronym (Akzeptiert)."
+        },
+        "uk": {
+          "text": "A — прийнятний (Akzeptiert)",
+          "example": "Літера A у SMART означає прийнятний."
+        },
+        "en": {
+          "text": "A — Achievable / Accepted",
+          "example": "The A in SMART stands for accepted or achievable."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2372 @@
+{
+  "schemaVersion": 1,
+  "id": "home-and-family-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Bekannter / Bekanntschaft",
+          "article": "der",
+          "plural": "Bekannten",
+          "example": "Er ist ein alter Bekannter von mir."
+        },
+        "uk": {
+          "text": "знайомий",
+          "plural": "знайомі",
+          "example": "Він мій давній знайомий."
+        },
+        "en": {
+          "text": "acquaintance",
+          "plural": "acquaintances",
+          "example": "He is an old acquaintance of mine."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Erwachsene",
+          "article": "der",
+          "plural": "Erwachsenen",
+          "example": "Ein Erwachsener zahlt den vollen Eintrittspreis.",
+          "notes": "Can also be an adjective ('erwachsen')."
+        },
+        "uk": {
+          "text": "дорослий",
+          "plural": "дорослі",
+          "example": "Дорослий сплачує повну вартість квитка."
+        },
+        "en": {
+          "text": "adult",
+          "plural": "adults",
+          "example": "An adult pays the full ticket price."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Wohnung",
+          "article": "die",
+          "plural": "Wohnungen",
+          "example": "Die Wohnung hat drei helle Zimmer.",
+          "notes": "EN: apartment"
+        },
+        "uk": {
+          "text": "квартира",
+          "plural": "квартири",
+          "example": "Квартира має три світлі кімнати."
+        },
+        "en": {
+          "text": "apartment, flat",
+          "plural": "apartments",
+          "example": "The apartment has three bright rooms."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Miethaus",
+          "article": "das",
+          "plural": "die Miethäuser",
+          "example": "In unserem Miethaus wohnen zwölf Familien."
+        },
+        "uk": {
+          "text": "багатоквартирний будинок",
+          "plural": "багатоквартирні будинки",
+          "example": "У нашому багатоквартирному будинку мешкають дванадцять сімей."
+        },
+        "en": {
+          "text": "apartment building, rental building",
+          "plural": "apartment buildings",
+          "example": "Twelve families live in our apartment building."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Wohnungstür",
+          "article": "die",
+          "plural": "die Wohnungstüren",
+          "example": "Bitte schließen Sie die Wohnungstür gut ab."
+        },
+        "uk": {
+          "text": "вхідні двері квартири",
+          "plural": "вхідні двері квартир",
+          "example": "Будь ласка, добре зачиняйте вхідні двері квартири."
+        },
+        "en": {
+          "text": "apartment door",
+          "plural": "apartment doors",
+          "example": "Please lock the apartment door properly."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Haushaltsgerät",
+          "example": "Dieses Haushaltsgerät verbraucht wenig Strom.",
+          "article": "das",
+          "plural": "Haushaltsgeräte",
+          "notes": "Also 'das Gerät'. | EN: home appliance"
+        },
+        "uk": {
+          "text": "прилад",
+          "example": "Кухонний прилад значно полегшує приготування їжі.",
+          "plural": "прилади"
+        },
+        "en": {
+          "text": "appliance",
+          "example": "Modern kitchen appliances save a lot of time.",
+          "plural": "appliances"
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Sessel",
+          "article": "der",
+          "plural": "Sessel",
+          "example": "Er sitzt bequem im Sessel."
+        },
+        "uk": {
+          "text": "крісло",
+          "plural": "крісла",
+          "example": "Він зручно сидить у кріслі."
+        },
+        "en": {
+          "text": "armchair",
+          "plural": "armchairs",
+          "example": "He is sitting comfortably in the armchair."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Dachboden",
+          "article": "der",
+          "example": "Auf dem Dachboden lagern wir die Kisten vom Umzug.",
+          "plural": "Dachböden"
+        },
+        "uk": {
+          "text": "горище",
+          "example": "На горищі ми зберігаємо коробки після переїзду.",
+          "plural": "горища"
+        },
+        "en": {
+          "text": "attic",
+          "example": "We store the moving boxes in the attic.",
+          "plural": "attics"
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Tante",
+          "article": "die",
+          "plural": "Tanten",
+          "example": "Meine Tante besucht uns am Wochenende."
+        },
+        "uk": {
+          "text": "тітка",
+          "plural": "тітки",
+          "example": "Моя тітка приїде до нас на вихідних."
+        },
+        "en": {
+          "text": "aunt",
+          "plural": "aunts",
+          "example": "My aunt is visiting us this weekend."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Baby",
+          "article": "das",
+          "plural": "Babys",
+          "example": "Das Baby schläft ruhig im Bett."
+        },
+        "uk": {
+          "text": "немовля / дитина",
+          "plural": "немовлята",
+          "example": "Немовля спокійно спить у ліжечку."
+        },
+        "en": {
+          "text": "baby",
+          "plural": "babies",
+          "example": "The baby is sleeping peacefully in bed."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Balkon",
+          "article": "der",
+          "plural": "Balkone",
+          "example": "Im Sommer frühstücken wir auf dem Balkon."
+        },
+        "uk": {
+          "text": "балкон",
+          "plural": "балкони",
+          "example": "Улітку ми снідаємо на балконі."
+        },
+        "en": {
+          "text": "balcony",
+          "plural": "balconies",
+          "example": "In summer we have breakfast on the balcony."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Stacheldraht",
+          "article": "der",
+          "plural": "Stacheldrähte",
+          "example": "Das Gelände ist mit Stacheldraht gesichert."
+        },
+        "uk": {
+          "text": "колючий дріт",
+          "example": "Територія огороджена колючим дротом."
+        },
+        "en": {
+          "text": "barbed wire",
+          "example": "The premises are secured with barbed wire."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Keller",
+          "article": "der",
+          "example": "Die alten Fahrräder stehen unten im Keller.",
+          "plural": "Keller"
+        },
+        "uk": {
+          "text": "підвал",
+          "example": "Старі велосипеди стоять унизу в підвалі.",
+          "plural": "підвали"
+        },
+        "en": {
+          "text": "basement",
+          "example": "The old bicycles are down in the basement.",
+          "plural": "basements"
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Badezimmer",
+          "article": "das",
+          "plural": "Badezimmer",
+          "example": "Das Badezimmer befindet sich rechts."
+        },
+        "uk": {
+          "text": "ванна кімната",
+          "plural": "ванні кімнати",
+          "example": "Ванна кімната знаходиться праворуч."
+        },
+        "en": {
+          "text": "bathroom",
+          "plural": "bathrooms",
+          "example": "The bathroom is on the right."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Balken",
+          "article": "der",
+          "example": "Ein massiver Holzbalken trägt die Decke.",
+          "plural": "Balken"
+        },
+        "uk": {
+          "text": "балка",
+          "example": "Масивна дерев'яна балка тримає стелю.",
+          "plural": "балки"
+        },
+        "en": {
+          "text": "beam",
+          "example": "A solid wooden beam supports the ceiling.",
+          "plural": "beams"
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Bett",
+          "article": "das",
+          "plural": "Betten",
+          "example": "Das neue Bett ist wirklich sehr bequem."
+        },
+        "uk": {
+          "text": "ліжко",
+          "plural": "ліжка",
+          "example": "Нове ліжко справді дуже зручне."
+        },
+        "en": {
+          "text": "bed",
+          "plural": "beds",
+          "example": "The new bed is really very comfortable."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Schlafzimmer",
+          "article": "das",
+          "plural": "Schlafzimmer",
+          "example": "Das Schlafzimmer hat ein großes Fenster."
+        },
+        "uk": {
+          "text": "спальня",
+          "plural": "спальні",
+          "example": "У спальні є велике вікно."
+        },
+        "en": {
+          "text": "bedroom",
+          "plural": "bedrooms",
+          "example": "The bedroom has a large window."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Glocke, Klingel",
+          "article": "die",
+          "plural": "Glocken",
+          "example": "Hörst du, wie die Kirchenglocke läutet?"
+        },
+        "uk": {
+          "text": "дзвін, дзвоник",
+          "plural": "дзвони",
+          "example": "Чуєш, як дзвонить церковний дзвін?"
+        },
+        "en": {
+          "text": "bell",
+          "plural": "bells",
+          "example": "Do you hear the church bell ringing?"
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Zugehörigkeit / Eigentum",
+          "article": "die",
+          "example": "Ein Gefühl der Zugehörigkeit motiviert das Team.",
+          "notes": "Plural 'belongings' = persönliche Sachen / речі."
+        },
+        "uk": {
+          "text": "приналежність / річ",
+          "example": "Відчуття приналежності до команди дуже важливе."
+        },
+        "en": {
+          "text": "belonging",
+          "plural": "belongings",
+          "example": "Please pack your personal belongings."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Fahrradkeller",
+          "article": "der",
+          "plural": "die Fahrradkeller",
+          "example": "Der Fahrradkeller ist abgeschlossen."
+        },
+        "uk": {
+          "text": "підвал для велосипедів",
+          "plural": "підвали для велосипедів",
+          "example": "Підвал для велосипедів замкнений."
+        },
+        "en": {
+          "text": "bicycle cellar, bike storage",
+          "plural": "bicycle cellars",
+          "example": "The bicycle cellar is locked."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Geburtstag",
+          "example": "Herzlichen Glückwunsch zum Geburtstag!",
+          "article": "der",
+          "plural": "Geburtstage"
+        },
+        "uk": {
+          "text": "день народження",
+          "example": "У суботу ми святкуємо її день народження.",
+          "plural": "дні народження"
+        },
+        "en": {
+          "text": "birthday",
+          "example": "When is your birthday?",
+          "plural": "birthdays"
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Geburtsort",
+          "article": "der",
+          "plural": "Geburtsorte",
+          "example": "Mein Geburtsort liegt im Westen des Landes."
+        },
+        "uk": {
+          "text": "місце народження",
+          "example": "Моє місце народження розташоване на заході країни."
+        },
+        "en": {
+          "text": "birthplace",
+          "plural": "birthplaces",
+          "example": "My birthplace is in the west of the country."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Klinge",
+          "article": "die",
+          "plural": "Klingen",
+          "example": "Die Klinge des Messers ist sehr scharf."
+        },
+        "uk": {
+          "text": "лезо",
+          "plural": "леза",
+          "example": "Лезо ножа дуже гостре."
+        },
+        "en": {
+          "text": "blade",
+          "plural": "blades",
+          "example": "The blade of the knife is very sharp."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Decke",
+          "article": "die",
+          "plural": "Decken",
+          "example": "Abends decke ich mich gern mit einer warmen Decke zu.",
+          "notes": "EN: ceiling"
+        },
+        "uk": {
+          "text": "ковдра",
+          "plural": "ковдри",
+          "example": "Увечері я люблю вкриватися теплою ковдрою."
+        },
+        "en": {
+          "text": "blanket",
+          "plural": "blankets",
+          "example": "In the evening, I like to cover myself with a warm blanket."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Patchworkfamilie",
+          "article": "die",
+          "plural": "die Patchworkfamilien",
+          "example": "In einer Patchworkfamilie leben Kinder aus früheren Beziehungen zusammen."
+        },
+        "uk": {
+          "text": "змішана сім'я",
+          "plural": "змішані сім'ї",
+          "example": "У змішаній сім'ї разом живуть діти від попередніх стосунків."
+        },
+        "en": {
+          "text": "blended family",
+          "plural": "blended families",
+          "example": "In a blended family, children from previous relationships live together."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Rollo",
+          "article": "das",
+          "example": "Ziehen Sie das Rollo herunter, die Sonne blendet.",
+          "plural": "Rollos"
+        },
+        "uk": {
+          "text": "ролет",
+          "example": "Опустіть ролет, сонце сліпить очі.",
+          "plural": "ролети"
+        },
+        "en": {
+          "text": "blind",
+          "example": "Pull down the blind, the sun is glaring.",
+          "plural": "blinds"
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Riegel",
+          "article": "der",
+          "plural": "Riegel",
+          "example": "Er schob den Riegel vor die Tür."
+        },
+        "uk": {
+          "text": "засув, планка",
+          "plural": "засуви",
+          "example": "Він засунув засув на дверях."
+        },
+        "en": {
+          "text": "bolt, latch, bar",
+          "plural": "bolts",
+          "example": "He slid the bolt across the door."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Bücherregal",
+          "article": "das",
+          "plural": "Bücherregale",
+          "example": "Das Bücherregal im Wohnzimmer ist voll.",
+          "notes": "EN: bookcase"
+        },
+        "uk": {
+          "text": "книжкова полиця",
+          "plural": "книжкові полиці",
+          "example": "Книжкова полиця у вітальні повна."
+        },
+        "en": {
+          "text": "bookshelf",
+          "plural": "bookshelves",
+          "example": "The bookshelf in the living room is full."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Schüssel",
+          "article": "die",
+          "plural": "Schüsseln",
+          "example": "Stellen Sie die große Schüssel in die Mitte."
+        },
+        "uk": {
+          "text": "миска",
+          "plural": "миски",
+          "example": "Поставте велику миску посередині."
+        },
+        "en": {
+          "text": "bowl",
+          "plural": "bowls",
+          "example": "Place the large bowl in the middle."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Schachtel / Kiste",
+          "article": "die",
+          "plural": "Schachteln",
+          "example": "Die Bücher sind in der Kiste."
+        },
+        "uk": {
+          "text": "коробка",
+          "plural": "коробки",
+          "example": "Книги лежать у коробці."
+        },
+        "en": {
+          "text": "box",
+          "plural": "boxes",
+          "example": "The books are in the box."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Junge",
+          "article": "der",
+          "plural": "Jungen",
+          "example": "Der kleine Junge spielt Fußball.",
+          "notes": "EN: lad"
+        },
+        "uk": {
+          "text": "хлопець",
+          "plural": "хлопці",
+          "example": "Маленький хлопець грає у футбол."
+        },
+        "en": {
+          "text": "boy",
+          "plural": "boys",
+          "example": "The little boy plays football."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Halterung",
+          "article": "die",
+          "example": "Die Halterung hält das Regal sicher an der Wand.",
+          "plural": "Halterungen"
+        },
+        "uk": {
+          "text": "кронштейн",
+          "example": "Кронштейн надійно тримає полицю на стіні.",
+          "plural": "кронштейни"
+        },
+        "en": {
+          "text": "bracket",
+          "example": "The bracket holds the shelf securely on the wall.",
+          "plural": "brackets"
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Ziegelstein / Backstein",
+          "article": "der",
+          "plural": "Ziegelsteine",
+          "example": "Das alte Haus wurde aus roten Ziegelsteinen gebaut."
+        },
+        "uk": {
+          "text": "цегла",
+          "plural": "цеглини",
+          "example": "Старий будинок збудований із червоної цегли."
+        },
+        "en": {
+          "text": "brick",
+          "plural": "bricks",
+          "example": "The old house was built of red bricks."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Mauerwerk",
+          "article": "das",
+          "example": "Das historische Mauerwerk wurde sorgfältig restauriert.",
+          "plural": "Mauerwerke"
+        },
+        "uk": {
+          "text": "кладка",
+          "example": "Історичну цегляну кладку ретельно відреставрували."
+        },
+        "en": {
+          "text": "brickwork",
+          "example": "The historic brickwork was carefully restored."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Braut",
+          "article": "die",
+          "plural": "Bräute",
+          "example": "Die Braut trägt ein weißes Kleid."
+        },
+        "uk": {
+          "text": "наречена",
+          "plural": "наречені",
+          "example": "Наречена одягнена в білу сукню."
+        },
+        "en": {
+          "text": "bride",
+          "plural": "brides",
+          "example": "The bride is wearing a white dress."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Bruder",
+          "article": "der",
+          "plural": "Brüder",
+          "example": "Mein älterer Bruder lebt in Wien."
+        },
+        "uk": {
+          "text": "брат",
+          "plural": "брати",
+          "example": "Мій старший брат живе у Відні."
+        },
+        "en": {
+          "text": "brother",
+          "plural": "brothers",
+          "example": "My older brother lives in Vienna."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Bürste",
+          "article": "die",
+          "plural": "Bürsten",
+          "example": "Ich brauche eine neue Bürste für meine Schuhe."
+        },
+        "uk": {
+          "text": "щітка",
+          "plural": "щітки",
+          "example": "Мені потрібна нова щітка для взуття."
+        },
+        "en": {
+          "text": "brush",
+          "plural": "brushes",
+          "example": "I need a new brush for my shoes."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Eimer",
+          "article": "der",
+          "plural": "Eimer",
+          "example": "Füllen Sie den Eimer bitte mit warmem Wasser."
+        },
+        "uk": {
+          "text": "відро",
+          "plural": "відра",
+          "example": "Будь ласка, наповніть відро теплою водою."
+        },
+        "en": {
+          "text": "bucket",
+          "plural": "buckets",
+          "example": "Please fill the bucket with warm water."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Gebäude",
+          "article": "das",
+          "plural": "Gebäude",
+          "example": "Dieses Gebäude hat zehn Stockwerke.",
+          "notes": "From input 'building (build / builds)'."
+        },
+        "uk": {
+          "text": "будівля",
+          "plural": "будівлі",
+          "example": "Ця будівля має десять поверхів."
+        },
+        "en": {
+          "text": "building",
+          "plural": "buildings",
+          "example": "This building has ten floors."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Schrank",
+          "article": "der",
+          "plural": "Schränke",
+          "example": "Die Winterkleidung hängt im großen Schrank.",
+          "notes": "EN: cabinet | Alternative Ukrainian variant: 'кабінет' (in politics)."
+        },
+        "uk": {
+          "text": "шафа",
+          "plural": "шафи",
+          "example": "Зимовий одяг висить у великій шафі."
+        },
+        "en": {
+          "text": "cabinet, wardrobe",
+          "plural": "wardrobes",
+          "example": "The winter clothes hang in the large wardrobe."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Kerze",
+          "article": "die",
+          "plural": "Kerzen",
+          "example": "Auf dem Esstisch brennt eine duftende Kerze."
+        },
+        "uk": {
+          "text": "свічка",
+          "plural": "свічки",
+          "example": "На обідньому столі горить ароматна свічка."
+        },
+        "en": {
+          "text": "candle",
+          "plural": "candles",
+          "example": "A scented candle is burning on the dining table."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Teppich",
+          "article": "der",
+          "plural": "Teppiche",
+          "example": "Der neue Teppich passt gut ins Wohnzimmer."
+        },
+        "uk": {
+          "text": "килим",
+          "plural": "килими",
+          "example": "Новий килим добре пасує до вітальні."
+        },
+        "en": {
+          "text": "carpet",
+          "plural": "carpets",
+          "example": "The new carpet fits well in the living room."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Schloss",
+          "article": "das",
+          "plural": "die Schlösser",
+          "example": "Wir besichtigen am Wochenende ein altes Schloss.",
+          "notes": "Merged duplicates: castle, palace; lock (замок, палац) | EN: lock | Variants also include verb sense 'блокувати' ('sperren' / 'abschließen')."
+        },
+        "uk": {
+          "text": "замок (споруда або дверний)",
+          "plural": "замки",
+          "example": "На вихідних ми оглянемо старий замок."
+        },
+        "en": {
+          "text": "castle, lock",
+          "plural": "castles, locks",
+          "example": "We are visiting an old castle on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Stuhl",
+          "article": "der",
+          "plural": "Stühle",
+          "example": "Nehmen Sie bitte auf dem Stuhl Platz."
+        },
+        "uk": {
+          "text": "стілець",
+          "plural": "стільці",
+          "example": "Сідайте, будь ласка, на стілець."
+        },
+        "en": {
+          "text": "chair",
+          "plural": "chairs",
+          "example": "Please have a seat on the chair."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Kind",
+          "article": "das",
+          "plural": "Kinder",
+          "example": "Das Kind spielt im Park.",
+          "notes": "EN: kid"
+        },
+        "uk": {
+          "text": "дитина",
+          "plural": "діти",
+          "example": "Дитина грається в парку."
+        },
+        "en": {
+          "text": "child",
+          "plural": "children",
+          "example": "The child is playing in the park."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Kindererziehung",
+          "article": "die",
+          "example": "Beide Eltern teilen sich die Kindererziehung."
+        },
+        "uk": {
+          "text": "виховання дітей",
+          "example": "Обоє батьків ділять між собою виховання дітей."
+        },
+        "en": {
+          "text": "child-rearing, parenting",
+          "example": "Both parents share child-rearing."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Geburt, Entbindung",
+          "article": "die",
+          "plural": "Geburten",
+          "example": "Das Krankenhaus bietet Kurse zur Vorbereitung auf die Geburt an."
+        },
+        "uk": {
+          "text": "пологи",
+          "example": "Лікарня пропонує курси підготовки до пологів."
+        },
+        "en": {
+          "text": "childbirth",
+          "example": "The hospital offers classes to prepare for childbirth."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Kinderbetreuung",
+          "article": "die",
+          "example": "Eine gute Kinderbetreuung hilft berufstätigen Eltern.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "догляд за дітьми",
+          "example": "Якісний догляд за дітьми допомагає батькам, які працюють."
+        },
+        "en": {
+          "text": "childcare",
+          "example": "Good childcare helps working parents."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Betreuungsplatz",
+          "article": "der",
+          "plural": "die Betreuungsplätze",
+          "example": "Es ist oft schwer, einen Betreuungsplatz im Kindergarten zu finden."
+        },
+        "uk": {
+          "text": "місце в дитячому закладі",
+          "plural": "місця в дитячих закладах",
+          "example": "Часто важко знайти місце в дитячому садку."
+        },
+        "en": {
+          "text": "childcare spot",
+          "plural": "childcare spots",
+          "example": "It is often difficult to find a childcare spot in kindergarten."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Kindheit",
+          "article": "die",
+          "example": "Ich habe schöne Erinnerungen an meine Kindheit."
+        },
+        "uk": {
+          "text": "дитинство",
+          "example": "У мене залишилися приємні спогади про дитинство."
+        },
+        "en": {
+          "text": "childhood",
+          "example": "I have fond memories of my childhood."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Schornstein",
+          "article": "der",
+          "example": "Der Schornsteinfeger reinigt einmal im Jahr den Schornstein.",
+          "plural": "Schornsteine"
+        },
+        "uk": {
+          "text": "димар",
+          "example": "Сажотрус чистить димар раз на рік.",
+          "plural": "димарі"
+        },
+        "en": {
+          "text": "chimney",
+          "example": "The chimney sweep cleans the chimney once a year.",
+          "plural": "chimneys"
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Hausarbeit, Pflicht",
+          "article": "die",
+          "plural": "Pflichten",
+          "example": "Das Abwaschen ist meine tägliche Hausarbeit."
+        },
+        "uk": {
+          "text": "хатня справа",
+          "plural": "хатні справи",
+          "example": "Миття посуду — це моя щоденна хатня справа."
+        },
+        "en": {
+          "text": "chore",
+          "plural": "chores",
+          "example": "Washing the dishes is my daily chore."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Reinigung",
+          "article": "die",
+          "plural": "Reinigungen",
+          "example": "Die gründliche Reinigung dauert etwa zwei Stunden."
+        },
+        "uk": {
+          "text": "прибирання",
+          "example": "Ретельне прибирання триває близько двох годин."
+        },
+        "en": {
+          "text": "cleaning",
+          "example": "The thorough cleaning takes about two hours."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Kleiderschrank",
+          "article": "der",
+          "plural": "Kleiderschränke",
+          "example": "Meine Winterjacken hängen im Kleiderschrank.",
+          "notes": "EN: wardrobe"
+        },
+        "uk": {
+          "text": "шафа",
+          "plural": "шафи",
+          "example": "Мої зимові куртки висять у шафі."
+        },
+        "en": {
+          "text": "closet",
+          "plural": "closets",
+          "example": "My winter jackets hang in the closet."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Mitmieter",
+          "article": "der",
+          "plural": "die Mitmieter",
+          "example": "Mein Mitmieter teilt sich mit mir die Küche."
+        },
+        "uk": {
+          "text": "співорендар",
+          "plural": "співорендарі",
+          "example": "Мій співорендар ділить зі мною кухню."
+        },
+        "en": {
+          "text": "co-tenant",
+          "plural": "co-tenants",
+          "example": "My co-tenant shares the kitchen with me."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Beton",
+          "article": "der",
+          "example": "Das Fundament wurde aus massivem Beton gegossen."
+        },
+        "uk": {
+          "text": "бетон",
+          "example": "Фундамент залили з міцного бетону."
+        },
+        "en": {
+          "text": "concrete",
+          "example": "The foundation was poured from solid concrete."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Klimatisierung, Konditionierung",
+          "article": "die",
+          "example": "Die Klimatisierung im Gebäude funktioniert einwandfrei."
+        },
+        "uk": {
+          "text": "кондиціонування",
+          "example": "Кондиціонування в будівлі працює бездоганно."
+        },
+        "en": {
+          "text": "conditioning",
+          "example": "The air conditioning in the building works flawlessly."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Bauwesen",
+          "article": "das",
+          "example": "Im Bauwesen gelten strenge Sicherheitsvorschriften.",
+          "notes": "Uncountable noun."
+        },
+        "uk": {
+          "text": "будівництво",
+          "example": "У будівництві діють суворі правила безпеки."
+        },
+        "en": {
+          "text": "construction industry, civil engineering",
+          "example": "Strict safety regulations apply in the construction industry."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Bauarbeit",
+          "article": "die",
+          "plural": "Bauarbeiten",
+          "example": "Wegen der Bauarbeiten ist die Straße gesperrt."
+        },
+        "uk": {
+          "text": "будівельна робота",
+          "plural": "будівельні роботи",
+          "example": "Через будівельні роботи вулиця перекрита."
+        },
+        "en": {
+          "text": "construction work",
+          "plural": "construction works",
+          "example": "The street is closed because of the construction work."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Behälter",
+          "article": "der",
+          "plural": "Behälter",
+          "example": "Bitte füllen Sie die Flüssigkeit in einen dichten Behälter.",
+          "notes": "EN: bin | Variants include 'бін', 'контейнер', 'смітник' (Mülleimer), 'бак'"
+        },
+        "uk": {
+          "text": "контейнер / ємність",
+          "plural": "контейнери",
+          "example": "Будь ласка, налийте рідину в герметичну ємність."
+        },
+        "en": {
+          "text": "container",
+          "plural": "containers",
+          "example": "Please pour the liquid into a sealed container."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Herd / Kocher",
+          "article": "der",
+          "plural": "Herde",
+          "example": "Der neue Elektroherd funktioniert einwandfrei."
+        },
+        "uk": {
+          "text": "плита",
+          "plural": "плити",
+          "example": "Нова електрична плита працює бездоганно."
+        },
+        "en": {
+          "text": "cooker",
+          "plural": "cookers",
+          "example": "The new electric cooker works perfectly."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Kühlung",
+          "article": "die",
+          "example": "An heißen Sommertagen sorgt die Kühlung für angenehme Luft."
+        },
+        "uk": {
+          "text": "охолодження",
+          "example": "У спекотні літні дні охолодження забезпечує приємну прохолоду."
+        },
+        "en": {
+          "text": "cooling",
+          "example": "On hot summer days, the cooling keeps the air comfortable."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Landhaus, Ferienhaus",
+          "article": "das",
+          "plural": "Landhäuser",
+          "example": "Im Sommer wohnen wir in einem kleinen Landhaus."
+        },
+        "uk": {
+          "text": "котедж, заміський будинок",
+          "plural": "котеджі",
+          "example": "Влітку ми живемо в невеликому котеджі."
+        },
+        "en": {
+          "text": "cottage",
+          "plural": "cottages",
+          "example": "In the summer we stay in a small cottage."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Abdeckung, Belag",
+          "article": "die",
+          "plural": "Abdeckungen",
+          "example": "Der Bodenbelag in der Küche ist wasserfest."
+        },
+        "uk": {
+          "text": "покриття",
+          "example": "Підлогове покриття на кухні водонепроникне."
+        },
+        "en": {
+          "text": "covering",
+          "plural": "coverings",
+          "example": "The floor covering in the kitchen is waterproof."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Schrank / Küchenschrank",
+          "article": "der",
+          "plural": "Schränke",
+          "example": "Die Tassen stehen oben im Küchenschrank."
+        },
+        "uk": {
+          "text": "шафа",
+          "plural": "шафи",
+          "example": "Чашки стоять у кухонній шафі."
+        },
+        "en": {
+          "text": "cupboard",
+          "plural": "cupboards",
+          "example": "The cups are in the kitchen cupboard."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Vorhang",
+          "article": "der",
+          "plural": "die Vorhänge",
+          "example": "Zieh bitte den Vorhang zu, die Sonne blendet.",
+          "notes": "Also: Vorhang, Gardine"
+        },
+        "uk": {
+          "text": "завіса, штора",
+          "plural": "штори",
+          "example": "Затягни, будь ласка, штору, сонце сліпить."
+        },
+        "en": {
+          "text": "curtain",
+          "plural": "curtains",
+          "example": "Please draw the curtain, the sun is blinding."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Gardinenstange",
+          "article": "die",
+          "plural": "Gardinenstangen",
+          "example": "Wir montieren die neue Gardinenstange über dem Fenster."
+        },
+        "uk": {
+          "text": "карниз",
+          "plural": "карнизи",
+          "example": "Ми кріпимо новий карниз над вікном."
+        },
+        "en": {
+          "text": "curtain rod",
+          "plural": "curtain rods",
+          "example": "We are mounting the new curtain rod above the window."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Papa",
+          "article": "der",
+          "plural": "Papas",
+          "example": "Mein Papa kocht heute Abend für uns."
+        },
+        "uk": {
+          "text": "тато",
+          "plural": "тата",
+          "example": "Мій тато сьогодні готує для нас вечерю."
+        },
+        "en": {
+          "text": "dad",
+          "plural": "dads",
+          "example": "My dad is cooking dinner for us tonight."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Tochter",
+          "article": "die",
+          "plural": "Töchter",
+          "example": "Unsere Tochter lernt Klavier."
+        },
+        "uk": {
+          "text": "донька",
+          "plural": "доньки",
+          "example": "Наша донька вчиться грати на піаніно."
+        },
+        "en": {
+          "text": "daughter",
+          "plural": "daughters",
+          "example": "Our daughter is learning the piano."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Krippe",
+          "article": "die",
+          "plural": "die Krippen",
+          "example": "Unser Sohn geht ab einem Jahr in die Krippe."
+        },
+        "uk": {
+          "text": "ясла, дитячі ясла",
+          "plural": "ясла",
+          "example": "Наш син піде в ясла з одного року."
+        },
+        "en": {
+          "text": "daycare nursery, crèche",
+          "plural": "nurseries",
+          "example": "Our son will go to the nursery starting at age one."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Abstammung",
+          "article": "die",
+          "plural": "die Abstammungen",
+          "example": "Niemand darf wegen seiner Abstammung benachteiligt werden."
+        },
+        "uk": {
+          "text": "походження, родовід",
+          "plural": "походження",
+          "example": "Нікого не можна дискримінувати через його походження."
+        },
+        "en": {
+          "text": "descent, origin",
+          "plural": "descents",
+          "example": "Nobody may be discriminated against because of their descent."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Geschirrspüler",
+          "article": "der",
+          "plural": "Geschirrspüler",
+          "example": "Bitte räum den Geschirrspüler aus, wenn er fertig ist.",
+          "notes": "Also 'Spülmaschine' (die)."
+        },
+        "uk": {
+          "text": "посудомийна машина",
+          "plural": "посудомийні машини",
+          "example": "Будь ласка, розвантаж посудомийну машину, коли вона закінчить."
+        },
+        "en": {
+          "text": "dishwasher",
+          "plural": "dishwashers",
+          "example": "Please empty the dishwasher when it is finished."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Entsorgung",
+          "article": "die",
+          "plural": "Entsorgungen",
+          "example": "Die fachgerechte Entsorgung von Elektroschrott ist Pflicht.",
+          "notes": "Capitalized from 'entsorgung' in source."
+        },
+        "uk": {
+          "text": "утилізація",
+          "plural": "утилізації",
+          "example": "Належна утилізація електронного сміття є обов'язковою."
+        },
+        "en": {
+          "text": "disposal",
+          "plural": "disposals",
+          "example": "Proper disposal of electronic waste is mandatory."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Fernwärme",
+          "article": "die",
+          "example": "Viele Neubauten werden mit Fernwärme beheizt.",
+          "notes": "Removed leading article 'die'. | Merged duplicates: district heating (централізоване опалення)"
+        },
+        "uk": {
+          "text": "централізоване теплопостачання",
+          "example": "Багато новобудов опалюються за допомогою централізованого теплопостачання."
+        },
+        "en": {
+          "text": "district heating",
+          "example": "Many new buildings are heated with district heating."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Scheidung",
+          "article": "die",
+          "plural": "die Scheidungen",
+          "example": "Die Scheidung verlief einvernehmlich."
+        },
+        "uk": {
+          "text": "розлучення",
+          "plural": "розлучення",
+          "example": "Розлучення відбулося за взаємною згодою."
+        },
+        "en": {
+          "text": "divorce",
+          "plural": "divorces",
+          "example": "The divorce proceeded amicably."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Puppe",
+          "article": "die",
+          "plural": "Puppen",
+          "example": "Das kleine Mädchen spielt mit seiner Puppe."
+        },
+        "uk": {
+          "text": "лялька",
+          "plural": "ляльки",
+          "example": "Маленька дівчинка грається своєю лялькою."
+        },
+        "en": {
+          "text": "doll",
+          "plural": "dolls",
+          "example": "The little girl is playing with her doll."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Tür",
+          "article": "die",
+          "plural": "Türen",
+          "example": "Bitte schließ die Tür."
+        },
+        "uk": {
+          "text": "двері",
+          "plural": "двері",
+          "example": "Будь ласка, зачини двері."
+        },
+        "en": {
+          "text": "door",
+          "plural": "doors",
+          "example": "Please close the door."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Türriegel",
+          "article": "der",
+          "plural": "Türriegel",
+          "example": "Der Türriegel klemmt ein wenig.",
+          "notes": "Corrected typo from 'Türiegel'."
+        },
+        "uk": {
+          "text": "дверний засув",
+          "plural": "дверні засуви",
+          "example": "Дверний засув трохи заїдає."
+        },
+        "en": {
+          "text": "door bolt, door latch",
+          "plural": "door bolts",
+          "example": "The door latch sticks a little."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Fußmatte",
+          "article": "die",
+          "plural": "Fußmatten",
+          "example": "Bitte wischen Sie sich die Schuhe auf der Fußmatte ab."
+        },
+        "uk": {
+          "text": "килимок при вході",
+          "plural": "килимки при вході",
+          "example": "Будь ласка, витріть взуття об килимок при вході."
+        },
+        "en": {
+          "text": "doormat",
+          "plural": "doormats",
+          "example": "Please wipe your shoes on the doormat."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Abfluss",
+          "article": "der",
+          "example": "Der Abfluss in der Dusche ist verstopft.",
+          "plural": "Abflüsse"
+        },
+        "uk": {
+          "text": "злив",
+          "example": "Злив у душі засмітився.",
+          "plural": "зливи"
+        },
+        "en": {
+          "text": "drain",
+          "example": "The drain in the shower is clogged.",
+          "plural": "drains"
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Entwässerung",
+          "article": "die",
+          "example": "Eine funktionierende Entwässerung verhindert Staunässe im Garten."
+        },
+        "uk": {
+          "text": "водовідведення",
+          "example": "Справне водовідведення запобігає застою води в саду."
+        },
+        "en": {
+          "text": "drainage",
+          "example": "Working drainage prevents waterlogging in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Schublade",
+          "example": "Die Schlüssel liegen in der oberen Schublade.",
+          "article": "die",
+          "plural": "Schubladen"
+        },
+        "uk": {
+          "text": "шухляда",
+          "example": "Поклади документи у верхню шухляду столу.",
+          "plural": "шухляди"
+        },
+        "en": {
+          "text": "drawer",
+          "example": "I keep my pens in the desk drawer.",
+          "plural": "drawers"
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Einfahrt",
+          "article": "die",
+          "example": "Das Auto steht direkt in der Einfahrt vor dem Haus.",
+          "plural": "Einfahrten"
+        },
+        "uk": {
+          "text": "під'їзна дорога",
+          "example": "Авто стоїть просто на під'їзній дорозі перед будинком.",
+          "plural": "під'їзні дороги"
+        },
+        "en": {
+          "text": "driveway",
+          "example": "The car is parked right in the driveway in front of the house.",
+          "plural": "driveways"
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Trockner",
+          "article": "der",
+          "plural": "Trockner",
+          "example": "Im Winter benutzen wir oft den Trockner für die Handtücher."
+        },
+        "uk": {
+          "text": "сушарка",
+          "plural": "сушарки",
+          "example": "Узимку ми часто користуємося сушаркою для рушників."
+        },
+        "en": {
+          "text": "dryer",
+          "plural": "dryers",
+          "example": "In winter, we often use the dryer for towels."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Staub",
+          "article": "der",
+          "example": "Auf dem Regal liegt eine dünne Schicht Staub."
+        },
+        "uk": {
+          "text": "пил",
+          "example": "На полиці лежить тонкий шар пилу."
+        },
+        "en": {
+          "text": "dust",
+          "example": "There is a thin layer of dust on the shelf."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Elektrizität, Strom",
+          "article": "die",
+          "example": "Ohne Strom funktionieren die Computer nicht.",
+          "notes": "Variants include 'електрика' and 'електроенергія'."
+        },
+        "uk": {
+          "text": "електрика, електроенергія",
+          "example": "Без електроенергії комп'ютери не працюють."
+        },
+        "en": {
+          "text": "electricity",
+          "example": "Without electricity, the computers do not work."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Strom",
+          "article": "der",
+          "plural": "Ströme",
+          "example": "Ohne Strom funktioniert das Gerät nicht.",
+          "notes": "Merged duplicates: electric current, power (струм, електроенергія)"
+        },
+        "uk": {
+          "text": "електрика, струм",
+          "plural": "струми",
+          "example": "Без електрики пристрій не працює."
+        },
+        "en": {
+          "text": "electricity, current",
+          "plural": "currents",
+          "example": "Without electricity, the device does not work."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Elektrizitätszähler",
+          "article": "der",
+          "plural": "Elektrizitätszähler",
+          "example": "Der Elektrizitätszähler misst den gesamten Verbrauch."
+        },
+        "uk": {
+          "text": "лічильник електроенергії",
+          "plural": "лічильники електроенергії",
+          "example": "Лічильник електроенергії вимірює загальне споживання."
+        },
+        "en": {
+          "text": "electricity meter",
+          "plural": "electricity meters",
+          "example": "The electricity meter measures total consumption."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Stromzähler",
+          "article": "der",
+          "plural": "Stromzähler",
+          "example": "Der Techniker liest heute den Stromzähler ab."
+        },
+        "uk": {
+          "text": "лічильник електроенергії",
+          "plural": "лічильники електроенергії",
+          "example": "Сьогодні технік знімає показання лічильника електроенергії."
+        },
+        "en": {
+          "text": "electricity meter",
+          "plural": "electricity meters",
+          "example": "The technician is reading the electricity meter today."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Alltag",
+          "article": "der",
+          "example": "Digitale Werkzeuge erleichtern unseren Alltag."
+        },
+        "uk": {
+          "text": "повсякдення",
+          "example": "Цифрові інструменти полегшують наше повсякдення."
+        },
+        "en": {
+          "text": "everyday life",
+          "example": "Digital tools make our everyday life easier."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Verlängerungskabel",
+          "article": "das",
+          "example": "Für die Lampe brauchen wir ein längeres Verlängerungskabel.",
+          "plural": "Verlängerungskabel",
+          "notes": "Variants also include 'подовжувач', 'додатковий номер' (Durchwahl), 'продовження' (Verlängerung), 'розширення' (Erweiterung)."
+        },
+        "uk": {
+          "text": "подовжувач",
+          "example": "Для лампи нам потрібен довший подовжувач.",
+          "plural": "подовжувачі"
+        },
+        "en": {
+          "text": "extension",
+          "example": "We need a longer extension cord for the lamp.",
+          "plural": "extensions"
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Familie",
+          "example": "Meine Familie wohnt in einer ruhigen Gegend.",
+          "article": "die",
+          "plural": "Familien"
+        },
+        "uk": {
+          "text": "сім'я, родина",
+          "example": "Сім'я завжди підтримує мене у складні моменти.",
+          "plural": "сім'ї"
+        },
+        "en": {
+          "text": "family",
+          "example": "We spend every holiday with family.",
+          "plural": "families"
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Vater",
+          "article": "der",
+          "plural": "Väter",
+          "example": "Mein Vater kocht sehr gut."
+        },
+        "uk": {
+          "text": "батько",
+          "plural": "батьки",
+          "example": "Мій батько дуже добре готує."
+        },
+        "en": {
+          "text": "father",
+          "plural": "fathers",
+          "example": "My father cooks very well."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Wasserhahn",
+          "article": "der",
+          "example": "Der Wasserhahn in der Küche tropft leicht.",
+          "plural": "Wasserhähne"
+        },
+        "uk": {
+          "text": "кран",
+          "example": "Кран на кухні трохи капає.",
+          "plural": "крани"
+        },
+        "en": {
+          "text": "faucet",
+          "example": "The kitchen faucet is dripping slightly.",
+          "plural": "faucets"
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Zaun",
+          "article": "der",
+          "plural": "Zäune",
+          "example": "Ein Holzzaun umgibt das Grundstück."
+        },
+        "uk": {
+          "text": "паркан",
+          "plural": "паркани",
+          "example": "Дерев’яний паркан оточує ділянку."
+        },
+        "en": {
+          "text": "fence",
+          "plural": "fences",
+          "example": "A wooden fence surrounds the property."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Boden / Stockwerk",
+          "article": "der",
+          "plural": "Böden",
+          "example": "Mein Büro ist im dritten Stockwerk.",
+          "notes": "'der Boden' (floor/ground) or 'das Stockwerk / die Etage' (storey)."
+        },
+        "uk": {
+          "text": "підлога / поверх",
+          "plural": "підлоги / поверхи",
+          "example": "Мій офіс на третьому поверсі."
+        },
+        "en": {
+          "text": "floor",
+          "plural": "floors",
+          "example": "My office is on the third floor."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Bodenbelag",
+          "article": "der",
+          "example": "Wir haben uns für einen pflegeleichten Bodenbelag entschieden.",
+          "plural": "Bodenbeläge"
+        },
+        "uk": {
+          "text": "підлогове покриття",
+          "example": "Ми обрали невибагливе у догляді підлогове покриття.",
+          "plural": "підлогові покриття"
+        },
+        "en": {
+          "text": "flooring",
+          "example": "We chose an easy-care flooring."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Pflegefamilie",
+          "article": "die",
+          "plural": "die Pflegefamilien",
+          "example": "Das Kind wohnt vorübergehend bei einer liebevollen Pflegefamilie."
+        },
+        "uk": {
+          "text": "прийомна сім'я",
+          "plural": "прийомні сім'ї",
+          "example": "Дитина тимчасово живе в турботливій прийомній сім'ї."
+        },
+        "en": {
+          "text": "foster family",
+          "plural": "foster families",
+          "example": "The child temporarily lives with a loving foster family."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Rahmen",
+          "article": "der",
+          "plural": "Rahmen",
+          "example": "Ich habe einen schönen Holzrahmen für das Foto gekauft.",
+          "notes": "Variants in source: 'рама', 'кадр' (video frame)."
+        },
+        "uk": {
+          "text": "рамка / рама",
+          "plural": "рамки / рами",
+          "example": "Я купив гарну дерев’яну рамку для фотографії."
+        },
+        "en": {
+          "text": "frame",
+          "plural": "frames",
+          "example": "I bought a nice wooden frame for the photo."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Kühlschrank",
+          "article": "der",
+          "plural": "Kühlschränke",
+          "example": "Die Milch steht im Kühlschrank."
+        },
+        "uk": {
+          "text": "холодильник",
+          "plural": "холодильники",
+          "example": "Молоко стоїть у холодильнику."
+        },
+        "en": {
+          "text": "fridge",
+          "plural": "fridges",
+          "example": "The milk is in the fridge."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Freund",
+          "article": "der",
+          "plural": "Freunde",
+          "example": "Er ist mein bester Freund.",
+          "notes": "From input 'friend (friend / friends)'. Feminine: 'die Freundin'. | EN: boyfriend | Context distinguishes romantic partner ('Freund') from platonic friend. | Feminine: 'die Freundin'."
+        },
+        "uk": {
+          "text": "друг",
+          "plural": "друзі",
+          "example": "Він мій найкращий друг."
+        },
+        "en": {
+          "text": "friend",
+          "plural": "friends",
+          "example": "He is my best friend."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Freundschaft",
+          "article": "die",
+          "plural": "Freundschaften",
+          "example": "Eine echte Freundschaft hält ein Leben lang."
+        },
+        "uk": {
+          "text": "дружба",
+          "example": "Справжня дружба триває все життя."
+        },
+        "en": {
+          "text": "friendship",
+          "plural": "friendships",
+          "example": "A true friendship lasts a lifetime."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Einrichtung",
+          "article": "die",
+          "plural": "Einrichtungen",
+          "example": "Die Einrichtung des Büros ist modern.",
+          "notes": "Merged duplicates: setup, institution (налаштування, установа)"
+        },
+        "uk": {
+          "text": "обладнання, обстановка",
+          "plural": "обстановки",
+          "example": "Обстановка офісу сучасна."
+        },
+        "en": {
+          "text": "furnishing, equipment",
+          "plural": "furnishings",
+          "example": "The furnishing of the office is modern."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Möbel",
+          "article": "das",
+          "plural": "Möbel",
+          "example": "Wir kaufen neue Möbel für das Wohnzimmer.",
+          "notes": "Usually used in plural in German ('die Möbel')."
+        },
+        "uk": {
+          "text": "меблі",
+          "example": "Ми купуємо нові меблі для вітальні."
+        },
+        "en": {
+          "text": "furniture",
+          "example": "We are buying new furniture for the living room."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Sicherungskasten",
+          "article": "der",
+          "plural": "Sicherungskästen",
+          "example": "Der Sicherungskasten befindet sich direkt neben der Wohnungstür."
+        },
+        "uk": {
+          "text": "електричний щиток",
+          "plural": "електричні щитки",
+          "example": "Електричний щиток розташований просто біля вхідних дверей квартири."
+        },
+        "en": {
+          "text": "fuse box",
+          "plural": "fuse boxes",
+          "example": "The fuse box is located right next to the apartment door."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Garage",
+          "article": "die",
+          "plural": "Garagen",
+          "example": "Das Auto steht in der Garage."
+        },
+        "uk": {
+          "text": "гараж",
+          "plural": "гаражі",
+          "example": "Автомобіль стоїть у гаражі."
+        },
+        "en": {
+          "text": "garage",
+          "plural": "garages",
+          "example": "The car is in the garage."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Müll",
+          "example": "Bitte bringen Sie heute Abend den Müll raus.",
+          "article": "der",
+          "notes": "EN: rubbish | EN: trash"
+        },
+        "uk": {
+          "text": "сміття",
+          "example": "Не забудь винести сміття перед виходом."
+        },
+        "en": {
+          "text": "garbage",
+          "example": "The garbage truck comes every Tuesday."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Garten",
+          "article": "der",
+          "plural": "Gärten",
+          "example": "Im Garten wachsen viele Blumen."
+        },
+        "uk": {
+          "text": "сад",
+          "plural": "сади",
+          "example": "У саду росте багато квітів."
+        },
+        "en": {
+          "text": "garden",
+          "plural": "gardens",
+          "example": "Many flowers grow in the garden."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Gartenarbeit",
+          "article": "die",
+          "example": "Gartenarbeit macht ihr am Wochenende viel Spaß.",
+          "notes": "From input 'gardening (garden / gardens)'."
+        },
+        "uk": {
+          "text": "садівництво",
+          "example": "Садівництво приносить їй багато задоволення на вихідних."
+        },
+        "en": {
+          "text": "gardening",
+          "example": "She really enjoys gardening on the weekend."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Tor, Flugsteig",
+          "article": "das",
+          "plural": "Tore",
+          "example": "Bitte schließen Sie das Gartentor."
+        },
+        "uk": {
+          "text": "ворота, вихід на посадку",
+          "plural": "ворота",
+          "example": "Будь ласка, зачиніть садові ворота."
+        },
+        "en": {
+          "text": "gate",
+          "plural": "gates",
+          "example": "Please close the garden gate."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Mädchen",
+          "article": "das",
+          "plural": "Mädchen",
+          "example": "Das Mädchen liest ein Buch."
+        },
+        "uk": {
+          "text": "дівчина",
+          "plural": "дівчата",
+          "example": "Дівчина читає книгу."
+        },
+        "en": {
+          "text": "girl",
+          "plural": "girls",
+          "example": "The girl is reading a book."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Freundin",
+          "article": "die",
+          "plural": "Freundinnen",
+          "example": "Er geht mit seiner Freundin ins Kino."
+        },
+        "uk": {
+          "text": "дівчина / подруга",
+          "plural": "дівчата",
+          "example": "Він іде в кіно зі своєю дівчиною."
+        },
+        "en": {
+          "text": "girlfriend",
+          "plural": "girlfriends",
+          "example": "He is going to the cinema with his girlfriend."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Großvater",
+          "article": "der",
+          "plural": "Großväter",
+          "example": "Mein Großvater erzählt gern Geschichten."
+        },
+        "uk": {
+          "text": "дідусь",
+          "plural": "дідусі",
+          "example": "Мій дідусь любить розповідати історії."
+        },
+        "en": {
+          "text": "grandfather",
+          "plural": "grandfathers",
+          "example": "My grandfather likes to tell stories."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Großmutter",
+          "article": "die",
+          "plural": "Großmütter",
+          "example": "Meine Großmutter wohnt in der Nähe."
+        },
+        "uk": {
+          "text": "бабуся",
+          "plural": "бабусі",
+          "example": "Моя бабуся живе неподалік."
+        },
+        "en": {
+          "text": "grandmother",
+          "plural": "grandmothers",
+          "example": "My grandmother lives nearby."
+        }
+      }
+    }
+  ]
+}

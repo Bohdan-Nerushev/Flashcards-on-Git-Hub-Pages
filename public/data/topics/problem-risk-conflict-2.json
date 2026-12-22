@@ -1,0 +1,2661 @@
+{
+  "schemaVersion": 1,
+  "id": "problem-risk-conflict-2",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Grundursache",
+          "article": "die",
+          "example": "Das Team hat die Grundursache des Fehlers gefunden.",
+          "plural": "Grundursachen"
+        },
+        "uk": {
+          "text": "коренева причина",
+          "example": "Команда знайшла кореневу причину помилки.",
+          "plural": "кореневі причини"
+        },
+        "en": {
+          "text": "root cause",
+          "example": "The team found the root cause of the bug.",
+          "plural": "root causes"
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Sicherungsmaßnahme",
+          "article": "die",
+          "plural": "die Sicherungsmaßnahmen",
+          "example": "Diese Sicherungsmaßnahme schützt vor Stromausfällen."
+        },
+        "uk": {
+          "text": "запобіжний захід, захід безпеки",
+          "plural": "запобіжні заходи",
+          "example": "Цей захід безпеки захищає від відключень електроенергії."
+        },
+        "en": {
+          "text": "safeguard, safety measure",
+          "plural": "safety measures",
+          "example": "This safeguard protects against power outages."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Sicherheit",
+          "article": "die",
+          "plural": "Sicherheiten",
+          "example": "Sicherheit hat in unserem Betrieb oberste Priorität.",
+          "notes": "Merged duplicates: collateral, security (забезпечення, застава) | EN: security | EN: safety"
+        },
+        "uk": {
+          "text": "безпека",
+          "plural": "гарантії",
+          "example": "Безпека має найвищий пріоритет на нашому підприємстві."
+        },
+        "en": {
+          "text": "safety, security",
+          "plural": "securities",
+          "example": "Safety has top priority in our company."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Sicherheitsmaßnahme",
+          "article": "die",
+          "plural": "die Sicherheitsmaßnahmen",
+          "example": "Diese Sicherheitsmaßnahme ist für alle verbindlich."
+        },
+        "uk": {
+          "text": "захід безпеки",
+          "plural": "заходи безпеки",
+          "example": "Цей захід безпеки є обов'язковим для всіх."
+        },
+        "en": {
+          "text": "safety measure",
+          "plural": "safety measures",
+          "example": "This safety measure is mandatory for everyone."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Sicherheitsalarm",
+          "article": "der",
+          "plural": "Sicherheitsalarme",
+          "example": "Der Sicherheitsalarm wurde um drei Uhr morgens ausgelöst."
+        },
+        "uk": {
+          "text": "сигнал тривоги",
+          "plural": "сигнали тривоги",
+          "example": "Сигнал тривоги спрацював о третій годині ранку."
+        },
+        "en": {
+          "text": "security alarm",
+          "plural": "security alarms",
+          "example": "The security alarm was triggered at three in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Sicherheitsvorfall",
+          "article": "der",
+          "plural": "Sicherheitsvorfälle",
+          "example": "Jeder Sicherheitsvorfall muss sofort gemeldet werden."
+        },
+        "uk": {
+          "text": "інцидент безпеки",
+          "plural": "інциденти безпеки",
+          "example": "Про кожен інцидент безпеки потрібно повідомляти негайно."
+        },
+        "en": {
+          "text": "security incident",
+          "plural": "security incidents",
+          "example": "Every security incident must be reported immediately."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Sicherheitsrisiko",
+          "example": "Veraltete Software stellt ein großes Sicherheitsrisiko dar.",
+          "article": "das",
+          "plural": "Sicherheitsrisiken"
+        },
+        "uk": {
+          "text": "ризик безпеки",
+          "example": "Застаріле програмне забезпечення становить великий ризик безпеки.",
+          "plural": "ризики безпеки"
+        },
+        "en": {
+          "text": "security risk",
+          "example": "Outdated software poses a major security risk.",
+          "plural": "security risks"
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Schweregrad",
+          "article": "der",
+          "plural": "Schweregrade",
+          "example": "Dieses Ticket hat den höchsten Schweregrad."
+        },
+        "uk": {
+          "text": "важливість / критичність",
+          "example": "Цей запит має найвищу важливість."
+        },
+        "en": {
+          "text": "severity",
+          "plural": "severities",
+          "example": "This issue has the highest severity."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Mangel",
+          "article": "der",
+          "plural": "Mängel",
+          "example": "Der Mangel an Fachkräften bremst das Wachstum.",
+          "notes": "Also means 'недолік' (defect/flaw). | EN: lack | EN: shortage | Also Knappheit. | EN: flaw | Also Fehler / Schwachstelle."
+        },
+        "uk": {
+          "text": "дефіцит, нестача",
+          "plural": "недоліки, дефіцити",
+          "example": "Дефіцит фахівців стримує зростання."
+        },
+        "en": {
+          "text": "shortage, defect",
+          "plural": "shortages, defects",
+          "example": "The shortage of skilled workers slows down growth."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Lösung",
+          "article": "die",
+          "plural": "Lösungen",
+          "example": "Wir haben eine einfache Lösung für das Problem gefunden.",
+          "notes": "EN: resolution | Also 'Auflösung' (screen resolution) or 'Beschluss' (decision)."
+        },
+        "uk": {
+          "text": "рішення",
+          "plural": "рішення",
+          "example": "Ми знайшли просте рішення цієї проблеми."
+        },
+        "en": {
+          "text": "solution",
+          "plural": "solutions",
+          "example": "We found a simple solution to the problem."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Problemlöser / Solver",
+          "article": "der",
+          "plural": "Problemlöser",
+          "example": "Er ist ein kreativer Problemlöser."
+        },
+        "uk": {
+          "text": "вирішувач",
+          "plural": "вирішувачі",
+          "example": "Вона чудовий вирішувач складних задач."
+        },
+        "en": {
+          "text": "solver",
+          "plural": "solvers",
+          "example": "We need strong problem solvers on the team."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Gefahrenquelle",
+          "article": "die",
+          "plural": "die Gefahrenquellen",
+          "example": "Lose Kabel auf dem Boden sind eine Gefahrenquelle."
+        },
+        "uk": {
+          "text": "джерело небезпеки",
+          "plural": "джерела небезпеки",
+          "example": "Незакріплені кабелі на підлозі є джерелом небезпеки."
+        },
+        "en": {
+          "text": "source of danger, hazard",
+          "plural": "sources of danger",
+          "example": "Loose cables on the floor are a source of danger."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Fehlerquelle",
+          "article": "die",
+          "plural": "Fehlerquellen",
+          "example": "Manuelle Dateneingabe ist eine häufige Fehlerquelle."
+        },
+        "uk": {
+          "text": "джерело помилки",
+          "plural": "джерела помилок",
+          "example": "Ручне введення даних є частим джерелом помилок."
+        },
+        "en": {
+          "text": "source of error",
+          "plural": "sources of error",
+          "example": "Manual data entry is a frequent source of error."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Stalker / Verfolger",
+          "article": "der",
+          "plural": "Stalker",
+          "example": "Die Polizei hat den Stalker festgenommen."
+        },
+        "uk": {
+          "text": "переслідувач",
+          "plural": "переслідувачі",
+          "example": "Поліція затримала переслідувача."
+        },
+        "en": {
+          "text": "stalker",
+          "plural": "stalkers",
+          "example": "The police arrested the stalker."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Kampf",
+          "article": "der",
+          "plural": "Kämpfe",
+          "example": "Es war ein langer Kampf um Gerechtigkeit."
+        },
+        "uk": {
+          "text": "боротьба",
+          "example": "Це була довга боротьба за справедливість."
+        },
+        "en": {
+          "text": "struggle",
+          "plural": "struggles",
+          "example": "It was a long struggle for justice."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Überlebender",
+          "article": "der",
+          "plural": "Überlebende",
+          "example": "Die Rettungskräfte fanden mehrere Überlebende."
+        },
+        "uk": {
+          "text": "той, хто вижив",
+          "example": "Рятувальники знайшли кількох людей, які вижили."
+        },
+        "en": {
+          "text": "survivor",
+          "plural": "survivors",
+          "example": "The rescue workers found several survivors."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Verdachtsfall",
+          "article": "der",
+          "plural": "die Verdachtsfälle",
+          "example": "Bei einem Verdachtsfall wird sofort eine Prüfung eingeleitet."
+        },
+        "uk": {
+          "text": "випадок підозри",
+          "plural": "випадки підозри",
+          "example": "У разі підозри негайно розпочинається перевірка."
+        },
+        "en": {
+          "text": "suspected case",
+          "plural": "suspected cases",
+          "example": "In a suspected case, an investigation is initiated immediately."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Bedrohung",
+          "article": "die",
+          "plural": "Bedrohungen",
+          "example": "Diese Sicherheitslücke ist eine ernste Bedrohung."
+        },
+        "uk": {
+          "text": "загроза",
+          "plural": "загрози",
+          "example": "Ця вразливість безпеки є серйозною загрозою."
+        },
+        "en": {
+          "text": "threat",
+          "plural": "threats",
+          "example": "This security vulnerability is a serious threat."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Bedrohungsanalyse",
+          "article": "die",
+          "plural": "Bedrohungsanalysen",
+          "example": "Die Bedrohungsanalyse zeigt mögliche Angriffsvektoren."
+        },
+        "uk": {
+          "text": "аналіз загроз",
+          "plural": "аналізи загроз",
+          "example": "Аналіз загроз показує можливі вектори атак."
+        },
+        "en": {
+          "text": "threat analysis",
+          "plural": "threat analyses",
+          "example": "The threat analysis shows possible attack vectors."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Bedrohungsprävention",
+          "article": "die",
+          "example": "Moderne Firewalls sind Teil der Bedrohungsprävention.",
+          "notes": "Uncountable."
+        },
+        "uk": {
+          "text": "запобігання загрозам",
+          "example": "Сучасні брандмауери є частиною запобігання загрозам."
+        },
+        "en": {
+          "text": "threat prevention",
+          "example": "Modern firewalls are part of threat prevention."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Falle",
+          "article": "die",
+          "plural": "Fallen",
+          "example": "Diese verdächtige E-Mail war eine klassische Falle."
+        },
+        "uk": {
+          "text": "пастка",
+          "plural": "пастки",
+          "example": "Цей підозрілий електронний лист був класичною пасткою."
+        },
+        "en": {
+          "text": "trap",
+          "plural": "traps",
+          "example": "That suspicious email was a classic trap."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Unterspannung",
+          "article": "die",
+          "plural": "Unterspannungen",
+          "example": "Bei Unterspannung schaltet sich der Motor automatisch ab."
+        },
+        "uk": {
+          "text": "знижена напруга / недостатня напруга",
+          "example": "За зниженої напруги двигун автоматично вимикається."
+        },
+        "en": {
+          "text": "undervoltage",
+          "example": "In case of undervoltage, the motor switches off automatically."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Opfer",
+          "article": "das",
+          "plural": "Opfer",
+          "example": "Dem Opfer wurde sofort geholfen."
+        },
+        "uk": {
+          "text": "жертва",
+          "plural": "жертви",
+          "example": "Жертві надали допомогу негайно."
+        },
+        "en": {
+          "text": "victim",
+          "plural": "victims",
+          "example": "The victim was helped immediately."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Sieg",
+          "article": "der",
+          "plural": "Siege",
+          "example": "Die Mannschaft feierte ihren verdienten Sieg."
+        },
+        "uk": {
+          "text": "перемога",
+          "plural": "перемоги",
+          "example": "Команда святкувала свою заслужену перемогу."
+        },
+        "en": {
+          "text": "victory",
+          "plural": "victories",
+          "example": "The team celebrated its well-deserved victory."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Wachsamkeit",
+          "article": "die",
+          "example": "Bei der Sicherheit im Netz ist ständige Wachsamkeit nötig.",
+          "notes": "EN: alertness"
+        },
+        "uk": {
+          "text": "пильність",
+          "example": "Для безпеки в мережі потрібна постійна пильність."
+        },
+        "en": {
+          "text": "vigilance",
+          "example": "Constant vigilance is needed for online security."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Gewalt",
+          "article": "die",
+          "plural": "Gewalten",
+          "example": "Gewalt ist niemals eine gute Lösung für Konflikte.",
+          "notes": "Means 'violence', 'force', or 'power/authority' (e.g., Staatsgewalt). | EN: violence"
+        },
+        "uk": {
+          "text": "насильство, сила, влада",
+          "plural": "сили, влади",
+          "example": "Насильство ніколи не є добрим вирішенням конфліктів."
+        },
+        "en": {
+          "text": "violence, force, power",
+          "plural": "powers, forces",
+          "example": "Violence is never a good solution to conflicts."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Verwundbarkeit",
+          "article": "die",
+          "plural": "Verwundbarkeiten",
+          "example": "Das Update schließt eine kritische Verwundbarkeit im System.",
+          "notes": "Also: Schwachstelle, Verwundbarkeit"
+        },
+        "uk": {
+          "text": "вразливість",
+          "plural": "вразливості",
+          "example": "Оновлення усуває критичну вразливість у системі."
+        },
+        "en": {
+          "text": "vulnerability",
+          "plural": "vulnerabilities",
+          "example": "The update closes a critical vulnerability in the system."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Warnung",
+          "article": "die",
+          "plural": "Warnungen",
+          "example": "Der Wetterdienst hat eine Warnung herausgegeben."
+        },
+        "uk": {
+          "text": "попередження",
+          "plural": "попередження",
+          "example": "Метеослужба випустила попередження."
+        },
+        "en": {
+          "text": "warning",
+          "plural": "warnings",
+          "example": "The weather service issued a warning."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Warnschild",
+          "article": "das",
+          "plural": "Warnschilder",
+          "example": "Das gelbe Warnschild weist auf Hochspannung hin.",
+          "notes": "Merged duplicates: warning sign (знак попередження)"
+        },
+        "uk": {
+          "text": "попереджувальний знак",
+          "plural": "попереджувальні знаки",
+          "example": "Жовтий попереджувальний знак вказує на високу напругу."
+        },
+        "en": {
+          "text": "warning sign",
+          "plural": "warning signs",
+          "example": "The yellow warning sign indicates high voltage."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Schwachstelle",
+          "article": "die",
+          "plural": "Schwachstellen",
+          "example": "Die Analyse deckte eine kritische Schwachstelle auf."
+        },
+        "uk": {
+          "text": "слабке місце; вразливість",
+          "plural": "слабкі місця",
+          "example": "Аналіз виявив критичне слабке місце."
+        },
+        "en": {
+          "text": "weak point; vulnerability",
+          "plural": "weak points; vulnerabilities",
+          "example": "The analysis uncovered a critical weak point."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Waffe",
+          "article": "die",
+          "plural": "Waffen",
+          "example": "Wissen ist oft die stärkste Waffe."
+        },
+        "uk": {
+          "text": "зброя",
+          "example": "Знання часто є найсильнішою зброєю."
+        },
+        "en": {
+          "text": "weapon",
+          "plural": "weapons",
+          "example": "Knowledge is often the strongest weapon."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "verraten",
+          "example": "Ein guter Freund würde dich niemals verraten."
+        },
+        "uk": {
+          "text": "зраджувати",
+          "example": "Справжній друг ніколи тебе не зрадить."
+        },
+        "en": {
+          "text": "betray",
+          "example": "A good friend would never betray you."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "sich hüten",
+          "example": "Hüte dich vor betrügerischen Angeboten im Internet."
+        },
+        "uk": {
+          "text": "остерігатися",
+          "example": "Остерігайся шахрайських пропозицій в інтернеті."
+        },
+        "en": {
+          "text": "beware",
+          "example": "Beware of fraudulent offers on the internet."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "beschuldigen",
+          "example": "Man sollte niemanden ohne Beweise beschuldigen."
+        },
+        "uk": {
+          "text": "звинувачувати",
+          "example": "Не варто звинувачувати нікого без доказів."
+        },
+        "en": {
+          "text": "blame",
+          "example": "You should not blame anyone without proof."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "betrügen",
+          "example": "Bei der Prüfung darf niemand betrügen."
+        },
+        "uk": {
+          "text": "обманювати",
+          "example": "На іспиті нікому не можна обманювати."
+        },
+        "en": {
+          "text": "cheat",
+          "example": "Nobody is allowed to cheat on the exam."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "einen Kompromiss finden",
+          "example": "Beide Parteien müssen bereit sein, einen Kompromiss zu finden.",
+          "notes": "From input 'compromise / compromises'. Variants also list 'йти на компроміс', 'узгоджувати інтереси'."
+        },
+        "uk": {
+          "text": "знаходити компроміс",
+          "example": "Обидві сторони прагнуть знаходити компроміс."
+        },
+        "en": {
+          "text": "compromise",
+          "example": "Both sides are willing to compromise."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "täuschen",
+          "example": "Lass dich vom ersten Eindruck nicht täuschen."
+        },
+        "uk": {
+          "text": "обманювати",
+          "example": "Не дозволяй першому враженню себе обманути."
+        },
+        "en": {
+          "text": "deceive",
+          "example": "Do not let the first impression deceive you."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "ertrinken",
+          "example": "Ohne Schwimmweste kann man im tiefen Wasser ertrinken."
+        },
+        "uk": {
+          "text": "тонути",
+          "example": "Без рятувального жилета в глибокій воді можна потонути."
+        },
+        "en": {
+          "text": "drown",
+          "example": "Without a life jacket, one can drown in deep water."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "eskalieren",
+          "example": "Bei ungelösten Problemen müssen wir das Thema an die Leitung eskalieren.",
+          "notes": "Normalized from input 'escalate / escalates'."
+        },
+        "uk": {
+          "text": "передавати вище",
+          "example": "У разі невирішених проблем ми маємо передати питання керівництву."
+        },
+        "en": {
+          "text": "escalate",
+          "example": "If issues remain unresolved, we must escalate the matter to management."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "explodieren",
+          "example": "Eine überhitzte Batterie kann im schlimmsten Fall explodieren."
+        },
+        "uk": {
+          "text": "вибухати",
+          "example": "Перегріта батарея в найгіршому випадку може вибухнути."
+        },
+        "en": {
+          "text": "explode",
+          "example": "An overheated battery can explode in the worst case."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "scheitern / fehlschlagen",
+          "example": "Der Build ist wegen eines Fehlers fehlgeschlagen."
+        },
+        "uk": {
+          "text": "зазнати невдачі / провалити",
+          "example": "Один із тестів провалився після останніх змін."
+        },
+        "en": {
+          "text": "fail",
+          "example": "The pipeline will fail if linting reports errors."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "fehlgeschlagen",
+          "example": "Der letzte Build ist leider fehlgeschlagen."
+        },
+        "uk": {
+          "text": "невдалий / провалений",
+          "example": "Подивіться деталі невдалого тесту в логах."
+        },
+        "en": {
+          "text": "failed",
+          "example": "Retry the failed network request."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "kämpfen",
+          "example": "Man muss für seine Überzeugungen kämpfen."
+        },
+        "uk": {
+          "text": "битися, боротися",
+          "example": "Потрібно боротися за свої переконання."
+        },
+        "en": {
+          "text": "fight",
+          "example": "You have to fight for your beliefs."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "schaden",
+          "example": "Stress kann der Gesundheit schaden.",
+          "notes": "From input 'harm / harms'."
+        },
+        "uk": {
+          "text": "шкодити",
+          "example": "Стрес може шкодити здоров'ю."
+        },
+        "en": {
+          "text": "harm",
+          "example": "Stress can harm your health."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "sich einmischen, stören",
+          "example": "Ich möchte mich nicht in eure Pläne einmischen."
+        },
+        "uk": {
+          "text": "втручатися",
+          "example": "Я не хочу втручатися у ваші плани."
+        },
+        "en": {
+          "text": "interfere",
+          "example": "I do not want to interfere with your plans."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "irreparabel / nicht wiedergutzumachen",
+          "example": "Der Sturm hat irreparable Schäden verursacht."
+        },
+        "uk": {
+          "text": "непоправний",
+          "example": "Шторм завдав непоправної шкоди."
+        },
+        "en": {
+          "text": "irreparable",
+          "example": "The storm caused irreparable damage."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "töten",
+          "example": "Gift kann Tiere töten.",
+          "notes": "From input 'kill (kill / kills)'."
+        },
+        "uk": {
+          "text": "вбивати",
+          "example": "Отрута може вбити тварин."
+        },
+        "en": {
+          "text": "kill",
+          "example": "Poison can kill animals."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "mindern",
+          "example": "Regelmäßige Backups mindern das Risiko von Datenverlust.",
+          "notes": "Normalized from input 'mitigate / mitigates'."
+        },
+        "uk": {
+          "text": "зменшувати ризики, пом’якшувати",
+          "example": "Регулярні резервні копії зменшують ризик втрати даних."
+        },
+        "en": {
+          "text": "mitigate",
+          "example": "Regular backups mitigate the risk of data loss."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "vernachlässigen",
+          "example": "Man darf seine Gesundheit nicht vernachlässigen.",
+          "notes": "Can also be used as a noun (Vernachlässigung, 'нехтування')."
+        },
+        "uk": {
+          "text": "нехтувати",
+          "example": "Не можна нехтувати своїм здоров'ям."
+        },
+        "en": {
+          "text": "neglect",
+          "example": "You must not neglect your health."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "überschatten",
+          "example": "Der Skandal könnte den Erfolg überschatten."
+        },
+        "uk": {
+          "text": "затіняти",
+          "example": "Скандал може затьмарити цей успіх."
+        },
+        "en": {
+          "text": "overshadow",
+          "example": "The scandal could overshadow the success."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "verhindern, vorbeugen",
+          "example": "Regelmäßige Kontrollen helfen, Fehler zu verhindern."
+        },
+        "uk": {
+          "text": "запобігати",
+          "example": "Регулярні перевірки допомагають запобігати помилкам."
+        },
+        "en": {
+          "text": "prevent",
+          "example": "Regular checks help prevent mistakes."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "verwüsten",
+          "example": "Der Sturm verwüstete die gesamte Küste."
+        },
+        "uk": {
+          "text": "спустошувати",
+          "example": "Шторм спустошив усе узбережжя."
+        },
+        "en": {
+          "text": "ravage",
+          "example": "The storm ravaged the entire coast."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "versöhnen",
+          "example": "Das Gespräch half, die beiden Kollegen wieder zu versöhnen.",
+          "notes": "From input 'reconcile / reconciles'."
+        },
+        "uk": {
+          "text": "примиряти",
+          "example": "Відверта розмова допомогла примирити колег."
+        },
+        "en": {
+          "text": "reconcile",
+          "example": "An open talk helped reconcile the two colleagues."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "lösen, klären",
+          "example": "Wir müssen das Problem schnell lösen."
+        },
+        "uk": {
+          "text": "вирішувати",
+          "example": "Нам потрібно швидко вирішити цю проблему."
+        },
+        "en": {
+          "text": "resolve",
+          "example": "We need to resolve the issue quickly."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "überleben",
+          "example": "Pflanzen brauchen Wasser, um zu überleben."
+        },
+        "uk": {
+          "text": "виживати",
+          "example": "Рослинам потрібна вода, щоб виживати."
+        },
+        "en": {
+          "text": "survive",
+          "example": "Plants need water to survive."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "anpacken",
+          "example": "Wir müssen dieses Problem sofort gemeinsam anpacken."
+        },
+        "uk": {
+          "text": "вирішувати проблему",
+          "example": "Ми повинні негайно взятися за вирішення цієї проблеми разом."
+        },
+        "en": {
+          "text": "tackle",
+          "example": "We need to tackle this problem together right away."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "untergraben",
+          "example": "Solche Gerüchte untergraben das Vertrauen im Team.",
+          "notes": "From input 'undermine / undermines'."
+        },
+        "uk": {
+          "text": "підривати",
+          "example": "Такі чутки підривають довіру в команді."
+        },
+        "en": {
+          "text": "undermine",
+          "example": "Such rumors undermine trust within the team."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "unvorhergesehen",
+          "example": "Wegen unvorhergesehener Kosten mussten wir das Budget ändern."
+        },
+        "uk": {
+          "text": "непередбачений",
+          "example": "Через непередбачені витрати нам довелося змінити бюджет."
+        },
+        "en": {
+          "text": "unforeseen",
+          "example": "Due to unforeseen costs, we had to change the budget."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "warnen",
+          "example": "Das System warnt vor einem schwachen Passwort.",
+          "notes": "From input 'warn / warns'."
+        },
+        "uk": {
+          "text": "попереджати",
+          "example": "Система попереджає про ненадійний пароль."
+        },
+        "en": {
+          "text": "warn",
+          "example": "The system warns against weak passwords."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "versehentlich, zufällig",
+          "example": "Ich habe die Datei versehentlich gelöscht."
+        },
+        "uk": {
+          "text": "випадково",
+          "example": "Я випадково видалив цей файл."
+        },
+        "en": {
+          "text": "accidentally",
+          "example": "I accidentally deleted the file."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "gefährlich",
+          "example": "Die Kurve ist bei Regen gefährlich."
+        },
+        "uk": {
+          "text": "небезпечний",
+          "example": "Цей поворот небезпечний під час дощу."
+        },
+        "en": {
+          "text": "dangerous",
+          "example": "The curve is dangerous in the rain."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "tödlich",
+          "example": "Dieses Gift ist tödlich."
+        },
+        "uk": {
+          "text": "смертельний",
+          "example": "Ця отрута смертельна."
+        },
+        "en": {
+          "text": "deadly",
+          "example": "This poison is deadly."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "fehlend",
+          "example": "Wir haben die fehlende Seite im Bericht ergänzt."
+        },
+        "uk": {
+          "text": "відсутній",
+          "example": "Ми додали відсутню сторінку до звіту."
+        },
+        "en": {
+          "text": "missing",
+          "example": "We added the missing page to the report."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "entgegengesetzt",
+          "example": "Er ist diesem Vorschlag grundsätzlich entgegengesetzt."
+        },
+        "uk": {
+          "text": "проти",
+          "example": "Він принципово проти цієї пропозиції."
+        },
+        "en": {
+          "text": "opposed",
+          "example": "He is fundamentally opposed to this proposal."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "problematisch",
+          "example": "Diese Verzögerung ist für den Zeitplan problematisch."
+        },
+        "uk": {
+          "text": "проблематичний",
+          "example": "Такий підхід може бути проблематичним у майбутньому."
+        },
+        "en": {
+          "text": "problematic",
+          "example": "Hardcoding credentials is very problematic."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "risikobasiert",
+          "example": "Wir verfolgen einen risikobasierten Ansatz beim Testen."
+        },
+        "uk": {
+          "text": "ризик-орієнтований",
+          "example": "Ми застосовуємо ризик-орієнтований підхід у тестуванні."
+        },
+        "en": {
+          "text": "risk-based",
+          "example": "We follow a risk-based approach to testing."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "feststeckend",
+          "example": "Wir stecken im Stau fest.",
+          "notes": "In German, commonly expressed with 'feststecken'."
+        },
+        "uk": {
+          "text": "застряглий",
+          "example": "Ми застрягли в заторі."
+        },
+        "en": {
+          "text": "stuck",
+          "example": "We are stuck in traffic."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "unbeherrschbar / nicht handhabbar",
+          "example": "Die Schuldenlast wurde unbeherrschbar."
+        },
+        "uk": {
+          "text": "некерований",
+          "example": "Ситуація стала зовсім некерованою."
+        },
+        "en": {
+          "text": "unmanageable",
+          "example": "The debt load became unmanageable."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "ungelöst",
+          "example": "Dieses Problem bleibt vorerst ungelöst."
+        },
+        "uk": {
+          "text": "невирішений",
+          "example": "Ця проблема поки що залишається невирішеною."
+        },
+        "en": {
+          "text": "unresolved",
+          "example": "This issue remains unresolved for now."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "unsicher / gefährlich",
+          "example": "Die alte Brücke ist für Autos unsicher."
+        },
+        "uk": {
+          "text": "небезпечний",
+          "example": "Старий міст небезпечний для автомобілів."
+        },
+        "en": {
+          "text": "unsafe",
+          "example": "The old bridge is unsafe for cars."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "instabil",
+          "example": "Die wirtschaftliche Lage bleibt weiterhin instabil.",
+          "notes": "EN: flaky | Used for tests that pass and fail inconsistently."
+        },
+        "uk": {
+          "text": "нестабільний",
+          "example": "Економічна ситуація залишається нестабільною."
+        },
+        "en": {
+          "text": "unstable",
+          "example": "The economic situation remains unstable."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "gewalttätig / heftig",
+          "example": "Der Film enthält einige gewalttätige Szenen."
+        },
+        "uk": {
+          "text": "насильницький",
+          "example": "Фільм містить кілька насильницьких сцен."
+        },
+        "en": {
+          "text": "violent",
+          "example": "The movie contains some violent scenes."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "verschwenden / Abfall",
+          "example": "Wir sollten kein Wasser verschwenden.",
+          "notes": "As a noun: der Abfall / der Müll (відходи / сміття); as a verb: verschwenden (марнувати)."
+        },
+        "uk": {
+          "text": "витрачати / відходи",
+          "example": "Нам не варто марнувати воду."
+        },
+        "en": {
+          "text": "waste",
+          "example": "We should not waste water."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "versehentlich verwechseln",
+          "example": "Ich habe die beiden Dateien leider versehentlich verwechselt.",
+          "notes": "Input 'versehentlich verwechselt' normalized to infinitive phrase."
+        },
+        "uk": {
+          "text": "випадково переплутати",
+          "example": "Я, на жаль, випадково переплутав ці два файли."
+        },
+        "en": {
+          "text": "to accidentally mix up",
+          "example": "I unfortunately mixed up the two files by mistake."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Ursache analysieren",
+          "example": "Wir analysieren die Ursache des Fehlers im Detail.",
+          "notes": "From input 'analyze cause / analyzes cause'."
+        },
+        "uk": {
+          "text": "аналізувати причину",
+          "example": "Ми детально аналізуємо причину помилки."
+        },
+        "en": {
+          "text": "analyze cause",
+          "example": "We analyze the cause of the error in detail."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Folgen abschätzen",
+          "example": "Wir müssen zuerst die Folgen dieser Maßnahme abschätzen.",
+          "notes": "From input 'assess consequences / assesses consequences'."
+        },
+        "uk": {
+          "text": "оцінювати наслідки",
+          "example": "Спочатку ми маємо оцінювати наслідки цього кроку."
+        },
+        "en": {
+          "text": "assess consequences",
+          "example": "We must first assess the consequences of this measure."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Risiken bewerten",
+          "example": "Vor dem Start bewerten wir alle möglichen Risiken.",
+          "notes": "From input 'assess risks / assesses risks'."
+        },
+        "uk": {
+          "text": "оцінювати ризики",
+          "example": "Перед стартом ми оцінюємо всі можливі ризики."
+        },
+        "en": {
+          "text": "assess risks",
+          "example": "Before starting, we assess all potential risks."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "das Risiko einschätzen",
+          "example": "Fachleute können das Risiko besser einschätzen."
+        },
+        "uk": {
+          "text": "оцінювати ризик",
+          "example": "Фахівці можуть краще оцінювати ризик."
+        },
+        "en": {
+          "text": "to assess the risk",
+          "example": "Experts can assess the risk better."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "angreifen",
+          "example": "Hacker versuchen oft, ungeschützte Server anzugreifen.",
+          "notes": "Separable irregular verb (greift an, griff an, hat angegriffen). | EN: attack"
+        },
+        "uk": {
+          "text": "атакувати, нападати",
+          "example": "Хакери часто намагаються атакувати незахищені сервери."
+        },
+        "en": {
+          "text": "to attack",
+          "example": "Hackers often try to attack unprotected servers."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "einen Stromunfall vermeiden",
+          "example": "Durch Schutzkleidung kann man einen Stromunfall vermeiden.",
+          "notes": "Corrected grammar from 'vermeiden von Stromunfall'."
+        },
+        "uk": {
+          "text": "уникати електроаварії",
+          "example": "Завдяки захисному одягу можна уникнути електротравми."
+        },
+        "en": {
+          "text": "to avoid an electrical accident",
+          "example": "By wearing protective clothing, you can avoid an electrical accident."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "die Berührung vermeiden",
+          "example": "Man muss die Berührung mit offenen Drähten vermeiden."
+        },
+        "uk": {
+          "text": "уникати дотику, уникати контакту",
+          "example": "Потрібно уникати контакту з відкритими дротами."
+        },
+        "en": {
+          "text": "to avoid contact",
+          "example": "You must avoid contact with exposed wires."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "den elektrischen Schlag vermeiden",
+          "example": "Durch Isolierung kann man den elektrischen Schlag vermeiden.",
+          "notes": "Corrected case from 'der elektrische Schlag vermeiden' to accusative."
+        },
+        "uk": {
+          "text": "уникати удару струмом",
+          "example": "Завдяки ізоляції можна уникнути удару струмом."
+        },
+        "en": {
+          "text": "to avoid electric shock",
+          "example": "Through insulation, you can avoid electric shock."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "vergeigen",
+          "example": "Er hat die wichtige Prüfung leider total vergeigt.",
+          "notes": "Colloquial verb."
+        },
+        "uk": {
+          "text": "провалити, змарнувати",
+          "example": "Він, на жаль, повністю провалив важливий іспит."
+        },
+        "en": {
+          "text": "to blow, to mess up",
+          "example": "Unfortunately, he completely messed up the important exam."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "ausbrechen",
+          "example": "In dem Lagerhaus ist ein kleines Feuer ausgebrochen.",
+          "notes": "Separable verb; forms perfect with 'sein'."
+        },
+        "uk": {
+          "text": "спалахнути, вирватися",
+          "example": "На складі спалахнула невелика пожежа."
+        },
+        "en": {
+          "text": "to break out",
+          "example": "A small fire broke out in the warehouse."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "eine Last",
+          "example": "Die hohen Schulden sind eine schwere Last für den Staat."
+        },
+        "uk": {
+          "text": "тягар, навантаження",
+          "example": "Великі борги є важким тягарем для держави."
+        },
+        "en": {
+          "text": "a burden",
+          "example": "The high debts are a heavy burden on the state."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Umgang mit Herausforderungen",
+          "example": "Ein ruhiger Umgang mit Herausforderungen zeichnet erfahrene Teams aus."
+        },
+        "uk": {
+          "text": "обробка викликів",
+          "example": "Спокійне опрацювання викликів вирізняє досвідчені команди."
+        },
+        "en": {
+          "text": "challenge handling",
+          "example": "Calm challenge handling distinguishes experienced teams."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "bekämpfen",
+          "example": "Wir müssen die Ursachen des Fehlers bekämpfen."
+        },
+        "uk": {
+          "text": "боротися, протидіяти",
+          "example": "Ми маємо боротися з причинами помилки."
+        },
+        "en": {
+          "text": "to combat, to fight",
+          "example": "We must combat the root causes of the error."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "kritisches Problem",
+          "example": "Ein kritisches Problem wird sofort mit höchster Priorität bearbeitet."
+        },
+        "uk": {
+          "text": "критична проблема",
+          "example": "Критична проблема опрацьовується негайно з найвищим пріоритетом.",
+          "plural": "критичні проблеми"
+        },
+        "en": {
+          "text": "critical issue",
+          "example": "A critical issue is handled immediately with top priority.",
+          "plural": "critical issues"
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "beschädigen",
+          "example": "Beim Transport wurde leider eine Ecke des Kartons beschädigt."
+        },
+        "uk": {
+          "text": "пошкоджувати",
+          "example": "Під час транспортування, на жаль, пошкодився один кут коробки."
+        },
+        "en": {
+          "text": "to damage",
+          "example": "Unfortunately, one corner of the box was damaged during transport."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "die Stromleitung beschädigen",
+          "example": "Beim Bohren darf man die Stromleitung nicht beschädigen."
+        },
+        "uk": {
+          "text": "пошкодити електропроводку",
+          "example": "Під час свердління не можна пошкодити електропроводку."
+        },
+        "en": {
+          "text": "to damage the power line",
+          "example": "When drilling, you must not damage the power line."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "beschädigtes Stromkabel",
+          "example": "Ein beschädigtes Stromkabel muss sofort ersetzt werden.",
+          "notes": "Normalized from 'das Stromkabel beschädigt' to noun phrase matching translation."
+        },
+        "uk": {
+          "text": "пошкоджений кабель живлення",
+          "example": "Пошкоджений кабель живлення потрібно негайно замінити."
+        },
+        "en": {
+          "text": "damaged power cable",
+          "example": "A damaged power cable must be replaced immediately."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "verteidigen",
+          "example": "Er musste seine Entscheidung vor dem Vorstand verteidigen.",
+          "notes": "Merged duplicates: to defend (захищати) | EN: defend"
+        },
+        "uk": {
+          "text": "захищати, боронити",
+          "example": "Йому довелося захищати своє рішення перед правлінням."
+        },
+        "en": {
+          "text": "to defend",
+          "example": "He had to defend his decision before the board."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Auswirkung der Verzögerung",
+          "example": "Wir analysieren die Auswirkung der Verzögerung auf den Start."
+        },
+        "uk": {
+          "text": "вплив затримки",
+          "example": "Ми аналізуємо вплив затримки на дату запуску."
+        },
+        "en": {
+          "text": "delay impact",
+          "example": "We are analyzing the delay impact on the launch."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "vernichten",
+          "example": "Alle vertraulichen Papiere müssen sicher vernichtet werden.",
+          "notes": "Inseparable verb (vernichtet, vernichtete, hat vernichtet). | Merged duplicates: to destroy, to annihilate (знищувати, ліквідовувати)"
+        },
+        "uk": {
+          "text": "знищувати",
+          "example": "Усі конфіденційні папери мають бути надійно знищені."
+        },
+        "en": {
+          "text": "to destroy, to shred",
+          "example": "All confidential papers must be securely destroyed."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "zerstören",
+          "example": "Das Unwetter hat viele Dächer im Dorf zerstört.",
+          "notes": "Inseparable verb."
+        },
+        "uk": {
+          "text": "руйнувати, знищувати",
+          "example": "Негода зруйнувала багато дахів у селі."
+        },
+        "en": {
+          "text": "to destroy",
+          "example": "The storm destroyed many roofs in the village."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "schwerer Punkt",
+          "example": "Das ist ein schwerer Punkt in den Verhandlungen."
+        },
+        "uk": {
+          "text": "складний пункт",
+          "example": "Це складний пункт у переговорах."
+        },
+        "en": {
+          "text": "difficult point",
+          "example": "That is a difficult point in the negotiations."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "stören",
+          "example": "Entschuldigung, darf ich Sie kurz stören?",
+          "notes": "Merged duplicates: to disturb, to bother (заважати, турбувати) | EN: disturb"
+        },
+        "uk": {
+          "text": "турбувати, заважати",
+          "example": "Вибачте, чи можу я вас ненадовго потурбувати?"
+        },
+        "en": {
+          "text": "to disturb, to bother",
+          "example": "Excuse me, may I disturb you briefly?"
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "elektrischer Schlag",
+          "example": "Ein elektrischer Schlag kann lebensgefährlich sein.",
+          "notes": "Fixed noun phrase (masculine: der elektrische Schlag)."
+        },
+        "uk": {
+          "text": "електричний удар",
+          "example": "Електричний удар може бути небезпечним для життя."
+        },
+        "en": {
+          "text": "electric shock",
+          "example": "An electric shock can be life-threatening."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "elektrische Gefährdung",
+          "example": "Eine elektrische Gefährdung muss sofort beseitigt werden.",
+          "notes": "Fixed noun phrase (feminine: die elektrische Gefährdung)."
+        },
+        "uk": {
+          "text": "електрична небезпека",
+          "example": "Електричну небезпеку потрібно негайно усунути."
+        },
+        "en": {
+          "text": "electrical hazard",
+          "example": "An electrical hazard must be eliminated immediately."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "gefährden",
+          "example": "Unvorsichtiges Fahren kann andere Menschen gefährden.",
+          "notes": "Inseparable verb (gefährdet, gefährdete, hat gefährdet)."
+        },
+        "uk": {
+          "text": "ставити під загрозу",
+          "example": "Необережне водіння може поставити під загрозу інших людей."
+        },
+        "en": {
+          "text": "to endanger, to jeopardize",
+          "example": "Careless driving can endanger other people."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "gefährdet",
+          "example": "Ohne zusätzliche Mittel ist das Projekt stark gefährdet.",
+          "notes": "EN: endangered"
+        },
+        "uk": {
+          "text": "під загрозою, вразливий",
+          "example": "Без додаткових коштів проєкт перебуває під великою загрозою."
+        },
+        "en": {
+          "text": "endangered, at risk",
+          "example": "Without additional funds, the project is seriously at risk."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Problem eskalieren",
+          "example": "Wenn der Bug blockiert, müssen wir das Problem eskalieren."
+        },
+        "uk": {
+          "text": "ескалювати проблему",
+          "example": "Якщо помилка блокує роботу, ми маємо ескалювати проблему."
+        },
+        "en": {
+          "text": "escalate issue",
+          "example": "If the bug is a blocker, we must escalate the issue."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Risiko eskalieren",
+          "example": "Wenn das Risiko steigt, müssen wir es an das Management eskalieren."
+        },
+        "uk": {
+          "text": "ескалювати ризик",
+          "example": "Якщо ризик зростає, ми маємо ескалювати його керівництву."
+        },
+        "en": {
+          "text": "escalate risk",
+          "example": "When the risk grows, we must escalate the risk to management."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "ausbeuten",
+          "example": "Man darf billige Arbeitskräfte nicht skrupellos ausbeuten.",
+          "notes": "Separable verb (beutet aus, beutete aus, hat ausgebeutet)."
+        },
+        "uk": {
+          "text": "експлуатувати",
+          "example": "Не можна безсовісно експлуатувати дешеву робочу силу."
+        },
+        "en": {
+          "text": "to exploit",
+          "example": "One must not ruthlessly exploit cheap labor."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "ausfallen",
+          "example": "Wegen eines Stromausfalls sind mehrere Server ausgefallen.",
+          "notes": "Separable verb; forms perfect with 'sein'."
+        },
+        "uk": {
+          "text": "виходити з ладу",
+          "example": "Через відключення електроенергії кілька серверів вийшли з ладу."
+        },
+        "en": {
+          "text": "to fail, to be canceled",
+          "example": "Several servers failed due to a power outage."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "scheitern",
+          "example": "Ohne klare Planung kann das Projekt leicht scheitern.",
+          "notes": "Merged duplicates: to fail, to break down (зазнавати невдачі, провалюватися) | EN: fail | From input 'fail (fail / fails)'. Also 'durchfallen' (in exams)."
+        },
+        "uk": {
+          "text": "зазнавати невдачі",
+          "example": "Без чіткого планування проєкт може легко зазнати невдачі."
+        },
+        "en": {
+          "text": "to fail",
+          "example": "Without clear planning, the project can easily fail."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "versagen",
+          "example": "Die Bremsen dürfen niemals versagen."
+        },
+        "uk": {
+          "text": "відмовляти, зазнавати невдачі",
+          "example": "Гальма ніколи не повинні відмовляти."
+        },
+        "en": {
+          "text": "to fail",
+          "example": "The brakes must never fail."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "fehlerhaft",
+          "example": "Die Datei wurde fehlerhaft übertragen.",
+          "notes": "EN: faulty | Also defekt."
+        },
+        "uk": {
+          "text": "помилковий, дефектний",
+          "example": "Файл було передано з помилкою."
+        },
+        "en": {
+          "text": "faulty, erroneous",
+          "example": "The file was transmitted erroneously."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "beheben",
+          "example": "Der Techniker konnte den Fehler schnell beheben."
+        },
+        "uk": {
+          "text": "усувати, виправляти",
+          "example": "Технік зміг швидко усунути помилку."
+        },
+        "en": {
+          "text": "to fix, to resolve",
+          "example": "The technician was able to fix the error quickly."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "schieflaufen",
+          "example": "Hoffentlich wird bei der Präsentation nichts schieflaufen."
+        },
+        "uk": {
+          "text": "піти не так",
+          "example": "Сподіваюся, під час презентації нічого не піде не так."
+        },
+        "en": {
+          "text": "to go wrong",
+          "example": "Hopefully nothing will go wrong during the presentation."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "schädlich",
+          "example": "Laden Sie niemals schädliche Anhänge herunter.",
+          "notes": "EN: harmful | EN: detrimental"
+        },
+        "uk": {
+          "text": "шкідливий",
+          "example": "Ніколи не завантажуйте шкідливі вкладення."
+        },
+        "en": {
+          "text": "harmful, malicious",
+          "example": "Never download harmful attachments."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "behindern",
+          "example": "Geparkte Autos behindern oft den Verkehr in der engen Straße."
+        },
+        "uk": {
+          "text": "перешкоджати, заважати",
+          "example": "Припарковані авто часто перешкоджають руху на вузькій вулиці."
+        },
+        "en": {
+          "text": "to hinder, to obstruct",
+          "example": "Parked cars often obstruct traffic in the narrow street."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Problem erkennen",
+          "example": "Das Monitoring hilft, jedes Problem schnell zu erkennen.",
+          "notes": "EN: identify problem | From input 'identify problem / identifies problem'."
+        },
+        "uk": {
+          "text": "визначати проблему",
+          "example": "Моніторинг допомагає швидко визначати проблему."
+        },
+        "en": {
+          "text": "identify issue",
+          "example": "Monitoring helps identify an issue quickly."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "Hindernisse erkennen",
+          "example": "Frühzeitig Hindernisse zu erkennen spart viel Mühe.",
+          "notes": "From input 'identify obstacles / identifies obstacles'."
+        },
+        "uk": {
+          "text": "визначати перешкоди",
+          "example": "Вчасне визначення перешкод економить багато зусиль."
+        },
+        "en": {
+          "text": "identify obstacles",
+          "example": "Learning to identify obstacles early saves a lot of effort."
+        }
+      }
+    },
+    {
+      "id": "word-115",
+      "translations": {
+        "de": {
+          "text": "Risiko identifizieren",
+          "example": "Wir müssen jedes Risiko frühzeitig identifizieren."
+        },
+        "uk": {
+          "text": "визначати ризик",
+          "example": "Ми маємо визначати кожен ризик на ранньому етапі."
+        },
+        "en": {
+          "text": "identify risk",
+          "example": "We need to identify risk early on."
+        }
+      }
+    },
+    {
+      "id": "word-116",
+      "translations": {
+        "de": {
+          "text": "beeinträchtigt",
+          "example": "Durch den Baustellenlärm war unsere Konzentration stark beeinträchtigt."
+        },
+        "uk": {
+          "text": "порушений, ускладнений",
+          "example": "Через шум будівництва наша концентрація була сильно порушена."
+        },
+        "en": {
+          "text": "impaired, affected",
+          "example": "Our concentration was severely impaired by the construction noise."
+        }
+      }
+    },
+    {
+      "id": "word-117",
+      "translations": {
+        "de": {
+          "text": "unsachgemäße Behandlung",
+          "example": "Unsachgemäße Behandlung von Fehlern verursacht Abstürze."
+        },
+        "uk": {
+          "text": "неправильна обробка",
+          "example": "Неправильна обробка помилок спричиняє збої."
+        },
+        "en": {
+          "text": "improper handling",
+          "example": "Improper handling of errors causes crashes."
+        }
+      }
+    },
+    {
+      "id": "word-118",
+      "translations": {
+        "de": {
+          "text": "unlösbar",
+          "example": "Dieses Problem scheint auf den ersten Blick unlösbar."
+        },
+        "uk": {
+          "text": "нерозв’язний",
+          "example": "Ця проблема на перший погляд здається нерозв’язною."
+        },
+        "en": {
+          "text": "insoluble, unsolvable",
+          "example": "This problem seems unsolvable at first glance."
+        }
+      }
+    },
+    {
+      "id": "word-119",
+      "translations": {
+        "de": {
+          "text": "verschärfen",
+          "example": "Die neuen Zölle könnten den Handelskonflikt weiter verschärfen."
+        },
+        "uk": {
+          "text": "загострювати, посилювати",
+          "example": "Нові мита можуть ще більше загострити торговельний конфлікт."
+        },
+        "en": {
+          "text": "to intensify, to aggravate",
+          "example": "The new tariffs could further aggravate the trade conflict."
+        }
+      }
+    },
+    {
+      "id": "word-120",
+      "translations": {
+        "de": {
+          "text": "eingreifen",
+          "example": "Bei einem Notfall muss der Techniker sofort eingreifen.",
+          "notes": "Merged duplicates: to intervene (втручатися) | EN: intervene | From input 'intervene / intervenes'."
+        },
+        "uk": {
+          "text": "втручатися, вживати заходів",
+          "example": "У разі надзвичайної ситуації технік має негайно втрутитися."
+        },
+        "en": {
+          "text": "to intervene",
+          "example": "In an emergency, the technician must intervene immediately."
+        }
+      }
+    },
+    {
+      "id": "word-121",
+      "translations": {
+        "de": {
+          "text": "Problem untersuchen",
+          "example": "Die Entwickler untersuchen das gemeldete Problem.",
+          "notes": "From input 'investigate issue / investigates issue'."
+        },
+        "uk": {
+          "text": "розслідувати проблему",
+          "example": "Розробники розслідують повідомлену проблему."
+        },
+        "en": {
+          "text": "investigate issue",
+          "example": "The developers investigate the reported issue."
+        }
+      }
+    },
+    {
+      "id": "word-122",
+      "translations": {
+        "de": {
+          "text": "mitstreiten",
+          "example": "Sie möchte bei diesem Thema aktiv mitstreiten.",
+          "notes": "Separable irregular verb (streitet mit, stritt mit, hat mitgestritten)."
+        },
+        "uk": {
+          "text": "боротися разом, брати участь у суперечці",
+          "example": "Вона хоче активно боротися в цьому питанні."
+        },
+        "en": {
+          "text": "to join the fight/debate",
+          "example": "She wants to actively join the debate on this topic."
+        }
+      }
+    },
+    {
+      "id": "word-123",
+      "translations": {
+        "de": {
+          "text": "Verzögerungen begründen",
+          "example": "Wir müssen die Verzögerungen gegenüber dem Kunden begründen."
+        },
+        "uk": {
+          "text": "обґрунтовувати затримки",
+          "example": "Ми маємо обґрунтувати затримки перед клієнтом."
+        },
+        "en": {
+          "text": "justify delays",
+          "example": "We have to justify the delays to the client."
+        }
+      }
+    },
+    {
+      "id": "word-124",
+      "translations": {
+        "de": {
+          "text": "umbringen",
+          "example": "Der Täter drohte damit, seine Geisel umzubringen.",
+          "notes": "Separable irregular verb (bringt um, brachte um, hat umgebracht)."
+        },
+        "uk": {
+          "text": "вбивати, знищувати",
+          "example": "Злочинець погрожував убити свого заручника."
+        },
+        "en": {
+          "text": "to kill",
+          "example": "The perpetrator threatened to kill his hostage."
+        }
+      }
+    },
+    {
+      "id": "word-125",
+      "translations": {
+        "de": {
+          "text": "Problem beheben",
+          "example": "Der Support hilft, das gemeldete Problem schnell zu beheben."
+        },
+        "uk": {
+          "text": "керувати проблемою",
+          "example": "Підтримка допомагає швидко керувати повідомленою проблемою."
+        },
+        "en": {
+          "text": "manage issue",
+          "example": "Support helps manage the reported issue quickly."
+        }
+      }
+    },
+    {
+      "id": "word-126",
+      "translations": {
+        "de": {
+          "text": "das Risiko minimieren",
+          "example": "Klare Regeln helfen, das Risiko zu minimieren."
+        },
+        "uk": {
+          "text": "мінімізувати ризик",
+          "example": "Чіткі правила допомагають мінімізувати ризик."
+        },
+        "en": {
+          "text": "to minimize the risk",
+          "example": "Clear rules help to minimize the risk."
+        }
+      }
+    },
+    {
+      "id": "word-127",
+      "translations": {
+        "de": {
+          "text": "unterlaufen",
+          "example": "Dabei ist uns leider ein Fehler unterlaufen."
+        },
+        "uk": {
+          "text": "траплятися, прослизати",
+          "example": "При цьому в нас, на жаль, трапилася помилка."
+        },
+        "en": {
+          "text": "to occur (of a mistake), to slip in",
+          "example": "Unfortunately, a mistake occurred in the process."
+        }
+      }
+    },
+    {
+      "id": "word-128",
+      "translations": {
+        "de": {
+          "text": "operatives Risiko",
+          "example": "Ein Ausfall des Servers ist ein klassisches operatives Risiko."
+        },
+        "uk": {
+          "text": "операційний ризик",
+          "example": "Збій сервера — це класичний операційний ризик.",
+          "plural": "операційні ризики"
+        },
+        "en": {
+          "text": "operational risk",
+          "example": "A server outage is a classic operational risk.",
+          "plural": "operational risks"
+        }
+      }
+    },
+    {
+      "id": "word-129",
+      "translations": {
+        "de": {
+          "text": "überwinden",
+          "example": "Gemeinsam können wir diese Krise überwinden.",
+          "notes": "Merged duplicates: to overcome (подолати, долати) | EN: overcome"
+        },
+        "uk": {
+          "text": "долати",
+          "example": "Разом ми можемо подолати цю кризу."
+        },
+        "en": {
+          "text": "to overcome",
+          "example": "Together we can overcome this crisis."
+        }
+      }
+    },
+    {
+      "id": "word-130",
+      "translations": {
+        "de": {
+          "text": "verhindern",
+          "example": "Gute Backups verhindern Datenverlust.",
+          "notes": "Merged duplicates: to prevent (запобігати, перешкоджати) | EN: prevent | From input 'prevent / prevents'."
+        },
+        "uk": {
+          "text": "запобігати",
+          "example": "Хороші резервні копії запобігають втраті даних."
+        },
+        "en": {
+          "text": "to prevent",
+          "example": "Good backups prevent data loss."
+        }
+      }
+    },
+    {
+      "id": "word-131",
+      "translations": {
+        "de": {
+          "text": "gewaltbereit",
+          "example": "Die Polizei beobachtete eine kleine Gruppe gewaltbereiter Demonstranten.",
+          "notes": "Compound adjective: Gewalt + bereit."
+        },
+        "uk": {
+          "text": "схильний до насильства",
+          "example": "Поліція спостерігала за невеликою групою схильних до насильства демонстрантів."
+        },
+        "en": {
+          "text": "prone to violence, violent",
+          "example": "The police watched a small group of protesters prone to violence."
+        }
+      }
+    },
+    {
+      "id": "word-132",
+      "translations": {
+        "de": {
+          "text": "bedenklich",
+          "example": "Diese Entwicklung halte ich für sehr bedenklich."
+        },
+        "uk": {
+          "text": "сумнівний, тривожний",
+          "example": "Я вважаю цей розвиток подій дуже тривожним."
+        },
+        "en": {
+          "text": "questionable, alarming",
+          "example": "I consider this development very alarming."
+        }
+      }
+    },
+    {
+      "id": "word-133",
+      "translations": {
+        "de": {
+          "text": "die Gefahr erkennen",
+          "example": "Es ist wichtig, die Gefahr frühzeitig zu erkennen."
+        },
+        "uk": {
+          "text": "виявляти небезпеку",
+          "example": "Важливо вчасно виявляти небезпеку."
+        },
+        "en": {
+          "text": "to recognize the danger",
+          "example": "It is important to recognize the danger early."
+        }
+      }
+    },
+    {
+      "id": "word-134",
+      "translations": {
+        "de": {
+          "text": "ein Problem melden",
+          "example": "Sie können ein Problem direkt über das Formular melden."
+        },
+        "uk": {
+          "text": "повідомити про проблему",
+          "example": "Якщо щось не працює, повідомте про проблему підтримку."
+        },
+        "en": {
+          "text": "report a problem",
+          "example": "Users can report a problem in the app."
+        }
+      }
+    },
+    {
+      "id": "word-135",
+      "translations": {
+        "de": {
+          "text": "stoßen auf",
+          "example": "Wir sind bei der Migration auf ein Problem gestoßen.",
+          "notes": "From input 'ran into' (past tense of 'run into')."
+        },
+        "uk": {
+          "text": "натрапити на",
+          "example": "Ми натрапили на несподівану помилку в коді."
+        },
+        "en": {
+          "text": "run into",
+          "example": "We ran into a technical issue yesterday."
+        }
+      }
+    },
+    {
+      "id": "word-136",
+      "translations": {
+        "de": {
+          "text": "gravierend",
+          "example": "Das ist ein gravierender Fehler im System."
+        },
+        "uk": {
+          "text": "серйозний, критичний",
+          "example": "Це серйозна помилка в системі."
+        },
+        "en": {
+          "text": "serious, severe",
+          "example": "This is a serious error in the system."
+        }
+      }
+    },
+    {
+      "id": "word-137",
+      "translations": {
+        "de": {
+          "text": "erschießen",
+          "example": "Die Soldaten sollten niemanden erschießen.",
+          "notes": "Inseparable verb (ich erschieße)."
+        },
+        "uk": {
+          "text": "розстрілювати, застрелити",
+          "example": "Солдати не повинні були нікого розстрілювати."
+        },
+        "en": {
+          "text": "to shoot dead, to execute",
+          "example": "The soldiers were not supposed to shoot anyone."
+        }
+      }
+    },
+    {
+      "id": "word-138",
+      "translations": {
+        "de": {
+          "text": "Problem lösen",
+          "example": "Diese Änderung löst das Problem dauerhaft.",
+          "notes": "Normalized from input 'solve problem / solves problem'."
+        },
+        "uk": {
+          "text": "вирішувати проблему",
+          "example": "Ця зміна назавжди вирішує проблему."
+        },
+        "en": {
+          "text": "solve problem",
+          "example": "This change solves the problem permanently."
+        }
+      }
+    },
+    {
+      "id": "word-139",
+      "translations": {
+        "de": {
+          "text": "stehlen",
+          "example": "Jemand hat mein Fahrrad vor dem Bahnhof gestohlen.",
+          "notes": "EN: steal"
+        },
+        "uk": {
+          "text": "красти, викрадати",
+          "example": "Хтось украв мій велосипед перед вокзалом."
+        },
+        "en": {
+          "text": "to steal",
+          "example": "Someone stole my bicycle in front of the station."
+        }
+      }
+    },
+    {
+      "id": "word-140",
+      "translations": {
+        "de": {
+          "text": "bedrohen",
+          "example": "Sicherheitslücken können das gesamte System bedrohen.",
+          "notes": "EN: threaten"
+        },
+        "uk": {
+          "text": "погрожувати, загрожувати",
+          "example": "Вразливості безпеки можуть загрожувати всій системі."
+        },
+        "en": {
+          "text": "to threaten",
+          "example": "Security vulnerabilities can threaten the entire system."
+        }
+      }
+    },
+    {
+      "id": "word-141",
+      "translations": {
+        "de": {
+          "text": "drohen",
+          "example": "Bei verspäteter Zahlung drohen zusätzliche Gebühren."
+        },
+        "uk": {
+          "text": "загрожувати",
+          "example": "У разі затримки оплати загрожують додаткові збори."
+        },
+        "en": {
+          "text": "to threaten",
+          "example": "Additional fees threaten in the event of late payment."
+        }
+      }
+    },
+    {
+      "id": "word-142",
+      "translations": {
+        "de": {
+          "text": "Existenz bedrohen",
+          "example": "Hohe Schulden können die Existenz der Firma bedrohen."
+        },
+        "uk": {
+          "text": "ставити під загрозу існування",
+          "example": "Великі борги можуть поставити під загрозу існування фірми."
+        },
+        "en": {
+          "text": "to threaten existence",
+          "example": "High debts can threaten the existence of the company."
+        }
+      }
+    },
+    {
+      "id": "word-143",
+      "translations": {
+        "de": {
+          "text": "Verpflichtungen bedrohen",
+          "example": "Lieferengpässe können vertragliche Verpflichtungen bedrohen."
+        },
+        "uk": {
+          "text": "ставити під загрозу зобов’язання",
+          "example": "Перебої з постачанням можуть поставити під загрозу договірні зобов’язання."
+        },
+        "en": {
+          "text": "to threaten obligations",
+          "example": "Supply bottlenecks can threaten contractual obligations."
+        }
+      }
+    },
+    {
+      "id": "word-144",
+      "translations": {
+        "de": {
+          "text": "bedroht",
+          "example": "Viele seltene Tierarten sind vom Aussterben bedroht."
+        },
+        "uk": {
+          "text": "під загрозою",
+          "example": "Багато рідкісних видів тварин перебувають під загрозою зникнення."
+        },
+        "en": {
+          "text": "threatened / endangered",
+          "example": "Many rare animal species are threatened with extinction."
+        }
+      }
+    },
+    {
+      "id": "word-145",
+      "translations": {
+        "de": {
+          "text": "existenzbedrohend",
+          "example": "Ein langer Systemausfall kann für die Firma existenzbedrohend sein."
+        },
+        "uk": {
+          "text": "такий, що загрожує існуванню",
+          "example": "Тривалий збій системи може загрожувати існуванню фірми."
+        },
+        "en": {
+          "text": "threatening existence, existential",
+          "example": "A long system outage can threaten the company's existence."
+        }
+      }
+    },
+    {
+      "id": "word-146",
+      "translations": {
+        "de": {
+          "text": "chancenlos",
+          "example": "Ohne Vorbereitung ist man im Finale chancenlos."
+        },
+        "uk": {
+          "text": "без шансів",
+          "example": "Без підготовки у фіналі немає жодних шансів."
+        },
+        "en": {
+          "text": "without a chance",
+          "example": "Without preparation you stand no chance in the final."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2166 @@
+{
+  "schemaVersion": 1,
+  "id": "home-and-family-3",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Schwester",
+          "article": "die",
+          "plural": "Schwestern",
+          "example": "Meine Schwester studiert Medizin."
+        },
+        "uk": {
+          "text": "сестра",
+          "plural": "сестри",
+          "example": "Моя сестра вивчає медицину."
+        },
+        "en": {
+          "text": "sister",
+          "plural": "sisters",
+          "example": "My sister studies medicine."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Seife",
+          "article": "die",
+          "plural": "Seifen",
+          "example": "Bitte wasch dir die Hände mit Seife."
+        },
+        "uk": {
+          "text": "мило",
+          "plural": "мила",
+          "example": "Будь ласка, помий руки з милом."
+        },
+        "en": {
+          "text": "soap",
+          "plural": "soaps",
+          "example": "Please wash your hands with soap."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Steckdose",
+          "article": "die",
+          "plural": "Steckdosen",
+          "example": "Neben dem Schreibtisch gibt es zwei freie Steckdosen.",
+          "notes": "EN: electrical outlet"
+        },
+        "uk": {
+          "text": "розетка",
+          "plural": "розетки",
+          "example": "Біля письмового столу є дві вільні розетки."
+        },
+        "en": {
+          "text": "socket",
+          "plural": "sockets",
+          "example": "There are two free sockets next to the desk."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Sofa",
+          "article": "das",
+          "plural": "Sofas",
+          "example": "Auf dem Sofa liegt eine warme Decke."
+        },
+        "uk": {
+          "text": "диван",
+          "plural": "дивани",
+          "example": "На дивані лежить тепла ковдра."
+        },
+        "en": {
+          "text": "sofa",
+          "plural": "sofas",
+          "example": "A warm blanket is lying on the sofa."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Fleck",
+          "article": "der",
+          "example": "Auf dem Teppich ist ein dunkler Fleck.",
+          "plural": "Flecken"
+        },
+        "uk": {
+          "text": "пляма",
+          "example": "На килимі є темна пляма.",
+          "plural": "плями"
+        },
+        "en": {
+          "text": "stain",
+          "example": "There is a dark stain on the carpet.",
+          "plural": "stains"
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Treppe",
+          "article": "die",
+          "plural": "Treppen",
+          "example": "Ich nehme lieber die Treppe als den Aufzug.",
+          "notes": "From input 'stairs' (plural in English). | Also: Treppenstufe | Single step; 'Treppe' (die) = staircase/stairs."
+        },
+        "uk": {
+          "text": "сходи",
+          "example": "Я краще піднімуся сходами, ніж поїду ліфтом."
+        },
+        "en": {
+          "text": "stair",
+          "plural": "stairs",
+          "example": "I prefer taking the stairs over the elevator."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Treppenhaus",
+          "article": "das",
+          "plural": "die Treppenhäuser",
+          "example": "Das Treppenhaus wird jeden Freitag geputzt."
+        },
+        "uk": {
+          "text": "сходова клітка, під'їзд",
+          "plural": "під'їзди",
+          "example": "Під'їзд прибирають щоп'ятниці."
+        },
+        "en": {
+          "text": "stairwell, staircase",
+          "plural": "stairwells",
+          "example": "The stairwell is cleaned every Friday."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Stock",
+          "example": "Der Hund trägt einen langen Stock im Maul.",
+          "article": "der",
+          "plural": "Stöcke"
+        },
+        "uk": {
+          "text": "паличка, палиця",
+          "example": "Собака приніс дерев'яну паличку.",
+          "plural": "палички"
+        },
+        "en": {
+          "text": "stick",
+          "example": "He used a wooden stick to stir the paint.",
+          "plural": "sticks"
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Hocker",
+          "article": "der",
+          "plural": "Hocker",
+          "example": "In der Küche steht ein kleiner Hocker."
+        },
+        "uk": {
+          "text": "табурет",
+          "plural": "табурети",
+          "example": "На кухні стоїть маленький табурет."
+        },
+        "en": {
+          "text": "stool",
+          "plural": "stools",
+          "example": "There is a small stool in the kitchen."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Stockwerk, Etage",
+          "article": "das",
+          "plural": "Stockwerke",
+          "example": "Das Gebäude hat fünf Stockwerke."
+        },
+        "uk": {
+          "text": "поверх",
+          "plural": "поверхи",
+          "example": "Ця будівля має п’ять поверхів."
+        },
+        "en": {
+          "text": "storey",
+          "plural": "storeys",
+          "example": "The building has five storeys."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Herd",
+          "article": "der",
+          "plural": "Herde",
+          "example": "Die Suppe kocht schon auf dem Herd."
+        },
+        "uk": {
+          "text": "піч / плита",
+          "plural": "плити",
+          "example": "Суп уже вариться на плиті."
+        },
+        "en": {
+          "text": "stove",
+          "plural": "stoves",
+          "example": "The soup is already boiling on the stove."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Nachname",
+          "example": "Bitte tragen Sie Ihren Vor- und Nachnamen ein.",
+          "article": "der",
+          "plural": "Nachnamen"
+        },
+        "uk": {
+          "text": "прізвище",
+          "example": "Вкажіть своє ім'я та прізвище в анкеті.",
+          "plural": "прізвища"
+        },
+        "en": {
+          "text": "surname",
+          "example": "His surname is very common in Ukraine.",
+          "plural": "surnames"
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Tisch",
+          "article": "der",
+          "plural": "Tische",
+          "example": "Das Buch liegt auf dem Tisch."
+        },
+        "uk": {
+          "text": "стіл",
+          "plural": "столи",
+          "example": "Книга лежить на столі."
+        },
+        "en": {
+          "text": "table",
+          "plural": "tables",
+          "example": "The book is on the table."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Teenager",
+          "article": "der",
+          "plural": "Teenager",
+          "example": "Viele Teenager verbringen viel Zeit am Handy."
+        },
+        "uk": {
+          "text": "підліток",
+          "plural": "підлітки",
+          "example": "Багато підлітків проводять багато часу в телефоні."
+        },
+        "en": {
+          "text": "teenager",
+          "plural": "teenagers",
+          "example": "Many teenagers spend a lot of time on their phones."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Mieter",
+          "article": "der",
+          "plural": "Mieter",
+          "example": "Der Mieter zahlt die Miete monatlich.",
+          "notes": "EN: tenant"
+        },
+        "uk": {
+          "text": "орендар",
+          "plural": "орендарі",
+          "example": "Орендар сплачує орендну плату щомісяця."
+        },
+        "en": {
+          "text": "tenant, lessee",
+          "plural": "tenants",
+          "example": "The tenant pays the rent monthly."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Terrasse",
+          "article": "die",
+          "plural": "Terrassen",
+          "example": "Auf der sonnigen Terrasse trinken wir nachmittags Kaffee."
+        },
+        "uk": {
+          "text": "тераса",
+          "plural": "тераси",
+          "example": "На сонячній терасі ми п’ємо каву по обіді."
+        },
+        "en": {
+          "text": "terrace",
+          "plural": "terraces",
+          "example": "We drink coffee on the sunny terrace in the afternoon."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Thermostat",
+          "article": "der",
+          "plural": "Thermostate",
+          "example": "Stelle den Thermostat bitte auf einundzwanzig Grad."
+        },
+        "uk": {
+          "text": "термостат",
+          "plural": "термостати",
+          "example": "Встанови термостат на двадцять один градус."
+        },
+        "en": {
+          "text": "thermostat",
+          "plural": "thermostats",
+          "example": "Please set the thermostat to twenty-one degrees."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Fliese",
+          "article": "die",
+          "example": "Im Badezimmer ist eine Fliese gesprungen.",
+          "plural": "Fliesen"
+        },
+        "uk": {
+          "text": "плитка",
+          "example": "У ванній кімнаті тріснула одна плитка.",
+          "plural": "плитки"
+        },
+        "en": {
+          "text": "tile",
+          "example": "A tile cracked in the bathroom.",
+          "plural": "tiles"
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Toaster",
+          "article": "der",
+          "plural": "Toaster",
+          "example": "Morgens benutze ich den Toaster für mein Frühstück."
+        },
+        "uk": {
+          "text": "тостер",
+          "plural": "тостери",
+          "example": "Уранці я користуюся тостером для сніданку."
+        },
+        "en": {
+          "text": "toaster",
+          "plural": "toasters",
+          "example": "In the morning I use the toaster for my breakfast."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Kleinkind",
+          "article": "das",
+          "plural": "Kleinkinder",
+          "example": "Das Kleinkind lernt gerade laufen."
+        },
+        "uk": {
+          "text": "малюк",
+          "plural": "малюки",
+          "example": "Малюк саме вчиться ходити."
+        },
+        "en": {
+          "text": "toddler",
+          "plural": "toddlers",
+          "example": "The toddler is just learning to walk."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Zusammengehörigkeit",
+          "article": "die",
+          "example": "Gemeinsame Erfolge fördern das Gefühl der Zusammengehörigkeit."
+        },
+        "uk": {
+          "text": "відчуття приналежності / єдність",
+          "example": "Спільні успіхи зміцнюють відчуття єдності."
+        },
+        "en": {
+          "text": "togetherness / sense of belonging",
+          "example": "Shared successes promote a sense of togetherness."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Toilette",
+          "article": "die",
+          "plural": "Toiletten",
+          "example": "Entschuldigung, wo ist die Toilette?"
+        },
+        "uk": {
+          "text": "туалет",
+          "plural": "туалети",
+          "example": "Перепрошую, де тут туалет?"
+        },
+        "en": {
+          "text": "toilet",
+          "plural": "toilets",
+          "example": "Excuse me, where is the toilet?"
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Werkzeug",
+          "article": "das",
+          "plural": "Werkzeuge",
+          "example": "Für die Reparatur brauche ich nur einfaches Werkzeug.",
+          "notes": "Also das Tool (software tool)."
+        },
+        "uk": {
+          "text": "інструмент",
+          "plural": "інструменти",
+          "example": "Для ремонту мені потрібен лише простий інструмент."
+        },
+        "en": {
+          "text": "tool",
+          "plural": "tools",
+          "example": "I only need simple tools for the repair."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Werkzeugkasten",
+          "article": "der",
+          "example": "Der Hammer liegt oben im Werkzeugkasten.",
+          "plural": "Werkzeugkästen"
+        },
+        "uk": {
+          "text": "ящик інструментів",
+          "example": "Молоток лежить зверху в ящику інструментів.",
+          "plural": "ящики інструментів"
+        },
+        "en": {
+          "text": "toolbox",
+          "example": "The hammer is on top in the toolbox.",
+          "plural": "toolboxes"
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Handtuch",
+          "article": "das",
+          "plural": "Handtücher",
+          "example": "Im Bad liegt ein frisches Handtuch."
+        },
+        "uk": {
+          "text": "рушник",
+          "plural": "рушники",
+          "example": "У ванній лежить свіжий рушник."
+        },
+        "en": {
+          "text": "towel",
+          "plural": "towels",
+          "example": "There is a fresh towel in the bathroom."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Stadt",
+          "article": "die",
+          "plural": "Städte",
+          "example": "Diese kleine Stadt ist sehr ruhig.",
+          "notes": "EN: city"
+        },
+        "uk": {
+          "text": "місто / містечко",
+          "plural": "міста",
+          "example": "Це невелике містечко дуже спокійне."
+        },
+        "en": {
+          "text": "town",
+          "plural": "towns",
+          "example": "This small town is very quiet."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Spielzeug",
+          "article": "das",
+          "plural": "Spielzeuge",
+          "example": "Das Kind räumt sein Spielzeug auf."
+        },
+        "uk": {
+          "text": "іграшка",
+          "plural": "іграшки",
+          "example": "Дитина прибирає свої іграшки."
+        },
+        "en": {
+          "text": "toy",
+          "plural": "toys",
+          "example": "The child puts away its toys."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Zwilling",
+          "article": "der",
+          "plural": "Zwillinge",
+          "example": "Die beiden Brüder sind Zwillinge."
+        },
+        "uk": {
+          "text": "близнюк",
+          "plural": "близнюки",
+          "example": "Ці двоє братів — близнюки."
+        },
+        "en": {
+          "text": "twin",
+          "plural": "twins",
+          "example": "The two brothers are twins."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Onkel",
+          "article": "der",
+          "plural": "Onkel",
+          "example": "Mein Onkel besucht uns am Wochenende."
+        },
+        "uk": {
+          "text": "дядько",
+          "plural": "дядьки",
+          "example": "Мій дядько відвідає нас на вихідних."
+        },
+        "en": {
+          "text": "uncle",
+          "plural": "uncles",
+          "example": "My uncle is visiting us this weekend."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Erziehung",
+          "article": "die",
+          "example": "Eine liebevolle Erziehung stärkt das Selbstvertrauen der Kinder."
+        },
+        "uk": {
+          "text": "виховання",
+          "example": "Турботливе виховання зміцнює впевненість дітей у собі."
+        },
+        "en": {
+          "text": "upbringing, education",
+          "example": "A loving upbringing strengthens children's self-confidence."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Nebenkostenabrechnung",
+          "article": "die",
+          "plural": "die Nebenkostenabrechnungen",
+          "example": "Einmal im Jahr bekommt man die Nebenkostenabrechnung."
+        },
+        "uk": {
+          "text": "розрахунок додаткових комунальних витрат",
+          "plural": "розрахунки додаткових витрат",
+          "example": "Раз на рік отримують розрахунок додаткових витрат."
+        },
+        "en": {
+          "text": "utility bill statement",
+          "plural": "utility bill statements",
+          "example": "Once a year you receive the utility bill statement."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Nebenkosten",
+          "article": "die",
+          "plural": "die Nebenkosten",
+          "example": "Heizung und Wasser gehören zu den monatlichen Nebenkosten.",
+          "notes": "Plural only (Pluraletantum)."
+        },
+        "uk": {
+          "text": "додаткові комунальні витрати",
+          "plural": "додаткові витрати",
+          "example": "Опалення та вода належать до щомісячних додаткових витрат."
+        },
+        "en": {
+          "text": "utility costs, additional charges",
+          "plural": "utility costs",
+          "example": "Heating and water belong to the monthly utility costs."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Vakuum",
+          "article": "das",
+          "plural": "Vakua",
+          "example": "Im Weltall herrscht ein nahezu perfektes Vakuum.",
+          "notes": "Variant also includes 'пилосос' (der Staubsauger / vacuum cleaner)"
+        },
+        "uk": {
+          "text": "вакуум, пилосос",
+          "example": "У космосі панує майже ідеальний вакуум."
+        },
+        "en": {
+          "text": "vacuum",
+          "plural": "vacuums",
+          "example": "There is an almost perfect vacuum in outer space."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Ventil",
+          "article": "das",
+          "example": "Drehen Sie das Ventil zu, bevor Sie das Rohr öffnen.",
+          "plural": "Ventile"
+        },
+        "uk": {
+          "text": "клапан",
+          "example": "Перекрийте клапан перед тим, як відкривати трубу.",
+          "plural": "клапани"
+        },
+        "en": {
+          "text": "valve",
+          "example": "Close the valve before opening the pipe.",
+          "plural": "valves"
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Vase",
+          "article": "die",
+          "plural": "Vasen",
+          "example": "Auf dem Tisch steht eine Vase mit frischen Blumen."
+        },
+        "uk": {
+          "text": "ваза",
+          "plural": "вази",
+          "example": "На столі стоїть ваза зі свіжими квітами."
+        },
+        "en": {
+          "text": "vase",
+          "plural": "vases",
+          "example": "There is a vase with fresh flowers on the table."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Belüftung",
+          "article": "die",
+          "example": "Eine gute Belüftung im Büro ist wichtig."
+        },
+        "uk": {
+          "text": "вентиляція",
+          "example": "Хороша вентиляція в офісі дуже важлива."
+        },
+        "en": {
+          "text": "ventilation",
+          "example": "Good ventilation in the office is important."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Villa",
+          "article": "die",
+          "plural": "Villen",
+          "example": "Die Familie mietet eine Villa am Meer."
+        },
+        "uk": {
+          "text": "вілла",
+          "plural": "вілли",
+          "example": "Родина орендує віллу біля моря."
+        },
+        "en": {
+          "text": "villa",
+          "plural": "villas",
+          "example": "The family is renting a villa by the sea."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Dorf",
+          "article": "das",
+          "plural": "Dörfer",
+          "example": "Meine Großeltern leben in einem kleinen Dorf."
+        },
+        "uk": {
+          "text": "село",
+          "plural": "села",
+          "example": "Мої дідусь і бабуся живуть у маленькому селі."
+        },
+        "en": {
+          "text": "village",
+          "plural": "villages",
+          "example": "My grandparents live in a small village."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Wand",
+          "article": "die",
+          "plural": "Wände",
+          "example": "Wir streichen die Wand im Wohnzimmer weiß."
+        },
+        "uk": {
+          "text": "стіна",
+          "plural": "стіни",
+          "example": "Ми фарбуємо стіну у вітальні в білий колір."
+        },
+        "en": {
+          "text": "wall",
+          "plural": "walls",
+          "example": "We are painting the wall in the living room white."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Dübel",
+          "article": "der",
+          "plural": "Dübel",
+          "example": "Für das schwere Regal braucht man stabile Dübel in der Wand."
+        },
+        "uk": {
+          "text": "дюбель",
+          "plural": "дюбелі",
+          "example": "Для важкої полиці потрібні міцні дюбелі в стіні."
+        },
+        "en": {
+          "text": "wall plug, dowel",
+          "plural": "wall plugs, dowels",
+          "example": "For the heavy shelf, you need sturdy wall plugs in the wall."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Tapete",
+          "article": "die",
+          "example": "Wir möchten im Wohnzimmer eine helle Tapete anbringen.",
+          "plural": "Tapeten"
+        },
+        "uk": {
+          "text": "шпалери",
+          "example": "Ми хочемо поклеїти світлі шпалери у вітальні."
+        },
+        "en": {
+          "text": "wallpaper",
+          "example": "We want to put up light wallpaper in the living room.",
+          "plural": "wallpapers"
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Waschen",
+          "article": "das",
+          "example": "Das Waschen der Kleidung dauert eine Stunde."
+        },
+        "uk": {
+          "text": "прання",
+          "example": "Прання одягу триває одну годину."
+        },
+        "en": {
+          "text": "washing",
+          "example": "Washing the clothes takes one hour."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Waschmaschine",
+          "article": "die",
+          "plural": "Waschmaschinen",
+          "example": "Die Waschmaschine steht im Badezimmer."
+        },
+        "uk": {
+          "text": "пральна машина",
+          "plural": "пральні машини",
+          "example": "Пральна машина стоїть у ванній кімнаті."
+        },
+        "en": {
+          "text": "washing machine",
+          "plural": "washing machines",
+          "example": "The washing machine is in the bathroom."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Abfall",
+          "article": "der",
+          "plural": "Abfälle",
+          "example": "Bitte trennen Sie Papier, Plastik und restlichen Abfall."
+        },
+        "uk": {
+          "text": "відходи / сміття",
+          "plural": "відходи",
+          "example": "Будь ласка, сортуйте папір, пластик та інші відходи."
+        },
+        "en": {
+          "text": "waste / trash",
+          "plural": "wastes",
+          "example": "Please separate paper, plastic, and residual waste."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Wasserversorgung",
+          "article": "die",
+          "example": "Die städtische Wasserversorgung funktioniert einwandfrei.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "водопостачання",
+          "example": "Міське водопостачання працює бездоганно."
+        },
+        "en": {
+          "text": "water supply",
+          "example": "The municipal water supply works flawlessly."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Hochzeit",
+          "article": "die",
+          "plural": "Hochzeiten",
+          "example": "Wir sind nächsten Monat zu einer Hochzeit eingeladen."
+        },
+        "uk": {
+          "text": "весілля",
+          "plural": "весілля",
+          "example": "Нас запросили на весілля наступного місяця."
+        },
+        "en": {
+          "text": "wedding",
+          "plural": "weddings",
+          "example": "We are invited to a wedding next month."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Brunnen",
+          "article": "der",
+          "plural": "Brunnen",
+          "example": "Auf dem Marktplatz steht ein alter steinerner Brunnen.",
+          "notes": "EN: fountain"
+        },
+        "uk": {
+          "text": "криниця, фонтан",
+          "plural": "криниці, фонтани",
+          "example": "На ринковій площі стоїть старий кам'яний фонтан."
+        },
+        "en": {
+          "text": "well, fountain",
+          "plural": "wells, fountains",
+          "example": "On the market square stands an old stone fountain."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Ehefrau",
+          "article": "die",
+          "plural": "Ehefrauen",
+          "example": "Seine Ehefrau spricht fließend Französisch."
+        },
+        "uk": {
+          "text": "дружина",
+          "plural": "дружини",
+          "example": "Його дружина вільно говорить французькою."
+        },
+        "en": {
+          "text": "wife",
+          "plural": "wives",
+          "example": "His wife speaks French fluently."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Fenster",
+          "article": "das",
+          "plural": "Fenster",
+          "example": "Öffne bitte das Fenster."
+        },
+        "uk": {
+          "text": "вікно",
+          "plural": "вікна",
+          "example": "Відчини, будь ласка, вікно."
+        },
+        "en": {
+          "text": "window",
+          "plural": "windows",
+          "example": "Please open the window."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Verdrahtung",
+          "article": "die",
+          "plural": "Verdrahtungen",
+          "example": "Der Elektriker überprüfte die gesamte Verdrahtung im Haus.",
+          "notes": "Also: Verkabelung"
+        },
+        "uk": {
+          "text": "проводка",
+          "plural": "проводки",
+          "example": "Електрик перевірив усю проводку в будинку."
+        },
+        "en": {
+          "text": "wiring",
+          "plural": "wirings",
+          "example": "The electrician checked all the wiring in the house."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Frau",
+          "article": "die",
+          "plural": "Frauen",
+          "example": "Die Frau spricht sehr ruhig."
+        },
+        "uk": {
+          "text": "жінка",
+          "plural": "жінки",
+          "example": "Жінка говорить дуже спокійно."
+        },
+        "en": {
+          "text": "woman",
+          "plural": "women",
+          "example": "The woman speaks very calmly."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Hof",
+          "article": "der",
+          "plural": "Höfe",
+          "example": "Die Kinder spielen im Hof."
+        },
+        "uk": {
+          "text": "двір / подвір’я",
+          "plural": "двори",
+          "example": "Діти граються у дворі."
+        },
+        "en": {
+          "text": "yard",
+          "plural": "yards",
+          "example": "The children are playing in the yard."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Trennungsjahr",
+          "article": "das",
+          "plural": "die Trennungsjahre",
+          "example": "Vor der Scheidung ist in Deutschland meist ein Trennungsjahr nötig."
+        },
+        "uk": {
+          "text": "рік окремого проживання",
+          "plural": "роки окремого проживання",
+          "example": "Перед розлученням у Німеччині зазвичай потрібен рік окремого проживання."
+        },
+        "en": {
+          "text": "year of separation",
+          "plural": "years of separation",
+          "example": "Before divorce, a year of separation is usually required in Germany."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "geboren",
+          "example": "Sie wurde im Jahr 1995 in Kiew geboren."
+        },
+        "uk": {
+          "text": "народжений",
+          "example": "Вона народилася в Києві у 1995 році."
+        },
+        "en": {
+          "text": "born",
+          "example": "She was born in Kyiv in 1995."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "bürsten",
+          "example": "Vergiss nicht, dir morgens die Zähne zu putzen oder das Fell zu bürsten.",
+          "notes": "From input 'brush / brushes'; for teeth use 'putzen', for hair/coat 'bürsten'."
+        },
+        "uk": {
+          "text": "чистити щіткою",
+          "example": "Потрібно регулярно чистити пальто щіткою."
+        },
+        "en": {
+          "text": "brush",
+          "example": "You should brush your coat regularly."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "kämmen",
+          "example": "Sie kämmt sich jeden Morgen die Haare.",
+          "notes": "From input 'comb / combs'."
+        },
+        "uk": {
+          "text": "розчісувати",
+          "example": "Вона щоранку розчісує волосся."
+        },
+        "en": {
+          "text": "comb",
+          "example": "She combs her hair every morning."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "dekorieren",
+          "example": "Zu Weihnachten dekorieren wir das ganze Haus.",
+          "notes": "From input 'decorate / decorates'."
+        },
+        "uk": {
+          "text": "декорувати / прикрашати",
+          "example": "На Різдво ми прикрашаємо весь дім."
+        },
+        "en": {
+          "text": "decorate",
+          "example": "At Christmas, we decorate the whole house."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "geschieden",
+          "example": "Seine Eltern sind seit zwei Jahren geschieden.",
+          "notes": "Adjective/participle; variant also references 'sich scheiden lassen' (to get divorced)."
+        },
+        "uk": {
+          "text": "розлучений",
+          "example": "Його батьки розлучені вже два роки."
+        },
+        "en": {
+          "text": "divorced",
+          "example": "His parents have been divorced for two years."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "abstauben",
+          "example": "Jedes Wochenende staube ich die Regale ab.",
+          "notes": "From input 'dust / dusts'; also 'Staub wischen'."
+        },
+        "uk": {
+          "text": "витирати пил",
+          "example": "Кожних вихідних я витираю пил із полиць."
+        },
+        "en": {
+          "text": "dust",
+          "example": "Every weekend I dust the shelves."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "wohnen",
+          "example": "Sie wohnen schon seit vielen Jahren in dieser ruhigen Gegend.",
+          "notes": "EN: reside"
+        },
+        "uk": {
+          "text": "мешкати",
+          "example": "Вони вже багато років мешкають у цьому тихому районі."
+        },
+        "en": {
+          "text": "dwell",
+          "example": "They have dwelled in this quiet area for many years."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "falten",
+          "example": "Nach dem Trocknen falte ich die T-Shirts ordentlich.",
+          "notes": "From input 'fold / folds'; for laundry also 'zusammenlegen'. | Also: falten / zusammenklappen"
+        },
+        "uk": {
+          "text": "складати",
+          "example": "Після сушіння я акуратно складаю футболки."
+        },
+        "en": {
+          "text": "fold",
+          "example": "After drying, I fold the T-shirts neatly."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "bügeln",
+          "example": "Ich muss heute Abend noch mein Hemd bügeln.",
+          "notes": "From input 'iron / irons'."
+        },
+        "uk": {
+          "text": "прасувати",
+          "example": "Сьогодні ввечері мені ще треба попрасувати сорочку."
+        },
+        "en": {
+          "text": "iron",
+          "example": "I still need to iron my shirt tonight."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "stricken",
+          "example": "Meine Großmutter kann sehr gut stricken."
+        },
+        "uk": {
+          "text": "в’язати",
+          "example": "Моя бабуся вміє дуже гарно в’язати."
+        },
+        "en": {
+          "text": "knit",
+          "example": "My grandmother can knit very well."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "leben / wohnen",
+          "example": "Sie wohnen in Kyjiw.",
+          "notes": "'leben' = to be alive / live; 'wohnen' = to reside. | From input 'live / lives'; as adjective/adverb also means 'live' (прямий ефір)."
+        },
+        "uk": {
+          "text": "жити",
+          "example": "Вони живуть у Києві."
+        },
+        "en": {
+          "text": "live",
+          "example": "They live in Kyiv."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "heiraten",
+          "example": "Sie wollen im nächsten Sommer heiraten.",
+          "notes": "From input 'marry (marry / marries)'."
+        },
+        "uk": {
+          "text": "одружуватися",
+          "example": "Вони вирішили одружитися восени."
+        },
+        "en": {
+          "text": "marry",
+          "example": "They plan to marry in June."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "wischen",
+          "example": "Ich muss heute noch den Küchenboden wischen.",
+          "notes": "From input 'mop / mops'."
+        },
+        "uk": {
+          "text": "мити підлогу",
+          "example": "Сьогодні мені ще треба помити підлогу на кухні."
+        },
+        "en": {
+          "text": "mop",
+          "example": "I still need to mop the kitchen floor today."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "renovieren",
+          "example": "Sie renovieren gerade ihre alte Wohnung.",
+          "notes": "From input 'renovate / renovates'."
+        },
+        "uk": {
+          "text": "оновлювати / ремонтувати",
+          "example": "Вони зараз ремонтують свою стару квартиру."
+        },
+        "en": {
+          "text": "renovate",
+          "example": "They are currently renovating their old apartment."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "sich rasieren",
+          "example": "Er rasiert sich jeden Morgen vor der Arbeit."
+        },
+        "uk": {
+          "text": "голитися",
+          "example": "Він голиться щоранку перед роботою."
+        },
+        "en": {
+          "text": "shave",
+          "example": "He shaves every morning before work."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "einweichen",
+          "example": "Lass die Bohnen über Nacht in Wasser einweichen."
+        },
+        "uk": {
+          "text": "замочувати",
+          "example": "Залиш квасолю замочуватися у воді на ніч."
+        },
+        "en": {
+          "text": "soak",
+          "example": "Let the beans soak in water overnight."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "fegen",
+          "example": "Ich muss noch den Boden in der Küche fegen.",
+          "notes": "From input 'sweep / sweeps'; also 'kehren'."
+        },
+        "uk": {
+          "text": "підмітати",
+          "example": "Мені ще треба підмести підлогу на кухні."
+        },
+        "en": {
+          "text": "sweep",
+          "example": "I still need to sweep the kitchen floor."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "zusammen",
+          "example": "Wir essen heute Abend zusammen."
+        },
+        "uk": {
+          "text": "разом",
+          "example": "Ми вечеряємо сьогодні разом."
+        },
+        "en": {
+          "text": "together",
+          "example": "We are having dinner together tonight."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "aufwachen / wecken",
+          "example": "Ich wache immer um sieben Uhr auf.",
+          "notes": "From input 'wake (wake / wakes)'. 'aufwachen' = wake up; 'wecken' = wake someone."
+        },
+        "uk": {
+          "text": "прокидатися / будити",
+          "example": "Я завжди прокидаюся о сьомій."
+        },
+        "en": {
+          "text": "wake",
+          "example": "I always wake up at seven o'clock."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "gemütlich",
+          "example": "Mit den warmen Lampen wirkt das Zimmer sehr gemütlich."
+        },
+        "uk": {
+          "text": "затишний",
+          "example": "Із теплим освітленням кімната виглядає дуже затишною."
+        },
+        "en": {
+          "text": "cozy",
+          "example": "With the warm lamps, the room feels very cozy."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "geschmückt",
+          "example": "Der geschmückte Saal sah wunderschön aus.",
+          "notes": "Participle/adjective from schmücken (ich schmücke - to decorate)."
+        },
+        "uk": {
+          "text": "прикрашений",
+          "example": "Прикрашена зала виглядала чудово."
+        },
+        "en": {
+          "text": "decorated",
+          "example": "The decorated hall looked wonderful."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Ess-, Speise-",
+          "example": "Wir sitzen im Esszimmer.",
+          "notes": "Used as a modifier in compounds like 'dining room' (Esszimmer), 'dining table' (Esstisch)."
+        },
+        "uk": {
+          "text": "обідній",
+          "example": "Ми сидимо за обіднім столом."
+        },
+        "en": {
+          "text": "dining",
+          "example": "We are sitting at the dining table."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "älter",
+          "example": "Mein älterer Bruder wohnt in Hamburg."
+        },
+        "uk": {
+          "text": "старший",
+          "example": "Мій старший брат живе в Гамбурзі."
+        },
+        "en": {
+          "text": "elder",
+          "example": "My elder brother lives in Hamburg."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "älteste",
+          "example": "Mein ältester Bruder lebt in Berlin.",
+          "notes": "Superlative form of 'old' used for family members."
+        },
+        "uk": {
+          "text": "найстарший",
+          "example": "Мій найстарший брат живе в Берліні."
+        },
+        "en": {
+          "text": "eldest",
+          "example": "My eldest brother lives in Berlin."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "weiblich",
+          "example": "Die weibliche Stimme klang sehr ruhig und freundlich."
+        },
+        "uk": {
+          "text": "жіночий",
+          "example": "Жіночий голос звучав дуже спокійно та приязно."
+        },
+        "en": {
+          "text": "female",
+          "example": "The female voice sounded very calm and friendly."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "bewohnt",
+          "example": "Diese Insel ist seit Jahrhunderten bewohnt."
+        },
+        "uk": {
+          "text": "населений",
+          "example": "Цей острів населений уже століттями."
+        },
+        "en": {
+          "text": "inhabited",
+          "example": "This island has been inhabited for centuries."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "lebend / Wohn-",
+          "example": "Die Lebenshaltungskosten sind gestiegen.",
+          "notes": "Used as adjective 'living' or noun 'Lebensunterhalt' (життя)."
+        },
+        "uk": {
+          "text": "житловий / життя",
+          "example": "Вартість життя зросла."
+        },
+        "en": {
+          "text": "living",
+          "example": "The cost of living has risen."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "männlich",
+          "example": "Auf dem Formular kreuzt er das Feld männlich an."
+        },
+        "uk": {
+          "text": "чоловічий",
+          "example": "У формі він обирає чоловічу стать."
+        },
+        "en": {
+          "text": "male",
+          "example": "On the form, he selects male."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "ehelich",
+          "example": "Im Antrag wird der Familienstand abgefragt.",
+          "notes": "Adjective; 'marital status' = 'Familienstand'."
+        },
+        "uk": {
+          "text": "шлюбний",
+          "example": "У заяві запитують про шлюбний статус."
+        },
+        "en": {
+          "text": "marital",
+          "example": "The application asks about marital status."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "verheiratet",
+          "example": "Sie sind seit fünf Jahren verheiratet."
+        },
+        "uk": {
+          "text": "одружений",
+          "example": "Вони одружені вже п'ять років."
+        },
+        "en": {
+          "text": "married",
+          "example": "They have been married for five years."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "persönlich",
+          "example": "Ich möchte das gerne persönlich besprechen.",
+          "notes": "EN: personally"
+        },
+        "uk": {
+          "text": "особистий",
+          "example": "Я хотів би обговорити це особисто."
+        },
+        "en": {
+          "text": "personal",
+          "example": "I would like to discuss this in person."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "einzeln / ledig",
+          "example": "Er ist noch ledig.",
+          "notes": "Can mean 'alone/one' (einzeln) or 'unmarried' (ledig)."
+        },
+        "uk": {
+          "text": "один / неодружений",
+          "example": "Він ще неодружений."
+        },
+        "en": {
+          "text": "single",
+          "example": "He is still single."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "alleinerziehend",
+          "example": "Alleinerziehende Mütter brauchen oft flexible Arbeitszeiten."
+        },
+        "uk": {
+          "text": "який сам виховує дитину",
+          "example": "Матері, які самі виховують дітей, часто потребують гнучкого графіка."
+        },
+        "en": {
+          "text": "single-parent",
+          "example": "Single-parent mothers often need flexible working hours."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "geräumig",
+          "example": "Die neue Wohnung ist hell und geräumig."
+        },
+        "uk": {
+          "text": "просторий",
+          "example": "Нова квартира світла та простора."
+        },
+        "en": {
+          "text": "spacious",
+          "example": "The new apartment is bright and spacious."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "verwitwet",
+          "example": "Meine Großmutter ist seit zehn Jahren verwitwet."
+        },
+        "uk": {
+          "text": "овдовілий",
+          "example": "Моя бабуся овдовіла десять років тому."
+        },
+        "en": {
+          "text": "widowed",
+          "example": "My grandmother has been widowed for ten years."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "jünger",
+          "example": "Meine jüngere Schwester geht noch zur Schule.",
+          "notes": "Comparative form of 'young'; from input 'younger (young)'."
+        },
+        "uk": {
+          "text": "молодший",
+          "example": "Моя молодша сестра ще ходить до школи."
+        },
+        "en": {
+          "text": "younger",
+          "example": "My younger sister still goes to school."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "unterbringen",
+          "example": "Wir können die Gäste im Wohnzimmer unterbringen."
+        },
+        "uk": {
+          "text": "розміщувати, поселяти",
+          "example": "Ми можемо розмістити гостей у вітальні."
+        },
+        "en": {
+          "text": "to accommodate, to house",
+          "example": "We can accommodate the guests in the living room."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "erwachsen",
+          "example": "Meine Kinder sind jetzt schon erwachsen."
+        },
+        "uk": {
+          "text": "дорослий",
+          "example": "Мої діти вже дорослі."
+        },
+        "en": {
+          "text": "adult, grown-up",
+          "example": "My children are already grown up."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "verwaisen",
+          "example": "Nach dem Unfall drohte das kleine Tier zu verwaisen."
+        },
+        "uk": {
+          "text": "осиротіти",
+          "example": "Після нещасного випадку маленька тварина могла осиротіти."
+        },
+        "en": {
+          "text": "to become orphaned",
+          "example": "After the accident, the small animal was in danger of becoming orphaned."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "sauber machen",
+          "example": "Nach der Party müssen wir die Küche sauber machen.",
+          "notes": "From input 'clean up / cleans up'; also 'aufräumen'."
+        },
+        "uk": {
+          "text": "прибирати",
+          "example": "Після вечірки нам потрібно прибрати на кухні."
+        },
+        "en": {
+          "text": "clean up",
+          "example": "After the party, we have to clean up the kitchen."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "schmücken",
+          "example": "Wir schmücken das Wohnzimmer für Weihnachten.",
+          "notes": "Regular verb (ich schmücke)."
+        },
+        "uk": {
+          "text": "прикрашати, оздоблювати",
+          "example": "Ми прикрашаємо вітальню до Різдва."
+        },
+        "en": {
+          "text": "to decorate",
+          "example": "We decorate the living room for Christmas."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "scheiden",
+          "example": "Nach zehn Jahren Ehe ließen sie sich scheiden."
+        },
+        "uk": {
+          "text": "розлучатися, відокремлювати",
+          "example": "Після десяти років шлюбу вони розлучилися."
+        },
+        "en": {
+          "text": "to divorce, to separate",
+          "example": "After ten years of marriage, they got divorced."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "zueinander",
+          "example": "Die beiden passen sehr gut zueinander."
+        },
+        "uk": {
+          "text": "один до одного",
+          "example": "Вони обоє дуже добре пасують один до одного."
+        },
+        "en": {
+          "text": "to each other, with one another",
+          "example": "The two of them suit each other very well."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "füreinander",
+          "example": "In schwierigen Zeiten sind wir füreinander da."
+        },
+        "uk": {
+          "text": "один для одного",
+          "example": "У скрутні часи ми підтримуємо один одного."
+        },
+        "en": {
+          "text": "for each other",
+          "example": "In difficult times, we are there for each other."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "befreundet",
+          "example": "Wir sind schon seit der Schulzeit eng befreundet.",
+          "notes": "Adjective; used with 'mit + Dativ'."
+        },
+        "uk": {
+          "text": "дружній, приятельський",
+          "example": "Ми вже зі шкільних років у близьких дружніх стосунках."
+        },
+        "en": {
+          "text": "friendly, on friendly terms",
+          "example": "We have been close friends since school days."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "kennenlernen",
+          "example": "Ich freue mich darauf, deine Freunde kennenzulernen.",
+          "notes": "Separable verb (ich lerne kennen)."
+        },
+        "uk": {
+          "text": "познайомитися, дізнатися",
+          "example": "Я радий познайомитися з твоїми друзями."
+        },
+        "en": {
+          "text": "to get to know, to meet",
+          "example": "I look forward to meeting your friends."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "aufwachsen",
+          "example": "Er ist in einer kleinen Stadt aufgewachsen.",
+          "notes": "Separable verb (ich wachse auf); takes sein in Perfekt."
+        },
+        "uk": {
+          "text": "виростати, рости",
+          "example": "Він виріс у невеликому місті."
+        },
+        "en": {
+          "text": "to grow up",
+          "example": "He grew up in a small town."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "zusammenleben",
+          "example": "Sie leben schon seit zehn Jahren zusammen.",
+          "notes": "Separable verb. | Merged duplicates: to live together (жити разом, співіснувати)"
+        },
+        "uk": {
+          "text": "жити разом",
+          "example": "Вони живуть разом уже десять років."
+        },
+        "en": {
+          "text": "to live together",
+          "example": "They have been living together for ten years."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "umziehen",
+          "example": "Nächsten Monat ziehen wir in eine größere Wohnung um.",
+          "notes": "Separable (zieht um, zog um, ist umgezogen) = 'to move house'; reflexive 'sich umziehen' = 'to change clothes'. | Merged duplicates: to move (house) (переїжджати) | EN: relocate | From input 'relocate / relocates'."
+        },
+        "uk": {
+          "text": "переїжджати, переодягатися",
+          "example": "Наступного місяця ми переїжджаємо в більшу квартиру."
+        },
+        "en": {
+          "text": "to move (house), to change clothes",
+          "example": "Next month we are moving into a bigger apartment."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "zuziehen",
+          "example": "Unsere neuen Nachbarn wollen nächsten Monat zuziehen."
+        },
+        "uk": {
+          "text": "переїжджати, переселятися",
+          "example": "Наші нові сусіди хочуть переїхати наступного місяця."
+        },
+        "en": {
+          "text": "to move in, to relocate",
+          "example": "Our new neighbors want to move in next month."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "ausziehen",
+          "example": "Ende des Monats müssen wir aus der alten Wohnung ausziehen.",
+          "notes": "From input 'move out / moves out'."
+        },
+        "uk": {
+          "text": "виїжджати",
+          "example": "Наприкінці місяця нам потрібно виїжджати зі старої квартири."
+        },
+        "en": {
+          "text": "move out",
+          "example": "At the end of the month, we have to move out of the old apartment."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "gebürtig",
+          "example": "Sie ist gebürtige Wienerin, lebt aber in Berlin."
+        },
+        "uk": {
+          "text": "уроджений, родом із",
+          "example": "Вона уродженка Відня, але живе в Берліні."
+        },
+        "en": {
+          "text": "native, born in",
+          "example": "She is a native of Vienna, but lives in Berlin."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "wegräumen",
+          "example": "Bitte räum die sauberen Teller wieder in den Schrank."
+        },
+        "uk": {
+          "text": "прибрати",
+          "example": "Будь ласка, прибери чисті тарілки назад у шафу."
+        },
+        "en": {
+          "text": "put away",
+          "example": "Please put away the clean plates back into the cabinet."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "erziehen",
+          "example": "Eltern erziehen ihre Kinder zur Selbstständigkeit."
+        },
+        "uk": {
+          "text": "виховувати",
+          "example": "Батьки виховують своїх дітей до самостійності."
+        },
+        "en": {
+          "text": "to raise, to educate",
+          "example": "Parents raise their children to be independent."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "mieten",
+          "example": "Wir möchten ein Büro im Zentrum mieten.",
+          "notes": "EN: rent | From input 'rent (rent / rents)'. Also noun 'die Miete'. | EN: rent | From input 'rent / rents'; 'vermieten' = to rent out."
+        },
+        "uk": {
+          "text": "орендувати, винаймати",
+          "example": "Ми хочемо орендувати офіс у центрі."
+        },
+        "en": {
+          "text": "to rent",
+          "example": "We would like to rent an office in the center."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "getrennt",
+          "example": "Das Paar lebt seit einem Jahr getrennt.",
+          "notes": "EN: apart"
+        },
+        "uk": {
+          "text": "окремо, розділений",
+          "example": "Пара живе окремо вже рік."
+        },
+        "en": {
+          "text": "separated, apart",
+          "example": "The couple has been living apart for a year."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "sich niederlassen",
+          "example": "Viele Ärzte lassen sich in dieser Stadt nieder.",
+          "notes": "Separable reflexive verb: ich lasse mich nieder. | EN: settle | EN: settle | From input 'settle / settles'; also 'sich einleben' (settle in)."
+        },
+        "uk": {
+          "text": "оселятися, поселятися",
+          "example": "Багато лікарів оселяються в цьому місті."
+        },
+        "en": {
+          "text": "to settle down",
+          "example": "Many doctors settle in this city."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "ledig",
+          "example": "Auf dem Formular kreuzte er 'ledig' an."
+        },
+        "uk": {
+          "text": "неодружений, незаміжня",
+          "example": "У формулярі він позначив «неодружений»."
+        },
+        "en": {
+          "text": "single, unmarried",
+          "example": "On the form, he checked 'single'."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "geschossig",
+          "example": "Das Gebäude ist dreigeschossig gebaut.",
+          "notes": "Usually appears in compounds like 'zweigeschossig' or 'mehrgeschossig'."
+        },
+        "uk": {
+          "text": "поверховий",
+          "example": "Будівля збудована триповерховою."
+        },
+        "en": {
+          "text": "storied, -story",
+          "example": "The building is constructed with three stories."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "aufräumen",
+          "example": "Wir müssen vor dem Besuch noch das Wohnzimmer aufräumen.",
+          "notes": "EN: tidy | Also adjective 'ordentlich' (neat/tidy). | EN: tidy | From input 'tidy / tidies'. | From input 'tidy up / tidies up'."
+        },
+        "uk": {
+          "text": "прибиратися",
+          "example": "Перед приходом гостей нам ще потрібно прибратися у вітальні."
+        },
+        "en": {
+          "text": "tidy up",
+          "example": "We still need to tidy up the living room before the guests arrive."
+        }
+      }
+    }
+  ]
+}

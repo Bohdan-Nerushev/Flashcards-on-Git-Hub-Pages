@@ -1,0 +1,2330 @@
+{
+  "schemaVersion": 1,
+  "id": "shopping-food-clothing-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Accessoire",
+          "article": "das",
+          "plural": "Accessoires",
+          "example": "Ein Schal ist ein schönes Accessoire für den Herbst."
+        },
+        "uk": {
+          "text": "аксесуар",
+          "plural": "аксесуари",
+          "example": "Шарф — гарний аксесуар для осені."
+        },
+        "en": {
+          "text": "accessory",
+          "plural": "accessories",
+          "example": "A scarf is a nice accessory for autumn."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Zusatzstoff",
+          "article": "der",
+          "plural": "Zusatzstoffe",
+          "example": "Dieses Brot enthält keine künstlichen Zusatzstoffe."
+        },
+        "uk": {
+          "text": "добавка, домішка",
+          "plural": "добавки",
+          "example": "Цей хліб не містить штучних добавок."
+        },
+        "en": {
+          "text": "additive",
+          "plural": "additives",
+          "example": "This bread contains no artificial additives."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Alkohol",
+          "article": "der",
+          "example": "Er trinkt überhaupt keinen Alkohol."
+        },
+        "uk": {
+          "text": "алкоголь",
+          "example": "Він узагалі не вживає алкоголю."
+        },
+        "en": {
+          "text": "alcohol",
+          "example": "He does not drink alcohol at all."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Erscheinung",
+          "article": "die",
+          "plural": "Erscheinungen",
+          "example": "Eine gepflegte Erscheinung ist beim Vorstellungsgespräch wichtig."
+        },
+        "uk": {
+          "text": "вигляд / поява",
+          "plural": "явища",
+          "example": "Охайний зовнішній вигляд важливий на співбесіді."
+        },
+        "en": {
+          "text": "appearance / phenomenon",
+          "plural": "appearances / phenomena",
+          "example": "A well-groomed appearance is important at a job interview."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Vorspeise",
+          "article": "die",
+          "plural": "Vorspeisen",
+          "example": "Als Vorspeise bestellen wir eine Tomatensuppe."
+        },
+        "uk": {
+          "text": "закуска",
+          "plural": "закуски",
+          "example": "На закуску ми замовляємо томатний суп."
+        },
+        "en": {
+          "text": "appetizer",
+          "plural": "appetizers",
+          "example": "We order tomato soup as an appetizer."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Apfel",
+          "article": "der",
+          "plural": "Äpfel",
+          "example": "Ich esse jeden Tag einen Apfel."
+        },
+        "uk": {
+          "text": "яблуко",
+          "plural": "яблука",
+          "example": "Я їм яблуко щодня."
+        },
+        "en": {
+          "text": "apple",
+          "plural": "apples",
+          "example": "I eat an apple every day."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Lieferrückstand",
+          "article": "der",
+          "example": "Das Buch befindet sich derzeit im Lieferrückstand.",
+          "plural": "Lieferrückstände"
+        },
+        "uk": {
+          "text": "відкладене замовлення",
+          "example": "Книга наразі перебуває у статусі відкладеного замовлення.",
+          "plural": "відкладені замовлення"
+        },
+        "en": {
+          "text": "backorder",
+          "example": "The book is currently on backorder.",
+          "plural": "backorders"
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Bäckerei",
+          "article": "die",
+          "plural": "Bäckereien",
+          "example": "In der Bäckerei duftet es nach frischem Brot."
+        },
+        "uk": {
+          "text": "пекарня",
+          "plural": "пекарні",
+          "example": "У пекарні пахне свіжим хлібом."
+        },
+        "en": {
+          "text": "bakery",
+          "plural": "bakeries",
+          "example": "In the bakery it smells of fresh bread."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Banane",
+          "article": "die",
+          "plural": "Bananen",
+          "example": "Ich esse morgens oft eine Banane."
+        },
+        "uk": {
+          "text": "банан",
+          "plural": "банани",
+          "example": "Уранці я часто їм банан."
+        },
+        "en": {
+          "text": "banana",
+          "plural": "bananas",
+          "example": "I often eat a banana in the morning."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Bar",
+          "article": "die",
+          "plural": "Bars",
+          "example": "Wir treffen uns heute Abend in der Bar."
+        },
+        "uk": {
+          "text": "бар",
+          "plural": "бари",
+          "example": "Ми зустрічаємося сьогодні ввечері в барі."
+        },
+        "en": {
+          "text": "bar",
+          "plural": "bars",
+          "example": "We are meeting at the bar tonight."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Schnäppchen",
+          "article": "das",
+          "plural": "Schnäppchen",
+          "example": "Diesen Wintermantel habe ich als echtes Schnäppchen bekommen."
+        },
+        "uk": {
+          "text": "вигідна покупка",
+          "plural": "вигідні покупки",
+          "example": "Це зимове пальто стало для мене дуже вигідною покупкою."
+        },
+        "en": {
+          "text": "bargain",
+          "plural": "bargains",
+          "example": "I got this winter coat as a real bargain."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Korb",
+          "article": "der",
+          "plural": "Körbe",
+          "example": "Ich habe frisches Obst in den Korb gelegt."
+        },
+        "uk": {
+          "text": "кошик",
+          "plural": "кошики",
+          "example": "Я поклав свіжі фрукти в кошик."
+        },
+        "en": {
+          "text": "basket",
+          "plural": "baskets",
+          "example": "I put fresh fruit into the basket."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Bohne",
+          "article": "die",
+          "plural": "Bohnen",
+          "example": "Wir kochen heute eine Suppe mit grünen Bohnen."
+        },
+        "uk": {
+          "text": "боб",
+          "plural": "боби",
+          "example": "Сьогодні ми варимо суп із зеленими бобами."
+        },
+        "en": {
+          "text": "bean",
+          "plural": "beans",
+          "example": "We are cooking a soup with green beans today."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Bier",
+          "article": "das",
+          "plural": "Biere",
+          "example": "Möchten Sie ein kaltes Bier?"
+        },
+        "uk": {
+          "text": "пиво",
+          "example": "Бажаєте холодного пива?"
+        },
+        "en": {
+          "text": "beer",
+          "plural": "beers",
+          "example": "Would you like a cold beer?"
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Rote Bete",
+          "article": "die",
+          "example": "Für den Borschtsch brauchen wir frische Rote Bete."
+        },
+        "uk": {
+          "text": "буряк",
+          "plural": "буряки",
+          "example": "Для борщу нам потрібен свіжий буряк."
+        },
+        "en": {
+          "text": "beetroot",
+          "plural": "beetroots",
+          "example": "We need fresh beetroot for borscht."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Gürtel",
+          "article": "der",
+          "plural": "Gürtel",
+          "example": "Dieser Ledergürtel passt zur Hose."
+        },
+        "uk": {
+          "text": "ремінь",
+          "plural": "ремені",
+          "example": "Цей шкіряний ремінь пасує до штанів."
+        },
+        "en": {
+          "text": "belt",
+          "plural": "belts",
+          "example": "This leather belt matches the trousers."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Beere",
+          "article": "die",
+          "plural": "Beeren",
+          "example": "Im Wald wachsen im Sommer viele süße Beeren."
+        },
+        "uk": {
+          "text": "ягода",
+          "plural": "ягоди",
+          "example": "У лісі влітку росте багато солодких ягід."
+        },
+        "en": {
+          "text": "berry",
+          "plural": "berries",
+          "example": "Many sweet berries grow in the forest in summer."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Getränk",
+          "article": "das",
+          "plural": "Getränke",
+          "example": "Welches Getränk möchten Sie zum Essen bestellen?"
+        },
+        "uk": {
+          "text": "напій",
+          "plural": "напої",
+          "example": "Який напій ви хочете замовити до їжі?"
+        },
+        "en": {
+          "text": "beverage",
+          "plural": "beverages",
+          "example": "Which beverage would you like to order with your meal?"
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Bistro",
+          "article": "das",
+          "plural": "Bistros",
+          "example": "In der Mittagspause gehen wir oft ins Bistro um die Ecke."
+        },
+        "uk": {
+          "text": "бістро",
+          "example": "Під час обідньої перерви ми часто ходимо в бістро за рогом."
+        },
+        "en": {
+          "text": "bistro",
+          "plural": "bistros",
+          "example": "During lunch break, we often go to the bistro around the corner."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Stiefel, booten",
+          "article": "der",
+          "plural": "Stiefel",
+          "example": "Im Winter trage ich warme Lederstiefel.",
+          "notes": "Noun 'der Stiefel' (footwear) or IT verb 'booten / hochfahren' (to boot a computer)."
+        },
+        "uk": {
+          "text": "чобіт, завантажувати",
+          "plural": "чоботи",
+          "example": "Взимку я ношу теплі шкіряні чоботи."
+        },
+        "en": {
+          "text": "boot",
+          "plural": "boots",
+          "example": "In winter I wear warm leather boots."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Flasche",
+          "article": "die",
+          "plural": "Flaschen",
+          "example": "Auf dem Tisch steht eine Flasche Wasser."
+        },
+        "uk": {
+          "text": "пляшка",
+          "plural": "пляшки",
+          "example": "На столі стоїть пляшка води."
+        },
+        "en": {
+          "text": "bottle",
+          "plural": "bottles",
+          "example": "A bottle of water is on the table."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Blumenstrauß",
+          "article": "der",
+          "plural": "Blumensträuße",
+          "example": "Er brachte einen bunten Blumenstrauß zum Geburtstag mit."
+        },
+        "uk": {
+          "text": "букет",
+          "plural": "букети",
+          "example": "Він приніс яскравий букет на день народження."
+        },
+        "en": {
+          "text": "bouquet",
+          "plural": "bouquets",
+          "example": "He brought a colorful bouquet for the birthday."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Boutique",
+          "article": "die",
+          "plural": "Boutiquen",
+          "example": "In der Innenstadt gibt es eine kleine Boutique."
+        },
+        "uk": {
+          "text": "бутік",
+          "plural": "бутіки",
+          "example": "У центрі міста є невеликий бутік."
+        },
+        "en": {
+          "text": "boutique",
+          "plural": "boutiques",
+          "example": "There is a small boutique in the city center."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Büstenhalter",
+          "article": "der",
+          "plural": "Büstenhalter",
+          "example": "Sie hat einen bequemen Büstenhalter aus Baumwolle gekauft."
+        },
+        "uk": {
+          "text": "бюстгальтер",
+          "plural": "бюстгальтери",
+          "example": "Вона купила зручний бавовняний бюстгальтер."
+        },
+        "en": {
+          "text": "bra",
+          "plural": "bras",
+          "example": "She bought a comfortable cotton bra."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Armband",
+          "article": "das",
+          "plural": "Armbänder",
+          "example": "Sie trägt ein silbernes Armband am linken Handgelenk."
+        },
+        "uk": {
+          "text": "браслет",
+          "plural": "браслети",
+          "example": "Вона носить срібний браслет на лівій руці."
+        },
+        "en": {
+          "text": "bracelet",
+          "plural": "bracelets",
+          "example": "She wears a silver bracelet on her left wrist."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Brot",
+          "article": "das",
+          "plural": "Brote",
+          "example": "Wir kaufen jeden Morgen frisches Brot."
+        },
+        "uk": {
+          "text": "хліб",
+          "plural": "хліби",
+          "example": "Ми щоранку купуємо свіжий хліб."
+        },
+        "en": {
+          "text": "bread",
+          "plural": "breads",
+          "example": "We buy fresh bread every morning."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Frühstück",
+          "example": "Das Frühstück wird ab sieben Uhr serviert.",
+          "article": "das",
+          "plural": "Frühstücke"
+        },
+        "uk": {
+          "text": "сніданок",
+          "example": "Сніданок був дуже смачним і ситним.",
+          "plural": "сніданки"
+        },
+        "en": {
+          "text": "breakfast",
+          "example": "I usually have oatmeal for breakfast.",
+          "plural": "breakfasts"
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Aufbrühen / brauen",
+          "article": "das",
+          "example": "Ein frisches Aufbrühen von Kaffee macht den Morgen besser.",
+          "notes": "From capitalized input 'Brew'; noun 'das Aufbrühen / Gebräu' or verb 'brauen / aufbrühen'."
+        },
+        "uk": {
+          "text": "заварювання кави / варити",
+          "example": "Свіже заварювання кави наповнює кухню ароматом."
+        },
+        "en": {
+          "text": "brew",
+          "plural": "brews",
+          "example": "Start the morning with a fresh brew of coffee."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Buchweizen",
+          "article": "der",
+          "example": "Buchweizen ist in der Ukraine sehr beliebt."
+        },
+        "uk": {
+          "text": "гречка",
+          "example": "Гречка дуже популярна в Україні."
+        },
+        "en": {
+          "text": "buckwheat",
+          "example": "Buckwheat is very popular in Ukraine."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Buffet",
+          "article": "das",
+          "plural": "Buffets",
+          "example": "Das Frühstück wird als reichhaltiges Buffet serviert.",
+          "notes": "Variant in source: 'шведський стіл'."
+        },
+        "uk": {
+          "text": "буфет / шведський стіл",
+          "plural": "буфети",
+          "example": "Сніданок подають у форматі шведського столу."
+        },
+        "en": {
+          "text": "buffet",
+          "plural": "buffets",
+          "example": "Breakfast is served as an open buffet."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Metzger / Fleischer",
+          "article": "der",
+          "plural": "Metzger",
+          "example": "Ich kaufe das frische Fleisch immer beim Metzger."
+        },
+        "uk": {
+          "text": "м’ясник",
+          "plural": "м’ясники",
+          "example": "Я завжди купую свіже м’ясо у знайомого м’ясника."
+        },
+        "en": {
+          "text": "butcher",
+          "plural": "butchers",
+          "example": "I always buy fresh meat from the butcher."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Butter",
+          "article": "die",
+          "example": "Stellen Sie die Butter in den Kühlschrank."
+        },
+        "uk": {
+          "text": "масло",
+          "example": "Поставте масло в холодильник."
+        },
+        "en": {
+          "text": "butter",
+          "example": "Put the butter in the refrigerator."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Käufer",
+          "article": "der",
+          "plural": "Käufer",
+          "example": "Der Käufer bezahlt die Ware an der Kasse.",
+          "notes": "Fixed Cyrillic 'К' in source 'Кäufer'. | Merged duplicates: buyer, purchaser (покупець)"
+        },
+        "uk": {
+          "text": "покупець",
+          "plural": "покупці",
+          "example": "Покупець оплачує товар на касі."
+        },
+        "en": {
+          "text": "buyer",
+          "plural": "buyers",
+          "example": "The buyer pays for the goods at the checkout."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Nachfrager",
+          "article": "der",
+          "plural": "Nachfrager",
+          "example": "Viele Nachfrager achten heute besonders auf den Preis."
+        },
+        "uk": {
+          "text": "покупець, споживач (суб'єкт попиту)",
+          "plural": "покупці",
+          "example": "Багато покупців сьогодні особливо зважають на ціну."
+        },
+        "en": {
+          "text": "buyer, demander",
+          "plural": "buyers",
+          "example": "Many buyers pay special attention to price today."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Kauf, Einkauf",
+          "article": "der",
+          "example": "Der Kauf einer Wohnung braucht viel Vorbereitung."
+        },
+        "uk": {
+          "text": "купівля",
+          "example": "Купівля квартири потребує ретельної підготовки."
+        },
+        "en": {
+          "text": "buying",
+          "example": "Buying an apartment requires a lot of preparation."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Kuchen / Torte",
+          "article": "der",
+          "plural": "Kuchen",
+          "example": "Sie hat einen Kuchen gebacken.",
+          "notes": "'Kuchen' (der) = cake; 'Torte' (die) = layered cake/tart."
+        },
+        "uk": {
+          "text": "торт / пиріг",
+          "plural": "торти",
+          "example": "Вона спекла торт."
+        },
+        "en": {
+          "text": "cake",
+          "plural": "cakes",
+          "example": "She baked a cake."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Bonbon",
+          "article": "der",
+          "plural": "Bonbons",
+          "example": "Möchtest du ein Bonbon?",
+          "notes": "Can also be 'das Bonbon' in German."
+        },
+        "uk": {
+          "text": "цукерка",
+          "plural": "цукерки",
+          "example": "Хочеш цукерку?"
+        },
+        "en": {
+          "text": "candy",
+          "plural": "candies",
+          "example": "Would you like a piece of candy?"
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Karotte",
+          "article": "die",
+          "plural": "Karotten",
+          "example": "Schneide bitte zwei Karotten für die Suppe klein."
+        },
+        "uk": {
+          "text": "морква",
+          "example": "Наріж, будь ласка, дві морквини для супу."
+        },
+        "en": {
+          "text": "carrot",
+          "plural": "carrots",
+          "example": "Please chop two carrots for the soup."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Einkaufswagen",
+          "article": "der",
+          "plural": "Einkaufswagen",
+          "example": "Lege das Obst einfach in den Einkaufswagen.",
+          "notes": "Also 'der Karren' (handcart/wagon)."
+        },
+        "uk": {
+          "text": "візок",
+          "plural": "візки",
+          "example": "Просто поклади фрукти у візок."
+        },
+        "en": {
+          "text": "cart",
+          "plural": "carts",
+          "example": "Just put the fruit in the cart."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Kassenbon",
+          "article": "der",
+          "plural": "Kassenbons",
+          "example": "Bitte bewahren Sie den Kassenbon für einen Umtausch auf."
+        },
+        "uk": {
+          "text": "касовий чек",
+          "plural": "касові чеки",
+          "example": "Будь ласка, збережіть касовий чек для обміну."
+        },
+        "en": {
+          "text": "cash register receipt",
+          "plural": "receipts",
+          "example": "Please keep the receipt for an exchange."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Katalog",
+          "article": "der",
+          "plural": "Kataloge",
+          "example": "Alle Produkte sind im neuen Katalog aufgeführt."
+        },
+        "uk": {
+          "text": "каталог",
+          "plural": "каталоги",
+          "example": "Усі товари перелічені в новому каталозі."
+        },
+        "en": {
+          "text": "catalog",
+          "plural": "catalogs",
+          "example": "All products are listed in the new catalog."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Sellerie",
+          "article": "der",
+          "example": "Ich brauche frischen Sellerie für die Suppe."
+        },
+        "uk": {
+          "text": "селера",
+          "example": "Мені потрібна свіжа селера для супу."
+        },
+        "en": {
+          "text": "celery",
+          "example": "I need fresh celery for the soup."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Müsli",
+          "article": "das",
+          "plural": "Müslis",
+          "example": "Zum Frühstück esse ich oft Müsli mit frischem Obst.",
+          "notes": "Also 'Getreideflocken' (pl.)."
+        },
+        "uk": {
+          "text": "крупи / пластівці",
+          "example": "На сніданок я часто їм пластівці зі свіжими фруктами."
+        },
+        "en": {
+          "text": "cereal",
+          "plural": "cereals",
+          "example": "For breakfast, I often eat cereal with fresh fruit."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Kasse",
+          "article": "die",
+          "example": "Bitte bezahlen Sie an der Kasse.",
+          "plural": "Kassen"
+        },
+        "uk": {
+          "text": "каса",
+          "example": "Будь ласка, оплатіть на касі.",
+          "plural": "каси"
+        },
+        "en": {
+          "text": "checkout",
+          "example": "Please pay at the checkout.",
+          "plural": "checkouts"
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Käse",
+          "article": "der",
+          "example": "Ich esse gern Brot mit Käse."
+        },
+        "uk": {
+          "text": "сир",
+          "example": "Я люблю їсти хліб із сиром."
+        },
+        "en": {
+          "text": "cheese",
+          "example": "I like eating bread with cheese."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Huhn, Hähnchen",
+          "article": "das",
+          "plural": "Hühner",
+          "example": "Heute kochen wir Suppe mit Hähnchen.",
+          "notes": "Variants include 'курка' and 'курятина'."
+        },
+        "uk": {
+          "text": "курка, курятина",
+          "plural": "кури",
+          "example": "Сьогодні ми готуємо суп із курятиною."
+        },
+        "en": {
+          "text": "chicken",
+          "plural": "chickens",
+          "example": "Today we are cooking chicken soup."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Chips",
+          "article": "die",
+          "example": "Wir essen abends manchmal Chips.",
+          "notes": "Usually used in plural (die Chips) for potato chips."
+        },
+        "uk": {
+          "text": "чипси",
+          "example": "Увечері ми іноді їмо чипси."
+        },
+        "en": {
+          "text": "chips, crisps",
+          "example": "We sometimes eat chips in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Schokolade",
+          "article": "die",
+          "plural": "Schokoladen",
+          "example": "Ich mag dunkle Schokolade."
+        },
+        "uk": {
+          "text": "шоколад",
+          "example": "Я люблю чорний шоколад."
+        },
+        "en": {
+          "text": "chocolate",
+          "example": "I like dark chocolate."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Ausverkauf",
+          "article": "der",
+          "example": "Im Ausverkauf gibt es bis zu 50 Prozent Rabatt.",
+          "plural": "Ausverkäufe"
+        },
+        "uk": {
+          "text": "розпродаж",
+          "example": "На розпродажі діють знижки до 50 відсотків.",
+          "plural": "розпродажі"
+        },
+        "en": {
+          "text": "clearance",
+          "example": "There are discounts of up to 50 percent during clearance.",
+          "plural": "clearances"
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Kundschaft",
+          "article": "die",
+          "example": "Unsere Stammkundschaft schätzt den persönlichen Service."
+        },
+        "uk": {
+          "text": "клієнтура",
+          "example": "Наша постійна клієнтура цінує персональний сервіс."
+        },
+        "en": {
+          "text": "clientele, customers",
+          "example": "Our regular clientele appreciates the personal service."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Kleidung",
+          "article": "die",
+          "example": "Im Winter braucht man warme und bequeme Kleidung.",
+          "notes": "EN: clothes | 'Kleidung' is singular uncountable in German; 'clothes' is pluralia tantum in English."
+        },
+        "uk": {
+          "text": "одяг",
+          "example": "Узимку потрібен теплий і зручний одяг."
+        },
+        "en": {
+          "text": "clothing",
+          "example": "In winter you need warm and comfortable clothing."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Mantel",
+          "article": "der",
+          "plural": "Mäntel",
+          "example": "Zieh deinen warmen Mantel an, es schneit."
+        },
+        "uk": {
+          "text": "пальто",
+          "plural": "пальта",
+          "example": "Одягни тепле пальто, надворі сніжить."
+        },
+        "en": {
+          "text": "coat",
+          "plural": "coats",
+          "example": "Put on your warm coat, it is snowing."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Kaffee",
+          "article": "der",
+          "plural": "Kaffees",
+          "example": "Ich trinke meinen Kaffee ohne Zucker."
+        },
+        "uk": {
+          "text": "кава",
+          "example": "Я п'ю каву без цукру."
+        },
+        "en": {
+          "text": "coffee",
+          "example": "I drink my coffee without sugar."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Farbechtheit",
+          "article": "die",
+          "example": "Die Farbechtheit des Stoffes bleibt auch nach dem Waschen erhalten."
+        },
+        "uk": {
+          "text": "стійкість кольору",
+          "example": "Стійкість кольору тканини зберігається навіть після прання."
+        },
+        "en": {
+          "text": "colorfastness",
+          "example": "The colorfastness of the fabric remains intact even after washing."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Konsument",
+          "article": "der",
+          "plural": "Konsumenten",
+          "example": "Immer mehr Konsumenten achten auf nachhaltige Verpackungen."
+        },
+        "uk": {
+          "text": "споживач",
+          "plural": "споживачі",
+          "example": "Дедалі більше споживачів звертають увагу на екологічне пакування."
+        },
+        "en": {
+          "text": "consumer",
+          "plural": "consumers",
+          "example": "More and more consumers pay attention to sustainable packaging."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Verbraucher",
+          "article": "der",
+          "plural": "Verbraucher",
+          "example": "Das Gesetz schützt die Rechte der Verbraucher."
+        },
+        "uk": {
+          "text": "споживач",
+          "plural": "споживачі",
+          "example": "Закон захищає права споживачів."
+        },
+        "en": {
+          "text": "consumer",
+          "plural": "consumers",
+          "example": "The law protects the rights of consumers."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Verbraucherzentrale",
+          "article": "die",
+          "plural": "die Verbraucherzentralen",
+          "example": "Die Verbraucherzentrale berät Bürger bei Vertragsproblemen."
+        },
+        "uk": {
+          "text": "центр захисту прав споживачів",
+          "plural": "центри захисту прав споживачів",
+          "example": "Центр захисту прав споживачів консультує громадян щодо проблем із договорами."
+        },
+        "en": {
+          "text": "consumer advice center",
+          "plural": "consumer advice centers",
+          "example": "The consumer advice center advises citizens on contract problems."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Konsumgut",
+          "article": "das",
+          "plural": "Konsumgüter",
+          "example": "Lebensmittel und Kleidung sind klassische Konsumgüter."
+        },
+        "uk": {
+          "text": "товар споживання",
+          "plural": "товари споживання",
+          "example": "Продукти харчування та одяг є класичними товарами споживання."
+        },
+        "en": {
+          "text": "consumer good",
+          "plural": "consumer goods",
+          "example": "Food and clothing are classic consumer goods."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Konsum",
+          "article": "der",
+          "example": "Der private Konsum ist ein wichtiger Motor der Wirtschaft."
+        },
+        "uk": {
+          "text": "споживання",
+          "example": "Приватне споживання є важливим рушієм економіки."
+        },
+        "en": {
+          "text": "consumption",
+          "example": "Private consumption is an important driver of the economy."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Verzehr",
+          "article": "der",
+          "example": "Dieses Produkt ist zum sofortigen Verzehr geeignet."
+        },
+        "uk": {
+          "text": "споживання, вживання",
+          "example": "Цей продукт придатний до негайного споживання."
+        },
+        "en": {
+          "text": "consumption",
+          "example": "This product is suitable for immediate consumption."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Keks",
+          "article": "der",
+          "plural": "Kekse",
+          "example": "Möchtest du einen Keks zum Kaffee?",
+          "notes": "Also used in IT for browser cookies (der Cookie). | EN: biscuit"
+        },
+        "uk": {
+          "text": "печиво",
+          "plural": "печива",
+          "example": "Хочеш печиво до кави?"
+        },
+        "en": {
+          "text": "cookie",
+          "plural": "cookies",
+          "example": "Would you like a cookie with your coffee?"
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Kochen",
+          "article": "das",
+          "example": "Kochen am Abend entspannt mich.",
+          "notes": "From input 'cooking (cook / cooks)' (gerund/noun)."
+        },
+        "uk": {
+          "text": "приготування їжі",
+          "example": "Приготування їжі ввечері мене розслабляє."
+        },
+        "en": {
+          "text": "cooking",
+          "example": "Cooking in the evening relaxes me."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Mais",
+          "article": "der",
+          "example": "Im Sommer grillen wir oft frischen Mais."
+        },
+        "uk": {
+          "text": "кукурудза",
+          "example": "Улітку ми часто смажимо на грилі свіжу кукурудзу."
+        },
+        "en": {
+          "text": "corn",
+          "example": "In summer we often grill fresh corn."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Kostüm",
+          "article": "das",
+          "plural": "Kostüme",
+          "example": "Für den Karneval näht sie ein buntes Kostüm."
+        },
+        "uk": {
+          "text": "костюм, вбрання",
+          "plural": "костюми",
+          "example": "Для карнавалу вона шиє яскравий костюм."
+        },
+        "en": {
+          "text": "costume",
+          "plural": "costumes",
+          "example": "She is sewing a colorful costume for the carnival."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Baumwolle",
+          "article": "die",
+          "example": "Dieses Hemd besteht aus reiner Baumwolle."
+        },
+        "uk": {
+          "text": "бавовна",
+          "example": "Ця сорочка виготовлена з чистої бавовни."
+        },
+        "en": {
+          "text": "cotton",
+          "example": "This shirt is made of pure cotton."
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Gutschein, Coupon",
+          "article": "der",
+          "plural": "Coupons",
+          "example": "Mit diesem Coupon bekommst du zehn Prozent Rabatt."
+        },
+        "uk": {
+          "text": "купон",
+          "plural": "купони",
+          "example": "Із цим купоном ти отримаєш знижку десять відсотків."
+        },
+        "en": {
+          "text": "coupon",
+          "plural": "coupons",
+          "example": "With this coupon you get a ten percent discount."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Zucchini",
+          "article": "die",
+          "plural": "Zucchini",
+          "example": "Ich brate heute frische Zucchini in der Pfanne."
+        },
+        "uk": {
+          "text": "кабачок",
+          "plural": "кабачки",
+          "example": "Сьогодні я смажу свіжі кабачки на сковороді."
+        },
+        "en": {
+          "text": "courgette",
+          "plural": "courgettes",
+          "example": "I am frying fresh courgettes in the pan today."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Kurier",
+          "article": "der",
+          "example": "Der Kurier liefert das Paket vor Mittag.",
+          "plural": "Kuriere"
+        },
+        "uk": {
+          "text": "кур'єр",
+          "example": "Кур'єр доставить посилку до обіду.",
+          "plural": "кур'єри"
+        },
+        "en": {
+          "text": "courier",
+          "example": "The courier will deliver the parcel before noon.",
+          "plural": "couriers"
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Krawatte",
+          "article": "die",
+          "plural": "Krawatten",
+          "example": "Zum Anzug trägt er eine dunkle Krawatte.",
+          "notes": "EN: tie"
+        },
+        "uk": {
+          "text": "краватка",
+          "plural": "краватки",
+          "example": "До костюма він носить темну краватку."
+        },
+        "en": {
+          "text": "cravat",
+          "plural": "cravats",
+          "example": "He wears a dark cravat with his suit."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Creme / Sahne",
+          "article": "die",
+          "plural": "Cremes",
+          "example": "Diese Creme hilft bei trockener Haut.",
+          "notes": "'Creme' = cosmetic cream; 'Sahne' = dairy cream."
+        },
+        "uk": {
+          "text": "крем / вершки",
+          "plural": "креми",
+          "example": "Цей крем допомагає при сухій шкірі."
+        },
+        "en": {
+          "text": "cream",
+          "plural": "creams",
+          "example": "This cream helps with dry skin."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Tasse",
+          "article": "die",
+          "plural": "Tassen",
+          "example": "Ich trinke eine Tasse Kaffee."
+        },
+        "uk": {
+          "text": "чашка",
+          "plural": "чашки",
+          "example": "Я п'ю чашку кави."
+        },
+        "en": {
+          "text": "cup",
+          "plural": "cups",
+          "example": "I am drinking a cup of coffee."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Kunde",
+          "article": "der",
+          "plural": "Kunden",
+          "example": "Der Kunde steht bei uns im Mittelpunkt.",
+          "notes": "EN: customer"
+        },
+        "uk": {
+          "text": "клієнт",
+          "plural": "клієнти",
+          "example": "Клієнт у нас на першому місці."
+        },
+        "en": {
+          "text": "customer, client",
+          "plural": "customers, clients",
+          "example": "The customer is our top priority."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Kundendienst",
+          "article": "der",
+          "plural": "Kundendienste",
+          "example": "Der Kundendienst ist werktags bis 18 Uhr erreichbar."
+        },
+        "uk": {
+          "text": "сервісний відділ / служба підтримки",
+          "plural": "служби підтримки",
+          "example": "Служба підтримки доступна у будні до 18:00."
+        },
+        "en": {
+          "text": "customer service",
+          "plural": "customer services",
+          "example": "Customer service is reachable on weekdays until 6 p.m."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Kundenservice",
+          "article": "der",
+          "example": "Der Kundenservice ist rund um die Uhr erreichbar.",
+          "notes": "Capitalized noun from 'kundenservice'."
+        },
+        "uk": {
+          "text": "обслуговування клієнтів",
+          "example": "Служба обслуговування клієнтів працює цілодобово."
+        },
+        "en": {
+          "text": "customer service",
+          "example": "Customer service is available around the clock."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Milchprodukte",
+          "article": "die",
+          "example": "Milchprodukte stehen im Supermarkt im Kühlregal.",
+          "notes": "Plural noun; singular 'Milchprodukt' (das)."
+        },
+        "uk": {
+          "text": "молочні продукти",
+          "example": "Молочні продукти стоять у супермаркеті в холодильному відділі."
+        },
+        "en": {
+          "text": "dairy",
+          "example": "Dairy products are in the refrigerated section at the supermarket."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Auslieferung",
+          "article": "die",
+          "plural": "Auslieferungen",
+          "example": "Die Auslieferung der Ware erfolgt morgen."
+        },
+        "uk": {
+          "text": "доставка, видача замовлення",
+          "plural": "доставки",
+          "example": "Доставка товару відбудеться завтра."
+        },
+        "en": {
+          "text": "delivery, dispatch",
+          "plural": "deliveries",
+          "example": "The delivery of the goods will take place tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Zustellung",
+          "article": "die",
+          "plural": "die Zustellungen",
+          "example": "Die Zustellung des Pakets dauert zwei Tage."
+        },
+        "uk": {
+          "text": "доставка",
+          "plural": "доставки",
+          "example": "Доставка посилки триває два дні."
+        },
+        "en": {
+          "text": "delivery",
+          "plural": "deliveries",
+          "example": "Delivery of the parcel takes two days."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Warenlieferung",
+          "article": "die",
+          "plural": "Warenlieferungen",
+          "example": "Die nächste Warenlieferung trifft am Montag ein."
+        },
+        "uk": {
+          "text": "доставка товарів",
+          "plural": "доставки товарів",
+          "example": "Наступна доставка товарів прибуде в понеділок."
+        },
+        "en": {
+          "text": "delivery of goods",
+          "plural": "deliveries of goods",
+          "example": "The next delivery of goods arrives on Monday."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Lieferzeit",
+          "article": "die",
+          "plural": "Lieferzeiten",
+          "example": "Die Lieferzeit beträgt drei Werktage."
+        },
+        "uk": {
+          "text": "термін постачання, час доставки",
+          "plural": "терміни постачання",
+          "example": "Термін доставки становить три робочі дні."
+        },
+        "en": {
+          "text": "delivery time",
+          "plural": "delivery times",
+          "example": "The delivery time is three business days."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Nachtisch",
+          "article": "der",
+          "plural": "Nachtische",
+          "example": "Zum Nachtisch gibt es Schokoladeneis."
+        },
+        "uk": {
+          "text": "десерт",
+          "plural": "десерти",
+          "example": "На десерт буде шоколадне морозиво."
+        },
+        "en": {
+          "text": "dessert",
+          "plural": "desserts",
+          "example": "For dessert there is chocolate ice cream."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Diamant",
+          "article": "der",
+          "plural": "Diamanten",
+          "example": "Der Ring ist mit einem kleinen Diamanten besetzt."
+        },
+        "uk": {
+          "text": "діамант",
+          "plural": "діаманти",
+          "example": "Каблучка прикрашена маленьким діамантом."
+        },
+        "en": {
+          "text": "diamond",
+          "plural": "diamonds",
+          "example": "The ring is set with a small diamond."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Abendessen",
+          "example": "Wir gehen heute Abend zum Abendessen aus.",
+          "article": "das",
+          "plural": "Abendessen",
+          "notes": "EN: supper"
+        },
+        "uk": {
+          "text": "вечеря",
+          "example": "Сьогодні вся родина збереться за вечерею.",
+          "plural": "вечері"
+        },
+        "en": {
+          "text": "dinner",
+          "example": "What are we having for dinner tonight?",
+          "plural": "dinners"
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Nachlass",
+          "article": "der",
+          "plural": "Nachlässe",
+          "example": "Bei Barzahlung gewährt der Händler einen kleinen Nachlass.",
+          "notes": "In legal/inheritance context, 'Nachlass' also means estate/inheritance."
+        },
+        "uk": {
+          "text": "знижка",
+          "plural": "знижки",
+          "example": "За оплати готівкою продавець надає невелику знижку."
+        },
+        "en": {
+          "text": "discount, reduction",
+          "plural": "discounts",
+          "example": "For cash payment, the dealer grants a small discount."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Rabatt",
+          "article": "der",
+          "plural": "Rabatte",
+          "example": "Bei größeren Bestellungen erhalten Sie zehn Prozent Rabatt."
+        },
+        "uk": {
+          "text": "знижка",
+          "plural": "знижки",
+          "example": "При великих замовленнях ви отримуєте десять відсотків знижки."
+        },
+        "en": {
+          "text": "discount",
+          "plural": "discounts",
+          "example": "For larger orders you receive a ten percent discount."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Gericht / Geschirr",
+          "article": "das",
+          "plural": "Gerichte",
+          "example": "Dieses Gericht schmeckt ausgezeichnet.",
+          "notes": "'das Gericht' (food dish) or 'das Geschirr' (tableware). | Also: Geschirr | From input 'dishes'; German 'Geschirr' is a collective singular noun."
+        },
+        "uk": {
+          "text": "страва / посуд",
+          "plural": "страви",
+          "example": "Ця страва смакує чудово."
+        },
+        "en": {
+          "text": "dish",
+          "plural": "dishes",
+          "example": "This dish tastes delicious."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Kleid",
+          "article": "das",
+          "plural": "Kleider",
+          "example": "Sie trägt ein blaues Kleid."
+        },
+        "uk": {
+          "text": "сукня / плаття",
+          "plural": "сукні",
+          "example": "Вона одягнена в синю сукню."
+        },
+        "en": {
+          "text": "dress",
+          "plural": "dresses",
+          "example": "She is wearing a blue dress."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Salatsoße",
+          "article": "die",
+          "plural": "Salatsoßen",
+          "example": "Möchtest du ein Joghurt- oder ein Essig-Öl-Dressing?",
+          "notes": "Also 'Dressing' (das, pl. Dressings)."
+        },
+        "uk": {
+          "text": "заправка",
+          "plural": "заправки",
+          "example": "Яку заправку ти хочеш до салату?"
+        },
+        "en": {
+          "text": "dressing",
+          "plural": "dressings",
+          "example": "What dressing would you like on your salad?"
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Ei",
+          "article": "das",
+          "plural": "Eier",
+          "example": "Für den Kuchen brauchen wir drei Eier."
+        },
+        "uk": {
+          "text": "яйце",
+          "plural": "яйця",
+          "example": "Для пирога нам потрібно три яйця."
+        },
+        "en": {
+          "text": "egg",
+          "plural": "eggs",
+          "example": "We need three eggs for the cake."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "Fehlerverkauf",
+          "article": "der",
+          "plural": "Fehlerverkäufe",
+          "example": "Ein Fehlerverkauf entsteht durch falsche Beratung."
+        },
+        "uk": {
+          "text": "помилковий продаж",
+          "plural": "помилкові продажі",
+          "example": "Помилковий продаж виникає через неправильну консультацію."
+        },
+        "en": {
+          "text": "erroneous sale, mis-sale",
+          "plural": "mis-sales",
+          "example": "An erroneous sale occurs due to incorrect advice."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "Verfallsdatum",
+          "article": "das",
+          "plural": "Verfallsdaten",
+          "example": "Bitte prüfen Sie vor dem Kauf immer das Verfallsdatum auf der Milch."
+        },
+        "uk": {
+          "text": "термін придатності",
+          "plural": "терміни придатності",
+          "example": "Будь ласка, перед купівлею завжди перевіряйте термін придатності на молоці."
+        },
+        "en": {
+          "text": "expiration date",
+          "plural": "expiration dates",
+          "example": "Please always check the expiration date on the milk before buying."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "Expressauslieferung",
+          "article": "die",
+          "plural": "Expressauslieferungen",
+          "example": "Für dringende Bestellungen bieten wir Expressauslieferung an."
+        },
+        "uk": {
+          "text": "експрес-доставка",
+          "plural": "експрес-доставки",
+          "example": "Для термінових замовлень ми пропонуємо експрес-доставку."
+        },
+        "en": {
+          "text": "express delivery",
+          "plural": "express deliveries",
+          "example": "For urgent orders, we offer express delivery."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "Mode",
+          "article": "die",
+          "example": "Sie interessiert sich sehr für aktuelle Mode."
+        },
+        "uk": {
+          "text": "мода",
+          "example": "Вона дуже цікавиться сучасною модою."
+        },
+        "en": {
+          "text": "fashion",
+          "example": "She is very interested in current fashion."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "Füllung / sättigend",
+          "article": "die",
+          "plural": "Füllungen",
+          "example": "Die Füllung des Kuchens ist sehr lecker.",
+          "notes": "Also adjective 'sättigend' (filling meal)."
+        },
+        "uk": {
+          "text": "начинка / наповнення",
+          "plural": "начинки",
+          "example": "Начинка пирога дуже смачна."
+        },
+        "en": {
+          "text": "filling",
+          "plural": "fillings",
+          "example": "The filling of the cake is delicious."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "Fisch",
+          "article": "der",
+          "plural": "Fische",
+          "example": "Im Fluss schwimmt ein großer Fisch."
+        },
+        "uk": {
+          "text": "риба",
+          "plural": "риби",
+          "example": "У річці плаває велика риба."
+        },
+        "en": {
+          "text": "fish",
+          "plural": "fish",
+          "example": "A big fish is swimming in the river."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "Geschmack, Aroma",
+          "article": "der",
+          "plural": "Geschmäcker",
+          "example": "Dieses Eis hat einen intensiven Geschmack."
+        },
+        "uk": {
+          "text": "смак",
+          "plural": "смаки",
+          "example": "Це морозиво має насичений смак."
+        },
+        "en": {
+          "text": "flavor",
+          "plural": "flavors",
+          "example": "This ice cream has an intense flavor."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "Fondue",
+          "article": "das",
+          "plural": "Fondues",
+          "example": "Im Winter essen wir gern Käsefondue."
+        },
+        "uk": {
+          "text": "фондю",
+          "example": "Узимку ми любимо їсти сирне фондю."
+        },
+        "en": {
+          "text": "fondue",
+          "example": "In winter we like to eat cheese fondue."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "Essen / Lebensmittel",
+          "article": "das",
+          "example": "Das Essen im Restaurant war lecker."
+        },
+        "uk": {
+          "text": "їжа",
+          "example": "Їжа в ресторані була смачною."
+        },
+        "en": {
+          "text": "food",
+          "example": "The food at the restaurant was delicious."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "Gabel",
+          "article": "die",
+          "plural": "Gabeln",
+          "example": "Messer und Gabel liegen neben dem Teller.",
+          "notes": "IT variants also include 'відгалуження' / 'робити відгалуження' ('Fork' / 'abzweigen')."
+        },
+        "uk": {
+          "text": "виделка, відгалуження",
+          "plural": "виделки",
+          "example": "Ніж і виделка лежать біля тарілки."
+        },
+        "en": {
+          "text": "fork",
+          "plural": "forks",
+          "example": "The knife and fork are next to the plate."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "Frucht / Obst",
+          "article": "die",
+          "plural": "Früchte",
+          "example": "Ich esse jeden Tag frisches Obst."
+        },
+        "uk": {
+          "text": "фрукт",
+          "plural": "фрукти",
+          "example": "Я щодня їм свіжі фрукти."
+        },
+        "en": {
+          "text": "fruit",
+          "plural": "fruits",
+          "example": "I eat fresh fruit every day."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "Knoblauch",
+          "article": "der",
+          "example": "Für diese Soße brauchst du zwei Zehen Knoblauch."
+        },
+        "uk": {
+          "text": "часник",
+          "example": "Для цього соусу тобі знадобляться два зубчики часнику."
+        },
+        "en": {
+          "text": "garlic",
+          "example": "You need two cloves of garlic for this sauce."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "Geschenk",
+          "article": "das",
+          "plural": "Geschenke",
+          "example": "Vielen Dank für das schöne Geschenk."
+        },
+        "uk": {
+          "text": "подарунок",
+          "plural": "подарунки",
+          "example": "Щиро дякую за гарний подарунок."
+        },
+        "en": {
+          "text": "gift",
+          "plural": "gifts",
+          "example": "Thank you very much for the nice gift."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "Brille",
+          "article": "die",
+          "plural": "Brillen",
+          "example": "Ohne meine Brille kann ich nicht lesen."
+        },
+        "uk": {
+          "text": "окуляри",
+          "example": "Без окулярів я не можу читати."
+        },
+        "en": {
+          "text": "glasses",
+          "example": "I cannot read without my glasses."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "Handschuh",
+          "article": "der",
+          "plural": "die Handschuhe",
+          "example": "Zieh bitte die Handschuhe an, bevor du das Kabel anfasst.",
+          "notes": "Original form in list: die Handschuhe (plural)."
+        },
+        "uk": {
+          "text": "рукавичка",
+          "plural": "рукавички",
+          "example": "Одягни, будь ласка, рукавички, перш ніж торкатися кабелю."
+        },
+        "en": {
+          "text": "glove",
+          "plural": "gloves",
+          "example": "Please put on the gloves before touching the cable."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "Ware",
+          "article": "die",
+          "plural": "Waren",
+          "example": "Die Ware wurde heute Morgen ausgeliefert.",
+          "notes": "EN: goods | Plural-only in English ('goods')."
+        },
+        "uk": {
+          "text": "товар",
+          "plural": "товари",
+          "example": "Товар було доставлено сьогодні вранці."
+        },
+        "en": {
+          "text": "goods, merchandise",
+          "plural": "goods",
+          "example": "The goods were delivered this morning."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "Getreide",
+          "article": "das",
+          "plural": "Getreide",
+          "example": "Hafer und Weizen sind wichtige Getreide.",
+          "notes": "EN: grain | Also 'Korn' (das, pl. Körner) for a single grain."
+        },
+        "uk": {
+          "text": "зерно, крупа",
+          "plural": "зернові",
+          "example": "Овес і пшениця — це важливі зернові культури."
+        },
+        "en": {
+          "text": "grain, cereal",
+          "plural": "grains",
+          "example": "Oats and wheat are important grains."
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "Traube",
+          "article": "die",
+          "plural": "Trauben",
+          "example": "Diese süße Traube kommt aus Italien."
+        },
+        "uk": {
+          "text": "виноград",
+          "example": "Цей солодкий виноград походить з Італії."
+        },
+        "en": {
+          "text": "grape",
+          "plural": "grapes",
+          "example": "This sweet grape comes from Italy."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Grill",
+          "article": "der",
+          "plural": "Grills",
+          "example": "Am Wochenende werfen wir den Grill an."
+        },
+        "uk": {
+          "text": "гриль",
+          "plural": "грилі",
+          "example": "На вихідних ми розпалимо гриль."
+        },
+        "en": {
+          "text": "grill",
+          "plural": "grills",
+          "example": "On the weekend we will fire up the grill."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "Lebensmittel",
+          "article": "das",
+          "plural": "Lebensmittel",
+          "example": "Ich muss noch Lebensmittel einkaufen.",
+          "notes": "Usually used in plural: 'die Lebensmittel'."
+        },
+        "uk": {
+          "text": "продукти",
+          "example": "Мені ще потрібно купити продукти."
+        },
+        "en": {
+          "text": "groceries",
+          "example": "I still need to buy groceries."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "Lebensmittelgeschäft",
+          "article": "das",
+          "plural": "Lebensmittelgeschäfte",
+          "example": "Ich gehe kurz ins Lebensmittelgeschäft.",
+          "notes": "Also used attributively as 'Lebensmittel-' (продуктовий)."
+        },
+        "uk": {
+          "text": "бакалія",
+          "plural": "бакалії",
+          "example": "Я ненадовго зайду в бакалію."
+        },
+        "en": {
+          "text": "grocery",
+          "plural": "groceries",
+          "example": "I am going to the grocery store briefly."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "Haarschnitt",
+          "article": "der",
+          "plural": "Haarschnitte",
+          "example": "Dein neuer Haarschnitt steht dir wirklich gut."
+        },
+        "uk": {
+          "text": "стрижка",
+          "plural": "стрижки",
+          "example": "Твоя нова стрижка тобі дуже личить."
+        },
+        "en": {
+          "text": "haircut",
+          "plural": "haircuts",
+          "example": "Your new haircut really suits you."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "Frisur",
+          "article": "die",
+          "plural": "Frisuren",
+          "example": "Sie trägt heute eine elegante Frisur."
+        },
+        "uk": {
+          "text": "зачіска",
+          "plural": "зачіски",
+          "example": "Сьогодні в неї елегантна зачіска."
+        },
+        "en": {
+          "text": "hairstyle",
+          "plural": "hairstyles",
+          "example": "She is wearing an elegant hairstyle today."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "Hamburger",
+          "article": "der",
+          "plural": "Hamburger",
+          "example": "Er bestellt einen Hamburger mit Pommes."
+        },
+        "uk": {
+          "text": "гамбургер",
+          "plural": "гамбургери",
+          "example": "Він замовляє гамбургер із картоплею фрі."
+        },
+        "en": {
+          "text": "hamburger",
+          "plural": "hamburgers",
+          "example": "He orders a hamburger with fries."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "Schutzhelm",
+          "article": "der",
+          "plural": "die Schutzhelme",
+          "example": "Auf der Baustelle ist das Tragen eines Schutzhelms Pflicht."
+        },
+        "uk": {
+          "text": "захисний шолом, каска",
+          "plural": "захисні шоломи",
+          "example": "На будівельному майданчику носіння каски є обов'язковим."
+        },
+        "en": {
+          "text": "hard hat, safety helmet",
+          "plural": "safety helmets",
+          "example": "Wearing a safety helmet is mandatory on the construction site."
+        }
+      }
+    }
+  ]
+}

@@ -6,16 +6,21 @@
       "id": "word-1",
       "translations": {
         "de": {
-          "text": "sich kümmern",
-          "example": "Ich kümmere mich sofort um das Problem."
+          "text": "Tat / Handlung",
+          "article": "die",
+          "plural": "Taten",
+          "example": "Das war eine mutige Tat.",
+          "notes": "Also verb 'handeln' (діяти) and 'der Akt' in theater/law."
         },
         "uk": {
-          "text": "піклуватися, займатися",
-          "example": "Я негайно займуся цією проблемою."
+          "text": "дія",
+          "plural": "дії",
+          "example": "Це була смілива дія."
         },
         "en": {
-          "text": "to take care of, to look after",
-          "example": "I will take care of the problem immediately."
+          "text": "act",
+          "plural": "acts",
+          "example": "That was a brave act."
         }
       }
     },
@@ -23,16 +28,21 @@
       "id": "word-2",
       "translations": {
         "de": {
-          "text": "erledigen",
-          "example": "Ich muss heute noch drei dringende Aufgaben erledigen."
+          "text": "Handlung",
+          "article": "die",
+          "plural": "die Handlungen",
+          "example": "Jede Handlung hat bestimmte Konsequenzen.",
+          "notes": "Also means 'plot' of a book or film. | EN: action | EN: plot | Polysemous: story plot (die Handlung) or land plot (das Grundstück)"
         },
         "uk": {
-          "text": "виконувати, залагоджувати",
-          "example": "Сьогодні мені ще треба виконати три термінові завдання."
+          "text": "дія, вчинок",
+          "plural": "дії",
+          "example": "Кожна дія має певні наслідки."
         },
         "en": {
-          "text": "to complete, to take care of",
-          "example": "I still have to complete three urgent tasks today."
+          "text": "action, plot",
+          "plural": "actions",
+          "example": "Every action has certain consequences."
         }
       }
     },
@@ -40,16 +50,20 @@
       "id": "word-3",
       "translations": {
         "de": {
-          "text": "sich beteiligen",
-          "example": "Alle Bürger sollten sich an der Diskussion beteiligen."
+          "text": "Versuch",
+          "article": "der",
+          "plural": "Versuche",
+          "example": "Beim zweiten Versuch hat es geklappt."
         },
         "uk": {
-          "text": "брати участь, долучатися",
-          "example": "Усі громадяни мають брати участь в обговоренні."
+          "text": "спроба",
+          "plural": "спроби",
+          "example": "Із другої спроби все вдалося."
         },
         "en": {
-          "text": "to participate, to take part",
-          "example": "All citizens should participate in the discussion."
+          "text": "attempt",
+          "plural": "attempts",
+          "example": "It worked on the second attempt."
         }
       }
     },
@@ -57,17 +71,20 @@
       "id": "word-4",
       "translations": {
         "de": {
-          "text": "sich bemühen",
-          "example": "Ich werde mich bemühen, pünktlich zu sein.",
-          "notes": "Inseparable reflexive verb (ich bemühe mich)."
+          "text": "Knall",
+          "article": "der",
+          "plural": "Knalle",
+          "example": "Mit einem lauten Knall fiel die Tür ins Schloss."
         },
         "uk": {
-          "text": "намагатися, докладати зусиль",
-          "example": "Я намагатимуся бути вчасно."
+          "text": "удар",
+          "plural": "удари",
+          "example": "З гучним ударом двері зачинилися."
         },
         "en": {
-          "text": "to make an effort, to try",
-          "example": "I will make an effort to be on time."
+          "text": "bang",
+          "plural": "bangs",
+          "example": "With a loud bang, the door slammed shut."
         }
       }
     },
@@ -75,25 +92,47 @@
       "id": "word-5",
       "translations": {
         "de": {
-          "text": "Bemühung",
-          "article": "die",
-          "plural": "Bemühungen",
-          "example": "Trotz aller Bemühungen fanden wir keine schnelle Lösung."
+          "text": "Schlag",
+          "article": "der",
+          "plural": "Schläge",
+          "example": "Der kräftige Schlag öffnete das klemmende Tor.",
+          "notes": "EN: stroke | In medicine, 'Schlaganfall' means stroke. | EN: strike | Also means labor strike ('der Streik')"
         },
         "uk": {
-          "text": "зусилля, старання",
-          "plural": "зусилля",
-          "example": "Попри всі старання ми не знайшли швидкого рішення."
+          "text": "удар",
+          "plural": "удари",
+          "example": "Сильний удар відчинив заклинені ворота."
         },
         "en": {
-          "text": "effort, endeavor",
-          "plural": "efforts",
-          "example": "Despite all efforts, we found no quick solution."
+          "text": "blow, strike",
+          "plural": "blows",
+          "example": "The strong blow opened the jammed gate."
         }
       }
     },
     {
       "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Verkleidung / Tarnung",
+          "article": "die",
+          "plural": "Verkleidungen",
+          "example": "Niemand erkannte ihn in seiner Verkleidung.",
+          "notes": "Also verb 'verkleiden / tarnen'."
+        },
+        "uk": {
+          "text": "маскування",
+          "example": "Ніхто не впізнав його під цим маскуванням."
+        },
+        "en": {
+          "text": "disguise",
+          "plural": "disguises",
+          "example": "Nobody recognized him in his disguise."
+        }
+      }
+    },
+    {
+      "id": "word-7",
       "translations": {
         "de": {
           "text": "Anstrengung",
@@ -114,37 +153,22 @@
       }
     },
     {
-      "id": "word-7",
-      "translations": {
-        "de": {
-          "text": "anstrengen",
-          "example": "Langes Lesen am Bildschirm kann die Augen anstrengen."
-        },
-        "uk": {
-          "text": "напружувати",
-          "example": "Тривале читання з екрана може напружувати очі."
-        },
-        "en": {
-          "text": "to strain, to exert",
-          "example": "Long reading on a screen can strain the eyes."
-        }
-      }
-    },
-    {
       "id": "word-8",
       "translations": {
         "de": {
-          "text": "anstreben",
-          "example": "Wir streben eine langfristige Lösung für alle Beteiligten an.",
-          "notes": "Separable verb."
+          "text": "Anstrengung, Mühe",
+          "article": "die",
+          "plural": "Anstrengungen",
+          "example": "Vielen Dank für Ihre große Mühe."
         },
         "uk": {
-          "text": "прагнути",
-          "example": "Ми прагнемо довгострокового рішення для всіх учасників."
+          "text": "зусилля",
+          "example": "Дякую за ваші великі зусилля."
         },
         "en": {
-          "text": "to strive for, to aim at",
-          "example": "We are aiming for a long-term solution for everyone involved."
+          "text": "effort",
+          "plural": "efforts",
+          "example": "Thank you for your great effort."
         }
       }
     },
@@ -152,17 +176,20 @@
       "id": "word-9",
       "translations": {
         "de": {
-          "text": "richten",
-          "example": "Wir richten unsere Aufmerksamkeit jetzt auf das nächste Ziel.",
-          "notes": "Regular verb (richtet, richtete, hat gerichtet); also reflexive 'sich richten nach' (to depend on / follow)."
+          "text": "Bemühung",
+          "article": "die",
+          "plural": "Bemühungen",
+          "example": "Trotz aller Bemühungen fanden wir keine schnelle Lösung."
         },
         "uk": {
-          "text": "спрямовувати",
-          "example": "Тепер ми спрямовуємо нашу увагу на наступну мету."
+          "text": "зусилля, старання",
+          "plural": "зусилля",
+          "example": "Попри всі старання ми не знайшли швидкого рішення."
         },
         "en": {
-          "text": "to direct, to aim",
-          "example": "We are now directing our attention to the next goal."
+          "text": "effort, endeavor",
+          "plural": "efforts",
+          "example": "Despite all efforts, we found no quick solution."
         }
       }
     },
@@ -170,21 +197,82 @@
       "id": "word-10",
       "translations": {
         "de": {
-          "text": "verrichten",
-          "example": "Er verrichtet seine Arbeit sehr sorgfältig."
+          "text": "Ausübung",
+          "article": "die",
+          "example": "Die Ausübung dieses Berufs erfordert viel Geduld."
         },
         "uk": {
-          "text": "виконувати",
-          "example": "Він виконує свою роботу дуже ретельно."
+          "text": "здійснення, виконання",
+          "example": "Виконання цієї професії вимагає великого терпіння."
         },
         "en": {
-          "text": "to perform, to carry out",
-          "example": "He performs his work very carefully."
+          "text": "exercise, practice",
+          "example": "The practice of this profession requires a lot of patience."
         }
       }
     },
     {
       "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Blick",
+          "article": "der",
+          "plural": "Blicke",
+          "example": "Ein kurzer Blick auf die Uhr genügte ihm."
+        },
+        "uk": {
+          "text": "погляд",
+          "plural": "погляди",
+          "example": "Йому вистачило короткого погляду на годинник."
+        },
+        "en": {
+          "text": "glance",
+          "plural": "glances",
+          "example": "A quick glance at the clock was enough for him."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Griff, Halt",
+          "article": "der",
+          "plural": "Griffe",
+          "example": "Halte das Lenkrad mit einem festen Griff."
+        },
+        "uk": {
+          "text": "хватка, тримання",
+          "example": "Тримай кермо міцною хваткою."
+        },
+        "en": {
+          "text": "grip",
+          "plural": "grips",
+          "example": "Hold the steering wheel with a firm grip."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Hilfe",
+          "article": "die",
+          "example": "Vielen Dank für Ihre schnelle Hilfe.",
+          "notes": "Also verb 'helfen' (допомагати)."
+        },
+        "uk": {
+          "text": "допомога / допомагати",
+          "example": "Щиро дякую за вашу швидку допомогу."
+        },
+        "en": {
+          "text": "help",
+          "example": "Thank you very much for your quick help."
+        }
+      }
+    },
+    {
+      "id": "word-14",
       "translations": {
         "de": {
           "text": "Verrichtung",
@@ -205,71 +293,22 @@
       }
     },
     {
-      "id": "word-12",
-      "translations": {
-        "de": {
-          "text": "berichtigen",
-          "example": "Bitte berichtigen Sie die falsche Adresse im Profil."
-        },
-        "uk": {
-          "text": "виправляти",
-          "example": "Будь ласка, виправте неправильну адресу в профілі."
-        },
-        "en": {
-          "text": "to correct, to rectify",
-          "example": "Please correct the wrong address in the profile."
-        }
-      }
-    },
-    {
-      "id": "word-13",
-      "translations": {
-        "de": {
-          "text": "benötigen",
-          "example": "Für die Anmeldung benötigen Sie nur Ihre E-Mail-Adresse."
-        },
-        "uk": {
-          "text": "потребувати",
-          "example": "Для реєстрації вам потрібна лише ваша електронна адреса."
-        },
-        "en": {
-          "text": "to need, to require",
-          "example": "For registration you only need your email address."
-        }
-      }
-    },
-    {
-      "id": "word-14",
-      "translations": {
-        "de": {
-          "text": "bewältigen",
-          "example": "Gemeinsam können wir diese Aufgabe bewältigen.",
-          "notes": "Merged duplicates: to cope with, to overcome (долати, справлятися)"
-        },
-        "uk": {
-          "text": "справлятися, долати",
-          "example": "Разом ми зможемо впоратися з цим завданням."
-        },
-        "en": {
-          "text": "to cope with, to overcome",
-          "example": "Together we can cope with this task."
-        }
-      }
-    },
-    {
       "id": "word-15",
       "translations": {
         "de": {
-          "text": "abbrechen",
-          "example": "Wir mussten die Wanderung wegen Gewitters abbrechen."
+          "text": "Verfolgung",
+          "article": "die",
+          "plural": "Verfolgungen",
+          "example": "Die Polizei nahm sofort die Verfolgung des Täters auf."
         },
         "uk": {
-          "text": "переривати / припиняти",
-          "example": "Нам довелося перервати похід через грозу."
+          "text": "переслідування",
+          "example": "Поліція негайно почала переслідування порушника."
         },
         "en": {
-          "text": "to cancel / to abort",
-          "example": "We had to abort the hike because of a thunderstorm."
+          "text": "pursuit",
+          "plural": "pursuits",
+          "example": "The police immediately began the pursuit of the suspect."
         }
       }
     },
@@ -277,16 +316,20 @@
       "id": "word-16",
       "translations": {
         "de": {
-          "text": "unterbrechen",
-          "example": "Bitte unterbrechen Sie die Arbeit für eine kurze Pause."
+          "text": "Seil",
+          "article": "das",
+          "plural": "Seile",
+          "example": "Bindet das Boot mit einem Seil fest."
         },
         "uk": {
-          "text": "переривати, припиняти",
-          "example": "Будь ласка, перервіть роботу для короткої паузи."
+          "text": "мотузка",
+          "plural": "мотузки",
+          "example": "Прив’яжіть човен мотузкою."
         },
         "en": {
-          "text": "to interrupt, to break off",
-          "example": "Please interrupt your work for a short break."
+          "text": "rope",
+          "plural": "ropes",
+          "example": "Tie the boat with a rope."
         }
       }
     },
@@ -294,17 +337,21 @@
       "id": "word-17",
       "translations": {
         "de": {
-          "text": "ausstechen",
-          "example": "Sie konnte alle anderen Bewerber im Gespräch ausstechen.",
-          "notes": "Separable verb; used literally (cut out dough) and figuratively (outperform)."
+          "text": "Suche",
+          "article": "die",
+          "plural": "Suchen",
+          "example": "Die Suche nach dem Schlüssel dauerte lange.",
+          "notes": "Also used as a verb: 'to search' (suchen)."
         },
         "uk": {
-          "text": "вирізати, перевершити",
-          "example": "Вона змогла перевершити всіх інших кандидатів на співбесіді."
+          "text": "пошук",
+          "plural": "пошуки",
+          "example": "Пошук ключа тривав довго."
         },
         "en": {
-          "text": "to cut out, to outshine",
-          "example": "She managed to outshine all other applicants in the interview."
+          "text": "search",
+          "plural": "searches",
+          "example": "The search for the key took a long time."
         }
       }
     },
@@ -312,17 +359,21 @@
       "id": "word-18",
       "translations": {
         "de": {
-          "text": "aussuchen",
-          "example": "Du kannst dir ein Buch aussuchen.",
-          "notes": "Separable verb. | Merged duplicates: to choose, to pick out (обирати, підбирати)"
+          "text": "Schuss / Schluck",
+          "article": "der",
+          "plural": "Schüsse",
+          "example": "Man hörte einen lauten Schuss.",
+          "notes": "'der Schuss' (gunshot/photo shot) or 'der Schluck / Kurzer' (drink shot)."
         },
         "uk": {
-          "text": "обирати, вибирати",
-          "example": "Ти можеш обрати собі книгу."
+          "text": "постріл / ковток",
+          "plural": "постріли",
+          "example": "Було чутно гучний постріл."
         },
         "en": {
-          "text": "to choose, to pick out",
-          "example": "You can pick out a book for yourself."
+          "text": "shot",
+          "plural": "shots",
+          "example": "A loud shot was heard."
         }
       }
     },
@@ -330,17 +381,17 @@
       "id": "word-19",
       "translations": {
         "de": {
-          "text": "abholen",
-          "example": "Ich hole das Paket nach der Arbeit bei der Post ab.",
-          "notes": "Separable verb. | Merged duplicates: to pick up (забирати, зустрічати)"
+          "text": "verbreiten / Ausbreitung",
+          "article": "die",
+          "example": "Gute Nachrichten verbreiten sich schnell."
         },
         "uk": {
-          "text": "забирати",
-          "example": "Я заберу посилку на пошті після роботи."
+          "text": "поширювати / поширення",
+          "example": "Інформація швидко поширилася в команді."
         },
         "en": {
-          "text": "to pick up, to collect",
-          "example": "I will pick up the package at the post office after work."
+          "text": "spread",
+          "example": "Share the guide to spread best practices."
         }
       }
     },
@@ -348,17 +399,20 @@
       "id": "word-20",
       "translations": {
         "de": {
-          "text": "einholen",
-          "example": "Vor dem Kauf sollten wir drei Angebote einholen.",
-          "notes": "Separable verb (holt ein, holte ein, hat eingeholt); means 'to obtain/gather (offers/info)' or 'to catch up with'."
+          "text": "Nutzung",
+          "article": "die",
+          "plural": "Nutzungen",
+          "example": "Die Nutzung der Software ist im Preis inbegriffen."
         },
         "uk": {
-          "text": "отримувати, збирати (інформацію)",
-          "example": "Перед купівлею нам варто зібрати три пропозиції."
+          "text": "використання, користування",
+          "plural": "використання",
+          "example": "Використання програмного забезпечення включено в ціну."
         },
         "en": {
-          "text": "to obtain, to catch up with",
-          "example": "Before buying, we should obtain three offers."
+          "text": "use, usage",
+          "plural": "uses",
+          "example": "Use of the software is included in the price."
         }
       }
     },
@@ -366,17 +420,20 @@
       "id": "word-21",
       "translations": {
         "de": {
-          "text": "nachholen",
-          "example": "Er musste die verpasste Prüfung nächste Woche nachholen.",
-          "notes": "Merged duplicates: to catch up on, to make up for (надолужувати)"
+          "text": "Verwendung",
+          "article": "die",
+          "plural": "Verwendungen",
+          "example": "Für dieses Gerät gibt es viele Verwendungen."
         },
         "uk": {
-          "text": "надолужувати, виконувати пізніше",
-          "example": "Йому довелося перескласти пропущений іспит наступного тижня."
+          "text": "використання",
+          "plural": "використання",
+          "example": "Для цього пристрою є багато застосувань."
         },
         "en": {
-          "text": "to make up for, to catch up on",
-          "example": "He had to make up the missed exam next week."
+          "text": "use, usage",
+          "plural": "uses",
+          "example": "There are many uses for this device."
         }
       }
     },
@@ -384,17 +441,20 @@
       "id": "word-22",
       "translations": {
         "de": {
-          "text": "ermöglichen",
-          "example": "Dieses Stipendium soll ein Studium ermöglichen.",
-          "notes": "Merged duplicates: to enable, to make possible (уможливлювати, давати можливість)"
+          "text": "Verzicht",
+          "article": "der",
+          "plural": "Verzichte",
+          "example": "Der Verzicht auf unnötige Meetings spart viel Zeit."
         },
         "uk": {
-          "text": "давати змогу, уможливлювати",
-          "example": "Ця стипендія має дати змогу навчатися."
+          "text": "відмова",
+          "plural": "відмови",
+          "example": "Відмова від зайвих зустрічей економить багато часу."
         },
         "en": {
-          "text": "to enable, to make possible",
-          "example": "This scholarship is meant to make studying possible."
+          "text": "waiver, renunciation",
+          "plural": "waivers",
+          "example": "Foregoing unnecessary meetings saves a lot of time."
         }
       }
     },
@@ -402,17 +462,16 @@
       "id": "word-23",
       "translations": {
         "de": {
-          "text": "erreichen",
-          "example": "Mit etwas Geduld werden wir unser gemeinsames Ziel erreichen.",
-          "notes": "Merged duplicates: to reach, to achieve (досягати, додзвонюватися)"
+          "text": "erreichen, erzielen",
+          "example": "Mit harter Arbeit kann man seine Ziele erreichen."
         },
         "uk": {
           "text": "досягати",
-          "example": "Із деяким терпінням ми досягнемо нашої спільної мети."
+          "example": "Завдяки наполегливій праці можна досягти своїх цілей."
         },
         "en": {
-          "text": "to reach, to achieve",
-          "example": "With a little patience, we will achieve our common goal."
+          "text": "achieve",
+          "example": "With hard work you can achieve your goals."
         }
       }
     },
@@ -420,17 +479,17 @@
       "id": "word-24",
       "translations": {
         "de": {
-          "text": "reichen",
-          "example": "Das Geld wird bis zum Ende des Monats reichen.",
-          "notes": "Regular verb (ich reiche / es reicht)."
+          "text": "ausrichten",
+          "example": "Wir müssen unsere Ziele neu ausrichten.",
+          "notes": "From input 'align (aligns)'."
         },
         "uk": {
-          "text": "вистачати; подавати",
-          "example": "Грошей вистачить до кінця місяця."
+          "text": "вирівнювати, узгоджувати",
+          "example": "Потрібно вирівняти текст по лівому краю."
         },
         "en": {
-          "text": "to suffice, to reach",
-          "example": "The money will suffice until the end of the month."
+          "text": "align",
+          "example": "Let us align our priorities before starting."
         }
       }
     },
@@ -438,17 +497,16 @@
       "id": "word-25",
       "translations": {
         "de": {
-          "text": "austauschen",
-          "example": "Wir müssen die defekte Festplatte austauschen.",
-          "notes": "Separable verb (tauscht aus, tauschte aus, hat ausgetauscht); means 'to replace' or 'to exchange'."
+          "text": "besuchen, teilnehmen",
+          "example": "Über hundert Gäste besuchten die Konferenz."
         },
         "uk": {
-          "text": "замінювати, обмінюватися",
-          "example": "Ми повинні замінити несправний жорсткий диск."
+          "text": "відвідувати, бути присутнім",
+          "example": "Понад сто гостей відвідали конференцію."
         },
         "en": {
-          "text": "to replace, to exchange",
-          "example": "We need to replace the defective hard drive."
+          "text": "attend",
+          "example": "Over a hundred guests attended the conference."
         }
       }
     },
@@ -456,16 +514,16 @@
       "id": "word-26",
       "translations": {
         "de": {
-          "text": "tauschen",
-          "example": "Können wir die defekte Tastatur tauschen?"
+          "text": "anziehen",
+          "example": "Die neue Ausstellung zieht viele Besucher an."
         },
         "uk": {
-          "text": "міняти, обмінювати",
-          "example": "Чи можемо ми замінити несправну клавіатуру?"
+          "text": "приваблювати",
+          "example": "Нова виставка приваблює багато відвідувачів."
         },
         "en": {
-          "text": "to swap, to exchange",
-          "example": "Can we swap the defective keyboard?"
+          "text": "attract",
+          "example": "The new exhibition attracts many visitors."
         }
       }
     },
@@ -473,17 +531,16 @@
       "id": "word-27",
       "translations": {
         "de": {
-          "text": "festmachen",
-          "example": "Bitte machen Sie das Fahrrad am Ständer fest.",
-          "notes": "Separable verb (ich mache fest)."
+          "text": "schlagen, besiegen",
+          "example": "Mein Herz schlägt vor Aufregung schnell."
         },
         "uk": {
-          "text": "закріплювати, фіксувати",
-          "example": "Будь ласка, закріпіть велосипед на стійці."
+          "text": "бити, перемагати",
+          "example": "Моє серце швидко б’ється від хвилювання."
         },
         "en": {
-          "text": "to fasten, to secure",
-          "example": "Please secure the bicycle to the rack."
+          "text": "beat",
+          "example": "My heart is beating fast with excitement."
         }
       }
     },
@@ -491,17 +548,16 @@
       "id": "word-28",
       "translations": {
         "de": {
-          "text": "mitmachen",
-          "example": "Alle Schüler dürfen beim Projekt mitmachen.",
-          "notes": "Stripped conjugation hint '(ich mache mit)' to notes."
+          "text": "biegen",
+          "example": "Du darfst das Metallrohr nicht zu stark biegen."
         },
         "uk": {
-          "text": "брати участь, приєднуватися",
-          "example": "Усі учні можуть брати участь у проєкті."
+          "text": "згинати",
+          "example": "Не можна занадто сильно згинати металеву трубу."
         },
         "en": {
-          "text": "to participate, to join in",
-          "example": "All students are allowed to participate in the project."
+          "text": "bend",
+          "example": "You must not bend the metal pipe too much."
         }
       }
     },
@@ -509,17 +565,17 @@
       "id": "word-29",
       "translations": {
         "de": {
-          "text": "abdecken",
-          "example": "Diese Versicherung deckt alle Schäden ab.",
-          "notes": "Separable verb (deckt ab, deckte ab, abgedeckt)."
+          "text": "beißen",
+          "example": "Keine Angst, dieser Hund beißt nicht.",
+          "notes": "Also used as a noun meaning 'bite' (der Biss)."
         },
         "uk": {
-          "text": "покривати, охоплювати",
-          "example": "Це страхування покриває всі збитки."
+          "text": "кусати",
+          "example": "Не бійся, цей собака не кусається."
         },
         "en": {
-          "text": "to cover",
-          "example": "This insurance covers all damages."
+          "text": "bite",
+          "example": "Do not worry, this dog does not bite."
         }
       }
     },
@@ -527,17 +583,17 @@
       "id": "word-30",
       "translations": {
         "de": {
-          "text": "verstecken",
-          "example": "Die Katze versteckt sich gerne unter dem Sofa.",
-          "notes": "Inseparable verb (versteckt, versteckte, hat versteckt)."
+          "text": "Pause / brechen",
+          "example": "Wir machen jetzt eine kurze Pause.",
+          "notes": "From input 'break (break / breaks)'. Noun: die Pause; verb: brechen. | Also: brechen, kaputtmachen | From input 'break / breaks'."
         },
         "uk": {
-          "text": "ховати",
-          "example": "Кішка любить ховатися під диваном."
+          "text": "перерва / ламати",
+          "example": "Зараз ми зробимо коротку перерву."
         },
         "en": {
-          "text": "to hide",
-          "example": "The cat likes to hide under the sofa."
+          "text": "break",
+          "example": "We are taking a short break now."
         }
       }
     },
@@ -545,16 +601,16 @@
       "id": "word-31",
       "translations": {
         "de": {
-          "text": "wecken",
-          "example": "Der Vortrag hat mein Interesse geweckt."
+          "text": "bringen, mitbringen",
+          "example": "Kannst du mir bitte ein Glas Wasser bringen?"
         },
         "uk": {
-          "text": "будити, пробуджувати",
-          "example": "Доповідь пробудила мій інтерес."
+          "text": "приносити",
+          "example": "Можеш принести мені склянку води?"
         },
         "en": {
-          "text": "to wake, to awaken",
-          "example": "The lecture awakened my interest."
+          "text": "bring",
+          "example": "Can you please bring me a glass of water?"
         }
       }
     },
@@ -562,16 +618,16 @@
       "id": "word-32",
       "translations": {
         "de": {
-          "text": "blicken",
-          "example": "Sie blickt optimistisch in die Zukunft."
+          "text": "vergraben",
+          "example": "Der Hund hat seinen Knochen im Garten vergraben."
         },
         "uk": {
-          "text": "дивитися, поглядати",
-          "example": "Вона оптимістично дивиться в майбутнє."
+          "text": "ховати",
+          "example": "Собака закопав свою кістку в саду."
         },
         "en": {
-          "text": "to look, to glance",
-          "example": "She looks optimistically into the future."
+          "text": "bury",
+          "example": "The dog buried his bone in the garden."
         }
       }
     },
@@ -579,17 +635,17 @@
       "id": "word-33",
       "translations": {
         "de": {
-          "text": "anschauen",
-          "example": "Wir wollen uns heute Abend einen Film anschauen.",
-          "notes": "Separable verb (ich schaue an)."
+          "text": "absagen, stornieren",
+          "example": "Wir mussten den Termin leider absagen.",
+          "notes": "Also: absagen | Normalized from input 'cancel / cancels'. Also 'stornieren' for orders/bookings."
         },
         "uk": {
-          "text": "дивитися, переглядати",
-          "example": "Сьогодні ввечері ми хочемо подивитися фільм."
+          "text": "скасовувати",
+          "example": "На жаль, нам довелося скасувати зустріч."
         },
         "en": {
-          "text": "to look at, to watch",
-          "example": "We want to watch a movie tonight."
+          "text": "cancel",
+          "example": "Unfortunately, we had to cancel the appointment."
         }
       }
     },
@@ -597,17 +653,17 @@
       "id": "word-34",
       "translations": {
         "de": {
-          "text": "nachschauen",
-          "example": "Ich muss kurz im Wörterbuch nachschauen.",
-          "notes": "Separable verb: ich schaue nach."
+          "text": "tragen",
+          "example": "Kannst du mir helfen, diese Kiste zu tragen?",
+          "notes": "Variant noted: 'carries'. Alternative Ukrainian: 'переносити'. | EN: wear | From input 'wear (wears)'. | EN: wear | From input 'wear / wears'"
         },
         "uk": {
-          "text": "перевіряти, подивитися",
-          "example": "Я маю швидко подивитися у словнику."
+          "text": "нести, переносити",
+          "example": "Він допоміг мені нести важку валізу."
         },
         "en": {
-          "text": "to look up, to check",
-          "example": "I need to quickly look it up in the dictionary."
+          "text": "carry",
+          "example": "Please carry this box to the car."
         }
       }
     },
@@ -615,17 +671,16 @@
       "id": "word-35",
       "translations": {
         "de": {
-          "text": "schauen",
-          "example": "Schau mal aus dem Fenster, es schneit!",
-          "notes": "Regular verb (ich schaue)."
+          "text": "fangen",
+          "example": "Er konnte den Ball gerade noch fangen."
         },
         "uk": {
-          "text": "дивитися, глядіти",
-          "example": "Подивися у вікно, іде сніг!"
+          "text": "ловити",
+          "example": "Він ледве встиг зловити м’яч."
         },
         "en": {
-          "text": "to look",
-          "example": "Look out the window, it is snowing!"
+          "text": "catch",
+          "example": "He managed to catch the ball just in time."
         }
       }
     },
@@ -633,16 +688,17 @@
       "id": "word-36",
       "translations": {
         "de": {
-          "text": "beschauen",
-          "example": "Die Besucher beschauen das alte Gemälde mit großem Interesse."
+          "text": "prüfen / überprüfen",
+          "example": "Ich muss meine E-Mails prüfen.",
+          "notes": "Also noun 'die Prüfung' (check) or 'der Scheck' (bank cheque)."
         },
         "uk": {
-          "text": "оглядати, розглядати",
-          "example": "Відвідувачі розглядають стару картину з великим інтересом."
+          "text": "перевіряти",
+          "example": "Мені потрібно перевірити електронну пошту."
         },
         "en": {
-          "text": "to view, to inspect",
-          "example": "The visitors view the old painting with great interest."
+          "text": "check",
+          "example": "I need to check my emails."
         }
       }
     },
@@ -650,17 +706,16 @@
       "id": "word-37",
       "translations": {
         "de": {
-          "text": "abhauen",
-          "example": "Lass uns hier abhauen, bevor es regnet.",
-          "notes": "Colloquial verb."
+          "text": "wählen / auswählen",
+          "example": "Du kannst ein Buch auswählen."
         },
         "uk": {
-          "text": "тікати, змиватися",
-          "example": "Давай змиємося звідси, поки не пішов дощ."
+          "text": "обирати",
+          "example": "Ти можеш обрати одну книгу."
         },
         "en": {
-          "text": "to run off, to take off",
-          "example": "Let's get out of here before it rains."
+          "text": "choose",
+          "example": "You can choose a book."
         }
       }
     },
@@ -668,17 +723,17 @@
       "id": "word-38",
       "translations": {
         "de": {
-          "text": "entnehmen",
-          "example": "Alle Details können Sie dem Bericht entnehmen.",
-          "notes": "Separable/inseparable prefix 'ent-': inseparable (entnimmt, entnahm, hat entnommen). Takes dative for the source."
+          "text": "hacken",
+          "example": "Bitte hacken Sie die Zwiebeln ganz fein.",
+          "notes": "From input 'chop / chops'; also 'schneiden' or 'zerkleinern'."
         },
         "uk": {
-          "text": "брати, отримувати (з джерела)",
-          "example": "Усі деталі ви можете взяти зі звіту."
+          "text": "рубати",
+          "example": "Будь ласка, дрібно посічіть цибулю."
         },
         "en": {
-          "text": "to take from, to gather",
-          "example": "You can gather all details from the report."
+          "text": "chop",
+          "example": "Please chop the onions very finely."
         }
       }
     },
@@ -686,17 +741,17 @@
       "id": "word-39",
       "translations": {
         "de": {
-          "text": "nehmen",
-          "example": "Ich nehme den Zug um neun Uhr.",
-          "notes": "Merged duplicates: to take (брати, приймати)"
+          "text": "klatschen",
+          "example": "Nach dem Konzert klatschten alle Zuschauer begeistert.",
+          "notes": "From input 'clap (claps)'."
         },
         "uk": {
-          "text": "брати",
-          "example": "Я їду потягом о дев’ятій годині."
+          "text": "плескати",
+          "example": "Глядачі почали голосно плескати в долоні."
         },
         "en": {
-          "text": "to take",
-          "example": "I am taking the nine o'clock train."
+          "text": "clap",
+          "example": "The audience started to clap after the speech."
         }
       }
     },
@@ -704,17 +759,16 @@
       "id": "word-40",
       "translations": {
         "de": {
-          "text": "zurücknehmen",
-          "example": "Er musste seine voreilige Aussage wieder zurücknehmen.",
-          "notes": "Separable verb; also used for returned goods."
+          "text": "sich klammern",
+          "example": "Man sollte sich nicht an alte Gewohnheiten klammern."
         },
         "uk": {
-          "text": "забирати назад, відкликати",
-          "example": "Йому довелося відкликати свою поспішну заяву."
+          "text": "чіплятися",
+          "example": "Не варто чіплятися за старі звички."
         },
         "en": {
-          "text": "to take back, to retract",
-          "example": "He had to retract his hasty statement."
+          "text": "cling",
+          "example": "One should not cling to old habits."
         }
       }
     },
@@ -722,16 +776,16 @@
       "id": "word-41",
       "translations": {
         "de": {
-          "text": "zurückbringen",
-          "example": "Ich muss die Bücher heute in die Bibliothek zurückbringen."
+          "text": "begangen",
+          "example": "Die Tat wurde in der Nacht begangen."
         },
         "uk": {
-          "text": "повертати назад",
-          "example": "Я маю сьогодні повернути книжки до бібліотеки."
+          "text": "скоєний, вчинений",
+          "example": "Злочин був скоєний уночі."
         },
         "en": {
-          "text": "to bring back, to return",
-          "example": "I have to bring the books back to the library today."
+          "text": "committed",
+          "example": "The act was committed at night."
         }
       }
     },
@@ -739,17 +793,16 @@
       "id": "word-42",
       "translations": {
         "de": {
-          "text": "zurückgeben",
-          "example": "Bitte geben Sie das Buch pünktlich zurück.",
-          "notes": "Separable verb (gibt zurück, gab zurück, zurückgegeben)."
+          "text": "zwingen / nötigen",
+          "example": "Strenge Regeln zwingen uns zu sorgfältiger Prüfung."
         },
         "uk": {
-          "text": "повертати",
-          "example": "Будь ласка, поверніть книгу вчасно."
+          "text": "змушувати",
+          "example": "Обставини змусили нас змінити архітектуру."
         },
         "en": {
-          "text": "to return, to give back",
-          "example": "Please return the book on time."
+          "text": "compel",
+          "example": "The audit findings compel us to act fast."
         }
       }
     },
@@ -757,17 +810,16 @@
       "id": "word-43",
       "translations": {
         "de": {
-          "text": "aufgeben",
-          "example": "Auch bei Schwierigkeiten darf man nicht aufgeben.",
-          "notes": "Merged duplicates: to give up, to surrender (здаватися, відмовлятися)"
+          "text": "verengen / einschränken",
+          "example": "Kälte verengt die Blutgefäße."
         },
         "uk": {
-          "text": "здаватися, відмовлятися",
-          "example": "Навіть у разі труднощів не можна здаватися."
+          "text": "стискати / звужувати",
+          "example": "Холод звужує судини."
         },
         "en": {
-          "text": "to give up, to abandon",
-          "example": "Even when facing difficulties, one must not give up."
+          "text": "constrict",
+          "example": "Tight clothes can constrict movement."
         }
       }
     },
@@ -775,16 +827,16 @@
       "id": "word-44",
       "translations": {
         "de": {
-          "text": "geben",
-          "example": "Kannst du mir bitte das Salz geben?"
+          "text": "konsumieren / verbrauchen",
+          "example": "Moderne Geräte verbrauchen deutlich weniger Strom."
         },
         "uk": {
-          "text": "давати",
-          "example": "Чи можеш ти, будь ласка, подати мені сіль?"
+          "text": "споживати",
+          "example": "Сучасні прилади споживають значно менше електроенергії."
         },
         "en": {
-          "text": "to give",
-          "example": "Can you please pass me the salt?"
+          "text": "consume",
+          "example": "Modern appliances consume significantly less electricity."
         }
       }
     },
@@ -792,17 +844,17 @@
       "id": "word-45",
       "translations": {
         "de": {
-          "text": "abgeben",
-          "example": "Sie müssen das ausgefüllte Formular bis Freitag im Büro abgeben.",
-          "notes": "Separable verb. | Merged duplicates: to hand in, to submit (подавати, віддавати)"
+          "text": "bedecken, abdecken",
+          "example": "Schnee bedeckt die Dächer der Stadt.",
+          "notes": "Variants include 'покривати' and 'накривати'."
         },
         "uk": {
-          "text": "передавати, здавати",
-          "example": "Ви повинні здати заповнену форму в офіс до п'ятниці."
+          "text": "покривати, накривати",
+          "example": "Сніг покриває дахи міста."
         },
         "en": {
-          "text": "to hand in, to submit",
-          "example": "You must hand in the completed form at the office by Friday."
+          "text": "cover",
+          "example": "Snow covers the roofs of the city."
         }
       }
     },
@@ -810,17 +862,17 @@
       "id": "word-46",
       "translations": {
         "de": {
-          "text": "übergeben",
-          "example": "Ich werde die Unterlagen persönlich an den Kollegen übergeben.",
-          "notes": "Inseparable verb."
+          "text": "schneiden",
+          "example": "Bitte schneiden Sie das Brot.",
+          "notes": "From input 'cut (cut / cuts)'."
         },
         "uk": {
-          "text": "передавати",
-          "example": "Я особисто передам документи колезі."
+          "text": "різати",
+          "example": "Будь ласка, наріжте хліб."
         },
         "en": {
-          "text": "to hand over, to pass on",
-          "example": "I will hand over the documents personally to the colleague."
+          "text": "cut",
+          "example": "Please cut the bread."
         }
       }
     },
@@ -828,17 +880,16 @@
       "id": "word-47",
       "translations": {
         "de": {
-          "text": "überlassen",
-          "example": "Wir überlassen Ihnen das Gerät zur Nutzung.",
-          "notes": "Inseparable verb (überlässt, überließ, überlassen)."
+          "text": "entziehen",
+          "example": "Man darf niemandem seine Grundrechte entziehen."
         },
         "uk": {
-          "text": "передавати (у користування), залишати",
-          "example": "Ми передаємо вам пристрій у користування."
+          "text": "позбавляти",
+          "example": "Нікого не можна позбавляти основних прав."
         },
         "en": {
-          "text": "to hand over, to leave to",
-          "example": "We hand over the device to you for use."
+          "text": "deprive",
+          "example": "No one should be deprived of their basic rights."
         }
       }
     },
@@ -846,16 +897,16 @@
       "id": "word-48",
       "translations": {
         "de": {
-          "text": "lassen",
-          "example": "Wir lassen das Gerät morgen von einem Fachmann prüfen."
+          "text": "zerstören / vernichten",
+          "example": "Beim Beenden wird die temporäre Sitzung zerstört."
         },
         "uk": {
-          "text": "дозволяти, залишати",
-          "example": "Завтра ми дамо перевірити прилад фахівцю."
+          "text": "знищувати",
+          "example": "Видаліть тимчасові файли після завершення тесту."
         },
         "en": {
-          "text": "to let, to leave",
-          "example": "We will have the device checked by a specialist tomorrow."
+          "text": "destroy",
+          "example": "Destroy the temporary instance after the test."
         }
       }
     },
@@ -863,17 +914,17 @@
       "id": "word-49",
       "translations": {
         "de": {
-          "text": "reinlassen",
-          "example": "Kannst du bitte die Gäste reinlassen?",
-          "notes": "Colloquial/separable form of 'hereinlassen': ich lasse rein."
+          "text": "widmen",
+          "example": "Ich möchte mehr Zeit meiner Familie widmen.",
+          "notes": "EN: dedicate | Normalized from input 'dedicate / dedicates'."
         },
         "uk": {
-          "text": "впускати",
-          "example": "Ти можеш, будь ласка, впустити гостей?"
+          "text": "присвячувати",
+          "example": "Я хочу присвячувати більше часу своїй родині."
         },
         "en": {
-          "text": "to let in",
-          "example": "Can you please let the guests in?"
+          "text": "devote",
+          "example": "I want to devote more time to my family."
         }
       }
     },
@@ -881,16 +932,16 @@
       "id": "word-50",
       "translations": {
         "de": {
-          "text": "einsetzen lassen",
-          "example": "Diese Technik lässt sich vielseitig einsetzen."
+          "text": "graben",
+          "example": "Der Hund gräbt ein Loch im Garten."
         },
         "uk": {
-          "text": "дозволяти використовувати",
-          "example": "Цю техніку можна різнобічно використовувати."
+          "text": "копати",
+          "example": "Собака копає яму в саду."
         },
         "en": {
-          "text": "to allow to be used",
-          "example": "This technology can be used in many ways."
+          "text": "dig",
+          "example": "The dog is digging a hole in the garden."
         }
       }
     },
@@ -898,17 +949,16 @@
       "id": "word-51",
       "translations": {
         "de": {
-          "text": "einsetzen",
-          "example": "Wir können diese neue Methode ab sofort im Alltag einsetzen.",
-          "notes": "Separable verb."
+          "text": "missachten",
+          "example": "Man sollte die Sicherheitsregeln niemals missachten."
         },
         "uk": {
-          "text": "застосовувати, використовувати",
-          "example": "Ми можемо застосовувати цей новий метод у повсякденній роботі вже зараз."
+          "text": "ігнорувати",
+          "example": "Не можна ігнорувати правила безпеки."
         },
         "en": {
-          "text": "to use, to deploy",
-          "example": "We can deploy this new method in daily work starting now."
+          "text": "disregard",
+          "example": "One should never disregard safety rules."
         }
       }
     },
@@ -916,17 +966,16 @@
       "id": "word-52",
       "translations": {
         "de": {
-          "text": "ansetzen",
-          "example": "Für das Gespräch haben wir eine Stunde angesetzt.",
-          "notes": "Separable verb (setzt an, setzte an, hat angesetzt); means 'to schedule', 'to set', or 'to start'."
+          "text": "zeichnen / ziehen",
+          "example": "Die Kinder zeichnen ein Haus."
         },
         "uk": {
-          "text": "призначати, встановлювати",
-          "example": "На розмову ми виділили одну годину."
+          "text": "малювати / тягнути",
+          "example": "Діти малюють будинок."
         },
         "en": {
-          "text": "to schedule, to set",
-          "example": "We scheduled one hour for the meeting."
+          "text": "draw",
+          "example": "The children are drawing a house."
         }
       }
     },
@@ -934,16 +983,18 @@
       "id": "word-53",
       "translations": {
         "de": {
-          "text": "setzen",
-          "example": "Bitte setzen Sie ein Häkchen in das Feld."
+          "text": "begegnen / auf etwas stoßen",
+          "example": "Auf Reisen stößt man oft auf neue Kulturen.",
+          "notes": "From input 'encounter / encounters'; also noun 'die Begegnung' (зустріч)."
         },
         "uk": {
-          "text": "ставити, встановлювати",
-          "example": "Будь ласка, поставте галочку в полі."
+          "text": "зустріч / стикатися",
+          "example": "У подорожах часто стикаєшся з новими культурами."
         },
         "en": {
-          "text": "to set, to place",
-          "example": "Please put a checkmark in the box."
+          "text": "encounter",
+          "plural": "encounters",
+          "example": "When traveling, you often encounter new cultures."
         }
       }
     },
@@ -951,16 +1002,17 @@
       "id": "word-54",
       "translations": {
         "de": {
-          "text": "Gerät absetzen",
-          "example": "Bitte das schwere Gerät vorsichtig auf dem Tisch absetzen."
+          "text": "erschöpfen",
+          "example": "Die lange Wanderung kann einen schnell erschöpfen.",
+          "notes": "Also used as a noun meaning 'exhaust pipe/fumes' (der Auspuff / die Abgase)."
         },
         "uk": {
-          "text": "зняти, поставити пристрій",
-          "example": "Будь ласка, обережно поставте важкий пристрій на стіл."
+          "text": "виснажувати, вихлоп",
+          "example": "Тривалий похід може швидко виснажити."
         },
         "en": {
-          "text": "to set down a device",
-          "example": "Please set the heavy device down carefully on the table."
+          "text": "exhaust",
+          "example": "The long hike can exhaust you quickly."
         }
       }
     },
@@ -968,16 +1020,17 @@
       "id": "word-55",
       "translations": {
         "de": {
-          "text": "durchsetzen",
-          "example": "Sie konnte ihren Vorschlag im Team durchsetzen."
+          "text": "füllen, ausfüllen",
+          "example": "Bitte füllen Sie das Formular aus.",
+          "notes": "Variant meaning: 'наповнювати' (to fill up) vs 'заповнювати' (to fill out a form)."
         },
         "uk": {
-          "text": "домогтися, забезпечити виконання",
-          "example": "Вона змогла проштовхнути свою пропозицію в команді."
+          "text": "заповнювати, наповнювати",
+          "example": "Будь ласка, заповніть цю форму."
         },
         "en": {
-          "text": "to push through, to enforce",
-          "example": "She was able to push her proposal through in the team."
+          "text": "fill",
+          "example": "Please fill out the form."
         }
       }
     },
@@ -985,16 +1038,17 @@
       "id": "word-56",
       "translations": {
         "de": {
-          "text": "durchziehen",
-          "example": "Wir müssen das Projekt jetzt konsequent durchziehen."
+          "text": "finden",
+          "example": "Ich kann meine Schlüssel nicht finden.",
+          "notes": "From input 'find (find / finds)'."
         },
         "uk": {
-          "text": "проводити через; доводити до кінця",
-          "example": "Ми повинні послідовно довести цей проєкт до кінця."
+          "text": "знаходити",
+          "example": "Я не можу знайти свої ключі."
         },
         "en": {
-          "text": "to pull through, to follow through",
-          "example": "We must consistently follow through on the project now."
+          "text": "find",
+          "example": "I cannot find my keys."
         }
       }
     },
@@ -1002,17 +1056,16 @@
       "id": "word-57",
       "translations": {
         "de": {
-          "text": "ziehen",
-          "example": "Bitte ziehen Sie die Tür fest zu.",
-          "notes": "Irregular verb (zieht, zog, hat/ist gezogen). Also means 'to move' or 'to subtract' in some contexts. | Merged duplicates: to pull, to move (тягнути, переїжджати) | to pull (тягнути) | to pull; to move (residence) (тягнути; переїжджати)"
+          "text": "beenden / abschließen",
+          "example": "Ich muss diese Aufgabe heute beenden."
         },
         "uk": {
-          "text": "тягнути",
-          "example": "Будь ласка, щільно зачиніть двері, потягнувши на себе."
+          "text": "завершувати",
+          "example": "Ми маємо завершити проєкт до п'ятниці."
         },
         "en": {
-          "text": "to pull, to draw",
-          "example": "Please pull the door shut firmly."
+          "text": "finish",
+          "example": "Let's finish the meeting on time."
         }
       }
     },
@@ -1020,17 +1073,16 @@
       "id": "word-58",
       "translations": {
         "de": {
-          "text": "verziehen",
-          "example": "Die Großeltern verziehen ihre Enkel oft ein bisschen.",
-          "notes": "Inseparable irregular verb (verzieht, verzog, hat verzogen); means 'to spoil (a child)' or 'to distort/warp'."
+          "text": "durchblättern, schnippen",
+          "example": "Ich blätterte kurz durch die Zeitschrift."
         },
         "uk": {
-          "text": "викривляти, балувати",
-          "example": "Дідусі й бабусі часто трохи балують своїх онуків."
+          "text": "швидко гортати",
+          "example": "Я швидко прогортав журнал."
         },
         "en": {
-          "text": "to spoil, to distort",
-          "example": "Grandparents often spoil their grandchildren a little."
+          "text": "flick",
+          "example": "I flicked through the magazine."
         }
       }
     },
@@ -1038,16 +1090,18 @@
       "id": "word-59",
       "translations": {
         "de": {
-          "text": "erzielen",
-          "example": "Wir haben eine Einigung erzielt."
+          "text": "umschalten",
+          "example": "Du kannst den Schalter einfach umschalten.",
+          "notes": "Can also mean 'umdrehen' (turn over) or 'schneller Wechsel'. | EN: toggle"
         },
         "uk": {
-          "text": "досягати, отримувати",
-          "example": "Ми досягли згоди."
+          "text": "швидка зміна / перемикати",
+          "example": "Ця функція дозволяє зробити швидку зміну стану."
         },
         "en": {
-          "text": "to achieve, to obtain",
-          "example": "We reached an agreement."
+          "text": "flip",
+          "plural": "flips",
+          "example": "You can do a quick flip of the toggle."
         }
       }
     },
@@ -1055,16 +1109,17 @@
       "id": "word-60",
       "translations": {
         "de": {
-          "text": "leisten",
-          "example": "Das Team hat großartige Arbeit geleistet."
+          "text": "folgen",
+          "example": "Bitte folgen Sie den Anweisungen auf dem Bildschirm.",
+          "notes": "From input 'follow (follow / follows)'."
         },
         "uk": {
-          "text": "виконувати, надавати",
-          "example": "Команда виконала чудову роботу."
+          "text": "слідувати, дотримуватися",
+          "example": "Слідуйте за мною, я покажу дорогу."
         },
         "en": {
-          "text": "to perform, to achieve, to afford",
-          "example": "The team did a great job."
+          "text": "follow",
+          "example": "Follow the signs to the exit."
         }
       }
     },
@@ -1072,16 +1127,17 @@
       "id": "word-61",
       "translations": {
         "de": {
-          "text": "abhalten",
-          "example": "Nichts kann uns davon abhalten, das Ziel zu erreichen."
+          "text": "starren / blicken",
+          "example": "Er blickte nachdenklich aus dem Fenster.",
+          "notes": "Also noun 'der Blick' (пильний погляд)."
         },
         "uk": {
-          "text": "проводити; утримувати від чогось",
-          "example": "Ніщо не може утримати нас від досягнення мети."
+          "text": "пильно дивитися",
+          "example": "Він задумливо дивився у вікно."
         },
         "en": {
-          "text": "to hold (an event); to deter",
-          "example": "Nothing can stop us from reaching the goal."
+          "text": "gaze",
+          "example": "He gazed thoughtfully out of the window."
         }
       }
     },
@@ -1089,17 +1145,16 @@
       "id": "word-62",
       "translations": {
         "de": {
-          "text": "festhalten",
-          "example": "Wir sollten alle Ergebnisse schriftlich festhalten.",
-          "notes": "Separable irregular verb (hält fest, hielt fest, hat festgehalten); means 'to hold on to' or 'to record'."
+          "text": "bekommen, erhalten",
+          "example": "Wann bekomme ich eine Antwort?"
         },
         "uk": {
-          "text": "фіксувати, триматися",
-          "example": "Нам варто зафіксувати всі результати письмово."
+          "text": "отримувати, діставати",
+          "example": "Коли я отримаю відповідь?"
         },
         "en": {
-          "text": "to record, to hold on to",
-          "example": "We should record all results in writing."
+          "text": "get",
+          "example": "When will I get an answer?"
         }
       }
     },
@@ -1107,16 +1162,16 @@
       "id": "word-63",
       "translations": {
         "de": {
-          "text": "halten",
-          "example": "Bitte halten Sie die Tür für mich auf."
+          "text": "greifen",
+          "example": "Er griff schnell nach seiner Jacke und ging los."
         },
         "uk": {
-          "text": "тримати",
-          "example": "Будь ласка, притримайте для мене двері."
+          "text": "хапати",
+          "example": "Він швидко схопив свою куртку і вийшов."
         },
         "en": {
-          "text": "to hold",
-          "example": "Please hold the door open for me."
+          "text": "grab",
+          "example": "He quickly grabbed his jacket and left."
         }
       }
     },
@@ -1124,16 +1179,17 @@
       "id": "word-64",
       "translations": {
         "de": {
-          "text": "behalten",
-          "example": "Sie können die Kopie des Vertrags für Ihre Unterlagen behalten."
+          "text": "anleiten",
+          "example": "Die Mentorin leitet neue Mitarbeitende sicher an.",
+          "notes": "From input 'guide / guides'; variants also include 'направляти' (to direct/guide)."
         },
         "uk": {
-          "text": "зберігати, залишати собі",
-          "example": "Ви можете залишити копію договору для своїх документів."
+          "text": "скеровувати, направляти",
+          "example": "Менторка впевнено скеровує нових працівників."
         },
         "en": {
-          "text": "to keep, to retain",
-          "example": "You may keep the copy of the contract for your records."
+          "text": "guide",
+          "example": "The mentor guides new employees confidently."
         }
       }
     },
@@ -1141,17 +1197,17 @@
       "id": "word-65",
       "translations": {
         "de": {
-          "text": "erhalten",
-          "example": "Haben Sie meine E-Mail von gestern bereits erhalten?",
-          "notes": "Inseparable verb. | Merged duplicates: to receive (отримувати)"
+          "text": "hängen / aufhängen",
+          "example": "Das Bild hängt an der Wand.",
+          "notes": "From input 'hang (hang / hangs)'. In IT context also means 'to freeze / hang'."
         },
         "uk": {
-          "text": "отримувати, зберігати",
-          "example": "Ви вже отримали мій учорашній електронний лист?"
+          "text": "висіти / зависати",
+          "example": "Картина висить на стіні."
         },
         "en": {
-          "text": "to receive, to maintain",
-          "example": "Have you already received my email from yesterday?"
+          "text": "hang",
+          "example": "The picture hangs on the wall."
         }
       }
     },
@@ -1159,16 +1215,17 @@
       "id": "word-66",
       "translations": {
         "de": {
-          "text": "schalten",
-          "example": "Er muss in den dritten Gang schalten."
+          "text": "haben",
+          "example": "Ich habe eine Frage.",
+          "notes": "From input 'have (have / has)'."
         },
         "uk": {
-          "text": "перемикати",
-          "example": "Йому потрібно перемкнути на третю передачу."
+          "text": "мати",
+          "example": "У мене є запитання."
         },
         "en": {
-          "text": "to switch, to shift",
-          "example": "He has to shift into third gear."
+          "text": "have",
+          "example": "I have a question."
         }
       }
     },
@@ -1176,17 +1233,16 @@
       "id": "word-67",
       "translations": {
         "de": {
-          "text": "schaffen",
-          "example": "Gemeinsam werden wir diese Aufgabe sicher schaffen.",
-          "notes": "Regular (schafft, schaffte, hat geschafft) for 'to manage/achieve'; irregular (schuf, hat geschaffen) for 'to create'. | Merged duplicates: to manage, to create (створювати, встигати) | to manage, to accomplish (зробити, впоратися)"
+          "text": "hören",
+          "example": "Kannst du die Musik hören?"
         },
         "uk": {
-          "text": "впоратися, створювати",
-          "example": "Разом ми точно впораємося з цим завданням."
+          "text": "чути",
+          "example": "Ти чуєш цю музику?"
         },
         "en": {
-          "text": "to manage, to create",
-          "example": "Together we will surely manage this task."
+          "text": "hear",
+          "example": "Can you hear the music?"
         }
       }
     },
@@ -1194,17 +1250,17 @@
       "id": "word-68",
       "translations": {
         "de": {
-          "text": "verschaffen",
-          "example": "Ich möchte mir erst einen Überblick verschaffen.",
-          "notes": "Inseparable verb (verschafft, verschaffte, hat verschafft); often with reflexive dative 'sich etwas verschaffen'. | Merged duplicates: to provide, to procure (забезпечувати, здобувати)"
+          "text": "helfen",
+          "example": "Kannst du mir helfen?",
+          "notes": "From input 'help (help / helps)'. Takes dative."
         },
         "uk": {
-          "text": "забезпечувати, здобувати",
-          "example": "Я хочу спочатку отримати загальний огляд."
+          "text": "допомагати",
+          "example": "Ти можеш мені допомогти?"
         },
         "en": {
-          "text": "to obtain, to provide",
-          "example": "I want to get an overview first."
+          "text": "help",
+          "example": "Can you help me?"
         }
       }
     },
@@ -1212,16 +1268,16 @@
       "id": "word-69",
       "translations": {
         "de": {
-          "text": "vorsorgen",
-          "example": "Man sollte rechtzeitig für den Notfall vorsorgen."
+          "text": "schlagen, treffen",
+          "example": "Der Tennisball traf genau die Linie."
         },
         "uk": {
-          "text": "вживати заходів заздалегідь, дбати наперед",
-          "example": "Потрібно завчасно подбати про випадок надзвичайної ситуації."
+          "text": "вдаряти, влучати",
+          "example": "Тенісний м’яч влучив точно в лінію."
         },
         "en": {
-          "text": "to take precautions, to provide for",
-          "example": "One should take precautions for emergencies in good time."
+          "text": "hit",
+          "example": "The tennis ball hit the line exactly."
         }
       }
     },
@@ -1229,17 +1285,16 @@
       "id": "word-70",
       "translations": {
         "de": {
-          "text": "versorgen",
-          "example": "Die Stadt muss alle Bürger mit Wasser versorgen.",
-          "notes": "Inseparable verb (ich versorge)."
+          "text": "einschließen",
+          "example": "Der Preis schließt das Frühstück ein."
         },
         "uk": {
-          "text": "забезпечувати, постачати",
-          "example": "Місто має забезпечувати всіх громадян водою."
+          "text": "включати",
+          "example": "Ціна включає сніданок."
         },
         "en": {
-          "text": "to supply, to care for",
-          "example": "The city must supply all citizens with water."
+          "text": "include",
+          "example": "The price includes breakfast."
         }
       }
     },
@@ -1247,17 +1302,16 @@
       "id": "word-71",
       "translations": {
         "de": {
-          "text": "versiegeln",
-          "example": "Der Umschlag muss vor dem Versand versiegelt werden.",
-          "notes": "Removed leading checkmark emoji from input."
+          "text": "beisetzen",
+          "example": "Der Verstorbene wurde auf dem alten Friedhof beigesetzt."
         },
         "uk": {
-          "text": "опечатувати, герметично закривати",
-          "example": "Конверт потрібно опечатати перед відправленням."
+          "text": "ховати в землю",
+          "example": "Померлого поховали на старому кладовищі."
         },
         "en": {
-          "text": "to seal",
-          "example": "The envelope must be sealed before shipping."
+          "text": "inter",
+          "example": "The deceased was interred in the old cemetery."
         }
       }
     },
@@ -1265,17 +1319,17 @@
       "id": "word-72",
       "translations": {
         "de": {
-          "text": "kriegen",
-          "example": "Morgen kriegen wir endlich die neuen Laptops.",
-          "notes": "Colloquial verb (kriegt, kriegte, hat gekriegt); formal equivalent is 'bekommen'."
+          "text": "behalten / halten",
+          "example": "Sie können das Buch behalten.",
+          "notes": "From input 'keep (keep / keeps)'."
         },
         "uk": {
-          "text": "отримувати",
-          "example": "Завтра ми нарешті отримаємо нові ноутбуки."
+          "text": "тримати / зберігати",
+          "example": "Ви можете залишити книгу собі."
         },
         "en": {
-          "text": "to get, to receive",
-          "example": "Tomorrow we will finally get the new laptops."
+          "text": "keep",
+          "example": "You can keep the book."
         }
       }
     },
@@ -1283,17 +1337,16 @@
       "id": "word-73",
       "translations": {
         "de": {
-          "text": "bekommen",
-          "example": "Sie bekommen morgen eine Bestätigung per E-Mail.",
-          "notes": "Merged duplicates: to receive, to get (отримувати, діставати)"
+          "text": "klopfen",
+          "example": "Jemand klopft an die Tür."
         },
         "uk": {
-          "text": "отримувати",
-          "example": "Завтра ви отримаєте підтвердження електронною поштою."
+          "text": "стукати",
+          "example": "Хтось стукає у двері."
         },
         "en": {
-          "text": "to receive, to get",
-          "example": "You will receive a confirmation by email tomorrow."
+          "text": "knock",
+          "example": "Someone is knocking on the door."
         }
       }
     },
@@ -1301,17 +1354,16 @@
       "id": "word-74",
       "translations": {
         "de": {
-          "text": "aufbekommen",
-          "example": "Wir haben viele Hausaufgaben aufbekommen.",
-          "notes": "Separable verb (bekommt auf, bekam auf, aufbekommen); means 'to be assigned (work)' or 'to manage to open'."
+          "text": "faulenzen",
+          "example": "Am Sonntag möchte ich einfach nur faulenzen."
         },
         "uk": {
-          "text": "отримувати (завдання), відчиняти",
-          "example": "Нам задали багато домашніх завдань."
+          "text": "байдикувати",
+          "example": "У неділю я хочу просто байдикувати."
         },
         "en": {
-          "text": "to be assigned, to manage to open",
-          "example": "We were assigned a lot of homework."
+          "text": "laze",
+          "example": "On Sunday I just want to laze around."
         }
       }
     },
@@ -1319,17 +1371,17 @@
       "id": "word-75",
       "translations": {
         "de": {
-          "text": "entkommen",
-          "example": "Die Katze konnte durch das offene Fenster entkommen.",
-          "notes": "Takes Dative; forms perfect with 'sein'."
+          "text": "führen / leiten",
+          "example": "Sie leitet ein kleines Team.",
+          "notes": "From input 'lead (lead / leads)'. | Also: führen, leiten"
         },
         "uk": {
-          "text": "уникнути, втекти",
-          "example": "Кіт зміг втекти через відчинене вікно."
+          "text": "вести / керувати",
+          "example": "Вона керує невеликою командою."
         },
         "en": {
-          "text": "to escape, to get away",
-          "example": "The cat managed to escape through the open window."
+          "text": "lead",
+          "example": "She leads a small team."
         }
       }
     },
@@ -1337,16 +1389,16 @@
       "id": "word-76",
       "translations": {
         "de": {
-          "text": "vorkommen",
-          "example": "Solche Fehler können manchmal vorkommen."
+          "text": "lassen, erlauben",
+          "example": "Lass mich dir dabei helfen."
         },
         "uk": {
-          "text": "траплятися, існувати",
-          "example": "Такі помилки інколи можуть траплятися."
+          "text": "дозволяти, пускати",
+          "example": "Дозволь мені допомогти тобі з цим."
         },
         "en": {
-          "text": "to occur, to happen",
-          "example": "Such mistakes can occasionally occur."
+          "text": "let",
+          "example": "Let me help you with that."
         }
       }
     },
@@ -1354,17 +1406,16 @@
       "id": "word-77",
       "translations": {
         "de": {
-          "text": "sich ereignen",
-          "example": "Der Vorfall ereignete sich am frühen Morgen.",
-          "notes": "Normalized from 3rd person singular 'ereignet' to reflexive infinitive 'sich ereignen'."
+          "text": "lecken",
+          "example": "Die Katze leckt ihr Fell sauber."
         },
         "uk": {
-          "text": "відбуватися, траплятися",
-          "example": "Інцидент стався рано вранці."
+          "text": "лизати",
+          "example": "Кіт вилизує своє хутро дочиста."
         },
         "en": {
-          "text": "to happen, to occur",
-          "example": "The incident occurred early in the morning."
+          "text": "lick",
+          "example": "The cat licks its fur clean."
         }
       }
     },
@@ -1372,16 +1423,17 @@
       "id": "word-78",
       "translations": {
         "de": {
-          "text": "sichern",
-          "example": "Bitte sichern Sie Ihre wichtigen Dateien regelmäßig auf einer Festplatte."
+          "text": "schauen / ansehen",
+          "example": "Schau mal aus dem Fenster.",
+          "notes": "From input 'look (look / looks)'."
         },
         "uk": {
-          "text": "убезпечувати, зберігати",
-          "example": "Будь ласка, регулярно зберігайте важливі файли на жорсткому диску."
+          "text": "дивитися",
+          "example": "Подивися у вікно."
         },
         "en": {
-          "text": "to secure, to back up",
-          "example": "Please back up your important files regularly on a hard drive."
+          "text": "look",
+          "example": "Look out the window."
         }
       }
     },
@@ -1389,16 +1441,17 @@
       "id": "word-79",
       "translations": {
         "de": {
-          "text": "sich steuern",
-          "example": "Moderne Systeme können sich selbst steuern."
+          "text": "mehrere Aufgaben gleichzeitig erledigen",
+          "example": "Ständig mehrere Aufgaben gleichzeitig zu erledigen senkt die Konzentration.",
+          "notes": "From input 'multitask / multitasks'."
         },
         "uk": {
-          "text": "керувати собою, саморегулюватися",
-          "example": "Сучасні системи можуть самостійно керуватися."
+          "text": "виконувати кілька завдань одночасно",
+          "example": "Постійно виконувати кілька завдань одночасно знижує концентрацію."
         },
         "en": {
-          "text": "to steer oneself, to self-regulate",
-          "example": "Modern systems can regulate themselves."
+          "text": "multitask",
+          "example": "Trying to multitask constantly lowers concentration."
         }
       }
     },
@@ -1406,17 +1459,17 @@
       "id": "word-80",
       "translations": {
         "de": {
-          "text": "an Installationen arbeiten",
-          "example": "Die Techniker arbeiten heute den ganzen Tag an Installationen.",
-          "notes": "Verb phrase."
+          "text": "gehorchen",
+          "example": "Alle Fahrer müssen den Verkehrsregeln gehorchen.",
+          "notes": "From input 'obey / obeys'"
         },
         "uk": {
-          "text": "працювати над монтажем, виконувати монтаж",
-          "example": "Техніки сьогодні цілий день працюють над монтажем."
+          "text": "підкорятися",
+          "example": "Усі водії повинні підкорятися правилам дорожнього руху."
         },
         "en": {
-          "text": "to work on installations",
-          "example": "The technicians are working on installations all day today."
+          "text": "obey",
+          "example": "All drivers must obey the traffic rules."
         }
       }
     },
@@ -1424,17 +1477,16 @@
       "id": "word-81",
       "translations": {
         "de": {
-          "text": "begleiten",
-          "example": "Darf ich dich ein Stück nach Hause begleiten?",
-          "notes": "Inseparable verb (begleitet, begleitete, hat begleitet)."
+          "text": "besetzen / einnehmen",
+          "example": "Dieser Schrank nimmt zu viel Platz im Zimmer ein."
         },
         "uk": {
-          "text": "супроводжувати",
-          "example": "Чи можу я провести тебе частину шляху додому?"
+          "text": "займати",
+          "example": "Ця шафа займає занадто багато місця в кімнаті."
         },
         "en": {
-          "text": "to accompany",
-          "example": "May I accompany you part of the way home?"
+          "text": "occupy",
+          "example": "This wardrobe occupies too much space in the room."
         }
       }
     },
@@ -1442,16 +1494,16 @@
       "id": "word-82",
       "translations": {
         "de": {
-          "text": "einleiten",
-          "example": "Wir müssen rechtliche Schritte einleiten."
+          "text": "geschehen",
+          "example": "Solche Fehler sollten nicht mehr geschehen."
         },
         "uk": {
-          "text": "розпочинати, ініціювати",
-          "example": "Ми маємо ініціювати юридичні кроки."
+          "text": "відбуватися, траплятися",
+          "example": "Подібні збої трапляються дуже рідко."
         },
         "en": {
-          "text": "to initiate, to introduce",
-          "example": "We must initiate legal steps."
+          "text": "occur",
+          "example": "Errors often occur during manual data entry."
         }
       }
     },
@@ -1459,17 +1511,16 @@
       "id": "word-83",
       "translations": {
         "de": {
-          "text": "einlegen",
-          "example": "Bitte legen Sie die Karte richtig ein.",
-          "notes": "Separable verb. | Merged duplicates: to file (an appeal), to insert (подавати (заперечення), вкладати)"
+          "text": "anstarren / begaffen",
+          "example": "Es ist unhöflich, andere Leute so anzustarren."
         },
         "uk": {
-          "text": "вставляти, вкладати",
-          "example": "Будь ласка, вставте картку правильно."
+          "text": "витріщатися",
+          "example": "Неввічливо так витріщатися на інших людей."
         },
         "en": {
-          "text": "to insert, to put in",
-          "example": "Please insert the card properly."
+          "text": "ogle",
+          "example": "It is rude to ogle other people like that."
         }
       }
     },
@@ -1477,17 +1528,17 @@
       "id": "word-84",
       "translations": {
         "de": {
-          "text": "legen",
-          "example": "Bitte legen Sie die Unterlagen auf den Tisch.",
-          "notes": "Merged duplicates: to lay, to put (класти, покладати)"
+          "text": "öffnen",
+          "example": "Das Geschäft öffnet um acht Uhr.",
+          "notes": "From input 'open (open / opens)'. | Also: offen | Also verb 'öffnen' (відкривати)."
         },
         "uk": {
-          "text": "класти, розміщувати",
-          "example": "Будь ласка, покладіть документи на стіл."
+          "text": "відкривати",
+          "example": "Магазин відкривається о восьмій годині."
         },
         "en": {
-          "text": "to lay, to place",
-          "example": "Please place the documents on the table."
+          "text": "open",
+          "example": "The shop opens at eight o'clock."
         }
       }
     },
@@ -1495,17 +1546,17 @@
       "id": "word-85",
       "translations": {
         "de": {
-          "text": "stellen",
-          "example": "Bitte stellen Sie die Frage am Ende der Präsentation.",
-          "notes": "Merged duplicates: to put, to place (ставити) | to place, to put (ставити, висувати)"
+          "text": "übersehen",
+          "example": "Wir dürfen dieses kleine Detail nicht übersehen.",
+          "notes": "Also 'überblicken' (to have a view over)."
         },
         "uk": {
-          "text": "ставити, надавати",
-          "example": "Будь ласка, поставте запитання наприкінці презентації."
+          "text": "оглядати",
+          "example": "З балкона можна оглядати все місто."
         },
         "en": {
-          "text": "to place, to pose",
-          "example": "Please ask the question at the end of the presentation."
+          "text": "overlook",
+          "example": "From the balcony you can overlook the whole city."
         }
       }
     },
@@ -1513,17 +1564,17 @@
       "id": "word-86",
       "translations": {
         "de": {
-          "text": "abstellen",
-          "example": "Bitte stellen Sie den Motor ab.",
-          "notes": "Separable verb. Also means 'to eliminate/remedy' (e.g., einen Mangel abstellen). | Merged duplicates: to park, to put down (залишати, ставити)"
+          "text": "bestehen",
+          "example": "Ich hoffe, dass ich die Prüfung bestehe.",
+          "notes": "From input 'pass (pass / passes)'. Also 'vorbeigehen' ('проходити') or noun 'der Pass' ('пропуск'). | EN: insist | Usually used with 'auf' (bestehen auf). | EN: consist | Usually used with 'aus' (bestehen aus)."
         },
         "uk": {
-          "text": "вимикати, усувати",
-          "example": "Будь ласка, вимкніть двигун."
+          "text": "проходити, складати",
+          "example": "Щоб отримати сертифікат, треба скласти іспит."
         },
         "en": {
-          "text": "to turn off, to eliminate",
-          "example": "Please turn off the engine."
+          "text": "pass",
+          "example": "You need a badge to pass through the gate."
         }
       }
     },
@@ -1531,17 +1582,17 @@
       "id": "word-87",
       "translations": {
         "de": {
-          "text": "aufstellen",
-          "example": "Wir müssen klare Regeln für das Büro aufstellen.",
-          "notes": "Separable verb (stellt auf, stellte auf, hat aufgestellt); means 'to set up' or 'to establish'. | Merged duplicates: to set up, to establish (встановлювати, формулювати)"
+          "text": "ausführen / durchführen",
+          "example": "Das Team muss diese Aufgabe schnell ausführen.",
+          "notes": "From input 'perform / performs'. | Also: ausführen / leisten"
         },
         "uk": {
-          "text": "встановлювати, розставляти",
-          "example": "Ми повинні встановити чіткі правила для офісу."
+          "text": "виконувати",
+          "example": "Команда має швидко виконати це завдання."
         },
         "en": {
-          "text": "to set up, to establish",
-          "example": "We need to establish clear rules for the office."
+          "text": "perform",
+          "example": "The team must perform this task quickly."
         }
       }
     },
@@ -1549,17 +1600,16 @@
       "id": "word-88",
       "translations": {
         "de": {
-          "text": "anzünden",
-          "example": "Im Winter zünden wir abends oft Kerzen an.",
-          "notes": "Separable verb: ich zünde an."
+          "text": "auswählen, pflücken",
+          "example": "Du kannst dir ein Buch aus dem Regal auswählen."
         },
         "uk": {
-          "text": "підпалювати, запалювати",
-          "example": "Узимку ввечері ми часто запалюємо свічки."
+          "text": "вибирати",
+          "example": "Ти можеш вибрати собі книгу з полиці."
         },
         "en": {
-          "text": "to light, to set on fire",
-          "example": "In winter we often light candles in the evening."
+          "text": "pick",
+          "example": "You can pick a book from the shelf."
         }
       }
     },
@@ -1567,17 +1617,16 @@
       "id": "word-89",
       "translations": {
         "de": {
-          "text": "zünden",
-          "example": "Wir zünden am Abend eine Kerze an.",
-          "notes": "Regular verb (ich zünde). | Merged duplicates: to ignite, to light (запалювати)"
+          "text": "stupsen, stochern",
+          "example": "Er stupste mich leicht an der Schulter an."
         },
         "uk": {
-          "text": "запалювати",
-          "example": "Увечері ми запалюємо свічку."
+          "text": "тикати, штурхати",
+          "example": "Він легенько штурхнув мене в плече."
         },
         "en": {
-          "text": "to light, to ignite",
-          "example": "In the evening we light a candle."
+          "text": "poke",
+          "example": "He lightly poked me on the shoulder."
         }
       }
     },
@@ -1585,17 +1634,17 @@
       "id": "word-90",
       "translations": {
         "de": {
-          "text": "zutage holen",
-          "example": "Die Untersuchung konnte wichtige Fakten zutage holen.",
-          "notes": "Fixed verbal phrase (more commonly 'zutage fördern' or 'ans Licht bringen')."
+          "text": "herausspringen",
+          "example": "Plötzlich kann ein kleines Fenster auf dem Bildschirm erscheinen.",
+          "notes": "EN: step out | Debugger action: finish current function and return to caller."
         },
         "uk": {
-          "text": "виявляти, витягувати на світло",
-          "example": "Розслідування змогло виявити важливі факти."
+          "text": "вискочити",
+          "example": "Раптом на екрані може вискочити невелике вікно."
         },
         "en": {
-          "text": "to bring to light, to uncover",
-          "example": "The investigation was able to uncover important facts."
+          "text": "pop",
+          "example": "Suddenly a small window can pop up on the screen."
         }
       }
     },
@@ -1603,17 +1652,16 @@
       "id": "word-91",
       "translations": {
         "de": {
-          "text": "bringen",
-          "example": "Ich bringe dir morgen das Buch mit.",
-          "notes": "Irregular verb (ich bringe, brachte, gebracht)."
+          "text": "gießen",
+          "example": "Kannst du mir bitte noch etwas Tee in die Tasse gießen?"
         },
         "uk": {
-          "text": "приносити, приводити",
-          "example": "Я принесу тобі книгу завтра."
+          "text": "лити",
+          "example": "Можеш, будь ласка, налити мені ще трохи чаю в чашку?"
         },
         "en": {
-          "text": "to bring",
-          "example": "I will bring you the book tomorrow."
+          "text": "pour",
+          "example": "Could you please pour some more tea into my cup?"
         }
       }
     },
@@ -1621,17 +1669,17 @@
       "id": "word-92",
       "translations": {
         "de": {
-          "text": "einbringen",
-          "example": "Jeder kann eigene Ideen in das Meeting einbringen.",
-          "notes": "Merged duplicates: to contribute, to bring in (вносити, робити внесок)"
+          "text": "bewahren",
+          "example": "Diese Methode hilft, die Frische zu bewahren.",
+          "notes": "From input 'preserves' (3rd person singular of 'preserve'). | Normalized from input 'preserve / preserves'."
         },
         "uk": {
-          "text": "вносити, приносити",
-          "example": "Кожен може внести власні ідеї на зустрічі."
+          "text": "зберігати",
+          "example": "Сіль допомагає зберігати продукти свіжими."
         },
         "en": {
-          "text": "to contribute, to bring in",
-          "example": "Everyone can contribute their own ideas to the meeting."
+          "text": "preserve",
+          "example": "We must preserve our natural resources."
         }
       }
     },
@@ -1639,16 +1687,17 @@
       "id": "word-93",
       "translations": {
         "de": {
-          "text": "zusammenbringen",
-          "example": "Das Projekt soll verschiedene Teams zusammenbringen."
+          "text": "fortfahren",
+          "example": "Wir können jetzt mit dem nächsten Schritt fortfahren.",
+          "notes": "Variant noted: 'proceeds'."
         },
         "uk": {
-          "text": "зводити разом, об’єднувати",
-          "example": "Цей проєкт має об’єднати різні команди."
+          "text": "продовжувати",
+          "example": "Після перерви ми можемо продовжувати роботу."
         },
         "en": {
-          "text": "to bring together",
-          "example": "The project is meant to bring different teams together."
+          "text": "proceed",
+          "example": "Please proceed to the next step."
         }
       }
     },
@@ -1656,17 +1705,17 @@
       "id": "word-94",
       "translations": {
         "de": {
-          "text": "zusammenkleben",
-          "example": "Wir können die beiden Teile zusammenkleben.",
-          "notes": "Separable verb."
+          "text": "aufschieben / trödeln",
+          "example": "Hör auf, wichtige Aufgaben aufzuschieben.",
+          "notes": "From input 'procrastinate (procrastinate / procrastinates)'."
         },
         "uk": {
-          "text": "склеювати",
-          "example": "Ми можемо склеїти обидві частини."
+          "text": "відкладати на потім",
+          "example": "Припини відкладати важливі справи на потім."
         },
         "en": {
-          "text": "to glue together",
-          "example": "We can glue the two parts together."
+          "text": "procrastinate",
+          "example": "Stop procrastinating on important tasks."
         }
       }
     },
@@ -1674,17 +1723,17 @@
       "id": "word-95",
       "translations": {
         "de": {
-          "text": "leben",
-          "example": "Wir leben schon seit zehn Jahren in dieser Stadt.",
-          "notes": "Input was Partizip II 'gelebt' (normalized to infinitive 'leben')."
+          "text": "bereitstellen / bieten",
+          "example": "Die Plattform bietet viele kostenlose Kurse.",
+          "notes": "Also: bereitstellen, bieten | Normalized from 3rd person singular 'provides'. | Also: bereitstellen / anbieten | From input 'provide / provides'."
         },
         "uk": {
-          "text": "жити, проживати",
-          "example": "Ми живемо в цьому місті вже десять років."
+          "text": "надавати",
+          "example": "Платформа надає багато безкоштовних курсів."
         },
         "en": {
-          "text": "to live",
-          "example": "We have been living in this city for ten years."
+          "text": "provide",
+          "example": "The platform provides many free courses."
         }
       }
     },
@@ -1692,16 +1741,17 @@
       "id": "word-96",
       "translations": {
         "de": {
-          "text": "heben",
-          "example": "Kannst du bitte die schwere Kiste heben?"
+          "text": "drücken",
+          "example": "Bitte drücken Sie die Tür fest auf.",
+          "notes": "Also used in Git for pushing commits to a remote repository. | EN: press"
         },
         "uk": {
-          "text": "піднімати",
-          "example": "Ти можеш, будь ласка, підняти цю важку коробку?"
+          "text": "штовхати",
+          "example": "Будь ласка, сильно штовхніть двері."
         },
         "en": {
-          "text": "to lift, to raise",
-          "example": "Can you please lift the heavy box?"
+          "text": "push",
+          "example": "Please push the door open firmly."
         }
       }
     },
@@ -1709,16 +1759,17 @@
       "id": "word-97",
       "translations": {
         "de": {
-          "text": "agieren",
-          "example": "In Krisensituationen muss man ruhig und überlegt agieren."
+          "text": "legen / stellen",
+          "example": "Leg das Buch auf den Tisch.",
+          "notes": "'legen' (lay horizontally), 'stellen' (place upright), 'setzen' (set)."
         },
         "uk": {
-          "text": "діяти",
-          "example": "У кризових ситуаціях потрібно діяти спокійно та виважено."
+          "text": "класти / ставити",
+          "example": "Поклади книгу на стіл."
         },
         "en": {
-          "text": "to act",
-          "example": "In crisis situations one must act calmly and deliberately."
+          "text": "put",
+          "example": "Put the book on the table."
         }
       }
     },
@@ -1726,17 +1777,16 @@
       "id": "word-98",
       "translations": {
         "de": {
-          "text": "verlieren",
-          "example": "Pass auf, dass du deinen Schlüssel nicht verlierst.",
-          "notes": "Inseparable irregular verb (verliert, verlor, hat verloren). | Merged duplicates: to lose (втрачати, програвати)"
+          "text": "erhalten, bekommen",
+          "example": "Haben Sie meine E-Mail erhalten?"
         },
         "uk": {
-          "text": "втрачати",
-          "example": "Стеж за тим, щоб не загубити свій ключ."
+          "text": "отримувати",
+          "example": "Ви отримали мій електронний лист?"
         },
         "en": {
-          "text": "to lose",
-          "example": "Be careful not to lose your key."
+          "text": "receive",
+          "example": "Did you receive my email?"
         }
       }
     },
@@ -1744,17 +1794,17 @@
       "id": "word-99",
       "translations": {
         "de": {
-          "text": "anfangen",
-          "example": "Wann fangen wir mit dem neuen Projekt an?",
-          "notes": "Separable irregular verb (fängt an, fing an, hat angefangen)."
+          "text": "wiederholen",
+          "example": "Könnten Sie den Satz bitte wiederholen?",
+          "notes": "EN: redo"
         },
         "uk": {
-          "text": "починати",
-          "example": "Коли ми починаємо новий проєкт?"
+          "text": "повторювати",
+          "example": "Не могли б ви повторити речення?"
         },
         "en": {
-          "text": "to begin, to start",
-          "example": "When do we start the new project?"
+          "text": "repeat",
+          "example": "Could you please repeat the sentence?"
         }
       }
     },
@@ -1762,16 +1812,16 @@
       "id": "word-100",
       "translations": {
         "de": {
-          "text": "beginnen",
-          "example": "Das Treffen beginnt pünktlich um neun Uhr."
+          "text": "erfordern, verlangen",
+          "example": "Diese Aufgabe erfordert viel Geduld."
         },
         "uk": {
-          "text": "починати",
-          "example": "Зустріч починається рівно о дев'ятій годині."
+          "text": "вимагати, потребувати",
+          "example": "Це завдання вимагає багато терпіння."
         },
         "en": {
-          "text": "to begin, to start",
-          "example": "The meeting begins promptly at nine o'clock."
+          "text": "require",
+          "example": "This task requires a lot of patience."
         }
       }
     },
@@ -1779,16 +1829,246 @@
       "id": "word-101",
       "translations": {
         "de": {
-          "text": "gewinnen",
-          "example": "Mit diesem Projekt konnten wir viele neue Kunden gewinnen."
+          "text": "reißen",
+          "example": "Pass auf, dass du das Papier nicht aus Versehen zerreißt.",
+          "notes": "From input 'rip / rips'"
         },
         "uk": {
-          "text": "здобувати, вигравати",
-          "example": "Завдяки цьому проєкту ми змогли залучити багато нових клієнтів."
+          "text": "рвати",
+          "example": "Обережно, не порви випадково папір."
         },
         "en": {
-          "text": "to win, to gain",
-          "example": "With this project we were able to gain many new customers."
+          "text": "rip",
+          "example": "Be careful not to rip the paper by mistake."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "reiben",
+          "example": "Sie rieb sich die kalten Hände."
+        },
+        "uk": {
+          "text": "терти",
+          "example": "Вона терла свої змерзлі руки."
+        },
+        "en": {
+          "text": "rub",
+          "example": "She rubbed her cold hands together."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "laufen, rennen",
+          "example": "Er läuft jeden Morgen fünf Kilometer.",
+          "notes": "In IT, also means 'ausführen' (запускати)."
+        },
+        "uk": {
+          "text": "бігти, запускати",
+          "example": "Він бігає по п'ять кілометрів щоранку."
+        },
+        "en": {
+          "text": "run",
+          "example": "He runs five kilometers every morning."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "kratzen",
+          "example": "Die Katze kratzt manchmal am Sofa.",
+          "notes": "Also noun 'der Kratzer' (подряпина)."
+        },
+        "uk": {
+          "text": "дряпати",
+          "example": "Кіт іноді дряпає диван."
+        },
+        "en": {
+          "text": "scratch",
+          "example": "The cat sometimes scratches the sofa."
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "sehen",
+          "example": "Ich kann den Bildschirm von hier aus gut sehen.",
+          "notes": "From input 'see (see / sees)'. | From input 'see / sees'"
+        },
+        "uk": {
+          "text": "бачити",
+          "example": "Я радий бачити вас знову в нашому офісі."
+        },
+        "en": {
+          "text": "see",
+          "example": "Did you see the email I sent earlier?"
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "suchen",
+          "example": "Wir suchen ständig nach besseren Lösungen.",
+          "notes": "Normalized from input 'seek / seeks'."
+        },
+        "uk": {
+          "text": "шукати",
+          "example": "Ми постійно шукаємо кращі рішення."
+        },
+        "en": {
+          "text": "seek",
+          "example": "We constantly seek better solutions."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "ergreifen / beschlagnahmen",
+          "example": "Man muss diese Gelegenheit ergreifen."
+        },
+        "uk": {
+          "text": "захоплювати / хапати",
+          "example": "Потрібно скористатися цією можливістю."
+        },
+        "en": {
+          "text": "seize",
+          "example": "One must seize this opportunity."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "dienen, servieren",
+          "example": "Dieses Gerät dient zur Messung der Temperatur.",
+          "notes": "Also: servieren | From input 'serve / serves'."
+        },
+        "uk": {
+          "text": "слугувати, служити",
+          "example": "Цей пристрій слугує для вимірювання температури."
+        },
+        "en": {
+          "text": "serve",
+          "example": "This device serves to measure temperature."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "zerbrechen / zerschmettern",
+          "example": "Das Glas fiel herunter und zerbrach in tausend Stücke."
+        },
+        "uk": {
+          "text": "розбивати",
+          "example": "Склянка впала і розбилася на друзки."
+        },
+        "en": {
+          "text": "shatter",
+          "example": "The glass fell and shattered into pieces."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "überspringen",
+          "example": "Sie können diesen Schritt einfach überspringen.",
+          "notes": "EN: step over | Debugger action: execute next line without entering function."
+        },
+        "uk": {
+          "text": "пропускати",
+          "example": "Ви можете просто пропустити цей крок."
+        },
+        "en": {
+          "text": "skip",
+          "example": "You can simply skip this step."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "schmieren, verschmieren",
+          "example": "Pass auf, dass die nasse Farbe nicht verschmiert."
+        },
+        "uk": {
+          "text": "мазати, розмазувати",
+          "example": "Обережно, не розмаж вологу фарбу."
+        },
+        "en": {
+          "text": "smear",
+          "example": "Be careful not to smear the wet paint."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "zerdrücken, zerquetschen",
+          "example": "Pass auf, dass du die Beeren in der Tasche nicht zerdrückst.",
+          "notes": "Also: zerquetschen | From input 'smush / smushes'"
+        },
+        "uk": {
+          "text": "зім’яти, розчавити",
+          "example": "Обережно, не зімни ягоди в сумці."
+        },
+        "en": {
+          "text": "smush",
+          "example": "Be careful not to smush the berries in your bag."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "sortieren",
+          "example": "Wir müssen die Dateien nach Datum sortieren.",
+          "notes": "From input 'sort / sorts'"
+        },
+        "uk": {
+          "text": "сортувати",
+          "example": "Нам потрібно відсортувати файли за датою."
+        },
+        "en": {
+          "text": "sort",
+          "example": "We need to sort the files by date."
+        }
+      }
+    },
+    {
+      "id": "word-114",
+      "translations": {
+        "de": {
+          "text": "verschütten",
+          "example": "Pass auf, dass du den heißen Kaffee nicht verschüttest."
+        },
+        "uk": {
+          "text": "розливати, проливати",
+          "example": "Обережно, не розлий гарячу каву."
+        },
+        "en": {
+          "text": "spill",
+          "example": "Be careful not to spill the hot coffee."
         }
       }
     }

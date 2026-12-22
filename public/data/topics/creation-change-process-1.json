@@ -1,0 +1,2247 @@
+{
+  "schemaVersion": 1,
+  "id": "creation-change-process-1",
+  "words": [
+    {
+      "id": "word-1",
+      "translations": {
+        "de": {
+          "text": "Abschaffung",
+          "article": "die",
+          "plural": "die Abschaffungen",
+          "example": "Sie setzen sich für die Abschaffung dieser Gebühr ein."
+        },
+        "uk": {
+          "text": "скасування, ліквідація",
+          "plural": "скасування",
+          "example": "Вони виступають за скасування цього збору."
+        },
+        "en": {
+          "text": "abolition",
+          "plural": "abolitions",
+          "example": "They advocate for the abolition of this fee."
+        }
+      }
+    },
+    {
+      "id": "word-2",
+      "translations": {
+        "de": {
+          "text": "Anpassung",
+          "article": "die",
+          "plural": "Anpassungen",
+          "example": "Kleine Anpassungen im Plan waren nötig.",
+          "notes": "Feminine noun derived from 'anpassen'. | EN: adaptation | EN: adjustment"
+        },
+        "uk": {
+          "text": "адаптація, коригування",
+          "plural": "адаптації, коригування",
+          "example": "Були потрібні невеликі коригування в плані."
+        },
+        "en": {
+          "text": "adjustment, adaptation",
+          "plural": "adjustments, adaptations",
+          "example": "Small adjustments to the plan were necessary."
+        }
+      }
+    },
+    {
+      "id": "word-3",
+      "translations": {
+        "de": {
+          "text": "Annäherung",
+          "article": "die",
+          "plural": "Annäherungen",
+          "example": "Eine schrittweise Annäherung der Positionen ist sichtbar."
+        },
+        "uk": {
+          "text": "зближення; наближення",
+          "plural": "зближення",
+          "example": "Помітне поступове зближення позицій."
+        },
+        "en": {
+          "text": "approximation; approach",
+          "plural": "approximations; approaches",
+          "example": "A gradual convergence of positions is visible."
+        }
+      }
+    },
+    {
+      "id": "word-4",
+      "translations": {
+        "de": {
+          "text": "Architekt",
+          "article": "der",
+          "plural": "Architekten",
+          "example": "Der Architekt entwirft ein modernes Gebäude."
+        },
+        "uk": {
+          "text": "архітектор",
+          "plural": "архітектори",
+          "example": "Архітектор проєктує сучасну будівлю."
+        },
+        "en": {
+          "text": "architect",
+          "plural": "architects",
+          "example": "The architect designs a modern building."
+        }
+      }
+    },
+    {
+      "id": "word-5",
+      "translations": {
+        "de": {
+          "text": "Architektur",
+          "article": "die",
+          "example": "Die Architektur dieser Stadt ist beeindruckend."
+        },
+        "uk": {
+          "text": "архітектура",
+          "example": "Архітектура цього міста вражає."
+        },
+        "en": {
+          "text": "architecture",
+          "example": "The architecture of this city is impressive."
+        }
+      }
+    },
+    {
+      "id": "word-6",
+      "translations": {
+        "de": {
+          "text": "Ausbalancieren / Ausgleich",
+          "article": "das",
+          "example": "Das Ausbalancieren von Arbeit und Freizeit ist wichtig."
+        },
+        "uk": {
+          "text": "балансування",
+          "example": "Балансування між роботою та відпочинком є важливим."
+        },
+        "en": {
+          "text": "balancing",
+          "example": "Balancing work and free time is important."
+        }
+      }
+    },
+    {
+      "id": "word-7",
+      "translations": {
+        "de": {
+          "text": "Schub, Steigerung",
+          "article": "der",
+          "plural": "Schübe",
+          "example": "Die Kampagne brachte einen deutlichen Schub bei den Verkäufen."
+        },
+        "uk": {
+          "text": "підвищення, поштовх",
+          "example": "Кампанія дала відчутне підвищення продажів."
+        },
+        "en": {
+          "text": "boost",
+          "plural": "boosts",
+          "example": "The campaign gave a clear boost to sales."
+        }
+      }
+    },
+    {
+      "id": "word-8",
+      "translations": {
+        "de": {
+          "text": "Baukonstruktion",
+          "article": "die",
+          "plural": "Baukonstruktionen",
+          "example": "Die Baukonstruktion der Halle ist äußerst stabil."
+        },
+        "uk": {
+          "text": "будівельна конструкція",
+          "plural": "будівельні конструкції",
+          "example": "Будівельна конструкція залу є надзвичайно стійкою."
+        },
+        "en": {
+          "text": "building structure, construction",
+          "plural": "building structures",
+          "example": "The building structure of the hall is extremely stable."
+        }
+      }
+    },
+    {
+      "id": "word-9",
+      "translations": {
+        "de": {
+          "text": "Veränderung",
+          "article": "die",
+          "plural": "Veränderungen",
+          "example": "Jede Veränderung am Code wird protokolliert.",
+          "notes": "Input was plural 'Veränderungen'; normalized to singular."
+        },
+        "uk": {
+          "text": "зміна",
+          "plural": "зміни",
+          "example": "Кожна зміна в коді протоколюється."
+        },
+        "en": {
+          "text": "change, modification",
+          "plural": "changes",
+          "example": "Every change to the code is logged."
+        }
+      }
+    },
+    {
+      "id": "word-10",
+      "translations": {
+        "de": {
+          "text": "Wandel",
+          "article": "der",
+          "example": "Die Gesellschaft befindet sich in einem ständigen Wandel.",
+          "notes": "Usually uncountable; refers to transformation or change. | Merged duplicates: change, transformation (зміна, перетворення)"
+        },
+        "uk": {
+          "text": "зміна, трансформація",
+          "example": "Суспільство перебуває в постійній трансформації."
+        },
+        "en": {
+          "text": "change, transformation",
+          "example": "Society is in a constant state of transformation."
+        }
+      }
+    },
+    {
+      "id": "word-11",
+      "translations": {
+        "de": {
+          "text": "Wechsel",
+          "article": "der",
+          "plural": "Wechsel",
+          "example": "Der Wechsel in ein neues Team fiel ihr leicht."
+        },
+        "uk": {
+          "text": "зміна, перехід",
+          "plural": "зміни",
+          "example": "Перехід до нової команди дався їй легко."
+        },
+        "en": {
+          "text": "change, switch",
+          "plural": "changes",
+          "example": "The switch to a new team was easy for her."
+        }
+      }
+    },
+    {
+      "id": "word-12",
+      "translations": {
+        "de": {
+          "text": "Umstellung",
+          "article": "die",
+          "plural": "Umstellungen",
+          "example": "Die Umstellung auf das neue System erfordert etwas Zeit.",
+          "notes": "Refers to a changeover, switch, or adjustment."
+        },
+        "uk": {
+          "text": "зміна, перехід",
+          "plural": "зміни, переходи",
+          "example": "Перехід на нову систему потребує певного часу."
+        },
+        "en": {
+          "text": "changeover, switch",
+          "plural": "changeovers, switches",
+          "example": "The switch to the new system requires some time."
+        }
+      }
+    },
+    {
+      "id": "word-13",
+      "translations": {
+        "de": {
+          "text": "Abschluss / Fertigstellung",
+          "article": "der",
+          "example": "Nach Abschluss des Projekts feiern wir."
+        },
+        "uk": {
+          "text": "завершення",
+          "example": "Після завершення проєкту ми відсвяткуємо."
+        },
+        "en": {
+          "text": "completion",
+          "example": "We will celebrate after the completion of the project."
+        }
+      }
+    },
+    {
+      "id": "word-14",
+      "translations": {
+        "de": {
+          "text": "Zusammensetzung / Aufsatz",
+          "article": "die",
+          "plural": "Zusammensetzungen",
+          "example": "Die Zusammensetzung des Materials ist stabil."
+        },
+        "uk": {
+          "text": "склад / композиція",
+          "plural": "композиції",
+          "example": "Склад цього матеріалу стабільний."
+        },
+        "en": {
+          "text": "composition",
+          "plural": "compositions",
+          "example": "The composition of the material is stable."
+        }
+      }
+    },
+    {
+      "id": "word-15",
+      "translations": {
+        "de": {
+          "text": "Bau, Konstruktion",
+          "article": "der",
+          "plural": "Konstruktionen",
+          "example": "Der Bau der neuen Brücke dauert zwei Jahre."
+        },
+        "uk": {
+          "text": "будівництво",
+          "example": "Будівництво нового мосту триватиме два роки."
+        },
+        "en": {
+          "text": "construction",
+          "plural": "constructions",
+          "example": "The construction of the new bridge will take two years."
+        }
+      }
+    },
+    {
+      "id": "word-16",
+      "translations": {
+        "de": {
+          "text": "Umwandlung",
+          "article": "die",
+          "plural": "Umwandlungen",
+          "example": "Die Umwandlung von Sonnenlicht in Strom erfolgt in Solarzellen."
+        },
+        "uk": {
+          "text": "перетворення",
+          "plural": "перетворення",
+          "example": "Перетворення сонячного світла на електроенергію відбувається в сонячних елементах."
+        },
+        "en": {
+          "text": "conversion / transformation",
+          "plural": "conversions",
+          "example": "The conversion of sunlight into electricity takes place in solar cells."
+        }
+      }
+    },
+    {
+      "id": "word-17",
+      "translations": {
+        "de": {
+          "text": "Verlauf",
+          "article": "der",
+          "plural": "Verläufe",
+          "example": "Im Verlauf des Jahres hat sich vieles verbessert."
+        },
+        "uk": {
+          "text": "хід, перебіг",
+          "plural": "перебіги",
+          "example": "Протягом року багато що покращилося."
+        },
+        "en": {
+          "text": "course, progress",
+          "plural": "courses",
+          "example": "Over the course of the year, much has improved."
+        }
+      }
+    },
+    {
+      "id": "word-18",
+      "translations": {
+        "de": {
+          "text": "Handwerk / gestalten",
+          "article": "das",
+          "plural": "Handwerke",
+          "example": "Das Schreiben guten Codes ist ein Handwerk."
+        },
+        "uk": {
+          "text": "майстерність / створювати",
+          "plural": "ремесла",
+          "example": "Програмування вимагає високої майстерності."
+        },
+        "en": {
+          "text": "craft",
+          "plural": "crafts",
+          "example": "They craft every detail with care."
+        }
+      }
+    },
+    {
+      "id": "word-19",
+      "translations": {
+        "de": {
+          "text": "Erstellung",
+          "article": "die",
+          "plural": "Erstellungen",
+          "example": "Die Erstellung des Berichts dauert zwei Stunden."
+        },
+        "uk": {
+          "text": "створення",
+          "plural": "створення",
+          "example": "Створення звіту триває дві години."
+        },
+        "en": {
+          "text": "creation, preparation",
+          "plural": "creations",
+          "example": "The preparation of the report takes two hours."
+        }
+      }
+    },
+    {
+      "id": "word-20",
+      "translations": {
+        "de": {
+          "text": "Schaffung",
+          "article": "die",
+          "example": "Die Schaffung neuer Arbeitsplätze hat Priorität."
+        },
+        "uk": {
+          "text": "створення",
+          "example": "Створення нових робочих місць є пріоритетом."
+        },
+        "en": {
+          "text": "creation, establishment",
+          "example": "The creation of new jobs is a priority."
+        }
+      }
+    },
+    {
+      "id": "word-21",
+      "translations": {
+        "de": {
+          "text": "Schöpfung",
+          "article": "die",
+          "plural": "Schöpfungen",
+          "example": "Dieses Werk gilt als seine größte Schöpfung.",
+          "notes": "Capitalized noun from 'schöpfung'."
+        },
+        "uk": {
+          "text": "творіння, створення",
+          "plural": "творіння",
+          "example": "Цей твір вважається його найбільшим творінням."
+        },
+        "en": {
+          "text": "creation",
+          "plural": "creations",
+          "example": "This work is considered his greatest creation."
+        }
+      }
+    },
+    {
+      "id": "word-22",
+      "translations": {
+        "de": {
+          "text": "Zerfall",
+          "article": "der",
+          "example": "Der Zerfall des alten Gebäudes war nicht mehr aufzuhalten.",
+          "notes": "Usually uncountable."
+        },
+        "uk": {
+          "text": "розпад, руйнування",
+          "example": "Розпад старої будівлі вже неможливо було зупинити."
+        },
+        "en": {
+          "text": "decay, collapse",
+          "example": "The decay of the old building could no longer be stopped."
+        }
+      }
+    },
+    {
+      "id": "word-23",
+      "translations": {
+        "de": {
+          "text": "Design / Entwurf",
+          "article": "das",
+          "plural": "Designs",
+          "example": "Das Design der App ist sehr klar.",
+          "notes": "Also verb 'entwerfen / gestalten' (to design)."
+        },
+        "uk": {
+          "text": "дизайн / проєктування",
+          "plural": "дизайни",
+          "example": "Дизайн застосунку дуже зрозумілий."
+        },
+        "en": {
+          "text": "design",
+          "plural": "designs",
+          "example": "The design of the app is very clear."
+        }
+      }
+    },
+    {
+      "id": "word-24",
+      "translations": {
+        "de": {
+          "text": "Gestaltung",
+          "article": "die",
+          "plural": "Gestaltungen",
+          "example": "Die Gestaltung der Webseite gefällt mir sehr gut.",
+          "notes": "Merged duplicates: design, layout (оформлення, дизайн)"
+        },
+        "uk": {
+          "text": "оформлення, дизайн",
+          "plural": "оформлення",
+          "example": "Мені дуже подобається оформлення вебсайту."
+        },
+        "en": {
+          "text": "design, shaping",
+          "plural": "designs",
+          "example": "I really like the design of the website."
+        }
+      }
+    },
+    {
+      "id": "word-25",
+      "translations": {
+        "de": {
+          "text": "Entwicklung",
+          "article": "die",
+          "plural": "Entwicklungen",
+          "example": "Die Entwicklung der App läuft nach Plan."
+        },
+        "uk": {
+          "text": "розробка, розвиток",
+          "plural": "розробки",
+          "example": "Розробка застосунку йде за планом."
+        },
+        "en": {
+          "text": "development",
+          "plural": "developments",
+          "example": "The development of the app is going according to plan."
+        }
+      }
+    },
+    {
+      "id": "word-26",
+      "translations": {
+        "de": {
+          "text": "Erschließung",
+          "article": "die",
+          "plural": "Erschließungen",
+          "example": "Die Erschließung neuer Märkte ist für das Wachstum entscheidend.",
+          "notes": "Means 'development/opening up (of markets, land, resources)'."
+        },
+        "uk": {
+          "text": "освоєння, відкриття",
+          "plural": "освоєння",
+          "example": "Освоєння нових ринків є вирішальним для зростання."
+        },
+        "en": {
+          "text": "development, opening up",
+          "plural": "developments",
+          "example": "The development of new markets is crucial for growth."
+        }
+      }
+    },
+    {
+      "id": "word-27",
+      "translations": {
+        "de": {
+          "text": "Verfärbung",
+          "article": "die",
+          "plural": "Verfärbungen",
+          "example": "Die Verfärbung der Blätter zeigt den Herbst an."
+        },
+        "uk": {
+          "text": "знебарвлення",
+          "example": "Знебарвлення тканини сталося після прання."
+        },
+        "en": {
+          "text": "discoloration",
+          "plural": "discolorations",
+          "example": "The discoloration of the fabric appeared after washing."
+        }
+      }
+    },
+    {
+      "id": "word-28",
+      "translations": {
+        "de": {
+          "text": "Bewirkung",
+          "article": "die",
+          "example": "Die Bewirkung der Zahlung erfolgt über das Online-Portal.",
+          "notes": "Rare/formal noun derived from 'bewirken'."
+        },
+        "uk": {
+          "text": "спричинення, здійснення",
+          "example": "Здійснення платежу відбувається через онлайн-портал."
+        },
+        "en": {
+          "text": "effecting, causation",
+          "example": "The effecting of the payment takes place via the online portal."
+        }
+      }
+    },
+    {
+      "id": "word-29",
+      "translations": {
+        "de": {
+          "text": "Elimination",
+          "article": "die",
+          "plural": "Eliminationen",
+          "example": "Die Elimination des Fehlers dauerte zwei Stunden.",
+          "notes": "Also: Beseitigung"
+        },
+        "uk": {
+          "text": "усунення, вилучення",
+          "plural": "усунення",
+          "example": "Усунення помилки тривало дві години."
+        },
+        "en": {
+          "text": "elimination",
+          "plural": "eliminations",
+          "example": "The elimination of the error took two hours."
+        }
+      }
+    },
+    {
+      "id": "word-30",
+      "translations": {
+        "de": {
+          "text": "Ausrottung / Beseitigung",
+          "article": "die",
+          "example": "Die Ausrottung der Krankheit ist ein weltweites Ziel."
+        },
+        "uk": {
+          "text": "викорінення",
+          "example": "Викорінення цієї хвороби є глобальною метою."
+        },
+        "en": {
+          "text": "eradication",
+          "example": "The eradication of the disease is a global goal."
+        }
+      }
+    },
+    {
+      "id": "word-31",
+      "translations": {
+        "de": {
+          "text": "Errichtung",
+          "article": "die",
+          "plural": "Errichtungen",
+          "example": "Die Errichtung einer GmbH erfordert ein Stammkapital."
+        },
+        "uk": {
+          "text": "створення, встановлення, спорудження",
+          "plural": "створення",
+          "example": "Створення товариства вимагає статутного капіталу."
+        },
+        "en": {
+          "text": "establishment, erection",
+          "plural": "establishments",
+          "example": "Establishing a GmbH requires share capital."
+        }
+      }
+    },
+    {
+      "id": "word-32",
+      "translations": {
+        "de": {
+          "text": "Zusammenwachsen",
+          "article": "das",
+          "example": "Das Zusammenwachsen von Ost und West brauchte Zeit."
+        },
+        "uk": {
+          "text": "зближення, зрощення",
+          "example": "Зближення Сходу і Заходу потребувало часу."
+        },
+        "en": {
+          "text": "growing together, integration",
+          "example": "The growing together of East and West took time."
+        }
+      }
+    },
+    {
+      "id": "word-33",
+      "translations": {
+        "de": {
+          "text": "Auswirkung",
+          "article": "die",
+          "plural": "Auswirkungen",
+          "example": "Die Preiserhöhung hatte spürbare Auswirkungen auf die Nachfrage.",
+          "notes": "EN: impact | Variant translation: 'вплив / впливати' (also verb 'sich auswirken'). | EN: implication"
+        },
+        "uk": {
+          "text": "вплив, наслідок",
+          "plural": "впливи, наслідки",
+          "example": "Підвищення цін мало відчутний вплив на попит."
+        },
+        "en": {
+          "text": "impact, effect",
+          "plural": "impacts, effects",
+          "example": "The price increase had a noticeable impact on demand."
+        }
+      }
+    },
+    {
+      "id": "word-34",
+      "translations": {
+        "de": {
+          "text": "Umsetzung",
+          "article": "die",
+          "plural": "Umsetzungen",
+          "example": "Die praktische Umsetzung der Idee beginnt nächsten Monat.",
+          "notes": "Feminine noun derived from 'umsetzen'."
+        },
+        "uk": {
+          "text": "реалізація, впровадження",
+          "plural": "реалізації, впровадження",
+          "example": "Практичне впровадження ідеї починається наступного місяця."
+        },
+        "en": {
+          "text": "implementation, realization",
+          "plural": "implementations",
+          "example": "The practical implementation of the idea begins next month."
+        }
+      }
+    },
+    {
+      "id": "word-35",
+      "translations": {
+        "de": {
+          "text": "Besserung",
+          "article": "die",
+          "plural": "Besserungen",
+          "example": "Wir wünschen Ihnen eine schnelle Besserung."
+        },
+        "uk": {
+          "text": "покращення",
+          "plural": "покращення",
+          "example": "Бажаємо вам швидкого одужання."
+        },
+        "en": {
+          "text": "improvement, recovery",
+          "plural": "improvements",
+          "example": "Commonly used in 'Gute Besserung!' (Get well soon!)."
+        }
+      }
+    },
+    {
+      "id": "word-36",
+      "translations": {
+        "de": {
+          "text": "Verbesserung",
+          "article": "die",
+          "plural": "Verbesserungen",
+          "example": "Wir sehen eine deutliche Verbesserung der Qualität.",
+          "notes": "EN: enhancement"
+        },
+        "uk": {
+          "text": "покращення",
+          "plural": "покращення",
+          "example": "Ми бачимо помітне покращення якості."
+        },
+        "en": {
+          "text": "improvement",
+          "plural": "improvements",
+          "example": "We see a clear improvement in quality."
+        }
+      }
+    },
+    {
+      "id": "word-37",
+      "translations": {
+        "de": {
+          "text": "Innovation",
+          "article": "die",
+          "plural": "Innovationen",
+          "example": "Technische Innovation sichert unsere Wettbewerbsfähigkeit."
+        },
+        "uk": {
+          "text": "інновація",
+          "plural": "інновації",
+          "example": "Технічна інновація забезпечує нашу конкурентоспроможність."
+        },
+        "en": {
+          "text": "innovation",
+          "plural": "innovations",
+          "example": "Technical innovation secures our competitiveness."
+        }
+      }
+    },
+    {
+      "id": "word-38",
+      "translations": {
+        "de": {
+          "text": "Einbau",
+          "article": "der",
+          "example": "Der Einbau der neuen Festplatte dauert nur zehn Minuten."
+        },
+        "uk": {
+          "text": "монтаж, встановлення",
+          "example": "Встановлення нового жорсткого диска триває лише десять хвилин."
+        },
+        "en": {
+          "text": "installation, fitting",
+          "example": "Installing the new hard drive takes only ten minutes."
+        }
+      }
+    },
+    {
+      "id": "word-39",
+      "translations": {
+        "de": {
+          "text": "Zwischenschritt",
+          "article": "der",
+          "plural": "Zwischenschritte",
+          "example": "Dieser Zwischenschritt spart später viel Zeit."
+        },
+        "uk": {
+          "text": "проміжний крок",
+          "plural": "проміжні кроки",
+          "example": "Цей проміжний крок заощадить багато часу пізніше."
+        },
+        "en": {
+          "text": "intermediate step",
+          "plural": "intermediate steps",
+          "example": "This intermediate step saves a lot of time later."
+        }
+      }
+    },
+    {
+      "id": "word-40",
+      "translations": {
+        "de": {
+          "text": "Einführung",
+          "article": "die",
+          "plural": "die Einführungen",
+          "example": "Nach der Einführung des Systems lief alles schneller."
+        },
+        "uk": {
+          "text": "введення, запровадження",
+          "plural": "впровадження",
+          "example": "Після запровадження системи все запрацювало швидше."
+        },
+        "en": {
+          "text": "introduction, implementation",
+          "plural": "introductions",
+          "example": "After the introduction of the system, everything ran faster."
+        }
+      }
+    },
+    {
+      "id": "word-41",
+      "translations": {
+        "de": {
+          "text": "Verlegung",
+          "article": "die",
+          "plural": "Verlegungen",
+          "example": "Die Verlegung der Leitungen erfolgt unter Putz."
+        },
+        "uk": {
+          "text": "укладання, прокладання",
+          "plural": "укладання",
+          "example": "Прокладання проводки здійснюється під штукатуркою."
+        },
+        "en": {
+          "text": "laying, installation",
+          "plural": "installations",
+          "example": "The laying of the cables is done under plaster."
+        }
+      }
+    },
+    {
+      "id": "word-42",
+      "translations": {
+        "de": {
+          "text": "Hebel",
+          "article": "der",
+          "plural": "Hebel",
+          "example": "Ziehen Sie den Hebel nach unten."
+        },
+        "uk": {
+          "text": "важіль",
+          "plural": "важелі",
+          "example": "Потягніть важіль униз."
+        },
+        "en": {
+          "text": "lever",
+          "plural": "levers",
+          "example": "Pull the lever down."
+        }
+      }
+    },
+    {
+      "id": "word-43",
+      "translations": {
+        "de": {
+          "text": "Lebenszyklus",
+          "article": "der",
+          "plural": "Lebenszyklen",
+          "example": "Der Lebenszyklus einer Software umfasst Planung, Entwicklung und Wartung."
+        },
+        "uk": {
+          "text": "життєвий цикл",
+          "plural": "життєві цикли",
+          "example": "Життєвий цикл програмного забезпечення охоплює планування, розробку та підтримку."
+        },
+        "en": {
+          "text": "lifecycle; life cycle",
+          "plural": "lifecycles",
+          "example": "The lifecycle of software includes planning, development, and maintenance."
+        }
+      }
+    },
+    {
+      "id": "word-44",
+      "translations": {
+        "de": {
+          "text": "Herstellung",
+          "article": "die",
+          "plural": "Herstellungen",
+          "example": "Die Herstellung dieses Produkts erfolgt vollständig in Deutschland.",
+          "notes": "EN: manufacturing"
+        },
+        "uk": {
+          "text": "виробництво, виготовлення",
+          "plural": "виробництва",
+          "example": "Виробництво цього продукту здійснюється повністю в Німеччині."
+        },
+        "en": {
+          "text": "manufacturing, production",
+          "plural": "productions",
+          "example": "The manufacturing of this product takes place entirely in Germany."
+        }
+      }
+    },
+    {
+      "id": "word-45",
+      "translations": {
+        "de": {
+          "text": "Material",
+          "article": "das",
+          "plural": "Materialien",
+          "example": "Dieses Material ist sehr robust."
+        },
+        "uk": {
+          "text": "матеріал",
+          "plural": "матеріали",
+          "example": "Цей матеріал дуже міцний."
+        },
+        "en": {
+          "text": "material",
+          "plural": "materials",
+          "example": "This material is very durable."
+        }
+      }
+    },
+    {
+      "id": "word-46",
+      "translations": {
+        "de": {
+          "text": "Einschmelzen",
+          "article": "das",
+          "example": "Das Einschmelzen von Altmetall spart viel Energie."
+        },
+        "uk": {
+          "text": "переплавлення",
+          "example": "Переплавлення металобрухту економить багато енергії."
+        },
+        "en": {
+          "text": "melting down",
+          "example": "Melting down scrap metal saves a lot of energy."
+        }
+      }
+    },
+    {
+      "id": "word-47",
+      "translations": {
+        "de": {
+          "text": "Zusammenführung",
+          "article": "die",
+          "plural": "Zusammenführungen",
+          "example": "Die Zusammenführung zweier Branches verlief ohne Konflikte."
+        },
+        "uk": {
+          "text": "об’єднання; злиття",
+          "plural": "об’єднання",
+          "example": "Об’єднання двох гілок пройшло без конфліктів."
+        },
+        "en": {
+          "text": "merging; consolidation",
+          "plural": "mergings",
+          "example": "The merging of the two branches went without conflicts."
+        }
+      }
+    },
+    {
+      "id": "word-48",
+      "translations": {
+        "de": {
+          "text": "Änderung",
+          "article": "die",
+          "plural": "Änderungen",
+          "example": "Eine kleine Änderung am Plan ist noch möglich.",
+          "notes": "Also 'Modifikation'. | EN: alteration | EN: change | Also verb 'ändern' (змінювати)."
+        },
+        "uk": {
+          "text": "модифікація",
+          "plural": "модифікації",
+          "example": "Невелика модифікація плану ще можлива."
+        },
+        "en": {
+          "text": "modification",
+          "plural": "modifications",
+          "example": "A small modification to the plan is still possible."
+        }
+      }
+    },
+    {
+      "id": "word-49",
+      "translations": {
+        "de": {
+          "text": "Neutralisierung",
+          "article": "die",
+          "plural": "Neutralisierungen",
+          "example": "Die Neutralisierung der Säure dauerte nur wenige Minuten."
+        },
+        "uk": {
+          "text": "нейтралізація",
+          "example": "Нейтралізація кислоти тривала лише кілька хвилин."
+        },
+        "en": {
+          "text": "neutralization",
+          "example": "The neutralization of the acid took only a few minutes."
+        }
+      }
+    },
+    {
+      "id": "word-50",
+      "translations": {
+        "de": {
+          "text": "Eröffnung / Öffnung",
+          "article": "die",
+          "plural": "Eröffnungen",
+          "example": "Die Eröffnung der Ausstellung findet morgen statt."
+        },
+        "uk": {
+          "text": "відкриття",
+          "example": "Відкриття виставки відбудеться завтра."
+        },
+        "en": {
+          "text": "opening",
+          "plural": "openings",
+          "example": "The opening of the exhibition takes place tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-51",
+      "translations": {
+        "de": {
+          "text": "Ordnung / Sortierung",
+          "article": "die",
+          "example": "Die Sortierung der Daten dauert nur Sekunden.",
+          "notes": "From input 'ordering (order / orders)'."
+        },
+        "uk": {
+          "text": "впорядкування",
+          "example": "Впорядкування даних триває лише секунди."
+        },
+        "en": {
+          "text": "ordering",
+          "example": "Ordering the data takes only seconds."
+        }
+      }
+    },
+    {
+      "id": "word-52",
+      "translations": {
+        "de": {
+          "text": "Bewältigung",
+          "article": "die",
+          "example": "Die Bewältigung der Krise erfordert Zusammenarbeit."
+        },
+        "uk": {
+          "text": "подолання, вирішення",
+          "example": "Подолання кризи вимагає співпраці."
+        },
+        "en": {
+          "text": "overcoming, coping with",
+          "example": "Overcoming the crisis requires cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-53",
+      "translations": {
+        "de": {
+          "text": "Phasenübergang",
+          "article": "der",
+          "plural": "Phasenübergänge",
+          "example": "Beim Phasenübergang wird ein Meilenstein geprüft.",
+          "notes": "EN: phase gate"
+        },
+        "uk": {
+          "text": "перехід між фазами",
+          "plural": "переходи між фазами",
+          "example": "Під час переходу між фазами перевіряється контрольна точка."
+        },
+        "en": {
+          "text": "phase transition",
+          "plural": "phase transitions",
+          "example": "A milestone is checked at the phase transition."
+        }
+      }
+    },
+    {
+      "id": "word-54",
+      "translations": {
+        "de": {
+          "text": "Fertigteil",
+          "article": "das",
+          "plural": "Fertigteile",
+          "example": "Das Haus wurde aus industriell gefertigten Fertigteilen gebaut."
+        },
+        "uk": {
+          "text": "готова деталь / готовий виріб",
+          "plural": "готові деталі",
+          "example": "Будинок збудували з промислово виготовлених готових елементів."
+        },
+        "en": {
+          "text": "prefabricated part / finished part",
+          "plural": "prefabricated parts",
+          "example": "The house was built from industrially manufactured prefabricated parts."
+        }
+      }
+    },
+    {
+      "id": "word-55",
+      "translations": {
+        "de": {
+          "text": "Bedruckung",
+          "article": "die",
+          "plural": "Bedruckungen",
+          "example": "Die Bedruckung der Verpackung erfolgt in zwei Farben."
+        },
+        "uk": {
+          "text": "друкування, нанесення друку",
+          "plural": "друкування",
+          "example": "Нанесення друку на упаковку виконується у два кольори."
+        },
+        "en": {
+          "text": "printing, imprinting",
+          "plural": "printings",
+          "example": "The printing on the packaging is done in two colors."
+        }
+      }
+    },
+    {
+      "id": "word-56",
+      "translations": {
+        "de": {
+          "text": "Ablauf",
+          "article": "der",
+          "plural": "Abläufe",
+          "example": "Der gesamte Ablauf der Bestellung ist einfach und transparent.",
+          "notes": "EN: expiration"
+        },
+        "uk": {
+          "text": "процес, перебіг",
+          "plural": "процеси",
+          "example": "Увесь процес замовлення простий і прозорий."
+        },
+        "en": {
+          "text": "process, workflow",
+          "plural": "processes, workflows",
+          "example": "The entire order process is simple and transparent."
+        }
+      }
+    },
+    {
+      "id": "word-57",
+      "translations": {
+        "de": {
+          "text": "Fortschritt",
+          "article": "der",
+          "plural": "Fortschritte",
+          "example": "In den letzten Wochen haben wir große Fortschritte gemacht.",
+          "notes": "Masculine noun. | Merged duplicates: progress (прогрес, поступ)"
+        },
+        "uk": {
+          "text": "прогрес, розвиток",
+          "plural": "досягнення, успіхи",
+          "example": "За останні тижні ми досягли великого прогресу."
+        },
+        "en": {
+          "text": "progress",
+          "plural": "advances",
+          "example": "In recent weeks we have made great progress."
+        }
+      }
+    },
+    {
+      "id": "word-58",
+      "translations": {
+        "de": {
+          "text": "Fortschreiten, Entwicklung",
+          "article": "das",
+          "plural": "Entwicklungen",
+          "example": "Man sieht eine stetige Entwicklung seiner Fähigkeiten."
+        },
+        "uk": {
+          "text": "прогресія, розвиток",
+          "plural": "прогресії",
+          "example": "Помітний постійний розвиток його навичок."
+        },
+        "en": {
+          "text": "progression",
+          "plural": "progressions",
+          "example": "You can see a steady progression in his skills."
+        }
+      }
+    },
+    {
+      "id": "word-59",
+      "translations": {
+        "de": {
+          "text": "Realisierung",
+          "article": "die",
+          "plural": "Realisierungen",
+          "example": "Die Realisierung der Idee dauert drei Monate."
+        },
+        "uk": {
+          "text": "реалізація",
+          "plural": "реалізації",
+          "example": "Реалізація ідеї триває три місяці."
+        },
+        "en": {
+          "text": "realization, implementation",
+          "plural": "realizations",
+          "example": "The implementation of the idea takes three months."
+        }
+      }
+    },
+    {
+      "id": "word-60",
+      "translations": {
+        "de": {
+          "text": "Wiederaufbau",
+          "article": "der",
+          "example": "Der Wiederaufbau der Stadt dauerte viele Jahre."
+        },
+        "uk": {
+          "text": "відбудова, відновлення",
+          "example": "Відбудова міста тривала багато років."
+        },
+        "en": {
+          "text": "reconstruction, rebuilding",
+          "example": "The reconstruction of the city took many years."
+        }
+      }
+    },
+    {
+      "id": "word-61",
+      "translations": {
+        "de": {
+          "text": "Veredelung",
+          "article": "die",
+          "plural": "Veredelungen",
+          "example": "Durch Veredelung erhält das Material eine höhere Qualität.",
+          "notes": "Fixed capitalization from 'veredelung'."
+        },
+        "uk": {
+          "text": "покращення / облагородження",
+          "plural": "покращення",
+          "example": "Завдяки покращенню матеріал набуває вищої якості."
+        },
+        "en": {
+          "text": "refinement / finishing",
+          "plural": "refinements",
+          "example": "Through refinement, the material achieves higher quality."
+        }
+      }
+    },
+    {
+      "id": "word-62",
+      "translations": {
+        "de": {
+          "text": "Rückbildung",
+          "article": "die",
+          "plural": "Rückbildungen",
+          "example": "Die Rückbildung der Schwellung dauert ein paar Tage.",
+          "notes": "Removed leading article 'die'."
+        },
+        "uk": {
+          "text": "зворотний розвиток, регресія",
+          "plural": "регресії",
+          "example": "Зменшення набряку триває кілька днів."
+        },
+        "en": {
+          "text": "regression, involution",
+          "plural": "regressions",
+          "example": "The regression of the swelling takes a few days."
+        }
+      }
+    },
+    {
+      "id": "word-63",
+      "translations": {
+        "de": {
+          "text": "Erneuerung",
+          "article": "die",
+          "plural": "Erneuerungen",
+          "example": "Die Erneuerung der Lizenz erfolgt automatisch."
+        },
+        "uk": {
+          "text": "оновлення",
+          "plural": "оновлення",
+          "example": "Оновлення ліцензії відбувається автоматично."
+        },
+        "en": {
+          "text": "renewal, renovation",
+          "plural": "renewals",
+          "example": "The renewal of the license happens automatically."
+        }
+      }
+    },
+    {
+      "id": "word-64",
+      "translations": {
+        "de": {
+          "text": "Reparatur",
+          "article": "die",
+          "plural": "die Reparaturen",
+          "example": "Die Reparatur der Maschine dauert bis morgen."
+        },
+        "uk": {
+          "text": "ремонт",
+          "plural": "ремонти",
+          "example": "Ремонт машини триватиме до завтра."
+        },
+        "en": {
+          "text": "repair",
+          "plural": "repairs",
+          "example": "The repair of the machine will take until tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-65",
+      "translations": {
+        "de": {
+          "text": "Ersatz",
+          "article": "der",
+          "example": "Wir liefern Ihnen kostenlosen Ersatz für das defekte Teil."
+        },
+        "uk": {
+          "text": "заміна",
+          "example": "Ми безкоштовно надамо вам заміну зламаної деталі.",
+          "plural": "заміни"
+        },
+        "en": {
+          "text": "replacement",
+          "example": "We will provide a free replacement for the defective part.",
+          "plural": "replacements"
+        }
+      }
+    },
+    {
+      "id": "word-66",
+      "translations": {
+        "de": {
+          "text": "Wiederherstellung",
+          "article": "die",
+          "plural": "Wiederherstellungen",
+          "example": "Die Wiederherstellung der Daten dauerte zwei Stunden."
+        },
+        "uk": {
+          "text": "відновлення",
+          "plural": "відновлення",
+          "example": "Відновлення даних тривало дві години."
+        },
+        "en": {
+          "text": "restoration, recovery",
+          "plural": "restorations",
+          "example": "The restoration of the data took two hours."
+        }
+      }
+    },
+    {
+      "id": "word-67",
+      "translations": {
+        "de": {
+          "text": "Wiederbelebung / Wiederaufleben",
+          "article": "die",
+          "plural": "Wiederbelebungen",
+          "example": "Wir erleben ein Wiederaufleben alter Traditionen."
+        },
+        "uk": {
+          "text": "відродження",
+          "example": "Ми спостерігаємо відродження давніх традицій."
+        },
+        "en": {
+          "text": "revival",
+          "plural": "revivals",
+          "example": "We are seeing a revival of old traditions."
+        }
+      }
+    },
+    {
+      "id": "word-68",
+      "translations": {
+        "de": {
+          "text": "Nacharbeit",
+          "example": "Unklare Anforderungen verursachen unnötige Nacharbeit.",
+          "article": "die"
+        },
+        "uk": {
+          "text": "переробка",
+          "example": "Нечіткі вимоги спричиняють зайву переробку."
+        },
+        "en": {
+          "text": "rework",
+          "example": "Unclear requirements cause unnecessary rework."
+        }
+      }
+    },
+    {
+      "id": "word-69",
+      "translations": {
+        "de": {
+          "text": "Gummi",
+          "article": "das",
+          "example": "Die Sohle der Schuhe besteht aus robustem Gummi."
+        },
+        "uk": {
+          "text": "гума",
+          "example": "Підошва взуття зроблена з міцної гуми."
+        },
+        "en": {
+          "text": "rubber",
+          "example": "The sole of the shoes is made of sturdy rubber."
+        }
+      }
+    },
+    {
+      "id": "word-70",
+      "translations": {
+        "de": {
+          "text": "Durchlauf",
+          "article": "der",
+          "plural": "Durchläufe",
+          "example": "Der erste Durchlauf des Tests verlief erfolgreich."
+        },
+        "uk": {
+          "text": "проходження; цикл",
+          "plural": "проходження",
+          "example": "Перше проходження тесту відбулося успішно."
+        },
+        "en": {
+          "text": "run; pass; throughput",
+          "plural": "runs; passes",
+          "example": "The first run of the test was successful."
+        }
+      }
+    },
+    {
+      "id": "word-71",
+      "translations": {
+        "de": {
+          "text": "Rost",
+          "article": "der",
+          "example": "Auf dem alten Fahrrad hat sich Rost gebildet."
+        },
+        "uk": {
+          "text": "іржа",
+          "example": "На старому велосипеді з’явилася іржа."
+        },
+        "en": {
+          "text": "rust",
+          "example": "Rust has formed on the old bicycle."
+        }
+      }
+    },
+    {
+      "id": "word-72",
+      "translations": {
+        "de": {
+          "text": "Schraube",
+          "article": "die",
+          "plural": "Schrauben",
+          "example": "Diese Schraube ist locker."
+        },
+        "uk": {
+          "text": "гвинт",
+          "plural": "гвинти",
+          "example": "Цей гвинт ослаблений."
+        },
+        "en": {
+          "text": "screw",
+          "plural": "screws",
+          "example": "This screw is loose."
+        }
+      }
+    },
+    {
+      "id": "word-73",
+      "translations": {
+        "de": {
+          "text": "Dichtmittel",
+          "article": "das",
+          "plural": "Dichtmittel",
+          "example": "Tragen Sie das Dichtmittel gleichmäßig auf die Fuge auf."
+        },
+        "uk": {
+          "text": "герметик",
+          "plural": "герметики",
+          "example": "Рівномірно нанесіть герметик на шов."
+        },
+        "en": {
+          "text": "sealer",
+          "plural": "sealers",
+          "example": "Apply the sealer evenly to the joint."
+        }
+      }
+    },
+    {
+      "id": "word-74",
+      "translations": {
+        "de": {
+          "text": "Lösungsumsetzung",
+          "article": "die",
+          "example": "Die Lösungsumsetzung beginnt am Montag.",
+          "plural": "Lösungsumsetzungen"
+        },
+        "uk": {
+          "text": "впровадження рішення",
+          "example": "Впровадження рішення розпочинається в понеділок."
+        },
+        "en": {
+          "text": "solution implementation",
+          "example": "Solution implementation begins on Monday."
+        }
+      }
+    },
+    {
+      "id": "word-75",
+      "translations": {
+        "de": {
+          "text": "Stabilisierung",
+          "article": "die",
+          "example": "Die Stabilisierung des Systems hat oberste Priorität."
+        },
+        "uk": {
+          "text": "стабілізація",
+          "example": "Стабілізація системи є головним пріоритетом."
+        },
+        "en": {
+          "text": "stabilization",
+          "example": "The stabilization of the system is the top priority."
+        }
+      }
+    },
+    {
+      "id": "word-76",
+      "translations": {
+        "de": {
+          "text": "Phase, Bühne",
+          "article": "die",
+          "plural": "Phasen",
+          "example": "Wir befinden uns in der letzten Phase des Projekts.",
+          "notes": "Variants include 'етап' (phase) and 'сцена' (theater stage)."
+        },
+        "uk": {
+          "text": "етап, сцена",
+          "plural": "етапи",
+          "example": "Ми перебуваємо на завершальному етапі проєкту."
+        },
+        "en": {
+          "text": "stage",
+          "plural": "stages",
+          "example": "We are in the final stage of the project."
+        }
+      }
+    },
+    {
+      "id": "word-77",
+      "translations": {
+        "de": {
+          "text": "Vereinheitlichung",
+          "article": "die",
+          "plural": "Vereinheitlichungen",
+          "example": "Die Vereinheitlichung der Standards erleichtert die Zusammenarbeit."
+        },
+        "uk": {
+          "text": "уніфікація",
+          "plural": "уніфікації",
+          "example": "Уніфікація стандартів полегшує співпрацю."
+        },
+        "en": {
+          "text": "standardization, unification",
+          "plural": "standardizations",
+          "example": "Standardization of standards facilitates cooperation."
+        }
+      }
+    },
+    {
+      "id": "word-78",
+      "translations": {
+        "de": {
+          "text": "Zustandsänderung",
+          "article": "die",
+          "plural": "Zustandsänderungen",
+          "example": "Jede Zustandsänderung löst ein erneutes Rendern aus.",
+          "notes": "EN: state mutation"
+        },
+        "uk": {
+          "text": "зміна стану",
+          "plural": "зміни стану",
+          "example": "Кожна зміна стану викликає повторне рендеринг."
+        },
+        "en": {
+          "text": "state change",
+          "plural": "state changes",
+          "example": "Every state change triggers a re-render."
+        }
+      }
+    },
+    {
+      "id": "word-79",
+      "translations": {
+        "de": {
+          "text": "Stahl",
+          "article": "der",
+          "example": "Die Brücke ist aus starkem Stahl gebaut."
+        },
+        "uk": {
+          "text": "сталь",
+          "example": "Міст побудований із міцної сталі."
+        },
+        "en": {
+          "text": "steel",
+          "example": "The bridge is built of strong steel."
+        }
+      }
+    },
+    {
+      "id": "word-80",
+      "translations": {
+        "de": {
+          "text": "Schritt",
+          "article": "der",
+          "plural": "Schritte",
+          "example": "Der erste Schritt ist schon erledigt."
+        },
+        "uk": {
+          "text": "крок",
+          "plural": "кроки",
+          "example": "Перший крок уже виконано."
+        },
+        "en": {
+          "text": "step",
+          "plural": "steps",
+          "example": "The first step is already done."
+        }
+      }
+    },
+    {
+      "id": "word-81",
+      "translations": {
+        "de": {
+          "text": "Stärkung",
+          "article": "die",
+          "plural": "die Stärkungen",
+          "example": "Dieses Programm dient der Stärkung der lokalen Wirtschaft."
+        },
+        "uk": {
+          "text": "зміцнення, посилення",
+          "plural": "зміцнення",
+          "example": "Ця програма слугує зміцненню місцевої економіки."
+        },
+        "en": {
+          "text": "strengthening",
+          "plural": "strengthenings",
+          "example": "This program serves to strengthen the local economy."
+        }
+      }
+    },
+    {
+      "id": "word-82",
+      "translations": {
+        "de": {
+          "text": "Aufbau",
+          "article": "der",
+          "plural": "Aufbauten",
+          "example": "Der Aufbau des Dokuments ist sehr logisch."
+        },
+        "uk": {
+          "text": "структура, побудова",
+          "plural": "структури",
+          "example": "Структура документа дуже логічна."
+        },
+        "en": {
+          "text": "structure, setup",
+          "plural": "structures",
+          "example": "The structure of the document is very logical."
+        }
+      }
+    },
+    {
+      "id": "word-83",
+      "translations": {
+        "de": {
+          "text": "Zufuhr",
+          "article": "die",
+          "plural": "die Zufuhren",
+          "example": "Die Zufuhr von Strom wurde sofort unterbrochen."
+        },
+        "uk": {
+          "text": "подача, надходження",
+          "plural": "подачі",
+          "example": "Подача струму була негайно припинена."
+        },
+        "en": {
+          "text": "supply, feed",
+          "plural": "supplies",
+          "example": "The power supply was cut off immediately."
+        }
+      }
+    },
+    {
+      "id": "word-84",
+      "translations": {
+        "de": {
+          "text": "Technik",
+          "article": "die",
+          "plural": "Techniken",
+          "example": "Diese Technik spart bei der Arbeit viel Zeit."
+        },
+        "uk": {
+          "text": "техніка, методика",
+          "plural": "техніки",
+          "example": "Ця техніка економить багато часу під час роботи."
+        },
+        "en": {
+          "text": "technique",
+          "plural": "techniques",
+          "example": "This technique saves a lot of time at work."
+        }
+      }
+    },
+    {
+      "id": "word-85",
+      "translations": {
+        "de": {
+          "text": "Transformation",
+          "article": "die",
+          "plural": "Transformationen",
+          "example": "Die digitale Transformation verändert viele Unternehmen."
+        },
+        "uk": {
+          "text": "трансформація",
+          "plural": "трансформації",
+          "example": "Цифрова трансформація змінює багато компаній."
+        },
+        "en": {
+          "text": "transformation",
+          "plural": "transformations",
+          "example": "Digital transformation is changing many companies."
+        }
+      }
+    },
+    {
+      "id": "word-86",
+      "translations": {
+        "de": {
+          "text": "Übergang",
+          "article": "der",
+          "plural": "Übergänge",
+          "example": "Der Übergang zum neuen System verlief reibungslos."
+        },
+        "uk": {
+          "text": "перехід",
+          "plural": "переходи",
+          "example": "Перехід до нової системи пройшов без проблем."
+        },
+        "en": {
+          "text": "transition",
+          "plural": "transitions",
+          "example": "The transition to the new system went smoothly."
+        }
+      }
+    },
+    {
+      "id": "word-87",
+      "translations": {
+        "de": {
+          "text": "Wendepunkt",
+          "article": "der",
+          "plural": "Wendepunkte",
+          "example": "Dieser Vertrag war ein Wendepunkt für das Unternehmen."
+        },
+        "uk": {
+          "text": "переломний момент",
+          "plural": "переломні моменти",
+          "example": "Цей договір став переломним моментом для компанії."
+        },
+        "en": {
+          "text": "turning point",
+          "plural": "turning points",
+          "example": "This contract was a turning point for the company."
+        }
+      }
+    },
+    {
+      "id": "word-88",
+      "translations": {
+        "de": {
+          "text": "Arbeitsweise",
+          "article": "die",
+          "plural": "Arbeitsweisen",
+          "example": "Jedes Team entwickelt seine eigene Arbeitsweise."
+        },
+        "uk": {
+          "text": "спосіб роботи, принцип роботи",
+          "plural": "принципи роботи",
+          "example": "Кожна команда виробляє власний принцип роботи."
+        },
+        "en": {
+          "text": "way of working, mode of operation",
+          "plural": "ways of working",
+          "example": "Each team develops its own way of working."
+        }
+      }
+    },
+    {
+      "id": "word-89",
+      "translations": {
+        "de": {
+          "text": "absorbieren / aufnehmen",
+          "example": "Der Schwamm saugt das Wasser auf.",
+          "notes": "From input 'absorb (absorb / absorbs)'."
+        },
+        "uk": {
+          "text": "поглинати",
+          "example": "Губка поглинає воду."
+        },
+        "en": {
+          "text": "absorb",
+          "example": "The sponge absorbs the water."
+        }
+      }
+    },
+    {
+      "id": "word-90",
+      "translations": {
+        "de": {
+          "text": "anpassen / sich anpassen",
+          "example": "Wir müssen uns an die neuen Regeln anpassen."
+        },
+        "uk": {
+          "text": "адаптуватися / адаптувати",
+          "example": "Ми повинні адаптуватися до нових правил."
+        },
+        "en": {
+          "text": "adapt",
+          "example": "We need to adapt to the new rules."
+        }
+      }
+    },
+    {
+      "id": "word-91",
+      "translations": {
+        "de": {
+          "text": "aufhellen, erhellen",
+          "example": "Ein Lächeln kann den ganzen Tag erhellen."
+        },
+        "uk": {
+          "text": "прояснювати, осявати",
+          "example": "Усмішка може осяяти весь день."
+        },
+        "en": {
+          "text": "brighten",
+          "example": "A smile can brighten the whole day."
+        }
+      }
+    },
+    {
+      "id": "word-92",
+      "translations": {
+        "de": {
+          "text": "erweitern, verbreitern",
+          "example": "Reisen erweitert den Horizont."
+        },
+        "uk": {
+          "text": "розширювати",
+          "example": "Подорожі розширюють кругозір."
+        },
+        "en": {
+          "text": "broaden",
+          "example": "Traveling broadens your horizons."
+        }
+      }
+    },
+    {
+      "id": "word-93",
+      "translations": {
+        "de": {
+          "text": "bauen",
+          "example": "Sie bauen ein neues Haus.",
+          "notes": "In software, also 'erstellen / kompilieren' (build a project)."
+        },
+        "uk": {
+          "text": "будувати",
+          "example": "Вони будують новий будинок."
+        },
+        "en": {
+          "text": "build",
+          "example": "They are building a new house."
+        }
+      }
+    },
+    {
+      "id": "word-94",
+      "translations": {
+        "de": {
+          "text": "ändern / wechseln",
+          "example": "Wir müssen den Plan ändern.",
+          "notes": "From input 'change (change / changes)'."
+        },
+        "uk": {
+          "text": "змінювати",
+          "example": "Нам потрібно змінити план."
+        },
+        "en": {
+          "text": "change",
+          "example": "We need to change the plan."
+        }
+      }
+    },
+    {
+      "id": "word-95",
+      "translations": {
+        "de": {
+          "text": "kombinieren",
+          "example": "Man kann Theorie und Praxis gut miteinander kombinieren."
+        },
+        "uk": {
+          "text": "поєднувати",
+          "example": "Теорію та практику можна добре поєднувати."
+        },
+        "en": {
+          "text": "combine",
+          "example": "You can combine theory and practice well."
+        }
+      }
+    },
+    {
+      "id": "word-96",
+      "translations": {
+        "de": {
+          "text": "verkomplizieren / erschweren",
+          "example": "Bitte verkompliziere die Sache nicht unnötig."
+        },
+        "uk": {
+          "text": "ускладнювати",
+          "example": "Будь ласка, не ускладнюйте справу без потреби."
+        },
+        "en": {
+          "text": "complicate",
+          "example": "Please do not complicate things unnecessarily."
+        }
+      }
+    },
+    {
+      "id": "word-97",
+      "translations": {
+        "de": {
+          "text": "konstruieren, bauen",
+          "example": "Die Ingenieure konstruieren eine neue Brücke.",
+          "notes": "Verb 'konstruieren' (to construct) or noun 'das Konstrukt'."
+        },
+        "uk": {
+          "text": "створювати, конструювати",
+          "example": "Інженери конструюють новий міст."
+        },
+        "en": {
+          "text": "construct",
+          "example": "The engineers are constructing a new bridge."
+        }
+      }
+    },
+    {
+      "id": "word-98",
+      "translations": {
+        "de": {
+          "text": "fortsetzen / weitermachen",
+          "example": "Wir setzen die Arbeit morgen fort."
+        },
+        "uk": {
+          "text": "продовжувати",
+          "example": "Ми продовжимо роботу завтра."
+        },
+        "en": {
+          "text": "continue",
+          "example": "We will continue the work tomorrow."
+        }
+      }
+    },
+    {
+      "id": "word-99",
+      "translations": {
+        "de": {
+          "text": "erstellen, schaffen",
+          "example": "Wir müssen ein neues Benutzerkonto erstellen."
+        },
+        "uk": {
+          "text": "створювати",
+          "example": "Нам потрібно створити новий обліковий запис."
+        },
+        "en": {
+          "text": "create",
+          "example": "We need to create a new user account."
+        }
+      }
+    },
+    {
+      "id": "word-100",
+      "translations": {
+        "de": {
+          "text": "geschaffen",
+          "example": "Damit wurden ideale Voraussetzungen geschaffen.",
+          "notes": "Past participle of 'schaffen' (to create)."
+        },
+        "uk": {
+          "text": "створений, створено",
+          "example": "Тим самим було створено ідеальні передумови."
+        },
+        "en": {
+          "text": "created",
+          "example": "Ideal conditions were thus created."
+        }
+      }
+    },
+    {
+      "id": "word-101",
+      "translations": {
+        "de": {
+          "text": "sich verschlechtern",
+          "example": "Das Wetter könnte sich am Abend verschlechtern."
+        },
+        "uk": {
+          "text": "погіршуватися",
+          "example": "Увечері погода може погіршитися."
+        },
+        "en": {
+          "text": "deteriorate",
+          "example": "The weather may deteriorate in the evening."
+        }
+      }
+    },
+    {
+      "id": "word-102",
+      "translations": {
+        "de": {
+          "text": "erweitern / ausbauen",
+          "example": "Das Unternehmen möchte sein Geschäft erweitern."
+        },
+        "uk": {
+          "text": "розширювати",
+          "example": "Компанія планує розширювати команду."
+        },
+        "en": {
+          "text": "expand",
+          "example": "We plan to expand into new markets."
+        }
+      }
+    },
+    {
+      "id": "word-103",
+      "translations": {
+        "de": {
+          "text": "erleichtern",
+          "example": "Das neue Tool soll die Zusammenarbeit erleichtern."
+        },
+        "uk": {
+          "text": "сприяти",
+          "example": "Новий інструмент має сприяти співпраці."
+        },
+        "en": {
+          "text": "facilitate",
+          "example": "The new tool should facilitate collaboration."
+        }
+      }
+    },
+    {
+      "id": "word-104",
+      "translations": {
+        "de": {
+          "text": "reparieren",
+          "example": "Kannst du das kaputte Fahrrad reparieren?",
+          "notes": "Also used in IT for fixing bugs (beheben) or as a noun 'fix'. | From input 'fix / fixes'; in IT also 'beheben' (fix a bug). | EN: repair | From input 'repair / repairs'; variants also list 'лагодити'."
+        },
+        "uk": {
+          "text": "лагодити, виправляти",
+          "example": "Чи можеш ти полагодити зламаний велосипед?"
+        },
+        "en": {
+          "text": "fix",
+          "example": "Can you fix the broken bicycle?"
+        }
+      }
+    },
+    {
+      "id": "word-105",
+      "translations": {
+        "de": {
+          "text": "passieren / geschehen",
+          "example": "Was ist hier passiert?"
+        },
+        "uk": {
+          "text": "відбуватися / траплятися",
+          "example": "Що тут сталося?"
+        },
+        "en": {
+          "text": "happen",
+          "example": "What happened here?"
+        }
+      }
+    },
+    {
+      "id": "word-106",
+      "translations": {
+        "de": {
+          "text": "entzünden",
+          "example": "Der Funke kann das Gas sofort entzünden."
+        },
+        "uk": {
+          "text": "запалювати",
+          "example": "Іскра може миттєво запалити газ."
+        },
+        "en": {
+          "text": "ignite",
+          "example": "A spark can ignite the gas immediately."
+        }
+      }
+    },
+    {
+      "id": "word-107",
+      "translations": {
+        "de": {
+          "text": "Neuerungen einführen",
+          "example": "Um wettbewerbsfähig zu bleiben, müssen wir ständig Neuerungen einführen.",
+          "notes": "Normalized from input 'innovate / innovates'."
+        },
+        "uk": {
+          "text": "впроваджувати нове",
+          "example": "Щоб залишатися конкурентними, ми маємо постійно впроваджувати нове."
+        },
+        "en": {
+          "text": "innovate",
+          "example": "To stay competitive, we must constantly innovate."
+        }
+      }
+    },
+    {
+      "id": "word-108",
+      "translations": {
+        "de": {
+          "text": "starten",
+          "example": "Wir werden das neue Produkt nächste Woche starten.",
+          "notes": "Also noun 'der Start' / 'запуск'. | EN: start | From input 'start (start / starts)'. Also 'beginnen'. | From input 'launch / launches'."
+        },
+        "uk": {
+          "text": "запускати",
+          "example": "Завтра ми плануємо запускати новий сервіс."
+        },
+        "en": {
+          "text": "launch",
+          "example": "They will launch the website next month."
+        }
+      }
+    },
+    {
+      "id": "word-109",
+      "translations": {
+        "de": {
+          "text": "beleben",
+          "example": "Frische Blumen beleben das ganze Wohnzimmer.",
+          "notes": "From input 'liven / livens'"
+        },
+        "uk": {
+          "text": "оживляти",
+          "example": "Свіжі квіти оживляють усю вітальню."
+        },
+        "en": {
+          "text": "liven",
+          "example": "Fresh flowers liven up the whole living room."
+        }
+      }
+    },
+    {
+      "id": "word-110",
+      "translations": {
+        "de": {
+          "text": "machen / herstellen",
+          "example": "Ich mache einen kurzen Spaziergang."
+        },
+        "uk": {
+          "text": "робити / створювати",
+          "example": "Я роблю коротку прогулянку."
+        },
+        "en": {
+          "text": "make",
+          "example": "I make dinner every evening."
+        }
+      }
+    },
+    {
+      "id": "word-111",
+      "translations": {
+        "de": {
+          "text": "modernisieren",
+          "example": "Die Stadt will das alte Stadion modernisieren."
+        },
+        "uk": {
+          "text": "модернізувати",
+          "example": "Місто планує модернізувати старий стадіон."
+        },
+        "en": {
+          "text": "modernize",
+          "example": "The city plans to modernize the old stadium."
+        }
+      }
+    },
+    {
+      "id": "word-112",
+      "translations": {
+        "de": {
+          "text": "fortbestehen",
+          "example": "Wenn die Symptome fortbestehen, gehen Sie zum Arzt.",
+          "notes": "Variant also has 'зберігати' (to remain/continue)"
+        },
+        "uk": {
+          "text": "зберігатися",
+          "example": "Якщо симптоми зберігаються, зверніться до лікаря."
+        },
+        "en": {
+          "text": "persist",
+          "example": "If the symptoms persist, see a doctor."
+        }
+      }
+    },
+    {
+      "id": "word-113",
+      "translations": {
+        "de": {
+          "text": "polieren",
+          "example": "Er möchte seine Schuhe vor dem Treffen polieren.",
+          "notes": "From input 'polish / polishes'."
+        },
+        "uk": {
+          "text": "полірувати",
+          "example": "Він хоче відполірувати своє взуття перед зустріччю."
+        },
+        "en": {
+          "text": "polish",
+          "example": "He wants to polish his shoes before the meeting."
+        }
+      }
+    }
+  ]
+}

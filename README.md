@@ -165,5 +165,6 @@ Before the first deployment, configure your GitHub repository to deploy Pages fr
 
 ### 2. Automatic Deployment
 
-- Every push to `master` (or manual trigger via **Actions → CI/CD and Deploy to GitHub Pages → Run workflow**) runs linting, type-checking, unit tests, data validation, E2E tests, builds with `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/`, and deploys `dist/` to GitHub Pages.
-- Pull requests targeting `master` run all quality checks and builds without deploying.
+- Every push to `push-for-deployment` (or manual trigger via **Actions → CI/CD and Deploy to GitHub Pages → Run workflow**) runs linting, type-checking, unit tests, data validation, builds once with `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/`, runs Playwright E2E tests against that build, and deploys `dist/` to GitHub Pages.
+- Pull requests targeting `master` or `push-for-deployment` run all quality checks and the build without deploying.
+- Ensure `push-for-deployment` is allowed under **Settings → Environments → `github-pages` → Deployment branches and tags** if deployment branch restrictions are enabled.

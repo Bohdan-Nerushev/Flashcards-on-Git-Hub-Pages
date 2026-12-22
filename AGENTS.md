@@ -76,10 +76,11 @@ npm run test:e2e       # Playwright E2E tests (playwright test)
   VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/ npm run build
   ```
   `vite.config.ts` sets `base: process.env.VITE_BASE_PATH ?? '/'`. Verify locally with `npm run preview` before pushing.
+  Note: running `npm run build && npm run test:e2e` without `VITE_BASE_PATH` tests `base: '/'`; to test the subpath build locally, pass `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/` to both commands (`VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/ npm run build && VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/ npm run test:e2e`).
 - **CI/CD Workflow (`.github/workflows/deploy-pages.yml`):**
-  - Triggers on `push` to `master`, `pull_request` to `master`, and `workflow_dispatch`.
-  - `quality-and-build` job runs `npm ci`, `npm run lint`, `npm run type-check`, `npm run test`, `npm run validate:data`, Playwright Chromium E2E tests (`npm run build` + `npm run test:e2e`), then builds with `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/ npm run build` and uploads `dist/` via `actions/upload-pages-artifact@v3`.
-  - `deploy` job deploys on `push` / `workflow_dispatch` via `actions/deploy-pages@v4`.
+  - Triggers on `push` to `push-for-deployment`, `pull_request` to `master` and `push-for-deployment`, and `workflow_dispatch`.
+  - `quality-and-build` job sets `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/` at the job level, runs `npm ci`, `npm run lint`, `npm run type-check`, `npm run test`, `npm run validate:data`, builds once (`npm run build`), runs Playwright Chromium E2E tests (`npm run test:e2e`) against that subpath build, and uploads `dist/` via `actions/upload-pages-artifact@v3`.
+  - `deploy` job deploys on `push` (to `push-for-deployment`) / `workflow_dispatch` via `actions/deploy-pages@v4`.
 - **GitHub Pages Configuration via `gh` CLI:**
   Ensure GitHub Pages is configured to deploy from **GitHub Actions** (`build_type: workflow`):
   ```bash

@@ -165,5 +165,6 @@ npm run preview
 
 ### 2. Автоматичний деплой
 
-- Кожен push у гілку `master` (або ручний запуск через **Actions → CI/CD and Deploy to GitHub Pages → Run workflow**) запускає лінтер, перевірку типів, модульні тести, валідацію даних, E2E-тести, збирає проєкт із `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/` та публікує `dist/` на GitHub Pages.
-- Pull request-и у гілку `master` проходять усі перевірки якості та збірку без деплою.
+- Кожен push у гілку `push-for-deployment` (або ручний запуск через **Actions → CI/CD and Deploy to GitHub Pages → Run workflow**) запускає лінтер, перевірку типів, модульні тести, валідацію даних, один раз збирає проєкт із `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/`, проганяє Playwright E2E-тести на цій збірці та публікує `dist/` на GitHub Pages.
+- Pull request-и у гілки `master` або `push-for-deployment` проходять усі перевірки якості та збірку без деплою.
+- Якщо в налаштуваннях середовища обмежено гілки, переконайтеся, що `push-for-deployment` дозволена в **Settings → Environments → `github-pages` → Deployment branches and tags**.

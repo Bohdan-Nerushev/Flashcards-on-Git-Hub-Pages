@@ -1,22 +1,4 @@
-import { execSync } from 'node:child_process';
-import fs from 'node:fs';
-import http from 'node:http';
-import type { AddressInfo } from 'node:net';
-import path from 'node:path';
 import { expect, test, type Locator, type Page } from '@playwright/test';
-
-const SUBPATH_PREFIX = '/Flashcards-on-Git-Hub-Pages';
-const SUBPATH_OUT_DIR = path.resolve(process.cwd(), 'test-results/subpath-dist');
-
-const MIME_TYPES: Record<string, string> = {
-  '.html': 'text/html; charset=utf-8',
-  '.js': 'application/javascript; charset=utf-8',
-  '.css': 'text/css; charset=utf-8',
-  '.json': 'application/json; charset=utf-8',
-  '.svg': 'image/svg+xml',
-  '.png': 'image/png',
-  '.ico': 'image/x-icon',
-};
 
 const VIEWPORTS = [
   { name: 'Desktop', width: 1280, height: 800 },
@@ -24,65 +6,18 @@ const VIEWPORTS = [
   { name: 'Mobile', width: 375, height: 812 },
 ] as const;
 
-function startStaticSubpathServer(
-  rootDir: string,
-  prefix: string,
-): Promise<{ server: http.Server; baseUrl: string }> {
-  return new Promise((resolve, reject) => {
-    const server = http.createServer((req, res) => {
-      const urlPath = (req.url ?? '/').split('?')[0] ?? '/';
-      if (!urlPath.startsWith(prefix)) {
-        res.statusCode = 404;
-        res.end('Not found');
-        return;
-      }
+const LOCAL_ORIGIN = 'http://localhost:4173';
 
-      const relativePath = urlPath.slice(prefix.length).replace(/^\/+/, '');
-      const targetPath = path.resolve(rootDir, relativePath || 'index.html');
-      if (!targetPath.startsWith(rootDir)) {
-        res.statusCode = 403;
-        res.end('Forbidden');
-        return;
-      }
-
-      const filePath =
-        fs.existsSync(targetPath) && fs.statSync(targetPath).isFile()
-          ? targetPath
-          : path.join(rootDir, 'index.html');
-
-      if (!fs.existsSync(filePath)) {
-        res.statusCode = 404;
-        res.end('Not found');
-        return;
-      }
-
-      const ext = path.extname(filePath);
-      res.setHeader('Content-Type', MIME_TYPES[ext] ?? 'application/octet-stream');
-      res.statusCode = 200;
-      fs.createReadStream(filePath).pipe(res);
-    });
-
-    server.on('error', reject);
-    server.listen(0, '127.0.0.1', () => {
-      const address = server.address() as AddressInfo;
-      resolve({
-        server,
-        baseUrl: `http://127.0.0.1:${address.port}${prefix}/`,
-      });
-    });
-  });
-}
-
-function attachNetworkAndErrorWatchers(page: Page, originPrefix: string) {
+function attachNetworkAndErrorWatchers(page: Page) {
   const failedRequests: string[] = [];
   const badStatuses: Array<{ url: string; status: number }> = [];
   const consoleErrors: string[] = [];
   const pageErrors: string[] = [];
 
   page.on('response', (response) => {
-    const url = response.url();
-    if (url.startsWith(originPrefix) && response.status() >= 400) {
-      badStatuses.push({ url, status: response.status() });
+    const status = response.status();
+    if (response.url().startsWith(LOCAL_ORIGIN) && status !== 200 && status !== 304) {
+      badStatuses.push({ url: response.url(), status });
     }
   });
   page.on('requestfailed', (request) => {
@@ -100,7 +35,7 @@ function attachNetworkAndErrorWatchers(page: Page, originPrefix: string) {
   return {
     assertClean() {
       expect(failedRequests, 'failed network requests').toEqual([]);
-      expect(badStatuses, 'HTTP >= 400 responses').toEqual([]);
+      expect(badStatuses, 'non-200 HTTP responses').toEqual([]);
       expect(consoleErrors, 'console.error messages').toEqual([]);
       expect(pageErrors, 'uncaught page errors').toEqual([]);
     },
@@ -211,7 +146,7 @@ async function getContrastSample(locator: Locator): Promise<{
 }
 
 async function selectFirstTopic(page: Page): Promise<{ total: number; topicUrlPattern: RegExp }> {
-  await page.goto('/#/');
+  await page.goto('#/');
   const topicCard = page.locator('.topic-card').first();
   await expect(topicCard).toBeVisible();
   await topicCard.click();
@@ -386,7 +321,7 @@ test.describe('Flashcards E2E', () => {
   test('SettingsModal updates UI language (uk -> en -> de), theme (dark), and persists across reload', async ({
     page,
   }) => {
-    await page.goto('/#/');
+    await page.goto('#/');
     await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
 
     await page.locator('.app-header__settings-btn').click();
@@ -419,7 +354,7 @@ test.describe('Flashcards E2E', () => {
   test('unknown route renders recoverable ErrorState with working Back to Topics action', async ({
     page,
   }) => {
-    await page.goto('/#/topics/does-not-exist');
+    await page.goto('#/topics/does-not-exist');
 
     const errorAlert = page.getByRole('alert');
     await expect(errorAlert).toBeVisible();
@@ -436,10 +371,10 @@ test.describe('Flashcards E2E', () => {
     test(`${viewport.name} (${viewport.width}x${viewport.height}): zero overflow and >=44px touch targets across TopicsView, StudyView, and SettingsModal`, async ({
       page,
     }) => {
-      const watcher = attachNetworkAndErrorWatchers(page, 'http://localhost:4173');
+      const watcher = attachNetworkAndErrorWatchers(page);
       await page.setViewportSize({ width: viewport.width, height: viewport.height });
 
-      await page.goto('/#/');
+      await page.goto('#/');
       await expect(page.locator('#topics-view-heading')).toBeVisible();
       await assertNoHorizontalOverflow(page, `${viewport.name} TopicsView`);
       await assertInteractiveTouchTargets(page, `${viewport.name} TopicsView`);
@@ -516,8 +451,8 @@ test.describe('Flashcards E2E', () => {
   test('Light and Dark themes update computed colors and satisfy WCAG 2.1 AA contrast', async ({
     page,
   }) => {
-    const watcher = attachNetworkAndErrorWatchers(page, 'http://localhost:4173');
-    await page.goto('/#/');
+    const watcher = attachNetworkAndErrorWatchers(page);
+    await page.goto('#/');
     await expect(page.locator('#topics-view-heading')).toBeVisible();
 
     const samplesByTheme: Record<
@@ -609,7 +544,7 @@ test.describe('Flashcards E2E', () => {
   });
 
   test('prefers-reduced-motion: reduce disables 3D rotation on FlashcardItem', async ({ page }) => {
-    const watcher = attachNetworkAndErrorWatchers(page, 'http://localhost:4173');
+    const watcher = attachNetworkAndErrorWatchers(page);
     await page.emulateMedia({ reducedMotion: 'reduce' });
 
     await selectFirstTopic(page);
@@ -637,73 +572,5 @@ test.describe('Flashcards E2E', () => {
     await expect(backFace).toHaveCSS('opacity', '1');
 
     watcher.assertClean();
-  });
-
-  test('subpath build (VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/) loads all JS, CSS, and JSON assets with HTTP 200', async ({
-    page,
-  }) => {
-    execSync(`npx vite build --outDir "${SUBPATH_OUT_DIR}"`, {
-      cwd: process.cwd(),
-      env: {
-        ...process.env,
-        VITE_BASE_PATH: `${SUBPATH_PREFIX}/`,
-      },
-      stdio: 'pipe',
-    });
-
-    const { server, baseUrl } = await startStaticSubpathServer(SUBPATH_OUT_DIR, SUBPATH_PREFIX);
-
-    const assetStatuses: Array<{ url: string; status: number }> = [];
-    const failedRequests: string[] = [];
-    const consoleErrors: string[] = [];
-    const pageErrors: string[] = [];
-
-    page.on('response', (response) => {
-      const url = response.url();
-      if (url.startsWith(baseUrl)) {
-        assetStatuses.push({ url, status: response.status() });
-      }
-    });
-    page.on('requestfailed', (request) => {
-      failedRequests.push(`${request.url()} (${request.failure()?.errorText ?? 'failed'})`);
-    });
-    page.on('console', (msg) => {
-      if (msg.type() === 'error') {
-        consoleErrors.push(msg.text());
-      }
-    });
-    page.on('pageerror', (err) => {
-      pageErrors.push(err.message);
-    });
-
-    try {
-      await page.goto(`${baseUrl}#/`);
-      await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
-
-      await page.locator('.topic-card').first().click();
-      await expect(page).toHaveURL(new RegExp(`${SUBPATH_PREFIX}/#/topics/[^/]+$`));
-      await expect(page.locator('.progress-bar__text')).toHaveText(/^1 \/ \d+$/);
-      await expect(page.locator('.flashcard__face--front .flashcard__text')).not.toBeEmpty();
-
-      expect(failedRequests).toEqual([]);
-      expect(consoleErrors).toEqual([]);
-      expect(pageErrors).toEqual([]);
-
-      const notOk = assetStatuses.filter((item) => item.status !== 200);
-      expect(notOk).toEqual([]);
-
-      const hasJs = assetStatuses.some((item) => item.url.endsWith('.js') && item.status === 200);
-      const hasCss = assetStatuses.some((item) => item.url.endsWith('.css') && item.status === 200);
-      const hasJson = assetStatuses.some(
-        (item) => item.url.endsWith('.json') && item.status === 200,
-      );
-
-      expect(hasJs).toBe(true);
-      expect(hasCss).toBe(true);
-      expect(hasJson).toBe(true);
-    } finally {
-      await new Promise<void>((resolve) => server.close(() => resolve()));
-      fs.rmSync(SUBPATH_OUT_DIR, { recursive: true, force: true });
-    }
   });
 });

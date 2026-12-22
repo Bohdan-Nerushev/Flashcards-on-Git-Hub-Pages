@@ -3,15 +3,18 @@ name: CI/CD and Deploy to GitHub Pages
 on:
   push:
     branches:
-      - master
+      - push-for-deployment
   pull_request:
     branches:
       - master
+      - push-for-deployment
   workflow_dispatch:
 
 jobs:
   quality-and-build:
     runs-on: ubuntu-latest
+    env:
+      VITE_BASE_PATH: /Flashcards-on-Git-Hub-Pages/
     permissions:
       contents: read
     steps:
@@ -42,16 +45,11 @@ jobs:
       - name: Install Playwright Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Build for E2E tests
+      - name: Build for GitHub Pages subpath
         run: npm run build
 
       - name: Run E2E tests
         run: npm run test:e2e
-
-      - name: Build for GitHub Pages subpath
-        env:
-          VITE_BASE_PATH: /Flashcards-on-Git-Hub-Pages/
-        run: npm run build
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

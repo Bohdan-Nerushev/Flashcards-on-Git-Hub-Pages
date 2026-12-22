@@ -165,5 +165,6 @@ Konfigurieren Sie das GitHub-Repository vor dem ersten Deployment so, dass Pages
 
 ### 2. Automatisches Deployment
 
-- Jeder Push auf `master` (oder ein manueller Start über **Actions → CI/CD and Deploy to GitHub Pages → Run workflow**) führt Linting, Type-Checking, Unit-Tests, Datenvalidierung und E2E-Tests aus, erstellt den Build mit `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/` und veröffentlicht `dist/` auf GitHub Pages.
-- Pull Requests auf `master` führen alle Qualitätsprüfungen und Builds ohne Deployment aus.
+- Jeder Push auf `push-for-deployment` (oder ein manueller Start über **Actions → CI/CD and Deploy to GitHub Pages → Run workflow**) führt Linting, Type-Checking, Unit-Tests und Datenvalidierung aus, erstellt genau einen Build mit `VITE_BASE_PATH=/Flashcards-on-Git-Hub-Pages/`, führt darauf die Playwright-E2E-Tests aus und veröffentlicht `dist/` auf GitHub Pages.
+- Pull Requests auf `master` oder `push-for-deployment` führen alle Qualitätsprüfungen und den Build ohne Deployment aus.
+- Falls Deployment-Branches eingeschränkt sind, stellen Sie sicher, dass `push-for-deployment` unter **Settings → Environments → `github-pages` → Deployment branches and tags** erlaubt ist.

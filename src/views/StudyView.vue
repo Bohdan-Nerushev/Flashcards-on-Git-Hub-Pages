@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, watch } from 'vue';
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
 import DirectionToggle from '@/components/study/DirectionToggle.vue';
 import FlashcardItem from '@/components/study/FlashcardItem.vue';
@@ -11,8 +11,10 @@ import ErrorState from '@/components/feedback/ErrorState.vue';
 import LoadingState from '@/components/feedback/LoadingState.vue';
 import { useStudySession, type CardFaceDescriptor } from '@/composables/useStudySession';
 import { resolveLocalizedText, useI18n } from '@/i18n/messages';
+import { useFavoritesStore } from '@/stores/useFavoritesStore';
 import { useSettingsStore } from '@/stores/useSettingsStore';
-import { useTopicsStore } from '@/stores/useTopicsStore';
+import { useTopicsStore, type TopicsStoreStatus } from '@/stores/useTopicsStore';
+import { FAVORITES_TOPIC_ID, type WordEntry } from '@/types/models';
 
 const INTERACTIVE_SELECTOR =
   'button, a[href], input, select, textarea, [role="button"], [contenteditable="true"]';
@@ -21,6 +23,7 @@ const EDITABLE_SELECTOR = 'input, select, textarea, [contenteditable="true"]';
 const route = useRoute();
 const router = useRouter();
 const topicsStore = useTopicsStore();
+const favoritesStore = useFavoritesStore();
 const settingsStore = useSettingsStore();
 const { t } = useI18n(() => settingsStore.uiLang);
 
@@ -29,21 +32,40 @@ const topicId = computed(() => {
   return Array.isArray(raw) ? (raw[0] ?? '') : String(raw ?? '');
 });
 
+const isFavoritesMode = computed(() => topicId.value === FAVORITES_TOPIC_ID);
+
+interface FavoriteSnapshotItem {
+  word: WordEntry;
+  originTopicId: string;
+}
+
+const favoritesStatus = ref<TopicsStoreStatus>('idle');
+const favoritesError = ref<Error | null>(null);
+const favoritesSnapshotItems = ref<FavoriteSnapshotItem[]>([]);
+let favoritesRequestGen = 0;
+
 const topicMeta = computed(() =>
   topicsStore.registry?.topics.find((topic) => topic.id === topicId.value),
 );
 
-const topicTitle = computed(() =>
-  resolveLocalizedText(
+const topicTitle = computed(() => {
+  if (isFavoritesMode.value) {
+    return t('favorites.title');
+  }
+  return resolveLocalizedText(
     topicMeta.value?.title,
     settingsStore.uiLang,
     topicsStore.registry?.defaultSourceLang ?? settingsStore.sourceLang,
     topicId.value,
-  ),
-);
+  );
+});
 
 const currentTopic = computed(() => topicsStore.topicsById[topicId.value] ?? null);
-const words = computed(() => currentTopic.value?.words ?? []);
+const words = computed(() =>
+  isFavoritesMode.value
+    ? favoritesSnapshotItems.value.map((item) => item.word)
+    : (currentTopic.value?.words ?? []),
+);
 
 let rafIds: number[] = [];
 let isUnmounted = false;
@@ -77,18 +99,67 @@ function scheduleTransitionRestore(restore: () => void): void {
   });
 }
 
-const session = useStudySession(topicId, words, { scheduleTransitionRestore });
+const session = useStudySession(topicId, words, {
+  scheduleTransitionRestore,
+  persistProgress: () => !isFavoritesMode.value,
+});
+
+const activeStatus = computed<TopicsStoreStatus>(() =>
+  isFavoritesMode.value ? favoritesStatus.value : topicsStore.status,
+);
+const activeError = computed<Error | null>(() =>
+  isFavoritesMode.value ? favoritesError.value : topicsStore.error,
+);
 
 const isLoading = computed(
-  () => topicsStore.status === 'loading' || topicsStore.status === 'idle',
+  () => activeStatus.value === 'loading' || activeStatus.value === 'idle',
 );
-const isError = computed(() => topicsStore.status === 'error');
+const isError = computed(() => activeStatus.value === 'error');
 const isEmpty = computed(
   () =>
-    topicsStore.status === 'empty' ||
-    (topicsStore.status === 'ready' && words.value.length === 0),
+    activeStatus.value === 'empty' ||
+    (activeStatus.value === 'ready' && words.value.length === 0),
 );
-const isReady = computed(() => topicsStore.status === 'ready' && words.value.length > 0);
+const isReady = computed(() => activeStatus.value === 'ready' && words.value.length > 0);
+
+const favoritesOriginByWord = computed(
+  () =>
+    new Map<WordEntry, string>(
+      favoritesSnapshotItems.value.map((item) => [toRaw(item.word), item.originTopicId]),
+    ),
+);
+
+const currentOriginTopicId = computed(() => {
+  const word = session.currentWord.value;
+  if (!word) {
+    return '';
+  }
+  return isFavoritesMode.value
+    ? (favoritesOriginByWord.value.get(toRaw(word)) ?? '')
+    : topicId.value;
+});
+
+const currentFavoriteRef = computed(() => {
+  const word = session.currentWord.value;
+  const origin = currentOriginTopicId.value;
+  return word && origin ? { origin, wordId: word.id } : null;
+});
+
+const isCurrentFavorite = computed(() =>
+  currentFavoriteRef.value
+    ? favoritesStore.isFavorite(currentFavoriteRef.value.origin, currentFavoriteRef.value.wordId)
+    : false,
+);
+
+function handleToggleFavorite(): void {
+  if (!currentFavoriteRef.value) {
+    return;
+  }
+  favoritesStore.toggleFavorite(
+    currentFavoriteRef.value.origin,
+    currentFavoriteRef.value.wordId,
+  );
+}
 
 function formatFaceAnnouncement(face: CardFaceDescriptor): string {
   if (face.isMissing || !face.translation) {
@@ -126,7 +197,89 @@ async function loadTopicWithRegistry(nextTopicId: string): Promise<void> {
   await topicsStore.loadTopic(nextTopicId);
 }
 
+function failOrEmptyFavorites(status: 'empty' | 'error', err: Error | null = null): void {
+  favoritesSnapshotItems.value = [];
+  favoritesError.value = err;
+  favoritesStatus.value = status;
+}
+
+function isStaleFavoritesRequest(requestGen: number, nextTopicId: string): boolean {
+  return isUnmounted || requestGen !== favoritesRequestGen || topicId.value !== nextTopicId;
+}
+
+function assembleFavoritesDeck(favoriteTopicIds: readonly string[]): FavoriteSnapshotItem[] {
+  const assembled: FavoriteSnapshotItem[] = [];
+
+  for (const originTopicId of favoriteTopicIds) {
+    const deck = topicsStore.topicsById[originTopicId];
+    if (!deck) {
+      continue;
+    }
+    const wordById = new Map<string, WordEntry>(deck.words.map((word) => [word.id, word]));
+    for (const favWordId of favoritesStore.getTopicFavoriteIds(originTopicId)) {
+      const word = wordById.get(favWordId);
+      if (word) {
+        assembled.push({ word, originTopicId });
+      }
+    }
+  }
+
+  return assembled;
+}
+
+async function loadFavoritesDeck(nextTopicId: string): Promise<void> {
+  const requestGen = ++favoritesRequestGen;
+  const favoriteTopicIds = favoritesStore.favoriteTopicIds;
+  if (favoriteTopicIds.length === 0) {
+    failOrEmptyFavorites('empty');
+    return;
+  }
+
+  favoritesStatus.value = 'loading';
+  favoritesError.value = null;
+
+  if (!topicsStore.registry) {
+    const registry = await topicsStore.loadRegistry();
+    if (isStaleFavoritesRequest(requestGen, nextTopicId)) {
+      return;
+    }
+    if (!registry) {
+      failOrEmptyFavorites('error', topicsStore.registryError ?? new Error(t('state.errorGeneric')));
+      return;
+    }
+  }
+
+  const knownIds = new Set((topicsStore.registry?.topics ?? []).map((topic) => topic.id));
+  const validFavoriteTopicIds = favoriteTopicIds.filter((id) => knownIds.has(id));
+  if (validFavoriteTopicIds.length === 0) {
+    failOrEmptyFavorites('empty');
+    return;
+  }
+
+  const result = await topicsStore.loadMultipleTopics(validFavoriteTopicIds);
+  if (isStaleFavoritesRequest(requestGen, nextTopicId)) {
+    return;
+  }
+
+  const assembled = assembleFavoritesDeck(validFavoriteTopicIds);
+  if (result.loadedIds.length === 0 || (assembled.length === 0 && result.failedIds.length > 0)) {
+    const resolvedError =
+      result.firstError instanceof Error
+        ? result.firstError
+        : new Error(result.firstError ? String(result.firstError) : t('state.errorGeneric'));
+    failOrEmptyFavorites('error', resolvedError);
+    return;
+  }
+
+  favoritesSnapshotItems.value = assembled;
+  favoritesStatus.value = assembled.length === 0 ? 'empty' : 'ready';
+}
+
 async function handleRetry(): Promise<void> {
+  if (isFavoritesMode.value) {
+    await loadFavoritesDeck(topicId.value);
+    return;
+  }
   if (!topicsStore.registry && topicId.value) {
     await loadTopicWithRegistry(topicId.value);
     return;
@@ -186,7 +339,9 @@ function handleKeydown(event: KeyboardEvent): void {
 watch(
   topicId,
   (nextTopicId) => {
-    if (nextTopicId) {
+    if (nextTopicId === FAVORITES_TOPIC_ID) {
+      void loadFavoritesDeck(nextTopicId);
+    } else if (nextTopicId) {
       void loadTopicWithRegistry(nextTopicId);
     }
   },
@@ -245,7 +400,7 @@ onBeforeUnmount(() => {
 
     <ErrorState
       v-else-if="isError"
-      :message="topicsStore.error?.message"
+      :message="activeError?.message"
       :show-back="true"
       @retry="handleRetry"
       @back="goToTopics"
@@ -253,6 +408,7 @@ onBeforeUnmount(() => {
 
     <EmptyState
       v-else-if="isEmpty"
+      :message="isFavoritesMode ? t('favorites.empty') : undefined"
       :action-label="t('study.back')"
       @action="goToTopics"
     />
@@ -282,10 +438,15 @@ onBeforeUnmount(() => {
         :back="session.backFace.value"
         :is-flipped="session.isFlipped.value"
         :suppress-transition="session.suppressFlipTransition.value"
+        :is-favorite="isCurrentFavorite"
         @flip="session.flip()"
+        @toggle-favorite="handleToggleFavorite"
+        @swipe-left="session.next()"
+        @swipe-right="session.previous()"
       />
 
       <StudyControls
+        class="study-view__controls"
         :can-go-previous="session.canGoPrevious.value"
         :is-shuffled="session.isShuffled.value"
         :is-last-card="session.isLastCard.value"
@@ -309,6 +470,7 @@ onBeforeUnmount(() => {
 .study-view {
   display: flex;
   flex-direction: column;
+  flex: 1;
   gap: var(--space-6);
   width: 100%;
   max-width: var(--card-max-width);
@@ -377,7 +539,22 @@ onBeforeUnmount(() => {
 .study-view__stage {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  flex: 1;
+  gap: var(--space-4);
   width: 100%;
+  padding: var(--space-1);
+  overflow-x: clip;
+}
+
+@media (max-width: 639px) {
+  .study-view__controls {
+    margin-top: auto;
+  }
+}
+
+@media (min-width: 640px) {
+  .study-view__stage {
+    gap: var(--space-5);
+  }
 }
 </style>

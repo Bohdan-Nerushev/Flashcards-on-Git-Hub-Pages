@@ -27,6 +27,12 @@ export interface Messages {
   'study.completedTitle': string;
   'study.completedMessage': string;
   'study.missingTranslation': string;
+  'study.flipHint': string;
+  'favorites.title': string;
+  'favorites.subtitle': string;
+  'favorites.add': string;
+  'favorites.remove': string;
+  'favorites.empty': string;
   'settings.title': string;
   'settings.close': string;
   'settings.sourceLang': string;
@@ -68,6 +74,12 @@ const uk: Messages = {
   'study.completedTitle': 'Набір завершено!',
   'study.completedMessage': 'Ви переглянули всі {total} карток у цій темі.',
   'study.missingTranslation': 'Переклад мовою «{lang}» відсутній',
+  'study.flipHint': 'Натисніть, щоб перевернути · Свайп ←/→',
+  'favorites.title': 'Обране',
+  'favorites.subtitle': 'Збережені картки з усіх тем',
+  'favorites.add': 'Додати в обране',
+  'favorites.remove': 'Видалити з обраного',
+  'favorites.empty': 'Поки що немає обраних карток. Натисніть зірочку на картці, щоб зберегти її сюди.',
   'settings.title': 'Налаштування',
   'settings.close': 'Закрити',
   'settings.sourceLang': 'Мова картки',
@@ -105,6 +117,12 @@ const en: Messages = {
   'study.completedTitle': 'Deck completed!',
   'study.completedMessage': 'You reviewed all {total} cards in this topic.',
   'study.missingTranslation': 'No translation available for "{lang}"',
+  'study.flipHint': 'Tap to flip · Swipe ←/→',
+  'favorites.title': 'Favorites',
+  'favorites.subtitle': 'Saved cards across all topics',
+  'favorites.add': 'Add to favorites',
+  'favorites.remove': 'Remove from favorites',
+  'favorites.empty': 'No favorite cards yet. Tap the star on any card to save it here.',
   'settings.title': 'Settings',
   'settings.close': 'Close',
   'settings.sourceLang': 'Prompt language',
@@ -142,6 +160,12 @@ const de: Messages = {
   'study.completedTitle': 'Deck abgeschlossen!',
   'study.completedMessage': 'Du hast alle {total} Karten in diesem Thema angesehen.',
   'study.missingTranslation': 'Keine Übersetzung für „{lang}“ vorhanden',
+  'study.flipHint': 'Tippen zum Umdrehen · Wischen ←/→',
+  'favorites.title': 'Favoriten',
+  'favorites.subtitle': 'Gespeicherte Karten aus allen Themen',
+  'favorites.add': 'Zu Favoriten hinzufügen',
+  'favorites.remove': 'Aus Favoriten entfernen',
+  'favorites.empty': 'Noch keine Favoriten. Tippe auf den Stern einer Karte, um sie hier zu speichern.',
   'settings.title': 'Einstellungen',
   'settings.close': 'Schließen',
   'settings.sourceLang': 'Ausgangssprache',
@@ -197,7 +221,7 @@ export interface I18nInstance {
 /**
  * Provides reactive UI message lookup with automatic fallback to `en`.
  */
-export function useI18n(uiLang: MaybeRefOrGetter<LangCode> = 'uk'): I18nInstance {
+export function useI18n(uiLang: MaybeRefOrGetter<LangCode> = 'en'): I18nInstance {
   const locale = computed<SupportedUiLang>(() => {
     const raw = toValue(uiLang);
     return isSupportedUiLang(raw) ? raw : 'en';

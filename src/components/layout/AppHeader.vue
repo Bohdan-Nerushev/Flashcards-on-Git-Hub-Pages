@@ -124,7 +124,7 @@ const { t } = useI18n(() => settingsStore.uiLang);
 .app-header__settings-btn {
   gap: var(--space-2);
   padding-inline: var(--space-3);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background-color: var(--color-surface-elevated);
   color: var(--color-text);
@@ -138,7 +138,6 @@ const { t } = useI18n(() => settingsStore.uiLang);
 
 .app-header__settings-btn:hover {
   background-color: var(--color-surface-muted);
-  border-color: var(--color-border-strong);
 }
 
 .app-header__settings-label {
@@ -146,6 +145,10 @@ const { t } = useI18n(() => settingsStore.uiLang);
 }
 
 @media (min-width: 640px) {
+  .app-header__settings-btn {
+    font-size: var(--text-base);
+  }
+
   .app-header__settings-label {
     display: inline;
   }

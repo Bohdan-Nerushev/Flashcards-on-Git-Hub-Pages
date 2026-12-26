@@ -106,10 +106,27 @@ const nextLabel = computed(() =>
 <style scoped>
 .study-controls {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: var(--space-2);
   width: 100%;
+}
+
+@media (max-width: 479px) {
+  .study-controls__btn--secondary {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .study-controls__btn--primary {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .study-controls__btn--toggle {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
 }
 
 .study-controls__btn {
@@ -155,15 +172,15 @@ const nextLabel = computed(() =>
 .study-controls__btn--secondary {
   background-color: var(--color-surface);
   color: var(--color-text);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
 }
 
 .study-controls__btn--secondary:hover:not(:disabled) {
   background-color: var(--color-surface-muted);
-  border-color: var(--color-border-strong);
 }
 
 .study-controls__btn--secondary:disabled {
+  background-color: var(--color-surface-muted);
   opacity: 0.45;
   cursor: not-allowed;
 }
@@ -171,13 +188,12 @@ const nextLabel = computed(() =>
 .study-controls__btn--toggle {
   background-color: var(--color-surface);
   color: var(--color-text-muted);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
 }
 
 .study-controls__btn--toggle:hover {
   background-color: var(--color-surface-muted);
   color: var(--color-text);
-  border-color: var(--color-border-strong);
 }
 
 .study-controls__btn--toggle.is-active {

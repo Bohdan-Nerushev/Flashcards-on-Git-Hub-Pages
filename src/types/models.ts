@@ -70,3 +70,9 @@ export interface TopicProgress {
 
 /** Map of topic IDs to their persisted study progress. */
 export type ProgressMap = Record<string, TopicProgress>;
+
+/** Map of topic IDs to arrays of favorited word IDs. */
+export type FavoritesMap = Record<string, string[]>;
+
+/** Reserved virtual topic ID for the Favorites study deck. */
+export const FAVORITES_TOPIC_ID = 'favorites';

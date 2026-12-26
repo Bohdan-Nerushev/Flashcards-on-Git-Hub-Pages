@@ -313,4 +313,58 @@ describe('useStudySession', () => {
     expect(session.currentIndex.value).toBe(1);
     expect(session.currentWord.value?.id).toBe('word-2');
   });
+
+  it('when persistProgress is false, always starts at index 0 and never reads or writes flashcards:v1:progress', () => {
+    localStorage.setItem(
+      STORAGE_KEYS.PROGRESS,
+      JSON.stringify({
+        favorites: { currentIndex: 2, updatedAt: 1700000000000 },
+      }),
+    );
+
+    const words = makeWords(4);
+    const session = useStudySession('favorites', words, { persistProgress: false });
+
+    expect(session.currentIndex.value).toBe(0);
+    expect(session.position.value).toBe(1);
+
+    session.next();
+    session.next();
+    expect(session.currentIndex.value).toBe(2);
+
+    session.restart();
+    expect(session.currentIndex.value).toBe(0);
+
+    const persisted = JSON.parse(localStorage.getItem(STORAGE_KEYS.PROGRESS) ?? '{}');
+    expect(persisted.favorites).toEqual({ currentIndex: 2, updatedAt: 1700000000000 });
+  });
+
+  it('supports reactive persistProgress MaybeRefOrGetter across route reuse', async () => {
+    const progressStore = useProgressStore();
+    progressStore.setTopicProgress('topic-a', 2);
+    progressStore.setTopicProgress('favorites', 3);
+
+    const topicId = ref('topic-a');
+    const words = ref<WordEntry[]>(makeWords(4));
+    const session = useStudySession(topicId, words, {
+      persistProgress: () => topicId.value !== 'favorites',
+    });
+
+    expect(session.currentIndex.value).toBe(2);
+
+    // Switch to favorites: should start at 0 and not write to progressStore
+    topicId.value = 'favorites';
+    await nextTick();
+    expect(session.currentIndex.value).toBe(0);
+    session.next();
+    expect(session.currentIndex.value).toBe(1);
+    expect(progressStore.getTopicProgress('favorites')?.currentIndex).toBe(3);
+
+    // Switch back to topic-a: should resume at 2 and persist navigation
+    topicId.value = 'topic-a';
+    await nextTick();
+    expect(session.currentIndex.value).toBe(2);
+    session.next();
+    expect(progressStore.getTopicProgress('topic-a')?.currentIndex).toBe(3);
+  });
 });

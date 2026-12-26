@@ -5,6 +5,12 @@ import type { TopicData, TopicsRegistry } from '@/types/models';
 
 export type TopicsStoreStatus = 'idle' | 'loading' | 'ready' | 'empty' | 'error';
 
+export interface LoadMultipleTopicsResult {
+  loadedIds: string[];
+  failedIds: string[];
+  firstError: Error | null;
+}
+
 type LastLoadAction =
   | { type: 'registry' }
   | { type: 'topic'; topicId: string };
@@ -98,6 +104,40 @@ export const useTopicsStore = defineStore('topics', () => {
     }
   }
 
+  async function fetchSingleTopicForBatch(topicId: string): Promise<string> {
+    const meta = registry.value?.topics.find((topic) => topic.id === topicId);
+    const fileOrId = meta?.file ?? topicId;
+    const data = await fetchTopicData(fileOrId);
+    topicsById.value[topicId] = data;
+    reconcileWordCount(topicId, data.words.length);
+    return topicId;
+  }
+
+  async function loadMultipleTopics(ids: readonly string[]): Promise<LoadMultipleTopicsResult> {
+    const uniqueIds = [...new Set(ids.filter((id) => id.trim().length > 0))];
+    const toFetch = uniqueIds.filter((id) => !Object.hasOwn(topicsById.value, id));
+    const outcomes = await Promise.allSettled(toFetch.map(fetchSingleTopicForBatch));
+
+    const failedSet = new Set<string>();
+    let firstError: Error | null = null;
+    outcomes.forEach((outcome, index) => {
+      const topicId = toFetch[index];
+      if (outcome.status === 'rejected' && topicId !== undefined) {
+        if (failedSet.size === 0) {
+          firstError = toError(outcome.reason);
+        }
+        failedSet.add(topicId);
+        console.warn(`Failed to load topic "${topicId}":`, outcome.reason);
+      }
+    });
+
+    return {
+      loadedIds: uniqueIds.filter((id) => !failedSet.has(id)),
+      failedIds: uniqueIds.filter((id) => failedSet.has(id)),
+      firstError,
+    };
+  }
+
   async function retry(): Promise<void> {
     if (lastAction.value?.type === 'topic') {
       await loadTopic(lastAction.value.topicId);
@@ -117,6 +157,7 @@ export const useTopicsStore = defineStore('topics', () => {
     error,
     loadRegistry,
     loadTopic,
+    loadMultipleTopics,
     retry,
     reconcileWordCount,
   };

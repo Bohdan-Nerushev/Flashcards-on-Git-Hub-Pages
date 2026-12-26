@@ -10,6 +10,8 @@ import { MESSAGES } from '@/i18n/messages';
 import { useSettingsStore } from '@/stores/useSettingsStore';
 import { useProgressStore } from '@/stores/useProgressStore';
 import { useTopicsStore } from '@/stores/useTopicsStore';
+import { useFavoritesStore } from '@/stores/useFavoritesStore';
+import { STORAGE_KEYS } from '@/data/storage';
 import type { TopicData, TopicsRegistry } from '@/types/models';
 
 const SAMPLE_REGISTRY: TopicsRegistry = {
@@ -524,5 +526,504 @@ describe('StudyView', () => {
     expect(loadSpy).toHaveBeenCalledWith('another-topic');
 
     wrapper.unmount();
+  });
+
+  describe('Favorites mode (#/topics/favorites)', () => {
+    const MULTI_REGISTRY: TopicsRegistry = {
+      ...SAMPLE_REGISTRY,
+      topics: [
+        ...SAMPLE_REGISTRY.topics,
+        {
+          id: 'food',
+          title: { uk: 'Їжа', en: 'Food', de: 'Essen' },
+          wordCount: 1,
+          file: 'topics/food.json',
+        },
+        {
+          id: 'travel',
+          title: { uk: 'Подорожі', en: 'Travel', de: 'Reisen' },
+          wordCount: 1,
+          file: 'topics/travel.json',
+        },
+      ],
+    };
+
+    const FOOD_TOPIC: TopicData = {
+      schemaVersion: 1,
+      id: 'food',
+      words: [
+        {
+          id: 'bread',
+          translations: {
+            de: { text: 'Brot', article: 'das' },
+            uk: { text: 'хліб' },
+            en: { text: 'bread' },
+          },
+        },
+      ],
+    };
+
+    it('renders EmptyState with favorites.empty and makes 0 deck fetches when no favorites exist', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const fetchMock = vi.fn(() => Promise.resolve(new Response('Unexpected fetch', { status: 500 })));
+      vi.stubGlobal('fetch', fetchMock);
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      const emptyState = wrapper.findComponent(EmptyState);
+      expect(emptyState.exists()).toBe(true);
+      expect(wrapper.text()).toContain(MESSAGES.en['favorites.empty']);
+      expect(fetchMock).not.toHaveBeenCalled();
+
+      wrapper.unmount();
+    });
+
+    it('selectively cold-loads only favorite topic IDs via loadMultipleTopics', async () => {
+      const topicsStore = useTopicsStore();
+      topicsStore.registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+      favoritesStore.toggleFavorite('everyday-objects', 'book');
+      favoritesStore.toggleFavorite('food', 'bread');
+
+      const loadMultipleSpy = vi.spyOn(topicsStore, 'loadMultipleTopics');
+      const fetchMock = vi.fn((input: RequestInfo | URL) => {
+        const url = String(input);
+        if (url.endsWith('topics/everyday-objects.json')) {
+          return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+        }
+        if (url.endsWith('topics/food.json')) {
+          return Promise.resolve(createJsonResponse(FOOD_TOPIC));
+        }
+        return Promise.resolve(new Response('Not Found', { status: 404 }));
+      });
+      vi.stubGlobal('fetch', fetchMock);
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(loadMultipleSpy).toHaveBeenCalledWith(['everyday-objects', 'food']);
+      expect(fetchMock).not.toHaveBeenCalledWith(expect.stringContaining('travel'), expect.any(Object));
+      expect(wrapper.find('h1').text()).toBe(MESSAGES.en['favorites.title']);
+      expect(wrapper.text()).toContain('1 / 3');
+      expect(wrapper.text()).toContain('Stuhl');
+
+      wrapper.unmount();
+    });
+
+    it('handles partial failure gracefully when at least one favorite topic loads', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+      favoritesStore.toggleFavorite('food', 'bread');
+
+      // Partial failure: everyday-objects succeeds, food fails
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.find('[role="alert"]').exists()).toBe(false);
+      expect(wrapper.text()).toContain('1 / 1');
+      expect(wrapper.text()).toContain('Stuhl');
+      wrapper.unmount();
+    });
+
+    it('renders ErrorState with Retry when cached topic has only deleted wordIds and another topic fails to fetch', async () => {
+      const topicsStore = useTopicsStore();
+      topicsStore.registry = MULTI_REGISTRY;
+      topicsStore.topicsById['everyday-objects'] = SAMPLE_TOPIC;
+
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'deleted-word-id');
+      favoritesStore.toggleFavorite('food', 'bread');
+
+      let shouldFailFood = true;
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/food.json')) {
+            return shouldFailFood
+              ? Promise.resolve(new Response('Not Found', { status: 404 }))
+              : Promise.resolve(createJsonResponse(FOOD_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.findComponent(EmptyState).exists()).toBe(false);
+      const alert = wrapper.find('[role="alert"]');
+      expect(alert.exists()).toBe(true);
+      expect(alert.text()).toContain('HTTP 404');
+
+      shouldFailFood = false;
+      const retryBtn = findButtonByText(wrapper, MESSAGES.en['state.retry']);
+      await retryBtn.trigger('click');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.find('[role="alert"]').exists()).toBe(false);
+      expect(wrapper.text()).toContain('1 / 1');
+      expect(wrapper.text()).toContain('Brot');
+
+      wrapper.unmount();
+    });
+
+    it('lazily ignores missing or deleted word IDs without mutating favoritesStore', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+      favoritesStore.toggleFavorite('everyday-objects', 'deleted-word-id');
+
+      vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.text()).toContain('1 / 1');
+      expect(wrapper.text()).toContain('Stuhl');
+      expect(favoritesStore.getTopicFavoriteIds('everyday-objects')).toEqual([
+        'chair',
+        'deleted-word-id',
+      ]);
+
+      wrapper.unmount();
+    });
+
+    it('maps origin topicId when toggling favorites and preserves mid-session snapshot without persisting progress', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+      favoritesStore.toggleFavorite('food', 'bread');
+
+      const progressStore = useProgressStore();
+      progressStore.setTopicProgress('favorites', 1, 1000);
+
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+          }
+          if (url.endsWith('topics/food.json')) {
+            return Promise.resolve(createJsonResponse(FOOD_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      // Always starts at card 1 in Favorites mode (persistProgress: false)
+      expect(wrapper.text()).toContain('1 / 2');
+      expect(wrapper.text()).toContain('Stuhl');
+
+      // Unfavorite card 1 mid-session
+      const starBtn = wrapper.find('.flashcard__face--front .flashcard__header button');
+      expect(starBtn.attributes('aria-pressed')).toBe('true');
+      await starBtn.trigger('click');
+      await nextTick();
+
+      // Store updated immediately, but card stays in current session snapshot
+      expect(favoritesStore.isFavorite('everyday-objects', 'chair')).toBe(false);
+      expect(starBtn.attributes('aria-pressed')).toBe('false');
+      expect(wrapper.text()).toContain('1 / 2');
+      expect(wrapper.text()).toContain('Stuhl');
+
+      // Advance to card 2 ('bread' from 'food') and unfavorite it -> maps to origin 'food'
+      await findNextOrFinishButton(wrapper).trigger('click');
+      await nextTick();
+      expect(wrapper.text()).toContain('2 / 2');
+      expect(wrapper.text()).toContain('Brot');
+
+      await wrapper.find('.flashcard__face--front .flashcard__header button').trigger('click');
+      await nextTick();
+      expect(favoritesStore.isFavorite('food', 'bread')).toBe(false);
+
+      // 'favorites' progress was never overwritten by navigation
+      const rawProgress = JSON.parse(localStorage.getItem(STORAGE_KEYS.PROGRESS) ?? '{}');
+      expect(rawProgress.favorites?.currentIndex).toBe(1);
+
+      wrapper.unmount();
+    });
+
+    it('renders ErrorState (not LoadingState) when cold-loading Favorites and loadRegistry() fails, and recovers on Retry', async () => {
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+
+      let shouldFailRegistry = true;
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics.json')) {
+            return shouldFailRegistry
+              ? Promise.resolve(new Response('Server Error', { status: 500 }))
+              : Promise.resolve(createJsonResponse(MULTI_REGISTRY));
+          }
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.find('[role="status"][aria-busy="true"]').exists()).toBe(false);
+      expect(wrapper.find('[role="alert"]').exists()).toBe(true);
+
+      shouldFailRegistry = false;
+      const retryBtn = findButtonByText(wrapper, MESSAGES.en['state.retry']);
+      await retryBtn.trigger('click');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.find('[role="alert"]').exists()).toBe(false);
+      expect(wrapper.text()).toContain('1 / 1');
+      expect(wrapper.text()).toContain('Stuhl');
+
+      wrapper.unmount();
+    });
+
+    it('preserves shuffle order and cursor when unfavoriting mid-session in Favorites mode', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+      favoritesStore.toggleFavorite('food', 'bread');
+
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+          }
+          if (url.endsWith('topics/food.json')) {
+            return Promise.resolve(createJsonResponse(FOOD_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      const shuffleBtn = findShuffleButton(wrapper);
+      await shuffleBtn.trigger('click');
+      await nextTick();
+      expect(shuffleBtn.attributes('aria-pressed')).toBe('true');
+
+      const cardTextBefore = wrapper.find('.flashcard__face--front .flashcard__text').text();
+      const starBtn = wrapper.find('.flashcard__face--front .flashcard__header button');
+      await starBtn.trigger('click');
+      await nextTick();
+
+      expect(starBtn.attributes('aria-pressed')).toBe('false');
+      expect(shuffleBtn.attributes('aria-pressed')).toBe('true');
+      expect(wrapper.text()).toContain('1 / 2');
+      expect(wrapper.find('.flashcard__face--front .flashcard__text').text()).toBe(cardTextBefore);
+
+      wrapper.unmount();
+    });
+
+    it('renders EmptyState with favorites.empty when all saved wordIds are deleted from loaded decks', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'deleted-word-1');
+      favoritesStore.toggleFavorite('food', 'deleted-word-2');
+
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+          }
+          if (url.endsWith('topics/food.json')) {
+            return Promise.resolve(createJsonResponse(FOOD_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.findComponent(EmptyState).exists()).toBe(true);
+      expect(wrapper.text()).toContain(MESSAGES.en['favorites.empty']);
+
+      wrapper.unmount();
+    });
+
+    it('dynamically switches persistProgress across route reuse (everyday-objects -> favorites -> everyday-objects)', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+      favoritesStore.toggleFavorite('food', 'bread');
+
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return Promise.resolve(createJsonResponse(SAMPLE_TOPIC));
+          }
+          if (url.endsWith('topics/food.json')) {
+            return Promise.resolve(createJsonResponse(FOOD_TOPIC));
+          }
+          return Promise.resolve(new Response('Not Found', { status: 404 }));
+        }),
+      );
+
+      const { wrapper, router } = await mountStudyView('everyday-objects');
+      await flushPromises();
+      await nextTick();
+
+      // Normal topic persists progress
+      await findNextOrFinishButton(wrapper).trigger('click');
+      await nextTick();
+      expect(useProgressStore().getTopicProgress('everyday-objects')?.currentIndex).toBe(1);
+
+      // Navigate to favorites -> must NOT persist 'favorites' progress
+      await router.push('/topics/favorites');
+      await flushPromises();
+      await nextTick();
+      expect(wrapper.text()).toContain('1 / 2');
+      await findNextOrFinishButton(wrapper).trigger('click');
+      await nextTick();
+      expect(useProgressStore().getTopicProgress('favorites')).toBeUndefined();
+
+      // Navigate back to everyday-objects -> restores persisted index 1 and persists again
+      await router.push('/topics/everyday-objects');
+      await flushPromises();
+      await nextTick();
+      expect(wrapper.text()).toContain('2 / 3');
+      await findNextOrFinishButton(wrapper).trigger('click');
+      await nextTick();
+      expect(useProgressStore().getTopicProgress('everyday-objects')?.currentIndex).toBe(2);
+
+      wrapper.unmount();
+    });
+
+    it('filters out deleted/unknown topics against registry.topics with 0 deck fetches and renders EmptyState', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('deleted-topic-slug', 'chair');
+
+      const fetchMock = vi.fn(() => Promise.resolve(new Response('Unexpected fetch', { status: 500 })));
+      vi.stubGlobal('fetch', fetchMock);
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      expect(fetchMock).not.toHaveBeenCalled();
+      expect(wrapper.findComponent(EmptyState).exists()).toBe(true);
+      expect(wrapper.text()).toContain(MESSAGES.en['favorites.empty']);
+
+      wrapper.unmount();
+    });
+
+    it('ignores stale Favorites fetch results on fast route switch or unmount', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+
+      let resolveDeck!: (res: Response) => void;
+      vi.stubGlobal(
+        'fetch',
+        vi.fn((input: RequestInfo | URL) => {
+          const url = String(input);
+          if (url.endsWith('topics/everyday-objects.json')) {
+            return new Promise<Response>((resolve) => {
+              resolveDeck = resolve;
+            });
+          }
+          return Promise.resolve(createJsonResponse(FOOD_TOPIC));
+        }),
+      );
+
+      const { wrapper, router } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      // Switch route before Favorites deck resolves
+      await router.push('/topics/food');
+      await flushPromises();
+      await nextTick();
+
+      resolveDeck(createJsonResponse(SAMPLE_TOPIC));
+      await flushPromises();
+      await nextTick();
+
+      // Still on food topic, not overwritten by stale Favorites load
+      expect(wrapper.find('h1').text()).toBe('Food');
+      expect(wrapper.text()).toContain('Brot');
+
+      wrapper.unmount();
+    });
+
+    it('surfaces real fetch error on full deck failure when registry is loaded and recovers on Retry', async () => {
+      useTopicsStore().registry = MULTI_REGISTRY;
+      const favoritesStore = useFavoritesStore();
+      favoritesStore.toggleFavorite('everyday-objects', 'chair');
+
+      let shouldFailDeck = true;
+      vi.stubGlobal(
+        'fetch',
+        vi.fn(() =>
+          shouldFailDeck
+            ? Promise.resolve(new Response('Not Found', { status: 404 }))
+            : Promise.resolve(createJsonResponse(SAMPLE_TOPIC)),
+        ),
+      );
+
+      const { wrapper } = await mountStudyView('favorites');
+      await flushPromises();
+      await nextTick();
+
+      const alert = wrapper.find('[role="alert"]');
+      expect(alert.exists()).toBe(true);
+      expect(alert.text()).toContain('HTTP 404');
+
+      shouldFailDeck = false;
+      const retryBtn = findButtonByText(wrapper, MESSAGES.en['state.retry']);
+      await retryBtn.trigger('click');
+      await flushPromises();
+      await nextTick();
+
+      expect(wrapper.find('[role="alert"]').exists()).toBe(false);
+      expect(wrapper.text()).toContain('1 / 1');
+      expect(wrapper.text()).toContain('Stuhl');
+
+      wrapper.unmount();
+    });
   });
 });

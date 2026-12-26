@@ -16,7 +16,7 @@ const SUPPORTED_THEMES: readonly ThemeMode[] = ['system', 'light', 'dark'];
 export const DEFAULT_SETTINGS: Readonly<UserSettings> = {
   sourceLang: 'de',
   targetLang: 'uk',
-  uiLang: 'uk',
+  uiLang: 'en',
   theme: 'system',
 };
 

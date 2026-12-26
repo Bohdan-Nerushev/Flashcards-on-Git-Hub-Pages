@@ -250,4 +250,158 @@ describe('useTopicsStore', () => {
     expect(store.topicError).toBeNull();
     expect(store.topicsById['everyday-objects']).toBeUndefined();
   });
+
+  it('loadMultipleTopics loads multiple topics concurrently without topicRequestGen cancellation, skips cached topics, and handles partial failures', async () => {
+    const topicA: TopicData = {
+      schemaVersion: 1,
+      id: 'topic-a',
+      words: [{ id: 'w-a', translations: { de: { text: 'Apfel' }, uk: { text: 'яблуко' } } }],
+    };
+    const topicC: TopicData = {
+      schemaVersion: 1,
+      id: 'topic-c',
+      words: [{ id: 'w-c', translations: { de: { text: 'Cola' }, uk: { text: 'кола' } } }],
+    };
+    const multiRegistry: TopicsRegistry = {
+      ...sampleRegistry,
+      topics: [
+        { id: 'topic-a', title: { en: 'A' }, wordCount: 1, file: 'topics/topic-a.json' },
+        { id: 'topic-b', title: { en: 'B' }, wordCount: 1, file: 'topics/topic-b.json' },
+        { id: 'topic-c', title: { en: 'C' }, wordCount: 1, file: 'topics/topic-c.json' },
+      ],
+    };
+
+    const fetchMock = vi.fn<typeof fetch>((input) => {
+      const url = typeof input === 'string' ? input : input.toString();
+      if (url.endsWith('topics.json')) {
+        return Promise.resolve(createJsonResponse(multiRegistry));
+      }
+      if (url.endsWith('topic-a.json')) {
+        return Promise.resolve(createJsonResponse(topicA));
+      }
+      if (url.endsWith('topic-b.json')) {
+        return Promise.resolve(new Response('Not Found', { status: 404 }));
+      }
+      if (url.endsWith('topic-c.json')) {
+        return Promise.resolve(createJsonResponse(topicC));
+      }
+      return Promise.resolve(new Response('Unexpected', { status: 500 }));
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const store = useTopicsStore();
+    await store.loadRegistry();
+    // Pre-cache topic-c so loadMultipleTopics skips fetching it
+    store.topicsById['topic-c'] = topicC;
+
+    const result = await store.loadMultipleTopics(['topic-a', 'topic-b', 'topic-c', 'topic-a']);
+
+    expect(result.loadedIds).toEqual(['topic-a', 'topic-c']);
+    expect(result.failedIds).toEqual(['topic-b']);
+    expect(result.firstError).toBeInstanceOf(RepositoryError);
+    expect(store.topicsById['topic-a']).toEqual(topicA);
+    expect(store.topicsById['topic-b']).toBeUndefined();
+    expect(store.topicsById['topic-c']).toEqual(topicC);
+    // Only topics.json and topic-a.json + topic-b.json should have been fetched (topic-c was cached, duplicate topic-a deduped)
+    const fetchedUrls = fetchMock.mock.calls.map(([req]) =>
+      typeof req === 'string' ? req : req.toString(),
+    );
+    expect(fetchedUrls.filter((u) => u.endsWith('topic-c.json'))).toHaveLength(0);
+    expect(fetchedUrls.filter((u) => u.endsWith('topic-a.json'))).toHaveLength(1);
+  });
+
+  it('loadMultipleTopics handles empty input and all-requests-fail gracefully while logging warnings', async () => {
+    const warnSpy = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    const fetchMock = vi.fn<typeof fetch>(() =>
+      Promise.resolve(new Response('Server Error', { status: 500 })),
+    );
+    vi.stubGlobal('fetch', fetchMock);
+
+    const store = useTopicsStore();
+    expect(await store.loadMultipleTopics([])).toEqual({
+      loadedIds: [],
+      failedIds: [],
+      firstError: null,
+    });
+    expect(fetchMock).not.toHaveBeenCalled();
+
+    const failedResult = await store.loadMultipleTopics(['topic-x', 'topic-y']);
+    expect(failedResult.loadedIds).toEqual([]);
+    expect(failedResult.failedIds).toEqual(['topic-x', 'topic-y']);
+    expect(failedResult.firstError).toBeInstanceOf(RepositoryError);
+    expect((failedResult.firstError as RepositoryError).code).toBe('HTTP_ERROR');
+    expect(warnSpy).toHaveBeenCalledTimes(2);
+  });
+
+  it('loadMultipleTopics does not cancel or get cancelled by concurrent loadTopic calls', async () => {
+    let resolveBatchA!: (res: Response) => void;
+    let resolveSingleB!: (res: Response) => void;
+
+    const topicA: TopicData = {
+      schemaVersion: 1,
+      id: 'topic-a',
+      words: [{ id: 'w-a', translations: { de: { text: 'Apfel' }, uk: { text: 'яблуко' } } }],
+    };
+    const topicB: TopicData = {
+      schemaVersion: 1,
+      id: 'topic-b',
+      words: [{ id: 'w-b', translations: { de: { text: 'Birne' }, uk: { text: 'груша' } } }],
+    };
+
+    const fetchMock = vi.fn<typeof fetch>((input) => {
+      const url = typeof input === 'string' ? input : input.toString();
+      if (url.endsWith('topic-a.json')) {
+        return new Promise<Response>((resolve) => {
+          resolveBatchA = resolve;
+        });
+      }
+      return new Promise<Response>((resolve) => {
+        resolveSingleB = resolve;
+      });
+    });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const store = useTopicsStore();
+    const batchPromise = store.loadMultipleTopics(['topic-a']);
+    const singlePromise = store.loadTopic('topic-b');
+
+    resolveSingleB(createJsonResponse(topicB));
+    await singlePromise;
+    expect(store.topicStatus).toBe('ready');
+    expect(store.topicsById['topic-b']).toEqual(topicB);
+
+    resolveBatchA(createJsonResponse(topicA));
+    const batchResult = await batchPromise;
+    expect(batchResult).toEqual({ loadedIds: ['topic-a'], failedIds: [], firstError: null });
+    expect(store.topicsById['topic-a']).toEqual(topicA);
+    expect(store.topicStatus).toBe('ready');
+  });
+
+  it('loadMultipleTopics reconciles TopicMeta.wordCount when loaded words.length differs from manifest wordCount', async () => {
+    const mismatchedRegistry: TopicsRegistry = {
+      ...sampleRegistry,
+      topics: [
+        {
+          id: 'everyday-objects',
+          title: { de: 'Alltagsgegenstände', uk: 'Повсякденні предмети' },
+          wordCount: 99,
+          file: 'topics/everyday-objects.json',
+        },
+      ],
+    };
+
+    const fetchMock = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(createJsonResponse(mismatchedRegistry))
+      .mockResolvedValueOnce(createJsonResponse(sampleTopicData));
+    vi.stubGlobal('fetch', fetchMock);
+
+    const store = useTopicsStore();
+    await store.loadRegistry();
+    expect(store.registry?.topics[0]?.wordCount).toBe(99);
+
+    const result = await store.loadMultipleTopics(['everyday-objects']);
+    expect(result).toEqual({ loadedIds: ['everyday-objects'], failedIds: [], firstError: null });
+    expect(store.registry?.topics[0]?.wordCount).toBe(2);
+  });
 });

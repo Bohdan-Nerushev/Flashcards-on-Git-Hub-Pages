@@ -1,7 +1,15 @@
 export const STORAGE_KEYS = {
   SETTINGS: 'flashcards:v1:settings',
   PROGRESS: 'flashcards:v1:progress',
+  FAVORITES: 'flashcards:v1:favorites',
 } as const;
+
+/**
+ * Type guard checking whether a value is a non-null, non-array plain object.
+ */
+export function isPlainRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
 
 /**
  * Reads and validates a JSON payload from localStorage, returning fallback on any failure.

@@ -83,7 +83,10 @@ function handleSelect(): void {
       >
         {{ resumeBadgeText }}
       </span>
-      <span class="topic-card__action">{{ actionLabel }}</span>
+      <span
+        class="topic-card__action"
+        :class="{ 'topic-card__action--hover-only': !hasResume }"
+      >{{ actionLabel }}</span>
     </span>
   </button>
 </template>
@@ -103,7 +106,7 @@ function handleSelect(): void {
   font-family: var(--font-sans);
   color: var(--color-text);
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
   cursor: pointer;
@@ -184,5 +187,15 @@ function handleSelect(): void {
   font-size: var(--text-sm);
   font-weight: var(--weight-semibold);
   color: var(--color-accent);
+}
+
+.topic-card__action--hover-only {
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.topic-card:hover .topic-card__action--hover-only,
+.topic-card:focus-visible .topic-card__action--hover-only {
+  opacity: 1;
 }
 </style>

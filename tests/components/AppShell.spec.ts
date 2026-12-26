@@ -106,9 +106,9 @@ describe('AppShell, Router, AppHeader, and Theme Sync', () => {
 
       const homeLink = wrapper.find('a[href="#/"]');
       expect(homeLink.exists()).toBe(true);
-      expect(homeLink.text()).toContain('Картки слів');
+      expect(homeLink.text()).toContain('Flashcards');
 
-      const settingsButton = wrapper.find('button[aria-label="Налаштування"]');
+      const settingsButton = wrapper.find('button[aria-label="Settings"]');
       expect(settingsButton.exists()).toBe(true);
       expect(settingsButton.attributes('type')).toBe('button');
 
@@ -130,11 +130,11 @@ describe('AppShell, Router, AppHeader, and Theme Sync', () => {
         },
       });
 
-      settingsStore.setUiLang('en');
+      settingsStore.setUiLang('uk');
       await nextTick();
 
-      expect(wrapper.find('a[href="#/"]').text()).toContain('Flashcards');
-      expect(wrapper.find('button[aria-label="Settings"]').exists()).toBe(true);
+      expect(wrapper.find('a[href="#/"]').text()).toContain('Картки слів');
+      expect(wrapper.find('button[aria-label="Налаштування"]').exists()).toBe(true);
     });
   });
 
@@ -156,7 +156,7 @@ describe('AppShell, Router, AppHeader, and Theme Sync', () => {
       await flushPromises();
 
       expect(document.documentElement.getAttribute('data-theme')).toBe('light');
-      expect(document.documentElement.lang).toBe('uk');
+      expect(document.documentElement.lang).toBe('en');
 
       settingsStore.setUiLang('de');
       await nextTick();

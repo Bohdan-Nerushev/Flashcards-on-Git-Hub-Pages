@@ -37,6 +37,8 @@ function handleCloseSettings(): void {
 }
 
 .app-shell__main {
+  display: flex;
+  flex-direction: column;
   flex: 1;
   padding-block: var(--space-6);
 }

@@ -14,6 +14,8 @@ export interface UseStudySessionOptions {
   random?: () => number;
   /** Optional scheduler used to restore `suppressFlipTransition` after DOM flush. */
   scheduleTransitionRestore?: (restore: () => void) => void;
+  /** Whether to read/write sequential progress in `useProgressStore`. Defaults to `true`. */
+  persistProgress?: MaybeRefOrGetter<boolean>;
 }
 
 export interface UseStudySessionReturn {
@@ -85,12 +87,13 @@ export function useStudySession(
   const random = options.random ?? Math.random;
   const scheduleTransitionRestore =
     options.scheduleTransitionRestore ?? defaultScheduleTransitionRestore;
+  const shouldPersistProgress = (): boolean => toValue(options.persistProgress) ?? true;
 
   const wordsList = computed(() => toValue(words));
   const total = computed(() => wordsList.value.length);
 
   const sequentialIndex = ref<number>(
-    progressStore.getClampedIndex(toValue(topicId), total.value),
+    shouldPersistProgress() ? progressStore.getClampedIndex(toValue(topicId), total.value) : 0,
   );
   const isFlipped = ref(false);
   const isShuffled = ref(false);
@@ -118,6 +121,9 @@ export function useStudySession(
   }
 
   function persistSequentialProgress(): void {
+    if (!shouldPersistProgress()) {
+      return;
+    }
     progressStore.setTopicProgress(toValue(topicId), sequentialIndex.value);
   }
 
@@ -218,7 +224,9 @@ export function useStudySession(
     }
 
     sequentialIndex.value = 0;
-    progressStore.resetTopicProgress(toValue(topicId));
+    if (shouldPersistProgress()) {
+      progressStore.resetTopicProgress(toValue(topicId));
+    }
   }
 
   watch(
@@ -236,7 +244,9 @@ export function useStudySession(
       shuffledOrder.value = [];
       shuffledCursor.value = 0;
       isCompleted.value = false;
-      sequentialIndex.value = progressStore.getClampedIndex(nextTopicId, nextTotal);
+      sequentialIndex.value = shouldPersistProgress()
+        ? progressStore.getClampedIndex(nextTopicId, nextTotal)
+        : 0;
     },
   );
 

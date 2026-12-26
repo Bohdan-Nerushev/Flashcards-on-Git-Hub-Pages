@@ -5,13 +5,16 @@ import EmptyState from '@/components/feedback/EmptyState.vue';
 import ErrorState from '@/components/feedback/ErrorState.vue';
 import LoadingState from '@/components/feedback/LoadingState.vue';
 import TopicCard from '@/components/topics/TopicCard.vue';
-import { useI18n } from '@/i18n/messages';
+import { MESSAGES, useI18n } from '@/i18n/messages';
+import { useFavoritesStore } from '@/stores/useFavoritesStore';
 import { useProgressStore } from '@/stores/useProgressStore';
 import { useSettingsStore } from '@/stores/useSettingsStore';
 import { useTopicsStore } from '@/stores/useTopicsStore';
+import { FAVORITES_TOPIC_ID, type TopicMeta } from '@/types/models';
 
 const router = useRouter();
 const topicsStore = useTopicsStore();
+const favoritesStore = useFavoritesStore();
 const progressStore = useProgressStore();
 const settingsStore = useSettingsStore();
 const { t } = useI18n(() => settingsStore.uiLang);
@@ -31,6 +34,22 @@ const isEmpty = computed(
 );
 
 const defaultLang = computed(() => topicsStore.registry?.defaultSourceLang ?? 'en');
+
+const favoritesTopic = computed<TopicMeta>(() => ({
+  id: FAVORITES_TOPIC_ID,
+  title: {
+    uk: MESSAGES.uk['favorites.title'],
+    en: MESSAGES.en['favorites.title'],
+    de: MESSAGES.de['favorites.title'],
+  },
+  description: {
+    uk: MESSAGES.uk['favorites.subtitle'],
+    en: MESSAGES.en['favorites.subtitle'],
+    de: MESSAGES.de['favorites.subtitle'],
+  },
+  wordCount: favoritesStore.favoriteCount,
+  file: '',
+}));
 
 onMounted(() => {
   if (!topicsStore.registry) {
@@ -78,6 +97,12 @@ function handleSelectTopic(topicId: string): void {
       v-else
       class="topics-view__grid"
     >
+      <TopicCard
+        :topic="favoritesTopic"
+        :saved-index="0"
+        :default-lang="defaultLang"
+        @select="handleSelectTopic"
+      />
       <TopicCard
         v-for="topic in topics"
         :key="topic.id"
@@ -137,6 +162,12 @@ function handleSelectTopic(topicId: string): void {
 @media (min-width: 1024px) {
   .topics-view__grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .topics-view__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 </style>

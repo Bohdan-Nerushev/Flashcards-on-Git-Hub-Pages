@@ -164,4 +164,68 @@ describe('validateDataDirectory', () => {
 
     expect(() => validateDataDirectory(dir)).toThrow(/wordCount/i);
   });
+
+  it('fails when a topic uses the reserved id "favorites"', () => {
+    const dir = createTempDataDir();
+    writeValidFixture(dir, {
+      topicsJson: {
+        schemaVersion: 1,
+        defaultSourceLang: 'de',
+        defaultTargetLang: 'uk',
+        supportedLanguages: [{ code: 'de', name: 'German', nativeName: 'Deutsch' }],
+        topics: [
+          {
+            id: 'favorites',
+            title: { de: 'Favoriten' },
+            wordCount: 1,
+            file: 'topics/sample-topic.json',
+          },
+        ],
+      },
+      topicFileContent: JSON.stringify({
+        schemaVersion: 1,
+        id: 'favorites',
+        words: [
+          {
+            id: 'word-1',
+            translations: { de: { text: 'Tisch', article: 'der' } },
+          },
+        ],
+      }),
+    });
+
+    expect(() => validateDataDirectory(dir)).toThrow(/reserved.*favorites|favorites.*reserved/i);
+  });
+
+  it('fails when a topic uses case or whitespace variants of the reserved id "favorites"', () => {
+    const dir = createTempDataDir();
+    writeValidFixture(dir, {
+      topicsJson: {
+        schemaVersion: 1,
+        defaultSourceLang: 'de',
+        defaultTargetLang: 'uk',
+        supportedLanguages: [{ code: 'de', name: 'German', nativeName: 'Deutsch' }],
+        topics: [
+          {
+            id: ' Favorites ',
+            title: { de: 'Favoriten' },
+            wordCount: 1,
+            file: 'topics/sample-topic.json',
+          },
+        ],
+      },
+      topicFileContent: JSON.stringify({
+        schemaVersion: 1,
+        id: ' Favorites ',
+        words: [
+          {
+            id: 'word-1',
+            translations: { de: { text: 'Tisch', article: 'der' } },
+          },
+        ],
+      }),
+    });
+
+    expect(() => validateDataDirectory(dir)).toThrow(/reserved.*favorites|favorites.*reserved/i);
+  });
 });

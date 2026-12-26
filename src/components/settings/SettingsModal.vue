@@ -238,7 +238,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
                 :key="lang.code"
                 :value="lang.code"
               >
-                {{ lang.nativeName }} ({{ lang.name }})
+                {{ lang.name }}
               </option>
             </select>
           </div>
@@ -259,7 +259,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
               aria-hidden="true"
             >
               <path
-                d="M7 16V4m0 0-4 4m4-4 4 4M17 8v12m0 0 4-4m-4 4-4-4"
+                d="M4 8h16m0 0-4-4m4 4-4 4M20 16H4m0 0 4-4m-4 4 4 4"
                 stroke="currentColor"
                 stroke-width="1.75"
                 stroke-linecap="round"
@@ -286,7 +286,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
                 :key="lang.code"
                 :value="lang.code"
               >
-                {{ lang.nativeName }} ({{ lang.name }})
+                {{ lang.name }}
               </option>
             </select>
           </div>
@@ -310,7 +310,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
               :key="lang.code"
               :value="lang.code"
             >
-              {{ lang.nativeName }} ({{ lang.name }})
+              {{ lang.name }}
             </option>
           </select>
         </div>
@@ -381,7 +381,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
 }
 
 .settings-modal__close {
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background-color: var(--color-surface-elevated);
   color: var(--color-text);
@@ -427,7 +427,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
   height: var(--touch-target-min);
   min-height: var(--touch-target-min);
   padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background-color: var(--color-surface-elevated);
   color: var(--color-text);
@@ -440,7 +440,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
 
 .settings-modal__swap {
   justify-self: center;
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background-color: var(--color-surface-elevated);
   color: var(--color-text);
@@ -472,7 +472,7 @@ function onSelectChange(setter: (value: string) => void, event: Event): void {
 
 .settings-modal__theme-btn {
   padding: var(--space-2) var(--space-3);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background-color: var(--color-surface-elevated);
   color: var(--color-text);

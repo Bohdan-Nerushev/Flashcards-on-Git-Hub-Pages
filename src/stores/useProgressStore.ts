@@ -1,6 +1,6 @@
 import { ref } from 'vue';
 import { defineStore } from 'pinia';
-import { readStorage, STORAGE_KEYS, writeStorage } from '@/data/storage';
+import { isPlainRecord, readStorage, STORAGE_KEYS, writeStorage } from '@/data/storage';
 import type { ProgressMap, TopicProgress } from '@/types/models';
 
 /**
@@ -19,20 +19,19 @@ export function clampIndex(savedIndex: number, totalWords: number): number {
 }
 
 function isValidTopicProgress(value: unknown): value is TopicProgress {
-  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
+  if (!isPlainRecord(value)) {
     return false;
   }
-  const record = value as Record<string, unknown>;
   return (
-    typeof record.currentIndex === 'number' &&
-    Number.isFinite(record.currentIndex) &&
-    typeof record.updatedAt === 'number' &&
-    Number.isFinite(record.updatedAt)
+    typeof value.currentIndex === 'number' &&
+    Number.isFinite(value.currentIndex) &&
+    typeof value.updatedAt === 'number' &&
+    Number.isFinite(value.updatedAt)
   );
 }
 
 function sanitizeProgressMap(raw: unknown): ProgressMap {
-  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) {
+  if (!isPlainRecord(raw)) {
     return {};
   }
 

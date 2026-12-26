@@ -74,7 +74,9 @@ describe('TopicCard', () => {
       },
     });
     expect(withoutSaved.find('[data-testid="resume-badge"]').exists()).toBe(false);
-    expect(withoutSaved.text()).toContain(MESSAGES.en['topics.start']);
+    const withoutSavedAction = withoutSaved.find('.topic-card__action');
+    expect(withoutSavedAction.classes()).toContain('topic-card__action--hover-only');
+    expect(withoutSavedAction.text()).toBe(MESSAGES.en['topics.start']);
 
     const zeroSaved = mount(TopicCard, {
       props: {
@@ -83,6 +85,7 @@ describe('TopicCard', () => {
       },
     });
     expect(zeroSaved.find('[data-testid="resume-badge"]').exists()).toBe(false);
+    expect(zeroSaved.find('.topic-card__action').classes()).toContain('topic-card__action--hover-only');
 
     const activeSaved = mount(TopicCard, {
       props: {
@@ -93,7 +96,9 @@ describe('TopicCard', () => {
     const badge = activeSaved.find('[data-testid="resume-badge"]');
     expect(badge.exists()).toBe(true);
     expect(badge.text()).toContain('6 / 20');
-    expect(activeSaved.text()).toContain(MESSAGES.en['topics.continue']);
+    const activeAction = activeSaved.find('.topic-card__action');
+    expect(activeAction.classes()).not.toContain('topic-card__action--hover-only');
+    expect(activeAction.text()).toBe(MESSAGES.en['topics.continue']);
   });
 
   it('emits select with topic.id on click, Enter, and Space key presses', async () => {

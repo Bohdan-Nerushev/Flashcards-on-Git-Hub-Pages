@@ -83,13 +83,16 @@ async function assertInteractiveTouchTargets(page: Page, contextLabel: string): 
   expect(violations, `${contextLabel}: touch target >= 44x44 violations`).toEqual([]);
 }
 
-async function getContrastSample(locator: Locator): Promise<{
+async function getContrastSample(
+  locator: Locator,
+  mode: 'text' | 'border' = 'text',
+): Promise<{
   fg: string;
   bg: string;
   ratio: number;
   isLargeText: boolean;
 }> {
-  return locator.evaluate((el) => {
+  return locator.evaluate((el, sampleMode) => {
     function parseRgb(color: string): [number, number, number, number] {
       const match = color.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)(?:,\s*([\d.]+))?\)/);
       if (!match) {
@@ -124,9 +127,10 @@ async function getContrastSample(locator: Locator): Promise<{
     }
 
     const style = window.getComputedStyle(el);
-    const fgRgba = parseRgb(style.color);
+    const fgColor = sampleMode === 'border' ? style.borderTopColor : style.color;
+    const fgRgba = parseRgb(fgColor);
     const fg: [number, number, number] = [fgRgba[0], fgRgba[1], fgRgba[2]];
-    const bg = resolveOpaqueBg(el);
+    const bg = resolveOpaqueBg(sampleMode === 'border' ? el.parentElement : el);
 
     const l1 = relativeLuminance(fg);
     const l2 = relativeLuminance(bg);
@@ -137,17 +141,18 @@ async function getContrastSample(locator: Locator): Promise<{
     const isLargeText = fontSize >= 24 || (fontSize >= 18.66 && fontWeight >= 700);
 
     return {
-      fg: style.color,
+      fg: fgColor,
       bg: `rgb(${bg[0]}, ${bg[1]}, ${bg[2]})`,
       ratio: Math.round(ratio * 100) / 100,
       isLargeText,
     };
-  });
+  }, mode);
 }
 
 async function selectFirstTopic(page: Page): Promise<{ total: number; topicUrlPattern: RegExp }> {
   await page.goto('#/');
-  const topicCard = page.locator('.topic-card').first();
+  // Index 0 is the virtual Favorites card; index 1 is the first regular topic deck
+  const topicCard = page.locator('.topic-card').nth(1);
   await expect(topicCard).toBeVisible();
   await topicCard.click();
   await expect(page).toHaveURL(/#\/topics\/[^/]+$/);
@@ -193,8 +198,8 @@ test.describe('Flashcards E2E', () => {
     await page.keyboard.press('Space');
     await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
 
-    const prevButton = page.getByRole('button', { name: 'Назад' });
-    const nextButton = page.getByRole('button', { name: 'Далі' });
+    const prevButton = page.getByRole('button', { name: 'Previous' });
+    const nextButton = page.getByRole('button', { name: 'Next' });
     await expect(prevButton).toBeDisabled();
 
     // Navigate with buttons and keyboard arrows
@@ -235,20 +240,20 @@ test.describe('Flashcards E2E', () => {
       await expect(progressText).toHaveText(`${current} / ${total}`);
     }
 
-    const finishButton = page.getByRole('button', { name: 'Завершити' });
+    const finishButton = page.getByRole('button', { name: 'Finish' });
     await finishButton.click();
 
-    await expect(page.locator('#session-complete-title')).toHaveText('Набір завершено!');
+    await expect(page.locator('#session-complete-title')).toHaveText('Deck completed!');
 
     // Restart deck
-    await page.getByRole('button', { name: 'Почати спочатку' }).click();
+    await page.getByRole('button', { name: 'Restart' }).click();
     await expect(progressText).toHaveText(`1 / ${total}`);
     await expect(frontText).toHaveText(firstCardText);
 
     // Return to #/
     await page.locator('.study-view__back').click();
     await expect(page).toHaveURL(/#\/$/);
-    await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
+    await expect(page.locator('#topics-view-heading')).toHaveText('Topics');
   });
 
   test('supports browser Back and Forward navigation between TopicsView and StudyView', async ({
@@ -259,7 +264,7 @@ test.describe('Flashcards E2E', () => {
 
     await page.goBack();
     await expect(page).toHaveURL(/#\/$/);
-    await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
+    await expect(page.locator('#topics-view-heading')).toHaveText('Topics');
 
     await page.goForward();
     await expect(page).toHaveURL(topicUrlPattern);
@@ -303,45 +308,55 @@ test.describe('Flashcards E2E', () => {
     await expect(frontLang).toHaveText('DE');
     await expect(frontText).toHaveText(firstFrontText);
 
-    await page.getByRole('button', { name: 'Далі' }).click();
+    await page.getByRole('button', { name: 'Next' }).click();
     await expect(progressText).toHaveText(`2 / ${total}`);
     const secondFrontText = (await frontText.innerText()).trim();
     expect(secondFrontText).not.toBe(firstFrontText);
 
     // Enable shuffle: starts shuffled session at 1 / total without overwriting sequential progress
     const shuffleButton = page.locator('.study-controls__btn--toggle');
-    await expect(shuffleButton).toContainText('Перемішати');
+    await expect(shuffleButton).toContainText('Shuffle');
     await shuffleButton.click();
     await expect(shuffleButton).toHaveAttribute('aria-pressed', 'true');
-    await expect(shuffleButton).toContainText('Перемішано');
+    await expect(shuffleButton).toContainText('Shuffled');
     await expect(progressText).toHaveText(`1 / ${total}`);
 
     // Navigate inside shuffled mode
-    await page.getByRole('button', { name: 'Далі' }).click();
+    await page.getByRole('button', { name: 'Next' }).click();
     await expect(progressText).toHaveText(`2 / ${total}`);
 
     // Disable shuffle: restores preserved sequential index (2 / total)
     await shuffleButton.click();
     await expect(shuffleButton).toHaveAttribute('aria-pressed', 'false');
-    await expect(shuffleButton).toContainText('Перемішати');
+    await expect(shuffleButton).toContainText('Shuffle');
     await expect(progressText).toHaveText(`2 / ${total}`);
     await expect(frontText).toHaveText(secondFrontText);
   });
 
-  test('SettingsModal updates UI language (uk -> en -> de), theme (dark), and persists across reload', async ({
+  test('SettingsModal renders English language names, updates UI language (en -> uk -> de), theme (dark), and persists across reload', async ({
     page,
   }) => {
     await page.goto('#/');
-    await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
+    await expect(page.locator('#topics-view-heading')).toHaveText('Topics');
 
     await page.locator('.app-header__settings-btn').click();
     const dialog = page.getByRole('dialog');
     await expect(dialog).toBeVisible();
 
     const uiLangSelect = page.locator('#settings-ui-lang');
-    await uiLangSelect.selectOption('en');
-    await expect(page.locator('#settings-modal-title')).toHaveText('Settings');
-    await expect(page.locator('#topics-view-heading')).toHaveText('Topics');
+    const uiLangOptionTexts = await uiLangSelect.locator('option').allInnerTexts();
+    expect(uiLangOptionTexts).toEqual(expect.arrayContaining(['Ukrainian', 'English', 'German']));
+
+    const sourceLangOptionTexts = await page
+      .locator('#settings-source-lang option')
+      .allInnerTexts();
+    expect(sourceLangOptionTexts).toEqual(
+      expect.arrayContaining(['Ukrainian', 'English', 'German']),
+    );
+
+    await uiLangSelect.selectOption('uk');
+    await expect(page.locator('#settings-modal-title')).toHaveText('Налаштування');
+    await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
 
     await uiLangSelect.selectOption('de');
     await expect(page.locator('#settings-modal-title')).toHaveText('Einstellungen');
@@ -369,12 +384,12 @@ test.describe('Flashcards E2E', () => {
     const errorAlert = page.getByRole('alert');
     await expect(errorAlert).toBeVisible();
 
-    const backButton = errorAlert.getByRole('button', { name: 'До тем' });
+    const backButton = errorAlert.getByRole('button', { name: 'Back to topics' });
     await expect(backButton).toBeVisible();
     await backButton.click();
 
     await expect(page).toHaveURL(/#\/$/);
-    await expect(page.locator('#topics-view-heading')).toHaveText('Теми');
+    await expect(page.locator('#topics-view-heading')).toHaveText('Topics');
   });
 
   for (const viewport of VIEWPORTS) {
@@ -387,6 +402,19 @@ test.describe('Flashcards E2E', () => {
       await expect(page.locator('#topics-view-heading')).toBeVisible();
       await assertNoHorizontalOverflow(page, `${viewport.name} TopicsView`);
       await assertInteractiveTouchTargets(page, `${viewport.name} TopicsView`);
+
+      if (viewport.width >= 1200) {
+        const gridColumns = await page.locator('.topics-view__grid').evaluate((grid) => {
+          return window.getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+        });
+        expect(gridColumns, `${viewport.name} TopicsView 4-column grid`).toBe(4);
+
+        const unstartedCard = page.locator('.topic-card').nth(1);
+        const actionLabel = unstartedCard.locator('.topic-card__action--hover-only');
+        await expect(actionLabel).toHaveCSS('opacity', '0');
+        await unstartedCard.hover();
+        await expect(actionLabel).toHaveCSS('opacity', '1');
+      }
 
       // Open SettingsModal on TopicsView
       await page.locator('.app-header__settings-btn').click();
@@ -420,8 +448,8 @@ test.describe('Flashcards E2E', () => {
       await page.getByTestId('settings-close-btn').click();
       await expect(page.getByRole('dialog')).toBeHidden();
 
-      // Navigate to StudyView
-      await page.locator('.topic-card').first().click();
+      // Navigate to StudyView (skip virtual Favorites card at index 0)
+      await page.locator('.topic-card').nth(1).click();
       await expect(page.locator('.flashcard')).toBeVisible();
       await assertNoHorizontalOverflow(page, `${viewport.name} StudyView`);
       await assertInteractiveTouchTargets(page, `${viewport.name} StudyView`);
@@ -442,16 +470,59 @@ test.describe('Flashcards E2E', () => {
         ).toBeLessThanOrEqual(face.clientHeight + 2);
       }
 
-      // Verify StudyControls all fit on a single row (even at 375px Mobile)
-      const controlRowTops = await page.evaluate(() => {
-        const buttons = Array.from(document.querySelectorAll<HTMLElement>('.study-controls__btn'));
-        return buttons.map((btn) => Math.round(btn.getBoundingClientRect().top));
+      // Verify flexible spacing between FlashcardItem and StudyControls
+      const stageSpacing = await page.evaluate(() => {
+        const card = document.querySelector('.flashcard')?.getBoundingClientRect();
+        const controls = document.querySelector('.study-controls')?.getBoundingClientRect();
+        return card && controls ? controls.top - card.bottom : null;
       });
-      expect(controlRowTops.length).toBe(3);
+      expect(stageSpacing).not.toBeNull();
       expect(
-        Math.max(...controlRowTops) - Math.min(...controlRowTops),
-        `${viewport.name} StudyControls single-row alignment`,
-      ).toBeLessThanOrEqual(2);
+        stageSpacing!,
+        `${viewport.name} StudyControls below FlashcardItem`,
+      ).toBeGreaterThanOrEqual(0);
+
+      if (viewport.width < 480) {
+        // Mobile (<480px): 2-row grid with Previous/Next on row 1 (1fr 1fr) and Shuffle spanning row 2
+        const mobileLayout = await page.evaluate(() => {
+          const controls = document.querySelector('.study-controls')?.getBoundingClientRect();
+          const prev = document.querySelector('.study-controls__btn--secondary')?.getBoundingClientRect();
+          const next = document.querySelector('.study-controls__btn--primary')?.getBoundingClientRect();
+          const shuffle = document.querySelector('.study-controls__btn--toggle')?.getBoundingClientRect();
+          if (!controls || !prev || !next || !shuffle) {
+            return null;
+          }
+          return { controls, prev, next, shuffle };
+        });
+        expect(mobileLayout).not.toBeNull();
+        expect(
+          Math.abs(mobileLayout!.prev.top - mobileLayout!.next.top),
+          `${viewport.name} Previous & Next on row 1`,
+        ).toBeLessThanOrEqual(2);
+        expect(
+          Math.abs(mobileLayout!.prev.width - mobileLayout!.next.width),
+          `${viewport.name} Previous & Next equal 1fr columns`,
+        ).toBeLessThanOrEqual(2);
+        expect(
+          mobileLayout!.shuffle.top,
+          `${viewport.name} Shuffle on row 2 below Previous/Next`,
+        ).toBeGreaterThan(Math.max(mobileLayout!.prev.bottom, mobileLayout!.next.bottom) - 1);
+        expect(
+          Math.abs(mobileLayout!.shuffle.width - mobileLayout!.controls.width),
+          `${viewport.name} Shuffle spans full width`,
+        ).toBeLessThanOrEqual(2);
+      } else {
+        // Tablet & Desktop (>=480px): all 3 controls on a single row
+        const controlRowTops = await page.evaluate(() => {
+          const buttons = Array.from(document.querySelectorAll<HTMLElement>('.study-controls__btn'));
+          return buttons.map((btn) => Math.round(btn.getBoundingClientRect().top));
+        });
+        expect(controlRowTops.length).toBe(3);
+        expect(
+          Math.max(...controlRowTops) - Math.min(...controlRowTops),
+          `${viewport.name} StudyControls single-row alignment`,
+        ).toBeLessThanOrEqual(2);
+      }
     });
   }
 
@@ -495,8 +566,16 @@ test.describe('Flashcards E2E', () => {
       await expect(async () => {
         samplesByTheme[theme].body = await getContrastSample(page.locator('body'));
         samplesByTheme[theme].topicCard = await getContrastSample(
-          page.locator('.topic-card').first(),
+          page.locator('.topic-card').nth(1),
         );
+        const topicCardBorder = await getContrastSample(
+          page.locator('.topic-card').nth(1),
+          'border',
+        );
+        expect(
+          topicCardBorder.ratio,
+          `${theme} theme topicCard border contrast (${topicCardBorder.ratio}:1, border=${topicCardBorder.fg}, bg=${topicCardBorder.bg}) >= 3.0:1`,
+        ).toBeGreaterThanOrEqual(3.0);
         samplesByTheme[theme].settingsBtn = await getContrastSample(
           page.locator('.app-header__settings-btn'),
         );
@@ -510,9 +589,12 @@ test.describe('Flashcards E2E', () => {
         }
       }).toPass({ timeout: 2000 });
 
-      // Check StudyView elements
-      await page.locator('.topic-card').first().click();
+      // Check StudyView elements (advance once so Previous secondary button is enabled)
+      await page.locator('.topic-card').nth(1).click();
       await expect(page.locator('.flashcard')).toBeVisible();
+      await page.getByRole('button', { name: 'Next' }).click();
+      const secondaryBtn = page.locator('.study-controls__btn--secondary');
+      await expect(secondaryBtn).toBeEnabled();
 
       await expect(async () => {
         samplesByTheme[theme].flashcardFrontText = await getContrastSample(
@@ -521,9 +603,12 @@ test.describe('Flashcards E2E', () => {
         samplesByTheme[theme].primaryBtn = await getContrastSample(
           page.locator('.study-controls__btn--primary'),
         );
-        samplesByTheme[theme].secondaryBtn = await getContrastSample(
-          page.locator('.study-controls__btn--secondary'),
-        );
+        samplesByTheme[theme].secondaryBtn = await getContrastSample(secondaryBtn);
+        const secondaryBtnBorder = await getContrastSample(secondaryBtn, 'border');
+        expect(
+          secondaryBtnBorder.ratio,
+          `${theme} theme secondaryBtn border contrast (${secondaryBtnBorder.ratio}:1, border=${secondaryBtnBorder.fg}, bg=${secondaryBtnBorder.bg}) >= 3.0:1`,
+        ).toBeGreaterThanOrEqual(3.0);
 
         for (const key of ['flashcardFrontText', 'primaryBtn', 'secondaryBtn'] as const) {
           const sample = samplesByTheme[theme][key]!;
@@ -547,13 +632,16 @@ test.describe('Flashcards E2E', () => {
     expect(samplesByTheme.light.modalDialog!.bg).not.toBe(samplesByTheme.dark.modalDialog!.bg);
   });
 
-  test('prefers-reduced-motion: reduce disables 3D rotation on FlashcardItem', async ({ page }) => {
+  test('prefers-reduced-motion: reduce disables 3D rotation and visual drag offset while preserving swipe navigation', async ({
+    page,
+  }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
 
-    await selectFirstTopic(page);
+    const { total } = await selectFirstTopic(page);
     const flashcard = page.locator('.flashcard');
     const inner = page.locator('.flashcard__inner');
     const backFace = page.locator('.flashcard__face--back');
+    const progressText = page.locator('.progress-bar__text');
 
     await flashcard.click();
     await expect(flashcard).toHaveAttribute('aria-pressed', 'true');
@@ -573,5 +661,174 @@ test.describe('Flashcards E2E', () => {
     expect(styles[0].transitionDuration).toBe('0s');
     expect(styles[1].transform).toBe('none');
     await expect(backFace).toHaveCSS('opacity', '1');
+
+    // Visual drag offset is disabled under reduced motion, while swipe still navigates
+    const box = await flashcard.boundingBox();
+    expect(box).not.toBeNull();
+    const startX = box!.x + box!.width / 2;
+    const startY = box!.y + box!.height / 2;
+
+    await page.mouse.move(startX, startY);
+    await page.mouse.down();
+    await page.mouse.move(startX - 80, startY, { steps: 5 });
+
+    const dragTransform = await flashcard.evaluate(
+      (el) => window.getComputedStyle(el).transform,
+    );
+    expect(dragTransform).toBe('none');
+
+    await page.mouse.up();
+    await expect(progressText).toHaveText(`2 / ${total}`);
+  });
+
+  test('Favorites virtual deck lifecycle: empty state, front/back bookmarking, snapshot stability, and no progress persistence', async ({
+    page,
+  }) => {
+    await page.goto('#/');
+
+    // Virtual Favorites card is always first in the grid with 0 cards when empty
+    const favoritesCard = page.locator('.topic-card').first();
+    await expect(favoritesCard).toContainText('Favorites');
+    await expect(favoritesCard).toContainText('0 cards');
+
+    await favoritesCard.click();
+    await expect(page).toHaveURL(/#\/topics\/favorites$/);
+    await expect(page.locator('.feedback-state--empty')).toBeVisible();
+    await expect(page.locator('.feedback-state--empty')).toContainText(
+      'No favorite cards yet. Tap the star on any card to save it here.',
+    );
+
+    // Return to catalog and open the first regular topic
+    await page
+      .locator('.feedback-state--empty')
+      .getByRole('button', { name: 'Back to topics' })
+      .click();
+    await expect(page).toHaveURL(/#\/$/);
+    await page.locator('.topic-card').nth(1).click();
+    await expect(page.locator('.flashcard')).toBeVisible();
+
+    const flashcard = page.locator('.flashcard');
+    const frontText = page.locator('.flashcard__face--front .flashcard__text');
+    const frontStar = page.locator('.flashcard__face--front .flashcard__favorite');
+    const backStar = page.locator('.flashcard__face--back .flashcard__favorite');
+
+    const card1Text = (await frontText.innerText()).trim();
+    // Unflipped: front star is focusable (tabindex="0"), back star is hidden from focus (tabindex="-1")
+    await expect(frontStar).toHaveAttribute('tabindex', '0');
+    await expect(backStar).toHaveAttribute('tabindex', '-1');
+    await expect(frontStar).toHaveAttribute('aria-pressed', 'false');
+    await frontStar.click();
+    await expect(frontStar).toHaveAttribute('aria-pressed', 'true');
+    // Starring must not flip the card
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+    // Advance to card 2, flip, and star via back face
+    await page.getByRole('button', { name: 'Next' }).click();
+    const card2Text = (await frontText.innerText()).trim();
+    await flashcard.click();
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'true');
+    // Flipped: back star is focusable (tabindex="0"), front star is hidden from focus (tabindex="-1")
+    await expect(frontStar).toHaveAttribute('tabindex', '-1');
+    await expect(backStar).toHaveAttribute('tabindex', '0');
+    await backStar.click();
+    await expect(backStar).toHaveAttribute('aria-pressed', 'true');
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'true');
+
+    // Return to TopicsView and verify Favorites count updated to 2 cards
+    await page.locator('.study-view__back').click();
+    await expect(page).toHaveURL(/#\/$/);
+    await expect(favoritesCard).toContainText('2 cards');
+
+    // Study Favorites
+    await favoritesCard.click();
+    await expect(page).toHaveURL(/#\/topics\/favorites$/);
+    const progressText = page.locator('.progress-bar__text');
+    await expect(progressText).toHaveText('1 / 2');
+    await expect(frontText).toHaveText(card1Text);
+
+    // Unfavorite card 1 mid-session: snapshot remains 1 / 2 until leaving
+    await frontStar.click();
+    await expect(frontStar).toHaveAttribute('aria-pressed', 'false');
+    await expect(progressText).toHaveText('1 / 2');
+
+    await page.getByRole('button', { name: 'Next' }).click();
+    await expect(progressText).toHaveText('2 / 2');
+    await expect(frontText).toHaveText(card2Text);
+
+    // Confirm flashcards:v1:progress has no 'favorites' entry
+    const hasFavoritesProgress = await page.evaluate(() => {
+      const raw = window.localStorage.getItem('flashcards:v1:progress');
+      if (!raw) {
+        return false;
+      }
+      const parsed = JSON.parse(raw) as Record<string, unknown>;
+      return 'favorites' in parsed;
+    });
+    expect(hasFavoritesProgress).toBe(false);
+
+    // Reloading #/topics/favorites reflects the updated 1-card deck
+    await page.reload();
+    await expect(progressText).toHaveText('1 / 1');
+    await expect(frontText).toHaveText(card2Text);
+  });
+
+  test('horizontal pointer swipe navigates cards, suppresses click-flip, and completes on last card', async ({
+    page,
+  }) => {
+    const { total } = await selectFirstTopic(page);
+    const flashcard = page.locator('.flashcard');
+    const progressText = page.locator('.progress-bar__text');
+
+    const box = await flashcard.boundingBox();
+    expect(box).not.toBeNull();
+    const centerX = box!.x + box!.width / 2;
+    const centerY = box!.y + box!.height / 2;
+
+    // Swipe right on the first card -> no-op, stays on 1 / total without flipping
+    await page.mouse.move(centerX, centerY);
+    await page.mouse.down();
+    await page.mouse.move(centerX + 100, centerY, { steps: 6 });
+    await page.mouse.up();
+    await expect(progressText).toHaveText(`1 / ${total}`);
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+    // Swipe left -> Next card (2 / total) without flipping
+    await page.mouse.move(centerX, centerY);
+    await page.mouse.down();
+    await page.mouse.move(centerX - 100, centerY, { steps: 6 });
+    await page.mouse.up();
+    await expect(progressText).toHaveText(`2 / ${total}`);
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+    // Swipe right -> Previous card (1 / total) without flipping
+    await page.mouse.move(centerX, centerY);
+    await page.mouse.down();
+    await page.mouse.move(centerX + 100, centerY, { steps: 6 });
+    await page.mouse.up();
+    await expect(progressText).toHaveText(`1 / ${total}`);
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+    // Flip card 1, then swipe left -> navigates to card 2 unflipped without back-face flash
+    await flashcard.click();
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'true');
+    await page.mouse.move(centerX, centerY);
+    await page.mouse.down();
+    await page.mouse.move(centerX - 100, centerY, { steps: 6 });
+    await page.mouse.up();
+    await expect(progressText).toHaveText(`2 / ${total}`);
+    await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+    // Advance to the last card, then swipe left -> SessionComplete
+    const nextButton = page.getByRole('button', { name: 'Next' });
+    for (let current = 3; current <= total; current++) {
+      await nextButton.click();
+    }
+    await expect(progressText).toHaveText(`${total} / ${total}`);
+
+    await page.mouse.move(centerX, centerY);
+    await page.mouse.down();
+    await page.mouse.move(centerX - 100, centerY, { steps: 6 });
+    await page.mouse.up();
+    await expect(page.locator('#session-complete-title')).toHaveText('Deck completed!');
   });
 });

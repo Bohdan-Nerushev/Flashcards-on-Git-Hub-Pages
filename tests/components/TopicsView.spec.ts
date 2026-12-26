@@ -1,11 +1,13 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { nextTick } from 'vue';
 import { flushPromises, mount } from '@vue/test-utils';
 import { createMemoryHistory, createRouter, type Router } from 'vue-router';
 import { clearRepositoryCache } from '@/data/repository';
+import { useFavoritesStore } from '@/stores/useFavoritesStore';
 import { useProgressStore } from '@/stores/useProgressStore';
 import { useSettingsStore } from '@/stores/useSettingsStore';
 import { useTopicsStore } from '@/stores/useTopicsStore';
-import type { TopicData, TopicsRegistry } from '@/types/models';
+import { FAVORITES_TOPIC_ID, type TopicData, type TopicsRegistry } from '@/types/models';
 import TopicsView from '@/views/TopicsView.vue';
 
 const sampleRegistry: TopicsRegistry = {
@@ -99,11 +101,22 @@ describe('TopicsView', () => {
     await flushPromises();
 
     expect(wrapper.find('.feedback-state--loading').exists()).toBe(false);
-    const cards = wrapper.findAll('.topic-card');
-    expect(cards).toHaveLength(3);
-    expect(cards[0]?.text()).toContain('Greetings');
-    expect(cards[1]?.text()).toContain('Food & Drinks');
-    expect(cards[2]?.text()).toContain('Travel');
+    const cards = wrapper.findAll('.topics-view__grid > .topic-card');
+    expect(cards).toHaveLength(4);
+    expect(cards[0]?.text()).toContain('Favorites');
+    expect(cards[0]?.text()).toContain('0 cards');
+    expect(cards[0]?.find('[data-testid="resume-badge"]').exists()).toBe(false);
+    expect(cards[1]?.text()).toContain('Greetings');
+    expect(cards[2]?.text()).toContain('Food & Drinks');
+    expect(cards[3]?.text()).toContain('Travel');
+    expect(useTopicsStore().registry?.topics).toHaveLength(3);
+
+    const favoritesStore = useFavoritesStore();
+    favoritesStore.toggleFavorite('greetings', 'hallo');
+    favoritesStore.toggleFavorite('food', 'kaffee');
+    await nextTick();
+    expect(cards[0]?.text()).toContain('2 cards');
+    expect(cards[0]?.find('[data-testid="resume-badge"]').exists()).toBe(false);
   });
 
   it('shows EmptyState when topics array is empty', async () => {
@@ -144,7 +157,7 @@ describe('TopicsView', () => {
 
     expect(fetchMock).toHaveBeenCalledTimes(2);
     expect(wrapper.find('.feedback-state--error').exists()).toBe(false);
-    expect(wrapper.findAll('.topic-card')).toHaveLength(3);
+    expect(wrapper.findAll('.topic-card')).toHaveLength(4);
   });
 
   it('navigates to #/topics/<topicId> when clicking or keyboard-activating a TopicCard', async () => {
@@ -159,15 +172,21 @@ describe('TopicsView', () => {
     await flushPromises();
 
     const cards = wrapper.findAll('.topic-card');
-    expect(cards.length).toBeGreaterThan(1);
+    expect(cards.length).toBeGreaterThan(2);
 
-    await cards[1]?.trigger('click');
+    await cards[0]?.trigger('click');
+    await flushPromises();
+    expect(pushSpy).toHaveBeenCalledWith(`/topics/${FAVORITES_TOPIC_ID}`);
+
+    await router.push('/');
+    await flushPromises();
+    await cards[2]?.trigger('click');
     await flushPromises();
     expect(pushSpy).toHaveBeenCalledWith('/topics/food');
 
     await router.push('/');
     await flushPromises();
-    await cards[0]?.trigger('keydown.enter');
+    await cards[1]?.trigger('keydown.enter');
     await flushPromises();
     expect(pushSpy).toHaveBeenCalledWith('/topics/greetings');
   });
@@ -215,10 +234,10 @@ describe('TopicsView', () => {
     const { wrapper } = await mountTopicsView();
     await flushPromises();
 
-    const firstCard = wrapper.findAll('.topic-card')[0];
-    expect(firstCard).toBeDefined();
-    expect(firstCard?.text()).toContain('2 cards');
-    expect(firstCard?.text()).not.toContain('8 cards');
-    expect(firstCard?.find('[data-testid="resume-badge"]').text()).toContain('2 / 2');
+    const greetingsCard = wrapper.findAll('.topic-card')[1];
+    expect(greetingsCard).toBeDefined();
+    expect(greetingsCard?.text()).toContain('2 cards');
+    expect(greetingsCard?.text()).not.toContain('8 cards');
+    expect(greetingsCard?.find('[data-testid="resume-badge"]').text()).toContain('2 / 2');
   });
 });

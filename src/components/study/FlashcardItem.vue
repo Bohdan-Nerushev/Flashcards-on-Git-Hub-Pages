@@ -1,8 +1,13 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, onBeforeUnmount, ref } from 'vue';
 import type { CardFaceDescriptor } from '@/composables/useStudySession';
 import { useI18n } from '@/i18n/messages';
 import { useSettingsStore } from '@/stores/useSettingsStore';
+
+const SWIPE_LOCK_THRESHOLD_PX = 10;
+const SWIPE_AXIS_RATIO = 1.2;
+const SWIPE_COMMIT_THRESHOLD_PX = 60;
+const INTERACTIVE_DESCENDANT_SELECTOR = 'button, a, input, select, textarea';
 
 const props = withDefaults(
   defineProps<{
@@ -10,23 +15,84 @@ const props = withDefaults(
     back: CardFaceDescriptor;
     isFlipped: boolean;
     suppressTransition?: boolean;
+    isFavorite?: boolean;
   }>(),
   {
     suppressTransition: false,
+    isFavorite: false,
   },
 );
 
 const emit = defineEmits<{
   flip: [];
+  'toggle-favorite': [];
+  'swipe-left': [];
+  'swipe-right': [];
 }>();
 
 const settings = useSettingsStore();
 const { t } = useI18n(() => settings.uiLang);
 
+const isDragging = ref(false);
+const dragOffsetX = ref(0);
+
+let activePointerId: number | null = null;
+let capturedElement: HTMLElement | null = null;
+let startX = 0;
+let startY = 0;
+let didSwipe = false;
+let isReducedMotion = false;
+
 const faces = computed(() => [
   { side: 'front' as const, descriptor: props.front, isHidden: props.isFlipped },
   { side: 'back' as const, descriptor: props.back, isHidden: !props.isFlipped },
 ]);
+
+const cardStyle = computed(() =>
+  dragOffsetX.value !== 0 ? { transform: `translateX(${dragOffsetX.value}px)` } : undefined,
+);
+
+function prefersReducedMotion(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  );
+}
+
+function setWindowPointerListeners(active: boolean): void {
+  if (active) {
+    window.addEventListener('pointerup', handlePointerUp);
+    window.addEventListener('pointercancel', handlePointerCancel);
+  } else {
+    window.removeEventListener('pointerup', handlePointerUp);
+    window.removeEventListener('pointercancel', handlePointerCancel);
+  }
+}
+
+function updatePointerCapture(
+  target: HTMLElement | null,
+  pointerId: number,
+  capture: boolean,
+): void {
+  try {
+    if (capture) {
+      target?.setPointerCapture?.(pointerId);
+    } else {
+      target?.releasePointerCapture?.(pointerId);
+    }
+  } catch {
+    // Ignore capture errors in synthetic test environments or inactive captures
+  }
+}
+
+function resetPointerState(): void {
+  activePointerId = null;
+  capturedElement = null;
+  isDragging.value = false;
+  dragOffsetX.value = 0;
+  setWindowPointerListeners(false);
+}
 
 function articleClass(article: string): string {
   const normalized = article.trim().toLowerCase();
@@ -37,15 +103,110 @@ function articleClass(article: string): string {
 }
 
 function handleFlip(): void {
+  if (didSwipe) {
+    didSwipe = false;
+    return;
+  }
   emit('flip');
 }
 
 function handleKeydown(event: KeyboardEvent): void {
+  if (event.target !== event.currentTarget) {
+    return;
+  }
   if (event.key === ' ' || event.key === 'Enter') {
     event.preventDefault();
     emit('flip');
   }
 }
+
+function handlePointerDown(event: PointerEvent): void {
+  if (activePointerId !== null) {
+    return;
+  }
+  if (event.pointerType === 'mouse' && event.button !== 0) {
+    return;
+  }
+  if (event.target instanceof Element && event.target.closest(INTERACTIVE_DESCENDANT_SELECTOR)) {
+    return;
+  }
+
+  didSwipe = false;
+  isReducedMotion = prefersReducedMotion();
+  activePointerId = event.pointerId;
+  startX = event.clientX;
+  startY = event.clientY;
+  setWindowPointerListeners(true);
+}
+
+function tryLockHorizontalSwipe(event: PointerEvent, dx: number, dy: number): boolean {
+  if (
+    Math.abs(dx) > SWIPE_LOCK_THRESHOLD_PX &&
+    Math.abs(dx) > Math.abs(dy) * SWIPE_AXIS_RATIO
+  ) {
+    isDragging.value = true;
+    capturedElement = event.currentTarget as HTMLElement | null;
+    updatePointerCapture(capturedElement, event.pointerId, true);
+    return true;
+  }
+  if (Math.abs(dy) > SWIPE_LOCK_THRESHOLD_PX) {
+    resetPointerState();
+  }
+  return false;
+}
+
+function handlePointerMove(event: PointerEvent): void {
+  if (event.pointerId !== activePointerId) {
+    return;
+  }
+
+  const dx = event.clientX - startX;
+  const dy = event.clientY - startY;
+
+  if (!isDragging.value && !tryLockHorizontalSwipe(event, dx, dy)) {
+    return;
+  }
+
+  dragOffsetX.value = isReducedMotion ? 0 : dx;
+}
+
+function handlePointerUp(event: PointerEvent): void {
+  if (event.pointerId !== activePointerId) {
+    return;
+  }
+
+  const dx = event.clientX - startX;
+  const wasDragging = isDragging.value;
+  if (wasDragging) {
+    didSwipe = true;
+  }
+
+  updatePointerCapture(capturedElement, event.pointerId, false);
+  resetPointerState();
+
+  if (wasDragging && Math.abs(dx) >= SWIPE_COMMIT_THRESHOLD_PX) {
+    if (dx < 0) {
+      emit('swipe-left');
+    } else {
+      emit('swipe-right');
+    }
+  }
+}
+
+function handlePointerCancel(event: PointerEvent): void {
+  if (event.pointerId !== activePointerId) {
+    return;
+  }
+  if (isDragging.value) {
+    didSwipe = true;
+  }
+  updatePointerCapture(capturedElement, event.pointerId, false);
+  resetPointerState();
+}
+
+onBeforeUnmount(() => {
+  setWindowPointerListeners(false);
+});
 </script>
 
 <template>
@@ -54,13 +215,20 @@ function handleKeydown(event: KeyboardEvent): void {
     :class="{
       'is-flipped': isFlipped,
       'no-transition': suppressTransition,
+      'is-dragging': isDragging,
     }"
+    :style="cardStyle"
     role="button"
     tabindex="0"
     :aria-pressed="isFlipped"
     :aria-label="t('study.flip')"
     @click="handleFlip"
     @keydown="handleKeydown"
+    @pointerdown="handlePointerDown"
+    @pointermove="handlePointerMove"
+    @pointerup="handlePointerUp"
+    @pointercancel="handlePointerCancel"
+    @lostpointercapture="handlePointerCancel"
   >
     <div class="flashcard__inner">
       <section
@@ -72,6 +240,33 @@ function handleKeydown(event: KeyboardEvent): void {
       >
         <header class="flashcard__header">
           <span class="flashcard__lang">{{ face.descriptor.lang.toUpperCase() }}</span>
+          <button
+            type="button"
+            class="flashcard__favorite touch-target"
+            :class="{ 'is-favorite': isFavorite }"
+            :tabindex="face.isHidden ? -1 : 0"
+            :aria-pressed="isFavorite"
+            :aria-label="isFavorite ? t('favorites.remove') : t('favorites.add')"
+            @click.stop="emit('toggle-favorite')"
+            @keydown.space.stop
+            @keydown.enter.stop
+            @pointerdown.stop
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 2.5l2.93 5.94 6.56.95-4.74 4.62 1.12 6.53L12 17.46l-5.87 3.08 1.12-6.53L2.51 9.39l6.56-.95L12 2.5z"
+                :fill="isFavorite ? 'currentColor' : 'none'"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
         </header>
 
         <div class="flashcard__body">
@@ -123,7 +318,7 @@ function handleKeydown(event: KeyboardEvent): void {
         </div>
 
         <footer class="flashcard__footer">
-          <span class="flashcard__hint">{{ t('study.flip') }}</span>
+          <span class="flashcard__hint">{{ t('study.flipHint') }}</span>
         </footer>
       </section>
     </div>
@@ -136,10 +331,16 @@ function handleKeydown(event: KeyboardEvent): void {
   max-width: var(--card-max-width);
   margin-inline: auto;
   perspective: 1000px;
+  touch-action: pan-y;
   cursor: pointer;
   user-select: none;
   border-radius: var(--radius-xl);
+  transition: transform var(--transition-fast);
   -webkit-tap-highlight-color: transparent;
+}
+
+.flashcard.is-dragging {
+  transition: none;
 }
 
 .flashcard__inner {
@@ -169,7 +370,7 @@ function handleKeydown(event: KeyboardEvent): void {
   gap: var(--space-4);
   padding: var(--space-6);
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-md);
   backface-visibility: hidden;
@@ -185,6 +386,7 @@ function handleKeydown(event: KeyboardEvent): void {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--space-2);
 }
 
 .flashcard__lang {
@@ -198,6 +400,32 @@ function handleKeydown(event: KeyboardEvent): void {
   font-weight: var(--weight-semibold);
   letter-spacing: 0.04em;
   text-transform: uppercase;
+}
+
+.flashcard__favorite {
+  padding: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  background-color: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.flashcard__favorite:not(.is-favorite):hover {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text);
+}
+
+.flashcard__favorite.is-favorite {
+  color: var(--color-warning);
+}
+
+.flashcard__favorite:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
 }
 
 .flashcard__body {
@@ -223,8 +451,8 @@ function handleKeydown(event: KeyboardEvent): void {
   border-radius: var(--radius-full);
   background-color: var(--color-surface-muted);
   color: var(--color-text-muted);
-  font-size: var(--text-sm);
-  font-weight: var(--weight-semibold);
+  font-size: var(--text-article);
+  font-weight: var(--weight-bold);
   line-height: var(--leading-tight);
 }
 
@@ -250,6 +478,16 @@ function handleKeydown(event: KeyboardEvent): void {
   font-weight: var(--weight-bold);
   line-height: var(--leading-tight);
   word-break: break-word;
+}
+
+@media (min-width: 1024px) {
+  .flashcard__inner {
+    min-height: 360px;
+  }
+
+  .flashcard__text {
+    font-size: 2.75rem;
+  }
 }
 
 .flashcard__plural {
@@ -304,6 +542,10 @@ function handleKeydown(event: KeyboardEvent): void {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .flashcard {
+    transition: none;
+  }
+
   .flashcard__inner {
     transition: none;
   }

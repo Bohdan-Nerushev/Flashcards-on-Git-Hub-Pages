@@ -47,6 +47,12 @@ describe('i18n messages and useI18n', () => {
     expect(ukWithMissingKey.t(unknownKey)).toBe('nonexistent.key');
   });
 
+  it('defaults to en when useI18n is called without arguments', () => {
+    const { locale, t } = useI18n();
+    expect(locale.value).toBe('en');
+    expect(t('study.flipHint')).toBe('Tap to flip · Swipe ←/→');
+  });
+
   it('has identical keys across uk, en, and de dictionaries', () => {
     const enKeys = Object.keys(MESSAGES.en).sort();
     const ukKeys = Object.keys(MESSAGES.uk).sort();

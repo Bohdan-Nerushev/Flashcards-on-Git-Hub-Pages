@@ -9,7 +9,7 @@ describe('useSettingsStore', () => {
 
     expect(store.sourceLang).toBe('de');
     expect(store.targetLang).toBe('uk');
-    expect(store.uiLang).toBe('uk');
+    expect(store.uiLang).toBe('en');
     expect(store.theme).toBe('system');
   });
 
@@ -60,7 +60,7 @@ describe('useSettingsStore', () => {
 
     expect(store.sourceLang).toBe('de');
     expect(store.targetLang).toBe('uk');
-    expect(store.uiLang).toBe('uk');
+    expect(store.uiLang).toBe('en');
     expect(store.theme).toBe('system');
   });
 
@@ -136,7 +136,7 @@ describe('useSettingsStore', () => {
     expect(persisted).toEqual({
       sourceLang: 'uk',
       targetLang: 'de',
-      uiLang: 'uk',
+      uiLang: 'en',
       theme: 'system',
     });
   });
@@ -175,9 +175,9 @@ describe('useSettingsStore', () => {
 
     const store = useSettingsStore();
 
-    store.setUiLang('en');
+    store.setUiLang('uk');
     store.setTheme('dark');
-    expect(store.uiLang).toBe('en');
+    expect(store.uiLang).toBe('uk');
     expect(store.theme).toBe('dark');
 
     // Unsupported UI language, empty study language, and languages absent from registry should be ignored
@@ -185,7 +185,7 @@ describe('useSettingsStore', () => {
     store.setSourceLang('');
     store.setSourceLang('es');
     store.setTargetLang('pt');
-    expect(store.uiLang).toBe('en');
+    expect(store.uiLang).toBe('uk');
     expect(store.sourceLang).toBe('de');
     expect(store.targetLang).toBe('uk');
 
@@ -193,7 +193,7 @@ describe('useSettingsStore', () => {
     expect(persisted).toEqual({
       sourceLang: 'de',
       targetLang: 'uk',
-      uiLang: 'en',
+      uiLang: 'uk',
       theme: 'dark',
     });
   });

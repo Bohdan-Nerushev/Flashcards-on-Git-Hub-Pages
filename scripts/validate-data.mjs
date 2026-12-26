@@ -66,6 +66,9 @@ function validateTopicMeta(item, index, dataDir) {
   if (!isNonEmptyString(item.id)) {
     throw new Error(`topics.json topics[${index}] is missing required field "id"`);
   }
+  if (item.id.trim().toLowerCase() === 'favorites') {
+    throw new Error(`topics.json topics[${index}] uses reserved id "favorites"`);
+  }
   if (!isNonEmptyString(item.file)) {
     throw new Error(`topics.json topics[${index}] ("${item.id}") is missing required field "file"`);
   }

@@ -9,6 +9,7 @@ import { useSettingsStore } from '@/stores/useSettingsStore';
 import { useTopicsStore } from '@/stores/useTopicsStore';
 import { useStudySession } from '@/composables/useStudySession';
 import { STORAGE_KEYS } from '@/data/storage';
+import { MESSAGES } from '@/i18n/messages';
 import type { WordEntry } from '@/types/models';
 
 const SAMPLE_WORDS: WordEntry[] = [
@@ -257,6 +258,21 @@ describe('SettingsModal and AppShell/AppHeader integration', () => {
     const uiLangSelect = wrapper.find<HTMLSelectElement>('#settings-ui-lang');
 
     expect(sourceSelect.findAll('option').map((o) => o.element.value)).toEqual(['de', 'uk', 'en']);
+    expect(sourceSelect.findAll('option').map((o) => o.text())).toEqual([
+      'German',
+      'Ukrainian',
+      'English',
+    ]);
+    expect(targetSelect.findAll('option').map((o) => o.text())).toEqual([
+      'German',
+      'Ukrainian',
+      'English',
+    ]);
+    expect(uiLangSelect.findAll('option').map((o) => o.text())).toEqual([
+      'Ukrainian',
+      'English',
+      'German',
+    ]);
 
     await sourceSelect.setValue('en');
     expect(settingsStore.sourceLang).toBe('en');
@@ -264,8 +280,8 @@ describe('SettingsModal and AppShell/AppHeader integration', () => {
     await targetSelect.setValue('de');
     expect(settingsStore.targetLang).toBe('de');
 
-    await uiLangSelect.setValue('en');
-    expect(settingsStore.uiLang).toBe('en');
+    await uiLangSelect.setValue('de');
+    expect(settingsStore.uiLang).toBe('de');
 
     await wrapper.find('[data-testid="settings-theme-dark"]').trigger('click');
     expect(settingsStore.theme).toBe('dark');
@@ -274,7 +290,7 @@ describe('SettingsModal and AppShell/AppHeader integration', () => {
     expect(persisted).toEqual({
       sourceLang: 'en',
       targetLang: 'de',
-      uiLang: 'en',
+      uiLang: 'de',
       theme: 'dark',
     });
 
@@ -347,7 +363,11 @@ describe('SettingsModal and AppShell/AppHeader integration', () => {
     });
     await nextTick();
 
-    await wrapper.find('[data-testid="settings-swap-btn"]').trigger('click');
+    const swapBtn = wrapper.find('[data-testid="settings-swap-btn"]');
+    expect(swapBtn.exists()).toBe(true);
+    expect(swapBtn.attributes('aria-label')).toBe(MESSAGES.en['settings.swapLanguages']);
+
+    await swapBtn.trigger('click');
     await nextTick();
 
     expect(settingsStore.sourceLang).toBe('uk');

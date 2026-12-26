@@ -47,7 +47,7 @@ Extracted from `src/styles/tokens.css`.
 ## 2. Typography
 - **Sans (`--font-sans`):** `system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif`
 - **Mono (`--font-mono`):** `ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace`
-- **Sizes:** `xs` (`0.75rem`), `sm` (`0.875rem`), `base` (`1rem`), `lg` (`1.125rem`), `xl` (`1.25rem`), `2xl` (`1.5rem`), `3xl` (`2rem`)
+- **Sizes:** `xs` (`0.75rem`), `sm` (`0.875rem`), `base` (`1.0625rem`), `lg` (`1.1875rem`), `xl` (`1.375rem`), `2xl` (`1.625rem`), `3xl` (`2.25rem`), `article` (`1.25rem`)
 - **Line Heights:** `tight` (`1.25`), `normal` (`1.5`), `relaxed` (`1.65`)
 - **Weights:** `normal` (`400`), `medium` (`500`), `semibold` (`600`), `bold` (`700`)
 
@@ -60,5 +60,5 @@ Extracted from `src/styles/tokens.css`.
 - **Transitions:** `fast` (`150ms ease`), `base` (`220ms ease`), `flip` (`420ms cubic-bezier(0.22, 1, 0.36, 1)`)
 - **Reduced Motion:** `@media (prefers-reduced-motion: reduce)` disables 3D flip rotation and falls back to opacity.
 - **Touch Target Minimum:** `44px` (`--touch-target-min`)
-- **Container Max Width:** `960px` (`--container-max-width`)
-- **Card Max Width:** `560px` (`--card-max-width`)
+- **Container Max Width:** `1240px` (`--container-max-width`)
+- **Card Max Width:** `680px` (`--card-max-width`)

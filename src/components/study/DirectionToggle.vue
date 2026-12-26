@@ -48,7 +48,7 @@ const targetLabel = computed(() => props.targetLang.toUpperCase());
       aria-hidden="true"
     >
       <path
-        d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"
+        d="M4 8h16M16 4l4 4-4 4M20 16H4M8 12l-4 4 4 4"
         stroke="currentColor"
         stroke-width="1.75"
         stroke-linecap="round"
@@ -69,7 +69,7 @@ const targetLabel = computed(() => props.targetLang.toUpperCase());
   padding: var(--space-2) var(--space-4);
   background-color: var(--color-surface);
   color: var(--color-text);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-full);
   font-size: var(--text-sm);
   font-weight: var(--weight-semibold);
@@ -82,9 +82,14 @@ const targetLabel = computed(() => props.targetLang.toUpperCase());
     color var(--transition-fast);
 }
 
+@media (min-width: 640px) {
+  .direction-toggle {
+    font-size: var(--text-base);
+  }
+}
+
 .direction-toggle:hover {
   background-color: var(--color-surface-muted);
-  border-color: var(--color-border-strong);
 }
 
 .direction-toggle:focus-visible {

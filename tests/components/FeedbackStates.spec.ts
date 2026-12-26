@@ -13,7 +13,7 @@ describe('LoadingState', () => {
 
     expect(statusEl.exists()).toBe(true);
     expect(statusEl.attributes('aria-busy')).toBe('true');
-    expect(wrapper.text()).toContain(MESSAGES.uk['state.loading']);
+    expect(wrapper.text()).toContain(MESSAGES.en['state.loading']);
   });
 
   it('supports custom message override and reacts to UI language', async () => {

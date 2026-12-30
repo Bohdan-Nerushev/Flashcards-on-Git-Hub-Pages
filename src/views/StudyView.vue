@@ -433,17 +433,19 @@ onBeforeUnmount(() => {
         :total="session.total.value"
       />
 
-      <FlashcardItem
-        :front="session.frontFace.value"
-        :back="session.backFace.value"
-        :is-flipped="session.isFlipped.value"
-        :suppress-transition="session.suppressFlipTransition.value"
-        :is-favorite="isCurrentFavorite"
-        @flip="session.flip()"
-        @toggle-favorite="handleToggleFavorite"
-        @swipe-left="session.next()"
-        @swipe-right="session.previous()"
-      />
+      <div class="study-view__card-slot">
+        <FlashcardItem
+          :front="session.frontFace.value"
+          :back="session.backFace.value"
+          :is-flipped="session.isFlipped.value"
+          :suppress-transition="session.suppressFlipTransition.value"
+          :is-favorite="isCurrentFavorite"
+          @flip="session.flip()"
+          @toggle-favorite="handleToggleFavorite"
+          @swipe-left="session.next()"
+          @swipe-right="session.previous()"
+        />
+      </div>
 
       <StudyControls
         class="study-view__controls"
@@ -547,8 +549,35 @@ onBeforeUnmount(() => {
 }
 
 @media (max-width: 639px) {
+  .study-view {
+    flex: none;
+    height: calc(100vh - 3.75rem - 2 * var(--space-6) - 1px);
+    height: calc(100dvh - 3.75rem - 2 * var(--space-6) - 1px);
+    max-height: calc(100vh - 3.75rem - 2 * var(--space-6) - 1px);
+    max-height: calc(100dvh - 3.75rem - 2 * var(--space-6) - 1px);
+    min-height: 0;
+  }
+
+  .study-view__stage {
+    min-height: 0;
+  }
+
+  .study-view__card-slot {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    padding: var(--space-1);
+    overflow-y: auto;
+    overflow-x: clip;
+  }
+
+  .study-view__card-slot > :deep(.flashcard) {
+    margin-block: auto;
+  }
+
   .study-view__controls {
-    margin-top: auto;
+    flex-shrink: 0;
   }
 }
 

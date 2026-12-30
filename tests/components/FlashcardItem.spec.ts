@@ -207,9 +207,10 @@ describe('FlashcardItem favorites & swipe', () => {
   afterEach(() => {
     vi.restoreAllMocks();
     vi.unstubAllGlobals();
+    document.body.innerHTML = '';
   });
 
-  it('uses study.flipHint in footer while keeping study.flip on aria-label', () => {
+  it('does not render .flashcard__footer while keeping study.flip on aria-label', () => {
     const settings = useSettingsStore();
     settings.setUiLang('en');
 
@@ -223,12 +224,7 @@ describe('FlashcardItem favorites & swipe', () => {
 
     const card = wrapper.find('.flashcard');
     expect(card.attributes('aria-label')).toBe(MESSAGES.en['study.flip']);
-    expect(wrapper.find('.flashcard__face--front .flashcard__hint').text()).toBe(
-      MESSAGES.en['study.flipHint'],
-    );
-    expect(wrapper.find('.flashcard__face--back .flashcard__hint').text()).toBe(
-      MESSAGES.en['study.flipHint'],
-    );
+    expect(wrapper.find('.flashcard__footer').exists()).toBe(false);
   });
 
   it('renders dual-face favorite star buttons and stops click/keydown/pointerdown propagation', async () => {
@@ -299,6 +295,7 @@ describe('FlashcardItem favorites & swipe', () => {
 
   it('commits swipe-left and swipe-right when horizontal lock and >=60px threshold are met, and suppresses click-flip after swipe', async () => {
     const wrapper = mount(FlashcardItem, {
+      attachTo: document.body,
       props: {
         front: sampleFront,
         back: sampleBack,
@@ -378,6 +375,7 @@ describe('FlashcardItem favorites & swipe', () => {
 
   it('isolates translateX on .flashcard from .flashcard__inner and suppresses dragOffsetX under prefers-reduced-motion', async () => {
     const wrapper = mount(FlashcardItem, {
+      attachTo: document.body,
       props: {
         front: sampleFront,
         back: sampleBack,
@@ -426,6 +424,7 @@ describe('FlashcardItem favorites & swipe', () => {
 
   it('enforces exact 59px vs 60px swipe commit threshold', async () => {
     const wrapper = mount(FlashcardItem, {
+      attachTo: document.body,
       props: {
         front: sampleFront,
         back: sampleBack,
@@ -471,6 +470,7 @@ describe('FlashcardItem favorites & swipe', () => {
 
   it('ignores secondary pointers during active multi-touch gesture and completes primary swipe', () => {
     const wrapper = mount(FlashcardItem, {
+      attachTo: document.body,
       props: {
         front: sampleFront,
         back: sampleBack,
@@ -494,6 +494,7 @@ describe('FlashcardItem favorites & swipe', () => {
 
   it('suppresses click-flip on pointercancel/lostpointercapture after drag lock, but allows click-flip when cancelled before lock', async () => {
     const wrapper = mount(FlashcardItem, {
+      attachTo: document.body,
       props: {
         front: sampleFront,
         back: sampleBack,
@@ -572,6 +573,63 @@ describe('FlashcardItem favorites & swipe', () => {
     dispatchPointer(cardEl, 'pointermove', { pointerId: 4, clientX: 130, clientY: 100 });
     dispatchPointer(cardEl, 'pointerup', { pointerId: 4, clientX: 130, clientY: 100 });
     expect(wrapper.emitted('swipe-left')).toHaveLength(1);
+
+    wrapper.unmount();
+  });
+
+  it('tracks window pointermove with slight vertical jitter on touch swipe and prevents touchmove default only while dragging', async () => {
+    const wrapper = mount(FlashcardItem, {
+      attachTo: document.body,
+      props: {
+        front: sampleFront,
+        back: sampleBack,
+        isFlipped: false,
+      },
+    });
+    const cardEl = wrapper.find('.flashcard').element;
+
+    // touchmove when NOT dragging -> must NOT call preventDefault
+    const idleTouchMove = new Event('touchmove', { bubbles: true, cancelable: true });
+    cardEl.dispatchEvent(idleTouchMove);
+    expect(idleTouchMove.defaultPrevented).toBe(false);
+
+    // Touch swipe starting on card with slight vertical jitter (dx=10, dy=11 -> 11 <= 10*1.2) then horizontal move on window (dx=75, dy=12)
+    dispatchPointer(cardEl, 'pointerdown', {
+      pointerId: 1,
+      pointerType: 'touch',
+      clientX: 100,
+      clientY: 100,
+    });
+    dispatchPointer(window as unknown as Element, 'pointermove', {
+      pointerId: 1,
+      pointerType: 'touch',
+      clientX: 110,
+      clientY: 111,
+    });
+    await wrapper.vm.$nextTick();
+    expect(wrapper.find('.flashcard').classes()).not.toContain('is-dragging');
+
+    dispatchPointer(window as unknown as Element, 'pointermove', {
+      pointerId: 1,
+      pointerType: 'touch',
+      clientX: 175,
+      clientY: 112,
+    });
+    await wrapper.vm.$nextTick();
+    expect(wrapper.find('.flashcard').classes()).toContain('is-dragging');
+
+    // touchmove while dragging -> MUST call preventDefault
+    const activeTouchMove = new Event('touchmove', { bubbles: true, cancelable: true });
+    cardEl.dispatchEvent(activeTouchMove);
+    expect(activeTouchMove.defaultPrevented).toBe(true);
+
+    dispatchPointer(window as unknown as Element, 'pointerup', {
+      pointerId: 1,
+      pointerType: 'touch',
+      clientX: 175,
+      clientY: 112,
+    });
+    expect(wrapper.emitted('swipe-right')).toHaveLength(1);
 
     wrapper.unmount();
   });

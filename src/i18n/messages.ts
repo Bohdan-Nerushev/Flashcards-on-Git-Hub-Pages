@@ -27,7 +27,6 @@ export interface Messages {
   'study.completedTitle': string;
   'study.completedMessage': string;
   'study.missingTranslation': string;
-  'study.flipHint': string;
   'favorites.title': string;
   'favorites.subtitle': string;
   'favorites.add': string;
@@ -74,7 +73,6 @@ const uk: Messages = {
   'study.completedTitle': 'Набір завершено!',
   'study.completedMessage': 'Ви переглянули всі {total} карток у цій темі.',
   'study.missingTranslation': 'Переклад мовою «{lang}» відсутній',
-  'study.flipHint': 'Натисніть, щоб перевернути · Свайп ←/→',
   'favorites.title': 'Обране',
   'favorites.subtitle': 'Збережені картки з усіх тем',
   'favorites.add': 'Додати в обране',
@@ -117,7 +115,6 @@ const en: Messages = {
   'study.completedTitle': 'Deck completed!',
   'study.completedMessage': 'You reviewed all {total} cards in this topic.',
   'study.missingTranslation': 'No translation available for "{lang}"',
-  'study.flipHint': 'Tap to flip · Swipe ←/→',
   'favorites.title': 'Favorites',
   'favorites.subtitle': 'Saved cards across all topics',
   'favorites.add': 'Add to favorites',
@@ -160,7 +157,6 @@ const de: Messages = {
   'study.completedTitle': 'Deck abgeschlossen!',
   'study.completedMessage': 'Du hast alle {total} Karten in diesem Thema angesehen.',
   'study.missingTranslation': 'Keine Übersetzung für „{lang}“ vorhanden',
-  'study.flipHint': 'Tippen zum Umdrehen · Wischen ←/→',
   'favorites.title': 'Favoriten',
   'favorites.subtitle': 'Gespeicherte Karten aus allen Themen',
   'favorites.add': 'Zu Favoriten hinzufügen',

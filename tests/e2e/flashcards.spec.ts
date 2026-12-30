@@ -188,6 +188,16 @@ test.describe('Flashcards E2E', () => {
     const frontText = page.locator('.flashcard__face--front .flashcard__text');
     const progressText = page.locator('.progress-bar__text');
 
+    // Verify favicon link exists, ends with favicon.svg, and fetches with HTTP 200
+    const faviconHref = await page.locator('head link[rel="icon"]').getAttribute('href');
+    expect(faviconHref).toBeTruthy();
+    expect(faviconHref!).toMatch(/favicon\.svg$/);
+    const faviconResponse = await page.request.get(new URL(faviconHref!, page.url()).toString());
+    expect(faviconResponse.status()).toBe(200);
+
+    // Verify flip hint footer was removed from FlashcardItem
+    await expect(page.locator('.flashcard__footer')).toHaveCount(0);
+
     const firstCardText = (await frontText.innerText()).trim();
     expect(firstCardText.length).toBeGreaterThan(0);
     await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
@@ -511,6 +521,39 @@ test.describe('Flashcards E2E', () => {
           Math.abs(mobileLayout!.shuffle.width - mobileLayout!.controls.width),
           `${viewport.name} Shuffle spans full width`,
         ).toBeLessThanOrEqual(2);
+
+        // Verify StudyControls position stays fixed even when card content is very tall
+        const beforeControls = await page.locator('.study-controls').boundingBox();
+        const beforeSlot = await page.locator('.study-view__card-slot').boundingBox();
+        expect(beforeControls).not.toBeNull();
+        expect(beforeSlot).not.toBeNull();
+
+        await page.evaluate(() => {
+          const body = document.querySelector('.flashcard__face--front .flashcard__body');
+          if (body) {
+            const spacer = document.createElement('p');
+            spacer.id = 'e2e-tall-card-spacer';
+            spacer.style.minHeight = '700px';
+            spacer.textContent = 'Tall content';
+            body.appendChild(spacer);
+          }
+        });
+
+        const afterControls = await page.locator('.study-controls').boundingBox();
+        const afterSlot = await page.locator('.study-view__card-slot').boundingBox();
+        expect(afterControls).not.toBeNull();
+        expect(afterSlot).not.toBeNull();
+        expect(Math.abs(afterControls!.y - beforeControls!.y)).toBeLessThanOrEqual(1);
+        expect(
+          Math.abs(
+            afterControls!.y + afterControls!.height - (beforeControls!.y + beforeControls!.height),
+          ),
+        ).toBeLessThanOrEqual(1);
+        expect(afterControls!.y).toBeGreaterThanOrEqual(afterSlot!.y + afterSlot!.height - 1);
+
+        await page.evaluate(() => {
+          document.getElementById('e2e-tall-card-spacer')?.remove();
+        });
       } else {
         // Tablet & Desktop (>=480px): all 3 controls on a single row
         const controlRowTops = await page.evaluate(() => {
@@ -830,5 +873,91 @@ test.describe('Flashcards E2E', () => {
     await page.mouse.move(centerX - 100, centerY, { steps: 6 });
     await page.mouse.up();
     await expect(page.locator('#session-complete-title')).toHaveText('Deck completed!');
+  });
+
+  test('mobile touch swipe (hasTouch: true, 375x812) navigates with vertical jitter without flipping', async ({
+    browser,
+  }) => {
+    const context = await browser.newContext({
+      hasTouch: true,
+      viewport: { width: 375, height: 812 },
+    });
+
+    try {
+      const page = await context.newPage();
+      const touchWatcher = attachNetworkAndErrorWatchers(page);
+
+      const { total } = await selectFirstTopic(page);
+      const flashcard = page.locator('.flashcard');
+      const progressText = page.locator('.progress-bar__text');
+
+      const box = await flashcard.boundingBox();
+      expect(box).not.toBeNull();
+      const startX = box!.x + box!.width / 2;
+      const startY = box!.y + box!.height / 2;
+
+      const dispatchTouchSwipe = async (dx: number, dy: number) => {
+        await flashcard.evaluate(
+          (el, { x, y, deltaX, deltaY }) => {
+            const pointerId = 7;
+            el.dispatchEvent(
+              new PointerEvent('pointerdown', {
+                bubbles: true,
+                cancelable: true,
+                pointerId,
+                pointerType: 'touch',
+                clientX: x,
+                clientY: y,
+              }),
+            );
+            window.dispatchEvent(
+              new PointerEvent('pointermove', {
+                bubbles: true,
+                cancelable: true,
+                pointerId,
+                pointerType: 'touch',
+                clientX: x + Math.sign(deltaX) * 10,
+                clientY: y + Math.sign(deltaY) * 11,
+              }),
+            );
+            window.dispatchEvent(
+              new PointerEvent('pointermove', {
+                bubbles: true,
+                cancelable: true,
+                pointerId,
+                pointerType: 'touch',
+                clientX: x + deltaX,
+                clientY: y + deltaY,
+              }),
+            );
+            window.dispatchEvent(
+              new PointerEvent('pointerup', {
+                bubbles: true,
+                cancelable: true,
+                pointerId,
+                pointerType: 'touch',
+                clientX: x + deltaX,
+                clientY: y + deltaY,
+              }),
+            );
+          },
+          { x: startX, y: startY, deltaX: dx, deltaY: dy },
+        );
+      };
+
+      // Touch swipe left with slight vertical jitter -> Next card (2 / total) without flipping
+      await dispatchTouchSwipe(-90, 12);
+      await expect(progressText).toHaveText(`2 / ${total}`);
+      await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+      // Touch swipe right with slight vertical jitter -> Previous card (1 / total) without flipping
+      await dispatchTouchSwipe(90, -10);
+      await expect(progressText).toHaveText(`1 / ${total}`);
+      await expect(flashcard).toHaveAttribute('aria-pressed', 'false');
+
+      touchWatcher.assertClean();
+    } finally {
+      await context.close();
+    }
   });
 });

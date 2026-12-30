@@ -50,7 +50,7 @@ describe('i18n messages and useI18n', () => {
   it('defaults to en when useI18n is called without arguments', () => {
     const { locale, t } = useI18n();
     expect(locale.value).toBe('en');
-    expect(t('study.flipHint')).toBe('Tap to flip · Swipe ←/→');
+    expect(t('study.flip')).toBe('Flip');
   });
 
   it('has identical keys across uk, en, and de dictionaries', () => {

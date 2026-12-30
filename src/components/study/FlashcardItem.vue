@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, ref } from 'vue';
+import { computed, onBeforeUnmount, onMounted, ref } from 'vue';
 import type { CardFaceDescriptor } from '@/composables/useStudySession';
 import { useI18n } from '@/i18n/messages';
 import { useSettingsStore } from '@/stores/useSettingsStore';
@@ -33,10 +33,12 @@ const emit = defineEmits<{
 const settings = useSettingsStore();
 const { t } = useI18n(() => settings.uiLang);
 
+const flashcardEl = ref<HTMLElement | null>(null);
 const isDragging = ref(false);
 const dragOffsetX = ref(0);
 
 let activePointerId: number | null = null;
+let pointerTarget: HTMLElement | null = null;
 let capturedElement: HTMLElement | null = null;
 let startX = 0;
 let startY = 0;
@@ -62,9 +64,11 @@ function prefersReducedMotion(): boolean {
 
 function setWindowPointerListeners(active: boolean): void {
   if (active) {
+    window.addEventListener('pointermove', handlePointerMove);
     window.addEventListener('pointerup', handlePointerUp);
     window.addEventListener('pointercancel', handlePointerCancel);
   } else {
+    window.removeEventListener('pointermove', handlePointerMove);
     window.removeEventListener('pointerup', handlePointerUp);
     window.removeEventListener('pointercancel', handlePointerCancel);
   }
@@ -88,6 +92,7 @@ function updatePointerCapture(
 
 function resetPointerState(): void {
   activePointerId = null;
+  pointerTarget = null;
   capturedElement = null;
   isDragging.value = false;
   dragOffsetX.value = 0;
@@ -134,6 +139,7 @@ function handlePointerDown(event: PointerEvent): void {
   didSwipe = false;
   isReducedMotion = prefersReducedMotion();
   activePointerId = event.pointerId;
+  pointerTarget = (event.currentTarget as HTMLElement | null) ?? flashcardEl.value;
   startX = event.clientX;
   startY = event.clientY;
   setWindowPointerListeners(true);
@@ -145,11 +151,14 @@ function tryLockHorizontalSwipe(event: PointerEvent, dx: number, dy: number): bo
     Math.abs(dx) > Math.abs(dy) * SWIPE_AXIS_RATIO
   ) {
     isDragging.value = true;
-    capturedElement = event.currentTarget as HTMLElement | null;
+    capturedElement = pointerTarget ?? flashcardEl.value;
     updatePointerCapture(capturedElement, event.pointerId, true);
     return true;
   }
-  if (Math.abs(dy) > SWIPE_LOCK_THRESHOLD_PX) {
+  if (
+    Math.abs(dy) > SWIPE_LOCK_THRESHOLD_PX &&
+    Math.abs(dy) > Math.abs(dx) * SWIPE_AXIS_RATIO
+  ) {
     resetPointerState();
   }
   return false;
@@ -204,13 +213,25 @@ function handlePointerCancel(event: PointerEvent): void {
   resetPointerState();
 }
 
+function handleTouchMove(event: TouchEvent): void {
+  if (isDragging.value && event.cancelable) {
+    event.preventDefault();
+  }
+}
+
+onMounted(() => {
+  flashcardEl.value?.addEventListener('touchmove', handleTouchMove, { passive: false });
+});
+
 onBeforeUnmount(() => {
   setWindowPointerListeners(false);
+  flashcardEl.value?.removeEventListener('touchmove', handleTouchMove);
 });
 </script>
 
 <template>
   <div
+    ref="flashcardEl"
     class="flashcard"
     :class="{
       'is-flipped': isFlipped,
@@ -225,7 +246,6 @@ onBeforeUnmount(() => {
     @click="handleFlip"
     @keydown="handleKeydown"
     @pointerdown="handlePointerDown"
-    @pointermove="handlePointerMove"
     @pointerup="handlePointerUp"
     @pointercancel="handlePointerCancel"
     @lostpointercapture="handlePointerCancel"
@@ -316,10 +336,6 @@ onBeforeUnmount(() => {
             </div>
           </template>
         </div>
-
-        <footer class="flashcard__footer">
-          <span class="flashcard__hint">{{ t('study.flipHint') }}</span>
-        </footer>
       </section>
     </div>
   </div>
@@ -333,6 +349,7 @@ onBeforeUnmount(() => {
   perspective: 1000px;
   touch-action: pan-y;
   cursor: pointer;
+  -webkit-user-select: none;
   user-select: none;
   border-radius: var(--radius-xl);
   transition: transform var(--transition-fast);
@@ -529,16 +546,6 @@ onBeforeUnmount(() => {
   color: var(--color-warning);
   font-size: var(--text-base);
   font-weight: var(--weight-medium);
-}
-
-.flashcard__footer {
-  display: flex;
-  justify-content: center;
-}
-
-.flashcard__hint {
-  color: var(--color-text-muted);
-  font-size: var(--text-xs);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -172,7 +172,9 @@ describe('StudyView', () => {
     await nextTick();
 
     expect(wrapper.find('[role="status"][aria-busy="true"]').exists()).toBe(false);
-    expect(wrapper.find('.flashcard').exists()).toBe(true);
+    expect(wrapper.find('.study-view__stage .study-view__card-slot .flashcard').exists()).toBe(true);
+    expect(wrapper.find('.study-view__card-slot .study-controls').exists()).toBe(false);
+    expect(wrapper.find('.study-view__stage > .study-controls').exists()).toBe(true);
     expect(wrapper.find('[data-testid="direction-toggle"]').exists()).toBe(true);
     expect(wrapper.find('[role="progressbar"]').exists()).toBe(true);
     expect(wrapper.find('.study-controls').exists()).toBe(true);

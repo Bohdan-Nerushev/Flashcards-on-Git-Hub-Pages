@@ -134,8 +134,10 @@ describe('Study Controls Components', () => {
       });
 
       expect(wrapper.text()).toContain(MESSAGES.en['study.completedTitle']);
-      expect(wrapper.text()).toContain('Everyday Objects');
-      expect(wrapper.text()).toContain('12');
+      expect(wrapper.find('.session-complete__topic').text()).toBe('Everyday Objects');
+      expect(wrapper.find('.session-complete__stat').text()).toBe('12 / 12');
+      expect(wrapper.find('.session-complete__message').exists()).toBe(false);
+      expect(wrapper.findAll('.session-complete__actions .session-complete__btn')).toHaveLength(2);
 
       const restartBtn = wrapper
         .findAll('button')

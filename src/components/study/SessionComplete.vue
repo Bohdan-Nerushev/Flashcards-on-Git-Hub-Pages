@@ -16,8 +16,8 @@ const emit = defineEmits<{
 const settingsStore = useSettingsStore();
 const { t } = useI18n(() => settingsStore.uiLang);
 
-const completedSummary = computed(() =>
-  t('study.completedMessage', { total: props.totalCards }),
+const progressBadgeText = computed(() =>
+  t('study.progress', { current: props.totalCards, total: props.totalCards }),
 );
 </script>
 
@@ -31,15 +31,15 @@ const completedSummary = computed(() =>
       aria-hidden="true"
     >
       <svg
-        width="32"
-        height="32"
+        width="28"
+        height="28"
         viewBox="0 0 24 24"
         fill="none"
       >
         <path
-          d="M20 6L9 17l-5-5"
+          d="M5 13l4 4L19 7"
           stroke="currentColor"
-          stroke-width="2.25"
+          stroke-width="2.5"
           stroke-linecap="round"
           stroke-linejoin="round"
         />
@@ -57,9 +57,24 @@ const completedSummary = computed(() =>
       {{ topicTitle }}
     </p>
 
-    <p class="session-complete__message">
-      {{ completedSummary }}
-    </p>
+    <div class="session-complete__stat">
+      <svg
+        width="15"
+        height="15"
+        viewBox="0 0 24 24"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M5 13l4 4L19 7"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+      <span>{{ progressBadgeText }}</span>
+    </div>
 
     <div class="session-complete__actions">
       <button
@@ -86,14 +101,14 @@ const completedSummary = computed(() =>
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--space-4);
+  gap: var(--space-3);
   width: 100%;
   max-width: var(--card-max-width);
   margin-inline: auto;
-  padding: var(--space-10) var(--space-6);
+  padding: var(--space-8) var(--space-5);
   text-align: center;
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-md);
 }
@@ -102,10 +117,12 @@ const completedSummary = computed(() =>
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 4rem;
-  height: 4rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: var(--space-1);
   border-radius: var(--radius-full);
-  background-color: var(--color-accent-subtle);
+  background-color: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
   color: var(--color-success);
 }
 
@@ -118,37 +135,53 @@ const completedSummary = computed(() =>
 }
 
 .session-complete__topic {
+  display: inline-block;
+  max-width: 100%;
   margin: 0;
-  color: var(--color-accent);
-  font-size: var(--text-lg);
+  padding: var(--space-1) var(--space-4);
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-size: var(--text-sm);
   font-weight: var(--weight-semibold);
+  line-height: var(--leading-normal);
+  overflow-wrap: anywhere;
 }
 
-.session-complete__message {
-  margin: 0;
-  color: var(--color-text-muted);
-  font-size: var(--text-base);
-  line-height: var(--leading-normal);
+.session-complete__stat {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-4);
+  border-radius: var(--radius-full);
+  background-color: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  color: var(--color-success);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  font-variant-numeric: tabular-nums;
 }
 
 .session-complete__actions {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  flex-direction: column;
   gap: var(--space-3);
-  margin-top: var(--space-2);
+  width: 100%;
+  margin-top: var(--space-3);
 }
 
 .session-complete__btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  width: 100%;
   min-width: var(--touch-target-min);
-  min-height: var(--touch-target-min);
-  padding: var(--space-2) var(--space-5);
+  min-height: 48px;
+  padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-md);
   font-size: var(--text-base);
-  font-weight: var(--weight-medium);
+  font-weight: var(--weight-semibold);
   text-decoration: none;
   cursor: pointer;
   transition:
@@ -174,12 +207,12 @@ const completedSummary = computed(() =>
 }
 
 .session-complete__btn--secondary {
-  background-color: var(--color-surface-muted);
+  background-color: var(--color-surface-elevated);
   color: var(--color-text);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-border-strong);
 }
 
 .session-complete__btn--secondary:hover {
-  border-color: var(--color-border-strong);
+  background-color: var(--color-surface-muted);
 }
 </style>

@@ -254,9 +254,26 @@ test.describe('Flashcards E2E', () => {
     await finishButton.click();
 
     await expect(page.locator('#session-complete-title')).toHaveText('Deck completed!');
+    await expect(page.locator('.study-view__title')).toHaveCount(0);
+    await expect(page.locator('.session-complete__message')).toHaveCount(0);
+    await expect(page.locator('.session-complete__topic')).toBeVisible();
+    await expect(page.locator('.session-complete__stat')).toHaveText(`${total} / ${total}`);
+
+    const restartBtn = page.getByRole('button', { name: 'Restart' });
+    const completeBackLink = page.locator('.session-complete__actions').getByRole('link', {
+      name: 'Back to topics',
+    });
+    const restartBox = await restartBtn.boundingBox();
+    const backBox = await completeBackLink.boundingBox();
+    expect(restartBox).not.toBeNull();
+    expect(backBox).not.toBeNull();
+    expect(restartBox!.height).toBeGreaterThanOrEqual(44);
+    expect(backBox!.height).toBeGreaterThanOrEqual(44);
+    expect(Math.abs(restartBox!.width - backBox!.width)).toBeLessThanOrEqual(2);
+    expect(backBox!.y).toBeGreaterThan(restartBox!.y + restartBox!.height - 1);
 
     // Restart deck
-    await page.getByRole('button', { name: 'Restart' }).click();
+    await restartBtn.click();
     await expect(progressText).toHaveText(`1 / ${total}`);
     await expect(frontText).toHaveText(firstCardText);
 

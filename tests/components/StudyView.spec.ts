@@ -354,13 +354,18 @@ describe('StudyView', () => {
     await clickNext(); // past last card -> complete
 
     expect(wrapper.find('.session-complete').exists()).toBe(true);
+    expect(wrapper.find('.study-view__stage--complete').exists()).toBe(true);
+    expect(wrapper.find('.study-view__title').exists()).toBe(false);
+    expect(wrapper.find('.session-complete__stat').text()).toBe('3 / 3');
     expect(wrapper.text()).toContain(MESSAGES.en['study.completedTitle']);
+    expect(wrapper.find('[aria-live="polite"]').text()).toContain(MESSAGES.en['study.completedTitle']);
 
     const restartBtn = findButtonByText(wrapper, MESSAGES.en['study.restart']);
     await restartBtn.trigger('click');
     await nextTick();
 
     expect(wrapper.find('.session-complete').exists()).toBe(false);
+    expect(wrapper.find('.study-view__title').exists()).toBe(true);
     expect(wrapper.find('.flashcard').exists()).toBe(true);
     expect(wrapper.text()).toContain('1 / 3');
     expect(useProgressStore().getTopicProgress('everyday-objects')?.currentIndex).toBe(0);

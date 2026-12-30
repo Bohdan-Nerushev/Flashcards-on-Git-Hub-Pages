@@ -390,7 +390,10 @@ onBeforeUnmount(() => {
         <span class="study-view__back-label">{{ t('study.back') }}</span>
       </RouterLink>
 
-      <h1 class="study-view__title">
+      <h1
+        v-if="!session.isCompleted.value"
+        class="study-view__title"
+      >
         {{ topicTitle }}
       </h1>
 
@@ -453,7 +456,7 @@ onBeforeUnmount(() => {
 
     <div
       v-else-if="session.isCompleted.value"
-      class="study-view__stage"
+      class="study-view__stage study-view__stage--complete"
     >
       <SessionComplete
         :topic-title="topicTitle"
@@ -594,6 +597,11 @@ onBeforeUnmount(() => {
   width: 100%;
   padding: var(--space-1);
   overflow-x: clip;
+}
+
+.study-view__stage--complete {
+  justify-content: center;
+  align-items: center;
 }
 
 @media (max-width: 639px) {

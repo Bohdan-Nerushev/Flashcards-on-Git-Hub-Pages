@@ -464,6 +464,14 @@ test.describe('Flashcards E2E', () => {
       await assertNoHorizontalOverflow(page, `${viewport.name} StudyView`);
       await assertInteractiveTouchTargets(page, `${viewport.name} StudyView`);
 
+      if (viewport.width >= 640) {
+        await expect(page.locator('.app-header')).toBeVisible();
+        await expect(page.getByTestId('study-mobile-settings-btn')).toBeHidden();
+      } else {
+        await expect(page.locator('.app-header')).toBeHidden();
+        await expect(page.getByTestId('study-mobile-settings-btn')).toBeVisible();
+      }
+
       // Verify FlashcardItem faces do not clip or scroll internally
       const faceMetrics = await page.evaluate(() => {
         const faces = Array.from(document.querySelectorAll<HTMLElement>('.flashcard__face'));
@@ -960,4 +968,103 @@ test.describe('Flashcards E2E', () => {
       await context.close();
     }
   });
+
+  for (const height of [700, 812] as const) {
+    test(`mobile compact study layout (375x${height}) fits 100dvh with aligned top bar and focus-restoring settings`, async ({
+      page,
+    }) => {
+      await page.setViewportSize({ width: 375, height });
+      await selectFirstTopic(page);
+      await expect(page.locator('.flashcard')).toBeVisible();
+
+      // AppHeader is hidden on mobile StudyView
+      await expect(page.locator('.app-header')).toBeHidden();
+
+      const backBtn = page.locator('.study-view__back');
+      const directionToggle = page.getByTestId('direction-toggle');
+      const settingsBtn = page.getByTestId('study-mobile-settings-btn');
+      const titleEl = page.locator('h1.study-view__title');
+      const progressBar = page.locator('.progress-bar');
+      const flashcard = page.locator('.flashcard');
+      const controls = page.locator('.study-controls');
+
+      await expect(backBtn).toBeVisible();
+      await expect(directionToggle).toBeVisible();
+      await expect(settingsBtn).toBeVisible();
+
+      const metrics = await page.evaluate(() => {
+        const back = document.querySelector('.study-view__back')?.getBoundingClientRect();
+        const dir = document
+          .querySelector('[data-testid="direction-toggle"]')
+          ?.getBoundingClientRect();
+        const settings = document
+          .querySelector('[data-testid="study-mobile-settings-btn"]')
+          ?.getBoundingClientRect();
+        const title = document.querySelector('h1.study-view__title');
+        const titleRect = title?.getBoundingClientRect();
+        const progress = document.querySelector('.progress-bar')?.getBoundingClientRect();
+        const card = document.querySelector('.flashcard')?.getBoundingClientRect();
+        const ctrl = document.querySelector('.study-controls')?.getBoundingClientRect();
+
+        if (!back || !dir || !settings || !title || !titleRect || !progress || !card || !ctrl) {
+          return null;
+        }
+
+        return {
+          back,
+          dir,
+          settings,
+          titleRect,
+          titleScrollWidth: title.scrollWidth,
+          titleClientWidth: title.clientWidth,
+          progress,
+          card,
+          ctrl,
+          viewportWidth: window.innerWidth,
+          viewportHeight: window.innerHeight,
+        };
+      });
+
+      expect(metrics).not.toBeNull();
+
+      // Top bar controls >= 44x44 and aligned on a single row
+      expect(metrics!.back.width).toBeGreaterThanOrEqual(43.5);
+      expect(metrics!.back.height).toBeGreaterThanOrEqual(43.5);
+      expect(metrics!.settings.width).toBeGreaterThanOrEqual(43.5);
+      expect(metrics!.settings.height).toBeGreaterThanOrEqual(43.5);
+
+      const tops = [metrics!.back.top, metrics!.dir.top, metrics!.settings.top];
+      expect(Math.max(...tops) - Math.min(...tops)).toBeLessThanOrEqual(6);
+
+      // DirectionToggle centered within <= 12px of viewport midpoint
+      const dirCenterX = metrics!.dir.left + metrics!.dir.width / 2;
+      expect(Math.abs(dirCenterX - metrics!.viewportWidth / 2)).toBeLessThanOrEqual(12);
+
+      // Title sits below top bar and above progress bar without horizontal clipping
+      const topBarBottom = Math.max(
+        metrics!.back.bottom,
+        metrics!.dir.bottom,
+        metrics!.settings.bottom,
+      );
+      expect(metrics!.titleRect.top).toBeGreaterThanOrEqual(topBarBottom - 1);
+      expect(metrics!.progress.top).toBeGreaterThanOrEqual(metrics!.titleRect.bottom - 1);
+      expect(metrics!.titleScrollWidth).toBeLessThanOrEqual(metrics!.titleClientWidth);
+
+      // FlashcardItem and StudyControls fit cleanly inside 100dvh without overlap or clipping
+      expect(metrics!.card.bottom).toBeLessThanOrEqual(metrics!.ctrl.top + 1);
+      expect(metrics!.ctrl.bottom).toBeLessThanOrEqual(metrics!.viewportHeight + 1);
+      await expect(titleEl).toBeVisible();
+      await expect(progressBar).toBeVisible();
+      await expect(flashcard).toBeVisible();
+      await expect(controls).toBeVisible();
+
+      // Mobile settings button opens SettingsModal and closing restores focus to it
+      await settingsBtn.click();
+      const dialog = page.getByRole('dialog');
+      await expect(dialog).toBeVisible();
+      await page.getByTestId('settings-close-btn').click();
+      await expect(dialog).toBeHidden();
+      await expect(settingsBtn).toBeFocused();
+    });
+  }
 });

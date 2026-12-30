@@ -1,13 +1,18 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { computed, provide, ref } from 'vue';
+import { useRoute } from 'vue-router';
 import AppHeader from './AppHeader.vue';
 import SettingsModal from '@/components/settings/SettingsModal.vue';
 
+const route = useRoute();
+const isStudyRoute = computed(() => route.name === 'study');
 const isSettingsOpen = ref(false);
 
 function handleOpenSettings(): void {
   isSettingsOpen.value = true;
 }
+
+provide('openSettings', handleOpenSettings);
 
 function handleCloseSettings(): void {
   isSettingsOpen.value = false;
@@ -15,7 +20,10 @@ function handleCloseSettings(): void {
 </script>
 
 <template>
-  <div class="app-shell">
+  <div
+    class="app-shell"
+    :class="{ 'app-shell--study': isStudyRoute }"
+  >
     <AppHeader @open-settings="handleOpenSettings" />
     <main class="app-shell__main container">
       <slot />
@@ -41,5 +49,15 @@ function handleCloseSettings(): void {
   flex-direction: column;
   flex: 1;
   padding-block: var(--space-6);
+}
+
+@media (max-width: 639px) {
+  .app-shell--study :deep(.app-header) {
+    display: none;
+  }
+
+  .app-shell--study .app-shell__main {
+    padding: 0;
+  }
 }
 </style>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
+import { computed, inject, nextTick, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
 import DirectionToggle from '@/components/study/DirectionToggle.vue';
 import FlashcardItem from '@/components/study/FlashcardItem.vue';
@@ -26,6 +26,11 @@ const topicsStore = useTopicsStore();
 const favoritesStore = useFavoritesStore();
 const settingsStore = useSettingsStore();
 const { t } = useI18n(() => settingsStore.uiLang);
+const openSettings = inject<(() => void) | null>('openSettings', null);
+
+function handleOpenSettings(): void {
+  openSettings?.();
+}
 
 const topicId = computed(() => {
   const raw = route.params.topicId;
@@ -365,10 +370,11 @@ onBeforeUnmount(() => {
       <RouterLink
         to="/"
         class="study-view__back touch-target"
+        :aria-label="t('study.back')"
       >
         <svg
-          width="18"
-          height="18"
+          width="20"
+          height="20"
           viewBox="0 0 24 24"
           fill="none"
           aria-hidden="true"
@@ -381,7 +387,7 @@ onBeforeUnmount(() => {
             stroke-linejoin="round"
           />
         </svg>
-        <span>{{ t('study.back') }}</span>
+        <span class="study-view__back-label">{{ t('study.back') }}</span>
       </RouterLink>
 
       <h1 class="study-view__title">
@@ -390,10 +396,42 @@ onBeforeUnmount(() => {
 
       <DirectionToggle
         v-if="isReady && !session.isCompleted.value"
+        class="study-view__direction"
         :source-lang="settingsStore.sourceLang"
         :target-lang="settingsStore.targetLang"
         @swap="settingsStore.swapDirection()"
       />
+
+      <button
+        type="button"
+        class="study-view__settings-btn touch-target"
+        data-testid="study-mobile-settings-btn"
+        :aria-label="t('settings.title')"
+        @click="handleOpenSettings"
+      >
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          aria-hidden="true"
+        >
+          <path
+            d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
     </header>
 
     <LoadingState v-if="isLoading" />
@@ -535,6 +573,16 @@ onBeforeUnmount(() => {
   .study-view__title {
     order: 0;
     flex: 1 1 auto;
+    font-size: var(--text-xl);
+    text-align: center;
+  }
+
+  .study-view__back-label {
+    display: inline;
+  }
+
+  .study-view__settings-btn {
+    display: none;
   }
 }
 
@@ -551,15 +599,79 @@ onBeforeUnmount(() => {
 @media (max-width: 639px) {
   .study-view {
     flex: none;
-    height: calc(100vh - 3.75rem - 2 * var(--space-6) - 1px);
-    height: calc(100dvh - 3.75rem - 2 * var(--space-6) - 1px);
-    max-height: calc(100vh - 3.75rem - 2 * var(--space-6) - 1px);
-    max-height: calc(100dvh - 3.75rem - 2 * var(--space-6) - 1px);
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100vh;
+    max-height: 100dvh;
     min-height: 0;
+    padding: 12px 14px 14px;
+    gap: 10px;
+  }
+
+  .study-view__header {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 10px var(--space-2);
+  }
+
+  .study-view__back {
+    grid-column: 1;
+    justify-self: start;
+    width: var(--touch-target-min);
+    height: var(--touch-target-min);
+    padding: 0;
+    justify-content: center;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+  }
+
+  .study-view__back-label {
+    display: none;
+  }
+
+  .study-view__direction {
+    grid-column: 2;
+    justify-self: center;
+  }
+
+  .study-view__settings-btn {
+    grid-column: 3;
+    justify-self: end;
+    width: var(--touch-target-min);
+    height: var(--touch-target-min);
+    padding: 0;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+  }
+
+  .study-view__settings-btn:hover {
+    background-color: var(--color-surface-muted);
+  }
+
+  .study-view__settings-btn:focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 2px;
+  }
+
+  .study-view__title {
+    grid-column: 1 / -1;
+    order: 4;
+    text-align: left;
+    font-size: var(--text-base);
+    font-weight: var(--weight-bold);
+    line-height: 1.3;
+    overflow-wrap: anywhere;
   }
 
   .study-view__stage {
     min-height: 0;
+    gap: 10px;
+    padding: 0;
   }
 
   .study-view__card-slot {
@@ -567,7 +679,7 @@ onBeforeUnmount(() => {
     flex-direction: column;
     flex: 1;
     min-height: 0;
-    padding: var(--space-1);
+    padding: 2px;
     overflow-y: auto;
     overflow-x: clip;
   }

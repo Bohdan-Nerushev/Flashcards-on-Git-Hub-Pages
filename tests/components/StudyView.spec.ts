@@ -530,6 +530,38 @@ describe('StudyView', () => {
     wrapper.unmount();
   });
 
+  it('renders mobile settings button with settings.title aria-label, invokes injected openSettings, and shows full topic title', async () => {
+    useTopicsStore().registry = SAMPLE_REGISTRY;
+    vi.stubGlobal('fetch', vi.fn(() => Promise.resolve(createJsonResponse(SAMPLE_TOPIC))));
+
+    const openSettingsSpy = vi.fn();
+    const router = createAppRouter();
+    await router.push('/topics/everyday-objects');
+    await router.isReady();
+
+    const wrapper = mount(StudyView, {
+      attachTo: document.body,
+      global: {
+        plugins: [router],
+        provide: {
+          openSettings: openSettingsSpy,
+        },
+      },
+    });
+    await flushPromises();
+    await nextTick();
+
+    const settingsBtn = wrapper.find('[data-testid="study-mobile-settings-btn"]');
+    expect(settingsBtn.exists()).toBe(true);
+    expect(settingsBtn.attributes('aria-label')).toBe(MESSAGES.en['settings.title']);
+    expect(wrapper.find('.study-view__title').text()).toBe('Everyday Objects');
+
+    await settingsBtn.trigger('click');
+    expect(openSettingsSpy).toHaveBeenCalledTimes(1);
+
+    wrapper.unmount();
+  });
+
   describe('Favorites mode (#/topics/favorites)', () => {
     const MULTI_REGISTRY: TopicsRegistry = {
       ...SAMPLE_REGISTRY,

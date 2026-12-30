@@ -1,9 +1,10 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { mount, flushPromises } from '@vue/test-utils';
 import { createPinia, setActivePinia } from 'pinia';
-import { nextTick } from 'vue';
+import { defineComponent, inject, nextTick } from 'vue';
 import App from '@/App.vue';
 import AppHeader from '@/components/layout/AppHeader.vue';
+import AppShell from '@/components/layout/AppShell.vue';
 import TopicsView from '@/views/TopicsView.vue';
 import StudyView from '@/views/StudyView.vue';
 import { createAppRouter } from '@/router';
@@ -204,6 +205,44 @@ describe('AppShell, Router, AppHeader, and Theme Sync', () => {
 
       wrapper.unmount();
       expect(mql.removeEventListener).toHaveBeenCalledWith('change', expect.any(Function));
+    });
+
+    it('applies app-shell--study only on study routes and provides openSettings to children', async () => {
+      const router = createAppRouter();
+      await router.push('/');
+      await router.isReady();
+
+      const SlotChild = defineComponent({
+        setup() {
+          const openSettings = inject<(() => void) | null>('openSettings', null);
+          return { openSettings };
+        },
+        template:
+          '<button type="button" data-testid="injected-settings-btn" @click="openSettings?.()">Open</button>',
+      });
+
+      const wrapper = mount(AppShell, {
+        slots: {
+          default: SlotChild,
+        },
+        global: {
+          plugins: [router],
+        },
+      });
+      await flushPromises();
+
+      expect(wrapper.find('.app-shell').classes()).not.toContain('app-shell--study');
+
+      await router.push('/topics/everyday-objects');
+      await flushPromises();
+      expect(wrapper.find('.app-shell').classes()).toContain('app-shell--study');
+
+      expect(wrapper.find('[role="dialog"]').exists()).toBe(false);
+      await wrapper.find('[data-testid="injected-settings-btn"]').trigger('click');
+      await nextTick();
+      expect(wrapper.find('[role="dialog"]').exists()).toBe(true);
+
+      wrapper.unmount();
     });
   });
 });
